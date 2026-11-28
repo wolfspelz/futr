@@ -10,8 +10,12 @@ paths:
 data/
 ├── metrics/{MetricName}/info.yaml
 ├── proxy/{host}/{path}/{filename}          # Proxied images (see Image Proxy)
+├── artwork/{universe-slug}/{slug}.jpg        # First-party images, generated or hand-made (see Artwork)
+├── image-sources.yaml                      # Per-host policy: keep or replace (tools/imagegen)
+├── image-replacement.md                    # Decisions and open list of images to replace
 └── universes/{UniverseName}/
     ├── info.yaml
+    ├── artstyle.md                     # Visual glossary for image prompts (optional)
     ├── _powers/{PowerName}/info.yaml
     └── {CivilizationName}/
         ├── info.yaml
@@ -259,6 +263,27 @@ images:
     license: "CC BY-SA 3.0"
     legal: "https://creativecommons.org/licenses/by-sa/3.0/"
 ```
+
+## Artwork (first-party images)
+
+Images we made ourselves, generated through the OpenAI Images API or hand-made, live in
+`data/artwork/{universe-slug}/{slug}.jpg` and are served at `/artwork/...` by ArtworkController.
+The proxy folder is only for copies of external URLs and keeps their path.
+
+Generated images carry this attribution and the prompt used:
+```yaml
+  - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    text: "Honor beneath Manticoran warships - illustration"
+    link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "the final prompt, so the image can be regenerated"
+```
+
+Each universe can have an `artstyle.md` with literal shapes, colours and uniforms; image prompts paste from it, since the image model knows no lore. Which sources must be replaced is decided per host in `data/image-sources.yaml`; the human-readable record with the open list is `data/image-replacement.md`. Use the
+`/myimages` skill and `tools/imagegen/imagegen.py` for the replacement loop; never write
+these blocks by hand.
 
 ## Allowed Tools
 - `python -m json.tool` may be used freely for formatting/validating JSON without asking for permission

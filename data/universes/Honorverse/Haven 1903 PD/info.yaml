@@ -19,12 +19,12 @@ images:
     author: David Mattingly
     license: "(c) Baen Books"
     legal: "Copyrighted book cover art by David Mattingly, © Baen Books. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the publisher. Rights holders can request removal via the Imprint page."
-  - src: https://www.baen.com/media/catalog/product/0/7/0743435710-med.jpg
-    text: On Basilisk Station - Haven's covert operations (1900 PD)
-    link: https://www.baen.com/on-basilisk-station.html
-    author: David Mattingly
-    license: "(c) Baen Books"
-    legal: "Copyrighted book cover art by David Mattingly, © Baen Books. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the publisher. Rights holders can request removal via the Imprint page."
+  - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    text: Honor beneath Manticoran warships - illustration
+    link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: https://www.baen.com/media/catalog/product/0/6/0671877933-med_1.jpg
     text: In Enemy Hands - Honor captured by Haven
     link: https://www.baen.com/in-enemy-hands.html

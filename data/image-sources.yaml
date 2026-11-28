@@ -1,0 +1,154 @@
+# Image source register
+#
+# Decides per host whether images from that source may stay or must be replaced
+# by first-party artwork (data/artwork). Maintained by tools/imagegen/imagegen.py
+# and the /myimages skill. Every host not listed here is "ask".
+# Human-readable record and open list: data/image-replacement.md
+#
+# policy:
+#   keep     source allows copying or quotation, images stay
+#   replace  images from this host are replaced by generated artwork
+#   ask      not decided yet; the tool lists it and the skill asks the user
+#
+# Licence override: an image whose own `license` is Public Domain, CC0, CC BY or
+# CC BY-SA is kept regardless of host policy. Images under /artwork are always kept.
+#
+# `suggested` is only a proposal for an undecided host and has no effect.
+
+sources:
+  - host: en.wikipedia.org
+    policy: ask
+    suggested: keep
+    reason: Wikipedia, licence per image (PD, CC)
+  - host: honorverse.fandom.com
+    policy: ask
+    suggested: replace
+    reason: fandom wiki, uploads are mostly publisher material
+  - host: memory-alpha.fandom.com
+    policy: ask
+    suggested: replace
+    reason: fandom wiki, Paramount material
+  - host: memory-beta.fandom.com
+    policy: ask
+    suggested: replace
+    reason: fandom wiki, Paramount material
+  - host: science.nasa.gov
+    policy: ask
+    suggested: keep
+    reason: NASA imagery is public domain
+  - host: warhammer40k.fandom.com
+    policy: ask
+    suggested: replace
+    reason: fandom wiki, Games Workshop material
+  - host: wiki.fed-space.com
+    policy: ask
+    suggested: ask
+    reason: fan wiki, licence unclear
+  - host: www.ex-astris-scientia.org
+    policy: ask
+    suggested: replace
+    reason: fan site, Paramount material
+  - host: www.quora.com
+    policy: ask
+    suggested: replace
+    reason: user upload, unknown origin
+  - host: www.trekbbs.com
+    policy: ask
+    suggested: replace
+    reason: forum upload, unknown origin
+  - host: github.com
+    policy: keep
+    reason: project assets
+    decided: 2026-10-18
+  - host: orionsarm.com
+    policy: keep
+    reason: same as www.orionsarm.com
+    decided: 2026-10-18
+  - host: raw.githubusercontent.com
+    policy: keep
+    reason: project assets
+    decided: 2026-10-18
+  - host: upload.wikimedia.org
+    policy: keep
+    reason: Wikimedia Commons, licence per image (PD, CC)
+    decided: 2026-10-18
+  - host: www.orionsarm.com
+    policy: keep
+    reason: Orion's Arm content is CC BY-NC-SA, attribution required
+    decided: 2026-10-18
+  - host: assets.warhammer-community.com
+    policy: replace
+    reason: Games Workshop promotional images
+    decided: 2026-10-18
+  - host: bilder.deutschlandfunk.de
+    policy: replace
+    reason: broadcaster's press images
+    decided: 2026-10-18
+  - host: deviantart.com
+    policy: replace
+    reason: fan art, individual artists' copyright
+    decided: 2026-10-18
+  - host: encrypted-tbn0.gstatic.com
+    policy: replace
+    reason: Google image thumbnails, unknown origin
+    decided: 2026-10-18
+  - host: hips.hearstapps.com
+    policy: replace
+    reason: magazine publisher CDN
+    decided: 2026-10-18
+  - host: i.redd.it
+    policy: replace
+    reason: Reddit upload, unknown origin
+    decided: 2026-10-18
+  - host: images.immediate.co.uk
+    policy: replace
+    reason: magazine publisher CDN
+    decided: 2026-10-18
+  - host: images.prismic.io
+    policy: replace
+    reason: CDN of a commercial site
+    decided: 2026-10-18
+  - host: m.media-amazon.com
+    policy: replace
+    reason: Amazon product images
+    decided: 2026-10-18
+  - host: mythcreants.com
+    policy: replace
+    reason: blog, reposts publisher covers
+    decided: 2026-10-18
+  - host: perrypedia.de
+    policy: replace
+    reason: same as www.perrypedia.de
+    decided: 2026-10-18
+  - host: roadtovrlive-5ea0.kxcdn.com
+    policy: replace
+    reason: news site CDN
+    decided: 2026-10-18
+  - host: static.thcdn.com
+    policy: replace
+    reason: retail CDN
+    decided: 2026-10-18
+  - host: static.wikia.nocookie.net
+    policy: replace
+    reason: fandom CDN, mixed publisher material
+    decided: 2026-10-18
+  - host: static0.gamerantimages.com
+    policy: replace
+    reason: news site CDN
+    decided: 2026-10-18
+  - host: wh40k.lexicanum.com
+    policy: replace
+    reason: Games Workshop material
+    decided: 2026-10-18
+  - host: www.baen.com
+    policy: replace
+    reason: publisher cover images, hotlinked
+    decided: 2026-10-18
+  - host: www.modelermagic.com
+    policy: replace
+    reason: individual photographer's copyright
+    decided: 2026-10-18
+  - host: www.perrypedia.de
+    policy: replace
+    reason: wiki text is CC BY-NC-SA, but cover scans are publisher copyright
+    decided: 2026-10-18
