@@ -519,11 +519,11 @@ p { margin: 0 0 1em; }
 /* -------- Revision list (new civilizations) -------- */
 .revlist { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); }
 .revlist li {
-  display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center;
+  display: grid; grid-template-columns: 92px 1fr auto; gap: 12px; align-items: center;
   padding: 8px 0; border-bottom: 1px solid var(--line);
   font-family: var(--font-mono); font-size: 0.78rem;
 }
-.revlist li .rev { color: var(--cyan); letter-spacing: 0.08em; }
+.revlist li .date { color: var(--cyan); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .revlist li .u { color: var(--ink-dim); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; }
 .revlist li .civ { color: var(--ink); }
 .revlist li.hidden { display: none; }
@@ -724,9 +724,10 @@ p { margin: 0 0 1em; }
   .explode-draw svg { min-width: 560px; }
   .cmp-row { grid-template-columns: 1fr; gap: 6px; }
   .cmp-bar { grid-template-columns: 76px 1fr auto; }
-  .revlist li { grid-template-columns: 48px 1fr; }
-  .revlist li .u { grid-column: 2; }
-  .revlist li .civ { grid-column: 2; }
+  /* one line per entry: date, name, then the secondary label, which gives way first */
+  .revlist li { grid-template-columns: auto minmax(0, max-content) minmax(0, 1fr); gap: 8px; font-size: 0.72rem; }
+  .revlist li .civ { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .revlist li .u { text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.6rem; letter-spacing: 0.06em; }
   .titleblock { grid-template-columns: 1fr 1fr; font-size: 0.64rem; }
   .titleblock .wide, .titleblock > div:first-child { grid-column: span 2; border-right: 0; }
   .titleblock .v.big { font-size: 0.95rem; }
