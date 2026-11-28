@@ -396,3 +396,6 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# FUTR image generation staging (see tools/imagegen)
+data/inbox/
