@@ -5,7 +5,7 @@ order: 0
 tags: [featured, index]
 type: number
 unit: Kardashev
-range: 0-3
+range: 0-4
 symbols:                  # drawings in this folder, see data/metrics/readme.md
   typical: "15"           # stands for the metric as such, e.g. on its tile
   levels:                 # from this value on (up to the next): symbol file without .svg
@@ -16,3 +16,5 @@ symbols:                  # drawings in this folder, see data/metrics/readme.md
     - { from: 1.75, symbol: "20" }
     - { from: 2.25, symbol: "25" }
     - { from: 2.75, symbol: "30" }
+    - { from: 3.25, symbol: "35" }
+    - { from: 3.75, symbol: "40" }
