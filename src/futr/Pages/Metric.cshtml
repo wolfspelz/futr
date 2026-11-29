@@ -49,7 +49,7 @@
         <div class="components" id="metrictiles">
             @foreach (var metric in metrics) {
                 Model.UseCounts.TryGetValue(metric.SeoName, out var count);
-                <div class="component" data-name="@metric.Title @metric.Id @metric.Unit" data-count="@count">
+                <div class="component linked" data-name="@metric.Title @metric.Id @metric.Unit" data-count="@count">
                     <span class="symbol" style="--symbol:url(@Symbols.ForMetric(metric))" aria-hidden="true"></span>
                     <div>
                         <span class="label">Metric · @Ui.Plural(count, "civilization")</span>

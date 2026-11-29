@@ -555,6 +555,15 @@ a.symbol:hover { background: var(--cyan); }
 .component ul li { padding: 3px 0; color: var(--ink-dim); }
 .component ul li a { color: var(--ink); border-bottom: 1px dotted var(--line); }
 .component ul li a:hover { color: var(--cyan); }
+/* a tile that is a link as a whole: the title link covers the tile, the spec lines stay text */
+.component.linked { position: relative; }
+.component.linked h3 a::after { content: ""; position: absolute; inset: 0; }
+.component.linked h3 a:focus-visible { outline: none; }
+.component.linked h3 a:focus-visible::after { outline: 2px solid var(--cyan); outline-offset: -2px; }
+.component.linked .specs li { position: relative; z-index: 1; width: fit-content; }
+.component.linked:hover { border-color: var(--cyan); }
+.component.linked:hover .symbol, .component.linked:focus-within .symbol { background: var(--cyan); }
+.component.linked:hover h3 a { color: var(--cyan); }
 
 /* -------- Civilization page: overview -------- */
 .summary { border: 1px solid var(--line-strong); background: var(--paper-raised); }
