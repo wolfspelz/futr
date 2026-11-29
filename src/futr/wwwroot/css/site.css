@@ -771,6 +771,9 @@ figure { margin: 0; min-width: 0; }
 .fig > a { position: absolute; inset: 0; display: block; }
 .refs-head { margin: 22px 0 4px; }
 .refs.facts { margin: 0 0 18px; max-width: 70ch; }
+/* all symbols of a metric in a row, under the facts */
+.symbol-row { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0 0 18px; max-width: 70ch; }
+.symbol-row .symbol { width: 40px; height: 40px; }
 .refs.facts li .no { width: 92px; color: var(--ink-faint); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; }
 .refs li a, .lead a, .wanted-note a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .zone-head h2 a { border-bottom: 1px dotted var(--line); }

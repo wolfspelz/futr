@@ -101,6 +101,14 @@
                     <li><span class="no">Range</span><span>@ValueFormat.RangeText(metric)</span></li>
                 }
             </ul>
+            @{ var allSymbols = Symbols.AllOf(metric); }
+            @if (allSymbols.Count > 0) {
+                <div class="symbol-row" aria-label="All symbols of @metric.Title">
+                    @foreach (var (url, label) in allSymbols) {
+                        <span class="symbol" style="--symbol:url(@url)" title="@label" role="img" aria-label="@label"></span>
+                    }
+                </div>
+            }
             @await Html.PartialAsync("_LinkList", new LinkListModel("Links", metric.Links.Take(20).Select(l => (l.Text, l.Link))))
         </div>
     </section>

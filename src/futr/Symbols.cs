@@ -23,6 +23,26 @@ public static class Symbols
         return metric.Symbols.Typical != "" ? Url(metric, metric.Symbols.Typical) : Fallback;
     }
 
+    /// <summary>All drawings of a metric in the order of its symbols table, each with the values it stands for.</summary>
+    public static List<(string Url, string Label)> AllOf(Metric metric)
+    {
+        var result = new List<(string Url, string Label)>();
+        var levels = metric.Symbols.Levels;
+        for (var i = 0; i < levels.Count; i++) {
+            var from = levels[i].From;
+            var next = i + 1 < levels.Count ? levels[i + 1].From : null;
+            var label = from != null ? "from " + ValueFormat.Readable(from.Value)
+                : next != null ? "below " + ValueFormat.Readable(next.Value)
+                : "any value";
+            result.Add((Url(metric, levels[i].Symbol), label));
+        }
+        foreach (var word in metric.Symbols.Words) {
+            var label = word.Match == null ? "anything else" : "text with " + word.Match.ToString().Replace(@"\b", "").Replace("|", ", ");
+            result.Add((Url(metric, word.Symbol), label));
+        }
+        return result.GroupBy(s => s.Url).Select(g => (g.Key, string.Join("; ", g.Select(s => s.Label)))).ToList();
+    }
+
     /// <summary>The drawing for one value of a metric, null if there is none for it.</summary>
     public static string? ForValue(FutrData data, string metricId, string? value)
     {
