@@ -4,11 +4,15 @@ namespace futr.Pages;
 
 public class MetricModel : FutrPageModel
 {
-    /// <summary>One civilization on the scale chart. Dots that would overlap are stacked.</summary>
+    /// <summary>One civilization on the scale chart. Dots that would overlap are stacked, five high, then the next column to the right,
+    /// as long as there is room before the next value. Then the stacks grow higher.</summary>
     public record Dot(Civilization Civilization, double Left, int Level, string Text, bool Reality);
 
-    /// <summary>Width of one stack on the scale chart in percent of the axis.</summary>
+    /// <summary>Width of one column of dots on the scale chart in percent of the axis.</summary>
     private const double BinWidth = 1.25;
+
+    /// <summary>Dots per column. More dots of the same value go to the columns on the right while there is room.</summary>
+    private const int StackHeight = 5;
 
     public string Id { get; private set; } = "";
     public Models.Metric Item { get; private set; } = new Metric("");
@@ -65,13 +69,23 @@ public class MetricModel : FutrPageModel
         }
 
         Scale = ValueScale.For(numbers.Select(n => n.Value), metric);
-        var stacks = new Dictionary<int, int>();
-        foreach (var n in numbers.OrderBy(n => n.Value).ThenBy(n => n.Civ.Title)) {
-            var bin = (int)Math.Round(Scale.Position(n.Value) / BinWidth);
-            stacks.TryGetValue(bin, out var level);
-            stacks[bin] = level + 1;
-            Dots.Add(new Dot(n.Civ, Math.Min(100, bin * BinWidth), level, ValueFormat.Display(n.Dp.Value, metric), n.Civ.Universe.Id == Ui.RealityUniverse));
+        // dots of the same column of the axis form a group. A group fills columns from its own one to the right,
+        // five high, up to the column of the next group. If they do not fit, the stack grows higher.
+        var lastColumn = (int)Math.Floor(100 / BinWidth);
+        var groups = numbers
+            .OrderBy(n => n.Value).ThenBy(n => n.Civ.Title)
+            .GroupBy(n => Math.Clamp((int)Math.Round(Scale.Position(n.Value) / BinWidth), 0, lastColumn))
+            .ToList();
+        for (var g = 0; g < groups.Count; g++) {
+            var bin = groups[g].Key;
+            var room = (g + 1 < groups.Count ? groups[g + 1].Key : lastColumn + 1) - bin;
+            var dots = groups[g].ToList();
+            var height = Math.Max(StackHeight, (int)Math.Ceiling(dots.Count / (double)room));
+            for (var i = 0; i < dots.Count; i++) {
+                var n = dots[i];
+                Dots.Add(new Dot(n.Civ, (bin + i / height) * BinWidth, i % height, ValueFormat.Display(n.Dp.Value, metric), n.Civ.Universe.Id == Ui.RealityUniverse));
+            }
+            Levels = Math.Max(Levels, Math.Min(height, dots.Count));
         }
-        Levels = stacks.Values.Max();
     }
 }
