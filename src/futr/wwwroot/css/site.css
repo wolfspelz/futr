@@ -38,8 +38,8 @@
   --paper: #f3f6fb;
   --paper-deep: #e6ecf5;
   --paper-raised: #ffffff;
-  --grid-minor: rgba(13, 47, 99, 0.09);
-  --grid-major: rgba(13, 47, 99, 0.20);
+  --grid-minor: rgba(13, 47, 99, 0.05);
+  --grid-major: rgba(13, 47, 99, 0.12);
   --ink: #0d2f63;
   --ink-dim: rgba(13, 47, 99, 0.72);
   --ink-faint: rgba(13, 47, 99, 0.42);
@@ -74,6 +74,11 @@ body {
   line-height: 1.5;
   overflow-x: hidden;
 }
+
+/* Paper mode: slightly heavier text so it holds up against the grid lines (Jost and JetBrains Mono are variable 400-600) */
+:root[data-theme="paper"] body { font-weight: 560; }
+:root[data-theme="paper"] :is(input, select, textarea, button) { font-weight: inherit; }
+:root[data-theme="paper"] :is(h1, h2, h3, h4, th, b, strong, .nav a, .btn, .label, .figcap b, .titleblock .v.big, .chart-title h2, .chart-tip b) { font-weight: 600; }
 
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--cyan); }
