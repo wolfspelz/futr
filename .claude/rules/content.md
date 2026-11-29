@@ -66,7 +66,7 @@ changed: 2026-02-04
 type: number                   # Data type
 unit: People                   # Unit of measurement
 range: "0-1e12"                # Optional range
-tags: [index, fav]             # index=show in index, fav=featured
+tags: [index, featured]        # index=show in index, featured=shown on the start page
 order: 0.0                     # Sort order (lower = earlier)
 icons: [https://...]           # Icon URLs
 images:
@@ -93,7 +93,7 @@ readme: |                        # Optional, readme.md file prevails
 title: Star Trek
 created: 2026-02-04
 changed: 2026-02-04
-tags: [index, fav]
+tags: [index, featured]
 order: -1000                   # Negative = sort earlier
 showcaseMetrics: [Population, Planets, Kardashev]  # Metrics shown in tables
 icons: [https://...]
@@ -143,7 +143,7 @@ created: 2026-02-04
 changed: 2026-02-04
 date: 2373                     # Year or time period (required)
 power: Federation of Planets  # Reference to power folder name (optional)
-tags: [index, fav]
+tags: [index, featured]
 order: 100.0
 images:
   - src: https://...           # Direct image URL
