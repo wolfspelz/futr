@@ -1,0 +1,28 @@
+created: 2026-11-29
+changed: 2026-11-29
+value: 2.7
+min: 2.63
+max: 2.76
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://orionsarm.com/eg-topic/45bc1f1fca9ca
+    text: "Orion's Arm: Terragen Sphere (some one billion star systems)"
+  - link: https://www.orionsarm.com/eg-article/48fba16bdae54
+    text: "Orion's Arm: Wormhole Nexus (connects about 100 million systems, 10% of Terragen space)"
+  - link: https://orionsarm.com/eg-article/4845fbe091a18
+    text: "Orion's Arm: Dyson Swarms (most inhabited systems have a power collection swarm)"
+  - link: https://orionsarm.com/eg-article/466f39c59ef0c
+    text: "Orion's Arm: Kardashev Scale (Terragens moving towards Type III, at least 100,000 years away)"
+editors: [anthropic-claude]
+readme: |
+  Orion's Arm gives no wattage for the Terragen Sphere. The value is calculated from canon star counts and an assumed share of harvested starlight, using Carl Sagan's formula K = (log10 P - 6) / 10 with P in watts.
+
+  - **Star systems:** the Terragen Sphere encompasses some one billion star systems. Only the roughly 100 million systems connected by the wormhole nexus (about 10% of Terragen space) count as part of the civilization here.
+  - **Harvested light:** most inhabited systems have a power collection swarm of some sort, but these often catch only part of the starlight. Assumed share: 5%.
+  - **Average star:** 0.5 solar luminosities (local stellar average, most stars are dim red dwarfs, a few bright stars dominate the total). 1 solar luminosity = 3.8 x 10^26 W.
+
+  Energy: 1 x 10^8 stars x 0.5 x 3.8 x 10^26 W x 5% = 9.5 x 10^32 W, which gives K = 2.70.
+
+  Range: 1% harvested gives 1.9 x 10^32 W (K = 2.63), 20% harvested gives 3.8 x 10^33 W (K = 2.76). This fits the canon statements that the Terragens emit far more than 10^26 W (Type II) but will not reach Type III for at least another 100,000 years.

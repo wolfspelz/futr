@@ -14,7 +14,7 @@
      Logarithmic axes get their bounds from the data, see fitLogAxis. */
   const METRICS = {
     pop:   { label: 'Population', scale: 'log', min: 1e4,  max: 1e18, ticks: [], fmt: pow10 },
-    k:     { label: 'Kardashev',  scale: 'lin', min: 0,    max: 2.5,  ticks: [0, 0.5, 1, 1.5, 2, 2.5], fmt: v => v.toFixed(1) },
+    k:     { label: 'Kardashev',  scale: 'lin', min: 0,    max: 3,    ticks: [0, 0.5, 1, 1.5, 2, 2.5, 3], fmt: v => v.toFixed(1) },
     tl:    { label: 'Techlevel',  scale: 'lin', min: 0,    max: 15,   ticks: [0, 3, 6, 9, 12, 15], fmt: v => 'TL ' + v },
     dom:   { label: 'Domain',     scale: 'lin', min: 0,    max: 20,   ticks: [0, 5, 10, 15, 20], fmt: v => String(v) },
     reach: { label: 'Reach',      scale: 'lin', min: 0,    max: 20,   ticks: [0, 5, 10, 15, 20], fmt: v => String(v) },

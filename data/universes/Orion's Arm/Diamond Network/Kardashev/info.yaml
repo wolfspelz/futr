@@ -1,0 +1,27 @@
+created: 2026-11-29
+changed: 2026-11-29
+value: 2.48
+min: 2.38
+max: 2.52
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.orionsarm.com/eg-topic/45cfcf367a09f
+    text: "Orion's Arm: Diamond Network (population, red dwarf preference, computronium nodes up to starbrains)"
+  - link: https://orionsarm.com/eg-topic/45bc148c97563
+    text: "Orion's Arm: Sephirotics (10 to 20 million stars per empire, for comparison)"
+  - link: https://orionsarm.com/eg-article/4845fbe091a18
+    text: "Orion's Arm: Dyson Swarms"
+editors: [anthropic-claude]
+readme: |
+  Orion's Arm gives neither a wattage nor a count of star systems for the Diamond Network. The value is calculated from assumed numbers, using Carl Sagan's formula K = (log10 P - 6) / 10 with P in watts.
+
+  - **Star systems:** the Diamond Network is highly advanced, but its population of five to eleven trillion first toposophic minds is very small compared to the Sephirotic empires, which hold 10 to 20 million stars each. Assumed: 300,000 star systems.
+  - **Settled share:** 50% of these systems are settled, so 150,000 stars.
+  - **Harvested light:** each settled star has 20% of its output harvested by computronium nodes, Dyson swarms and Matrioshka brains.
+  - **Average star:** 0.5 solar luminosities, the same assumption as for the Terragen Sphere. 1 solar luminosity = 3.8 x 10^26 W.
+
+  Energy: 1.5 x 10^5 stars x 0.5 x 3.8 x 10^26 W x 20% = 5.7 x 10^30 W, which gives K = 2.48.
+
+  Range: the Network prefers red dwarfs. With an average of 0.05 solar luminosities the energy drops to 5.7 x 10^29 W (K = 2.38). With 50% harvested instead of 20% it rises to 1.4 x 10^31 W (K = 2.52).
