@@ -7,6 +7,7 @@ Each Metric is a folder containing:
 - a descriptive file (YAML): index.yaml
 - a readme (Markdown): readme.md
 - optionally additional files like images used by the readme
+- optionally symbols: one SVG drawing per level, named by the level without the metric name (`05.svg`, `monarchy.svg`)
 
 # File Format 
 
@@ -16,10 +17,31 @@ info.yaml:
 |-------|--------|-------|
 | type |  metric              |  file type  |
 | title |  Kardashev Rating   |   title/name to appear on a future web site |
-| tags |  [fav, new]             |  tags control how this metric is listed/highlighted, etc.  |
+| tags |  [featured, new]           |  tags control how this metric is listed/highlighted, etc.  |
 | dataType |  number          |   most values will be numbers, but there might be other value sets |
 | unit |  Kardashev           |  the unit of measure (in this case: one Kardashev level  |
 | range |  0-3                |  number range  |
+| symbols |  see below         |  which drawing in the folder stands for which value  |
+
+# Symbols
+
+The drawings in a metric folder are shown for the values of the metric (on civilization pages, in tables, on the metric tiles).
+The `symbols` section of info.yaml says which drawing stands for which value. Symbol names are file names without `.svg`.
+
+```yaml
+symbols:
+  typical: "05"                       # stands for the metric as such, e.g. on its tile
+  round: true                         # optional: round the value to a whole number first
+  rows: false                         # optional: never the symbol of a civilization in tables
+  levels:                             # numbers: each entry from its value on up to the next one, in rising order
+    - { from: 0, symbol: "00" }       # an entry without from covers everything below the next one
+    - { from: 1e4, symbol: "01" }
+  words:                              # texts: the first pattern found in the value (regular expression, any case)
+    - { match: 'monarch|kingdom', symbol: monarchy }
+    - { symbol: other }               # an entry without match takes the rest
+```
+
+Values below the first `from` get no symbol. The site serves the drawings at `/metrics/<metric>/<symbol>.svg`.
 
 # Examples
 

@@ -1,10 +1,20 @@
 title: Civilization Age
 created: 2026-02-05
-changed: 2026-02-05
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: number
 unit: Years
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "4"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 0, symbol: "1" }
+    - { from: 10, symbol: "2" }
+    - { from: 100, symbol: "3" }
+    - { from: 1000, symbol: "4" }
+    - { from: 1e4, symbol: "5" }
+    - { from: 1e5, symbol: "6" }
+    - { from: 1e6, symbol: "7" }
 readme: |
   The age of a civilization in years since its founding or emergence as a distinct entity.
   For civilizations with negative founding dates (BCE), the age is calculated from that date to the snapshot year.

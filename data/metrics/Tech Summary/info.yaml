@@ -1,9 +1,14 @@
 title: Tech Summary
 created: 2026-02-09
-changed: 2026-02-09
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: text
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "summary"      # stands for the metric as such, e.g. on its tile
+  rows: false     # not chosen as the symbol of a civilization in tables
+  words:                  # first pattern found in the text (regular expression, any case): symbol file
+    - { symbol: summary }
 readme: |
   A short text summary of a civilization's technology level.
   One word or a brief phrase, max one short sentence.

@@ -1,10 +1,19 @@
 title: First FTL Date
 created: 2026-01-26
-changed: 2026-01-26
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: number
 unit: Year
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "4"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { symbol: "1" }
+    - { from: -10000, symbol: "2" }
+    - { from: 0, symbol: "3" }
+    - { from: 1000, symbol: "4" }
+    - { from: 2000, symbol: "5" }
+    - { from: 3000, symbol: "6" }
 readme: |
   The year when this civilization first achieved faster-than-light travel
   (warp drive, hyperdrive, jump drive, etc.).

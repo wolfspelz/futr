@@ -1,9 +1,19 @@
 title: Location
 created: 2026-02-09
-changed: 2026-02-09
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: text
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "system"       # stands for the metric as such, e.g. on its tile
+  words:                  # first pattern found in the text (regular expression, any case): symbol file
+    - { match: 'void|intergala', symbol: void }
+    - { match: 'belt', symbol: belt }
+    - { match: 'cluster|sector|region', symbol: cluster }
+    - { match: 'galax|galact|milky way', symbol: galaxy }
+    - { match: 'system.*,|,.*system|planet|moon|world', symbol: planet }
+    - { match: 'system', symbol: system }
+    - { symbol: other }
 readme: |
   General spatial location of a civilization, e.g. galaxy quadrant, region, or relative position.
   Useful for orientation even when no extended territory exists.

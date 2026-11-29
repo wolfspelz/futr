@@ -1,9 +1,23 @@
 title: Government Type
 created: 2026-01-26
-changed: 2026-01-29
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: text
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "monarchy"     # stands for the metric as such, e.g. on its tile
+  words:                  # first pattern found in the text (regular expression, any case): symbol file
+    - { match: 'anarch', symbol: anarchy }
+    - { match: 'theocra', symbol: theocracy }
+    - { match: 'collective|kollektiv|hive', symbol: collective }
+    - { match: '\bai\b|machine|artificial', symbol: ai }
+    - { match: 'monarch|kingdom|empire|imperi', symbol: monarchy }
+    - { match: 'autocra|authoritarian|dictator|despot', symbol: autocracy }
+    - { match: 'oligarch', symbol: oligarchy }
+    - { match: 'trib|clan', symbol: tribal }
+    - { match: 'federation|confedera|coalition|alliance', symbol: federation }
+    - { match: 'democra|republic|parliament', symbol: democracy }
+    - { symbol: other }
 readme: |
   The form of government or political system of a civilization.
   Examples: Democracy, Monarchy, Constitutional Monarchy, Theocracy, etc.

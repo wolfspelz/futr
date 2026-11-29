@@ -1,8 +1,33 @@
 created: 2023-10-08
-changed: 2023-10-08
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: number
 unit: Virtual Soponts
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "e09"          # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 1, symbol: "e00" }
+    - { from: 10, symbol: "e01" }
+    - { from: 100, symbol: "e02" }
+    - { from: 1000, symbol: "e03" }
+    - { from: 1e4, symbol: "e04" }
+    - { from: 1e5, symbol: "e05" }
+    - { from: 1e6, symbol: "e06" }
+    - { from: 1e7, symbol: "e07" }
+    - { from: 1e8, symbol: "e08" }
+    - { from: 1e9, symbol: "e09" }
+    - { from: 1e10, symbol: "e10" }
+    - { from: 1e11, symbol: "e11" }
+    - { from: 1e12, symbol: "e12" }
+    - { from: 1e13, symbol: "e13" }
+    - { from: 1e14, symbol: "e14" }
+    - { from: 1e15, symbol: "e15" }
+    - { from: 1e16, symbol: "e16" }
+    - { from: 1e17, symbol: "e17" }
+    - { from: 1e18, symbol: "e18" }
+    - { from: 1e19, symbol: "e19" }
+    - { from: 1e20, symbol: "e20" }
+    - { from: 1e21, symbol: "e21" }
 readme: |
     Simulated consciousnesses without physical embodiment living in virtual worlds, often many copies in many worlds at the same time.

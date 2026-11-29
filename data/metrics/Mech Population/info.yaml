@@ -1,9 +1,23 @@
 created: 2023-10-08
-changed: 2023-10-08
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: number
 unit: Mechs
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "05"           # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 0, symbol: "00" }
+    - { from: 1e4, symbol: "01" }
+    - { from: 1e6, symbol: "02" }
+    - { from: 1e8, symbol: "03" }
+    - { from: 1e10, symbol: "04" }
+    - { from: 1e12, symbol: "05" }
+    - { from: 1e14, symbol: "06" }
+    - { from: 1e16, symbol: "07" }
+    - { from: 1e18, symbol: "08" }
+    - { from: 1e20, symbol: "09" }
+    - { from: 1e22, symbol: "10" }
 readme: |
     Self aware people/individuals/sophonts that are basically bots. 
     They might have a specialized mech body, like a space ship

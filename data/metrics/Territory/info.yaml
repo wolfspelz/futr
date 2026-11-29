@@ -1,10 +1,21 @@
 title: Territory
 created: 2026-02-05
-changed: 2026-02-05
+changed: 2026-11-29
 order: 0
 tags: [index]
 type: number
 unit: Light-years
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "5"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 0, symbol: "1" }
+    - { from: 1, symbol: "2" }
+    - { from: 10, symbol: "3" }
+    - { from: 100, symbol: "4" }
+    - { from: 1000, symbol: "5" }
+    - { from: 1e4, symbol: "6" }
+    - { from: 1e5, symbol: "7" }
+    - { from: 1e6, symbol: "8" }
 readme: |
   The diameter or extent of a civilization's controlled territory in light-years.
   Measures the spatial reach of a civilization's sovereignty or influence.

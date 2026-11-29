@@ -1,10 +1,16 @@
 title: Banks Orbitals
 created: 2026-02-10
-changed: 2026-02-10
+changed: 2026-11-29
 editors: [anthropic-claude]
 order: 5.1
 tags: [index]
 type: number
 unit: Orbitals
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "several"      # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 1, symbol: "one" }
+    - { from: 2, symbol: "several" }
+    - { from: 10, symbol: "many" }
 readme: |
   Count of Banks Orbitals, ring-shaped megastructures approximately 3 million km in diameter that orbit a star without enclosing it. Each Orbital has a habitable inner surface area roughly 20 times that of Earth and can house tens of billions of inhabitants. Named after the signature habitat type of the Culture in Iain M. Banks' novels.

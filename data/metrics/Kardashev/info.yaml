@@ -1,8 +1,18 @@
 title: Kardashev Rating
 created: 2023-09-17
-changed: 2023-10-05
+changed: 2026-11-29
 order: 0
-tags: [fav, index]
+tags: [featured, index]
 type: number
 unit: Kardashev
 range: 0-3
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "15"           # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { symbol: "00" }
+    - { from: 0.25, symbol: "05" }
+    - { from: 0.75, symbol: "10" }
+    - { from: 1.25, symbol: "15" }
+    - { from: 1.75, symbol: "20" }
+    - { from: 2.25, symbol: "25" }
+    - { from: 2.75, symbol: "30" }
