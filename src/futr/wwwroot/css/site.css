@@ -208,6 +208,8 @@ p { margin: 0 0 1em; }
   border-radius: var(--radius);
   white-space: nowrap;
 }
+/* Theme toggle: fixed width of "Paper mode" (10 mono chars); the other label "Blueprint" is shorter, so the header does not reflow on toggle */
+.btn[data-toggle-theme] { width: calc(10ch + 10 * 0.14em + 26px); }
 .btn:hover { background: var(--ink); color: var(--paper); }
 .btn.primary { background: var(--ink); color: var(--paper); }
 .btn.primary:hover { background: var(--cyan); border-color: var(--cyan); }

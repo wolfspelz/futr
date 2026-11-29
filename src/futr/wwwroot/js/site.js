@@ -6,7 +6,7 @@
   function syncToggle() {
     var on = root.getAttribute('data-theme') === 'paper';
     document.querySelectorAll('[data-toggle-theme]').forEach(function (b) {
-      b.textContent = on ? 'Blueprint mode' : 'Paper mode';
+      b.textContent = on ? 'Blueprint' : 'Paper mode';
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   }
