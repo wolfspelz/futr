@@ -131,5 +131,29 @@
     rows.forEach(function (r) { tbody.appendChild(r); });
   });
 
+  // scale strip on metric pages: hide axis labels that would overlap their left neighbour, the last label always stays
+  function thinAxisLabels() {
+    document.querySelectorAll('.strip-axis').forEach(function (axis) {
+      var labels = Array.prototype.slice.call(axis.querySelectorAll('.mk span'));
+      labels.forEach(function (l) { l.classList.remove('hidden'); });
+      var shown = [];
+      labels.forEach(function (l, i) {
+        var box = l.getBoundingClientRect();
+        var prev = shown[shown.length - 1];
+        if (!prev || box.left >= prev.box.right + 8) { shown.push({ el: l, box: box }); return; }
+        if (i === labels.length - 1) {
+          while (prev && box.left < prev.box.right + 8 && shown.length > 1) { prev.el.classList.add('hidden'); shown.pop(); prev = shown[shown.length - 1]; }
+          shown.push({ el: l, box: box });
+        } else {
+          l.classList.add('hidden');
+        }
+      });
+    });
+  }
+  var thinTimer;
+  window.addEventListener('resize', function () { clearTimeout(thinTimer); thinTimer = setTimeout(thinAxisLabels, 100); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(thinAxisLabels);
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncToggle); else syncToggle();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', thinAxisLabels); else thinAxisLabels();
 })();

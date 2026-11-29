@@ -846,8 +846,9 @@ figure { margin: 0; min-width: 0; }
 .stamp.flat { transform: none; border-width: 1px; box-shadow: none; padding: 2px 7px; font-size: 0.58rem; }
 
 /* -------- Metric page: all civilizations on the scale of the metric -------- */
-.strip { border: 1px solid var(--line-strong); background: var(--paper-raised); padding: 0 22px; overflow-x: auto; }
-.strip-dots, .strip-axis { position: relative; min-width: 860px; }
+/* no scrolling: the strip fits the width, labels at the ends do not stick out, site.js hides labels that would overlap */
+.strip { border: 1px solid var(--line-strong); background: var(--paper-raised); padding: 0 22px; overflow: hidden; }
+.strip-dots, .strip-axis { position: relative; }
 .strip-dots { height: calc(var(--strip-h, 60px) + 16px); }
 .strip .dot {
   position: absolute; width: 11px; height: 11px; margin-left: -5.5px; border: 1.5px solid var(--line-strong); border-radius: 50%;
@@ -859,6 +860,9 @@ figure { margin: 0; min-width: 0; }
 .strip-axis { height: 36px; border-top: 1px solid var(--line-strong); font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.04em; }
 .strip-axis .mk { position: absolute; top: 0; width: 1px; height: 7px; background: var(--line); }
 .strip-axis .mk span { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); white-space: nowrap; color: var(--ink-dim); }
+.strip-axis .mk.first span { left: 0; transform: none; }
+.strip-axis .mk.last span { left: auto; right: 0; transform: none; }
+.strip-axis .mk span.hidden { visibility: hidden; }
 
 /* -------- Text pages (imprint, privacy) -------- */
 .sheet-text { max-width: 78ch; padding: 4px 0 24px; overflow-wrap: break-word; }

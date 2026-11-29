@@ -120,7 +120,7 @@
                 </div>
                 <div class="strip-axis">
                     @foreach (var tick in Model.Scale.Ticks) {
-                        <span class="mk" style="left:@(tick.Position.ToString(CultureInfo.InvariantCulture))%"><span>@tick.Label</span></span>
+                        <span class="mk @(tick.Position < 10 ? "first" : tick.Position > 90 ? "last" : null)" style="left:@(tick.Position.ToString(CultureInfo.InvariantCulture))%"><span>@tick.Label</span></span>
                     }
                 </div>
             </div>
