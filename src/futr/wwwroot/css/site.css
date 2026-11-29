@@ -505,7 +505,7 @@ p { margin: 0 0 1em; }
 
 /* -------- Hero -------- */
 .hero {
-  display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center;
+  display: grid; grid-template-columns: 0.85fr 1.25fr; gap: 32px; align-items: center;
   padding: 48px 0 40px;
 }
 .hero .ga { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--cyan); margin-bottom: 14px; display: inline-block; border: 1px solid var(--cyan-dim); padding: 3px 8px; }
@@ -514,6 +514,22 @@ p { margin: 0 0 1em; }
 h1.with-symbol { display: flex; align-items: flex-start; gap: 0.3em; }
 h1.with-symbol .symbol { flex: none; width: 1.2em; height: 1.2em; margin-top: -0.05em; }
 .hero .lead { margin-bottom: 22px; }
+.hero .lead:has(+ .questions) { margin-bottom: 8px; }
+/* Questions as drawing callouts: cyan diamond node with a dashed leader line to the text */
+.hero .questions { margin-top: 0; padding: 0; list-style: none; }
+.hero .questions li {
+  position: relative; margin: 3px 0;
+  display: grid; grid-template-columns: 14px 2em 1fr; align-items: center; gap: 6px;
+}
+.hero .questions li::before {
+  content: ""; width: 7px; height: 7px; margin-left: 2px;
+  border: 1px solid var(--cyan); transform: rotate(45deg);
+  background: radial-gradient(circle, var(--cyan) 0 1.5px, transparent 2px);
+}
+.hero .questions li::after {
+  content: ""; grid-column: 2; grid-row: 1;
+  border-bottom: 1px dashed var(--cyan-dim);
+}
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 /* numeric key-facts strip (homepage) */
 .kfacts {
@@ -758,7 +774,7 @@ a.symbol:hover { background: var(--cyan); }
 .chart-tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--paper); padding: 7px 10px; font-family: var(--font-mono); font-size: 0.66rem; line-height: 1.45; opacity: 0; transform: translate(-50%, calc(-100% - 12px)); transition: opacity .12s; white-space: nowrap; z-index: 5; }
 .chart-tip.show { opacity: 1; }
 .chart-tip b { font-family: var(--font-head); font-weight: 500; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; display: block; }
-.chart-tip .u { display: block; color: var(--cyan); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 3px; }
+.chart-tip .u { display: block; color: #0b5aa6; font-weight: 600; font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 3px; }
 :root[data-theme="paper"] .chart-tip .u { color: #8fe8ff; }
 .chart-note { font-family: var(--font-mono); font-size: 0.66rem; line-height: 1.5; color: var(--ink-dim); margin: 8px 0 0; min-height: 4.6em; }
 @media (max-width: 600px) {

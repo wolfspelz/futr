@@ -24,7 +24,7 @@
 
   /* ---------------- plots: the tab bar ---------------- */
   const PLOTS = [
-    { id: 'tech',     tab: 'Tech',     title: 'Size against technology',   sub: 'Population × Techlevel · size = Reach', note: 'Techlevel measures the hardest technology, not the size of a civilization.',
+    { id: 'tech',     tab: 'Tech',     title: 'Size against technology',   sub: 'Population × Techlevel · size = Reach',
       x: 'pop', y: 'tl', size: 'reach' },
     { id: 'kardashev', tab: 'Energy', title: 'Size against energy',        sub: 'Population × Kardashev · size = Planets', note: 'Energy use grows with population, but not for everybody at the same rate.',
       x: 'pop', y: 'k', size: 'pl' },
