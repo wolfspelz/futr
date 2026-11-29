@@ -500,6 +500,9 @@ p { margin: 0 0 1em; }
 }
 .hero .ga { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--cyan); margin-bottom: 14px; display: inline-block; border: 1px solid var(--cyan-dim); padding: 3px 8px; }
 .hero h1 { margin-bottom: 18px; }
+/* title with the symbol of the metric in front, as high as a line of the title */
+h1.with-symbol { display: flex; align-items: flex-start; gap: 0.3em; }
+h1.with-symbol .symbol { flex: none; width: 1.2em; height: 1.2em; margin-top: -0.05em; }
 .hero .lead { margin-bottom: 22px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 /* numeric key-facts strip (homepage) */

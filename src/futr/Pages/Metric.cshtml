@@ -84,7 +84,7 @@
     <section class="dwg-head solo">
         <div>
             <span class="label kicker">Metric</span>
-            <h1>@metric.Title</h1>
+            <h1 class="with-symbol"><span class="symbol" style="--symbol:url(@Symbols.ForMetric(metric))" aria-hidden="true"></span><span>@metric.Title</span></h1>
             <div class="meta">
                 @foreach (var tag in metric.Tags) {
                     <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
