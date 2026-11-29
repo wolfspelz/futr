@@ -69,6 +69,10 @@ public class Program
 
         app.UseRouteDebugger();
 
+        // Unknown ids and addresses get the styled NotFound page, the status code stays 404.
+        // Must come after the route debugger: a re-executed request must not pass it a second time.
+        app.UseStatusCodePagesWithReExecute("/NotFound");
+
         app.UseCors();
         app.UseRouting();
 

@@ -1,0 +1,31 @@
+@model futr.Pages.Shared.TilesModel
+@{
+    var universes = Model.Universes.ToList();
+    var no = 1;
+}
+@if (Model.Toolbar) {
+<div class="toolbar">
+    <label class="field"><span class="label">Find</span><input type="search" placeholder="Filter universes…" data-filter="#@Model.Id" aria-label="Filter universes"></label>
+    <div class="seg" role="group" aria-label="Sort" data-sort-target="#@Model.Id">
+        <button class="on" type="button" data-sort-key="name">A–Z</button>
+        <button type="button" data-sort-key="created" data-sort-desc>Newest</button>
+        <button type="button" data-sort-key="count" data-sort-desc>Most data</button>
+    </div>
+    <span class="label"><span data-filter-count="#@Model.Id">@universes.Count</span> of @universes.Count shown</span>
+</div>
+}
+<div class="tiles" id="@Model.Id">
+    @foreach (var universe in universes) {
+        var datapoints = universe.Civilizations.Values.Sum(c => c.Datapoints.Count);
+        <a class="tile" href="@Ui.UniverseUrl(universe)" data-name="@universe.Title" data-created="@Ui.Date(universe.Created)" data-count="@datapoints">
+            <div class="fig"><span class="fig-no">Fig. @(no++)</span><img src="@(universe.Tile?.Src ?? Ui.DefaultTile)" alt="@(universe.Tile?.Text ?? universe.Title)" loading="lazy" title="@Ui.ImageTitle(universe.Tile)"></div>
+            <div class="tile-body">
+                <h3>@universe.Title</h3>
+                <span class="label">@Ui.Plural(universe.Civilizations.Count, "civilization") · @Ui.Plural(datapoints, "datapoint")</span>
+                @if (universe.Tags.Contains(Ui.NewTag)) {
+                    <span class="tag new">new</span>
+                }
+            </div>
+        </a>
+    }
+</div>

@@ -1,0 +1,90 @@
+@model futr.Pages.Shared.DatapointModel
+@inject FutrApp App
+@{
+    var dp = Model.Datapoint;
+    var metric = Model.Metric;
+    var conf = Ui.ConfidenceInfo(dp.Confidence);
+
+    double value = 0, min = 0, max = 0;
+    var numeric = ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(dp.Value, out value);
+    var hasMin = ValueFormat.TryParse(dp.Min, out min);
+    var hasMax = ValueFormat.TryParse(dp.Max, out max);
+    var ladder = ValueFormat.IsLadder(metric);
+    var range = ValueFormat.ParseRange(metric?.Range);
+
+    var kind = !ValueFormat.IsNumeric(metric) ? "text"
+        : ladder ? "scale " + ValueFormat.RangeText(metric)
+        : !string.IsNullOrEmpty(metric?.Unit) && !string.Equals(metric!.Unit, metric.Id, StringComparison.OrdinalIgnoreCase) ? metric.Unit
+        : "number";
+    var unit = ladder && range != null ? "/ " + ValueFormat.Readable(range.Value.Max) : ValueFormat.UnitSuffix(metric);
+    var (lead, rest) = Ui.SplitReadme(dp.Readme);
+    var symbol = Symbols.ForValue(App.Data, dp.Metric, dp.Value);
+}
+<article class="part" id="p@(Model.Number)">
+    <div class="part-head">
+        @if (symbol != null) {
+            <a class="symbol" href="@Ui.MetricUrl(dp.Metric)" style="--symbol:url(@symbol)" title="@dp.Metric: @dp.Value" aria-label="@dp.Metric"></a>
+        } else {
+            <span class="bal">@Model.Number</span>
+        }
+        <div class="metric"><span class="label">Metric · @kind</span><h3><a href="@Ui.MetricUrl(dp.Metric)">@dp.Metric</a></h3></div>
+        <span class="stamp @conf.Css">@conf.Label<span class="meter">@for (var i = 1; i <= 6; i++) {<i class="@(i <= conf.Meter ? "on" : null)"></i>}</span></span>
+    </div>
+
+    @if (numeric) {
+        var tolerance = ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max);
+        <div class="part-value">
+            <div class="callout" title="@dp.Value">
+                @ValueFormat.Display(dp.Value, metric)
+                @if (unit != "") {<span class="u">@unit</span>}
+                @if (tolerance != "") {<span class="tol">@tolerance</span>}
+            </div>
+            @if (hasMin && hasMax && max > min) {
+                var pos = ValueFormat.Position(value, min, max).ToString(CultureInfo.InvariantCulture);
+                var labelPos = Math.Clamp(ValueFormat.Position(value, min, max), 14, 86).ToString(CultureInfo.InvariantCulture);
+                <div class="range" aria-label="Range @dp.Min to @dp.Max, value @dp.Value">
+                    <span class="lbl l" title="@dp.Min">MIN @ValueFormat.Display(dp.Min, metric)</span><span class="lbl r" title="@dp.Max">MAX @ValueFormat.Display(dp.Max, metric)</span>
+                    <span class="ext l"></span><span class="ext r"></span>
+                    <div class="bar"><span class="tick" style="left:@(pos)%"></span><span class="lbl v" style="left:@(labelPos)%"><b>@ValueFormat.Display(dp.Value, metric)</b></span></div>
+                </div>
+            }
+        </div>
+        @if (!(hasMin && hasMax && max > min)) {
+            <div class="single">
+                @if (hasMin) {
+                    <span title="@dp.Min">Min @ValueFormat.Display(dp.Min, metric)</span>
+                } else if (hasMax) {
+                    <span title="@dp.Max">Max @ValueFormat.Display(dp.Max, metric)</span>
+                } else {
+                    <span>No range given</span>
+                }
+            </div>
+        }
+    } else {
+        <div class="part-value"><div class="hatch-box"><div class="text-val">@dp.Value</div></div></div>
+    }
+
+    <div class="part-body md">
+        @Html.Raw(MarkdownHelper.ToHtml(lead))
+        @if (rest != "") {
+            <details>
+                <summary>Full note</summary>
+                @Html.Raw(MarkdownHelper.ToHtml(rest))
+            </details>
+        }
+    </div>
+
+    @if (dp.References.Count > 0) {
+        <div class="part-refs">
+            <span class="label">References</span>
+            @foreach (var reference in dp.References) {
+                var text = string.IsNullOrEmpty(reference.Text) ? reference.Link : reference.Text;
+                if (!string.IsNullOrEmpty(reference.Link)) {
+                    <a href="@reference.Link">@text</a>
+                } else {
+                    <span>@text</span>
+                }
+            }
+        </div>
+    }
+</article>

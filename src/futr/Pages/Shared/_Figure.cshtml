@@ -1,0 +1,12 @@
+@model futr.Pages.Shared.FigureModel
+@{
+    var image = Model.Image;
+    var credit = string.Join(", ", new[] { image.Author, image.License }.Where(s => !string.IsNullOrEmpty(s)));
+}
+<figure>
+    <div class="fig">
+        <span class="fig-no">Fig. @Model.Number@(Model.Main ? " · Main" : "")</span>
+        <a href="@image.Link"><img src="@image.Src" alt="@image.Text" title="@Ui.ImageTitle(image)" loading="@(Model.Main ? "eager" : "lazy")" /></a>
+    </div>
+    <figcaption class="figcap"><b>@image.Text</b>@(credit != "" ? " " + credit : "")</figcaption>
+</figure>

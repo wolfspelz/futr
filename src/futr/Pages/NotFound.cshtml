@@ -1,0 +1,25 @@
+@page
+@using futr.Pages.Shared
+@model NotFoundModel
+@{
+    ViewData["Title"] = "Not found";
+    ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Not found";
+    ViewData["MetaDescription"] = "This page does not exist.";
+    ViewData["MetaImage"] = "/images/cover.jpg";
+    ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
+}
+
+@await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Not found") })
+
+<section class="notfound">
+    <div class="hatch-box"><div class="code">404</div></div>
+    <h1>Not on any sheet</h1>
+    <p class="lead dim-text">There is no page at <span class="mono">@Model.RequestedPath</span>. The universe, civilization, power or metric may have been renamed or removed.</p>
+    <div class="hero-actions">
+        <a class="btn primary" href="/">Home</a>
+        <a class="btn" href="/Universe">Universes</a>
+        <a class="btn" href="/Civilization">Civilizations</a>
+        <a class="btn" href="/Power">Powers</a>
+        <a class="btn" href="/Metric">Metrics</a>
+    </div>
+</section>

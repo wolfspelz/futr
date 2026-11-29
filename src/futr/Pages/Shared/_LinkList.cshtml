@@ -1,0 +1,21 @@
+@model futr.Pages.Shared.LinkListModel
+@{
+    var items = Model.Items.ToList();
+    var no = 1;
+}
+@if (items.Count > 0) {
+    <h3 class="label refs-head">@Model.Heading</h3>
+    <ol class="refs">
+        @foreach (var item in items) {
+            <li>
+                <span class="no">[@(no++)]</span>
+                @if (!string.IsNullOrEmpty(item.Link)) {
+                    <a href="@item.Link">@(string.IsNullOrEmpty(item.Text) ? item.Link : item.Text)</a>
+                    <small>@Ui.Host(item.Link)</small>
+                } else {
+                    <span>@item.Text</span>
+                }
+            </li>
+        }
+    </ol>
+}

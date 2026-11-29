@@ -1,4 +1,5 @@
 ﻿@page
+@using futr.Pages.Shared
 @model IndexModel
 @{
     ViewData["Title"] = "The FUTR starts here";
@@ -7,157 +8,159 @@
     ViewData["MetaDescription"] = "Science Fiction and Fantasy universe statistics. A Universe contains Civilizations each with their own description. Each Universe is a folder with its associated Civilizations. A Civilization is a fraction of a Universe. It may be the entire galaxy or just a single species in a certain year. Civilizations list various Metrics. This is the main content. Metrics are the values that describe the Civilization in a Universe.";
     ViewData["MetaImage"] = "/images/cover.jpg";
     ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
+
+    var newCivs = Model.NewCivilizations;
+    var newUniverses = Model.NewUniverses;
+    var visibleCivs = Math.Min(newCivs.Count, IndexModel.NewCivilizationsVisible);
+    var fork = "https://docs.github.com/en/get-started/quickstart/fork-a-repo#propose-changes-to-someone-elses-project";
 }
 
-@section Styles {
-    <style>
-        div.my-main {
-            padding: 1em 0.6em 0.5em 0.6em;
-        }
-    </style>
-}
+<section class="hero">
+    <div>
+        <span class="ga">Survey of fictional universes</span>
+        <h1>Civilizations,<br>measured.</h1>
+        <p class="lead">The Fictional Universe Taxonomy Research project collects statistics about civilizations in science fiction universes. How many planets do they have? How big is their fleet? Can they do time travel? What is their technological level, their life expectancy, their wealth distribution?</p>
+        <p class="lead dim-text">Our mission is to characterize the fictional universes we love by numbers and make them comparable.</p>
+        <div class="hero-actions">
+            <a class="btn primary" href="#universes">Browse the universes</a>
+            <a class="btn" href="#metrics">How we measure</a>
+        </div>
+    </div>
 
-<div class="my-card-container">
+    <div class="chart-panel" data-plots>
+        <div class="chart-tabs" role="tablist" aria-label="Choose a plot"></div>
+        <div class="chart-title">
+            <h2>Size against technology</h2>
+            <span>Population &times; Techlevel &middot; size = Reach</span>
+        </div>
+        <div class="chart-host"></div>
+        <div class="legend" aria-label="Universes, click to isolate"></div>
+        <div class="chart-tip" role="tooltip"></div>
+        <p class="chart-note"><span class="chart-count"></span> Hover a bubble for the numbers, click it to open the civilization, click a universe to isolate it.</p>
+    </div>
+</section>
 
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/sunrise-in-orbit-of-ring-planet.jpg",
-    ImgAlt = "Sunrise in orbit",
-    Title = "Mission",
-    Text = ""
-    + "<p>The Fictional Universe Taxonomy Research project collects statistics about civilizations in science fiction universes.</p>"
-    + "<p>How many planets do they have? How big is their fleet? Can they do time travel? What is their technological level, their life expectancy, their wealth distribution?</p>"
-    + "<p>Our mission is to characterize the fictional universes we love by numbers and make them comparable.</p>"
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/universes.jpg",
-    ImgAlt = "Universes",
-    Title = "All Universes",
-    Text =
-    "These are the universes. <br/>Find your favourite franchise, your world, your setting.<br/><br/>"
-    + "<a href='/Universe'>Find all universes here</a>",
-    Link = "/Universe",
-    TitleHasLink = true,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/new-universes.jpg",
-    ImgAlt = "New Universes",
-    Title = "New Universes",
-    Text= string.Join(", ", Model.App.Data.Universes
-    .Where(x => x.Value.Tags.Contains("new"))
-    .OrderByDescending(x => x.Value.Order)
-    .ThenByDescending(x => x.Value.Created)
-    .Take(50)
-    .Select(pair => $"<a href='/Universe/{Uri.EscapeDataString(pair.Value.SeoName)}'>{pair.Value.Title}</a>")),
-    Link = "/Universe",
-    TitleHasLink = true,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/new-civilizations.jpg",
-    ImgAlt = "Newsroom",
-    Title = "New Civilizations",
-    Text= string.Join("<br/>", Model.App.Data.Civilizations
-    .Where(x => x.Value.Tags.Contains("new"))
-    .OrderByDescending(x => x.Value.Order)
-    .ThenByDescending(x => x.Value.Created)
-    .Take(20)
-    .Select(pair => $"<a href='/Civilization/{Uri.EscapeDataString(pair.Value.SeoName)}'>{pair.Value.Universe.Title}: {pair.Value.Title}</a>")),
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/metrics.jpg",
-    ImgAlt = "Metrics",
-    Title = "Metrics",
-    Text = ""
-    + "<p>This is how we gauge universes, civilizations and powers.</p>"
-    + "<p>Some have many planets or ring worlds, others might be measured by their progress to higher spheres of existence.</p>"
-    + "<p>This is not a competition, though.</p>"
-    + "<p><a href='/Metric'>The metrics</a></p>",
-    Link = "/Metric",
-    TitleHasLink = true,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/book-shelf.jpg",
-    ImgAlt = "Bookshelf",
-    Title = "Universes We Want",
-    Text = "<p>" + string.Join(", ", new [] {
-    "Star Wars",
-    "Star Trek",
-    "Babylon 5",
-    "Dune",
-    "Perryversum",
-    "The Culture (Banks)",
-    "Known Space (Niven)",
-    "Honorverse",
-    "The Verse (Firefly)",
-    "Eve Online",
-    "Alliance–Union (C. J. Cherryh)",
-    "Technic Civilization (Poul Anderson)",
-    "Zones of Thought (Vernor Vinge)",
-    "TRAVELLER",
-    "PANEC",
-    "Galactic Developments",
-    }.Select(x => $"{x}"))
-    + "</p>"
-    + "<p>There is so much more.</p>"
-    + "<p>Tell us <a href='https://discordapp.com/channels/1136704642986811423/1153448297915220058'>here</a> or <a href='https://docs.github.com/en/get-started/quickstart/fork-a-repo#propose-changes-to-someone-elses-project'>contribute on GitHub</a></p>"
-    ,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/software.jpg",
-    ImgAlt = "Screen",
-    Title = "An Open Source Project",
-    Text =
-    "<ul>" + string.Join("\n", new[] {
-    "Source: <a href='https://github.com/wolfspelz/futr/'>GitHub</a>",
-    "dotnet, docker, github actions, nginx",
-    "The C# IDE is our CMS",
-    "GitHub Actions is our deployment",
-    "<a href='https://github.com/wolfspelz/futr/tree/main/data'>Content</a> in YAML and Markdown files",
-    "<a href='https://github.com/wolfspelz/futr/issues'>Built-in issue tracker</a>",
-    }.Select(x => $"<li>{x}</li>")) + "</ul>",
-    Link = "https://github.com/wolfspelz/futr/tree/main/data",
-    TitleHasLink = true,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/discord.png",
-    ImgAlt = "Discord",
-    Title = "Discord",
-    Text = "Talk about universes and how to measure stuff. Request new measurements and comparisons. Is there any universe still missing?",
-    Link = "https://discordapp.com/channels/1136704642986811423/1153448297915220058",
-    TitleHasLink = true,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/contribute.jpg",
-    ImgAlt = "Collaboration",
-    ImgCaption = "(StockSnap via pixabay)",
-    Title = "Contributing",
-    Text = ""
-    + "<p>Missing a universe or a civilization?</p>"
-    + "<p><a href='https://github.com/wolfspelz/futr/tree/main/data/universes'>Check out the list of proposals</a></p>"
-    + "<p><a href='https://discordapp.com/channels/1136704642986811423/1153448297915220058'>Propose a universe in discord</a></p>"
-    + "<p>Even better:<br/><a href='https://docs.github.com/en/get-started/quickstart/fork-a-repo#propose-changes-to-someone-elses-project'>fork, edit, pull-request on GitHub</a></p>",
-    Link = "https://github.com/wolfspelz/futr",
-    TitleHasLink = true,
-    })
-
-    @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    ImgSrc = "/images/Index/book-wall.jpg",
-    ImgAlt = "Bookwall",
-    ImgCaption = "(Dimhou via pixabay)",
-    Title = "Inspiration",
-    Text = "<p>Here are lists for your inspiration. Which of these do we really need? All of them?</p>"
-    + "<p>"
-    + "<a href='https://en.wikipedia.org/wiki/List_of_science_fiction_universes'>List of Science Fiction Universes</a><br/>"
-    + "<a href='https://en.wikipedia.org/wiki/Category:Science_fiction_franchises'>Science Fiction Franchises</a>"
-    + "</p>"
-    ,
-    })
-
+<div class="kfacts" aria-label="Inventory">
+    <a href="/Universe"><span class="label">Universes</span><div class="n">@Model.Universes.Count</div></a>
+    <a href="/Power"><span class="label">Powers</span><div class="n">@Model.PowerCount</div></a>
+    <a href="/Civilization"><span class="label">Civilizations</span><div class="n">@Model.Civilizations.Count</div></a>
+    <a href="/Metric"><span class="label">Metrics</span><div class="n">@Model.Metrics.Count</div></a>
+    <div><span class="label">Datapoints</span><div class="n">@Model.DatapointCount</div></div>
 </div>
+
+<section class="zone" id="universes">
+    @{ var featured = Model.Universes.Where(u => u.Tags.Contains(Ui.FeaturedTag)).OrderByDescending(u => u.Order).ThenBy(u => u.Title).ToList(); }
+    <div class="zone-head">
+        <h2><span class="zone-no">A</span> Universes</h2>
+        <span class="label">@featured.Count of @Ui.Plural(Model.Universes.Count, "universe") · featured</span>
+    </div>
+    <p class="lead dim-text">A selection of the universes. Find your favourite franchise, your world, your setting.</p>
+    @await Html.PartialAsync("_Tiles", new TilesModel(featured, Toolbar: false))
+    <div class="table-foot"><span></span><a href="/Universe">All universes →</a></div>
+</section>
+
+<section class="zone" id="new">
+    <div class="zone-head">
+        <h2><span class="zone-no">B</span> New Civilizations</h2>
+        <span class="label">Newest first</span>
+    </div>
+    <ol class="revlist" id="revlist">
+        @for (var i = 0; i < newCivs.Count; i++) {
+            var civ = newCivs[i];
+            var pick = Symbols.ForCivilization(Model.App.Data, civ);
+            <li class="@(i >= visibleCivs ? "hidden" : null)"><time class="date" datetime="@Ui.Date(civ.Created)">@Ui.Date(civ.Created)</time>@if (pick != null) {<a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@pick.Title" aria-label="@pick.Title"></a>} else {<span></span>}<a class="civ" href="@Ui.CivilizationUrl(civ)">@civ.Title</a><a class="u" href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></li>
+        }
+    </ol>
+    <div class="table-foot">
+        <span>@visibleCivs of @Ui.Plural(newCivs.Count, "civilization") shown</span>
+        @if (newCivs.Count > visibleCivs) {
+            <button class="btn" type="button" data-expand="revlist" data-more="Show all @newCivs.Count" data-less="Show fewer">Show all @newCivs.Count</button>
+        }
+        <a href="/Civilization">All civilizations →</a>
+    </div>
+</section>
+
+<section class="zone" id="new-universes">
+    <div class="zone-head">
+        <h2><span class="zone-no">C</span> New Universes</h2>
+        <span class="label">Newest first</span>
+    </div>
+    <ol class="revlist unis" id="unilist">
+        @foreach (var universe in newUniverses) {
+            <li><time class="date" datetime="@Ui.Date(universe.Created)">@Ui.Date(universe.Created)</time><a class="civ" href="@Ui.UniverseUrl(universe)">@universe.Title</a><span class="syms">@foreach (var civ in universe.Civilizations.Values.OrderBy(c => c.Year).ThenBy(c => c.Title)) {var pick = Symbols.ForCivilization(Model.App.Data, civ); if (pick != null) {<a class="symbol" href="@Ui.CivilizationUrl(civ)" style="--symbol:url(@pick.Url)" title="@civ.Title · @pick.Title" aria-label="@civ.Title"></a>}}</span><span class="u">@Ui.Plural(universe.Civilizations.Count, "civilization")</span></li>
+        }
+    </ol>
+    <div class="table-foot"><span>@Ui.Plural(newUniverses.Count, "universe") · list shows the @IndexModel.NewUniversesMax newest</span><a href="/Universe">All universes →</a></div>
+</section>
+
+<section class="zone" id="metrics">
+    <div class="zone-head">
+        <h2><span class="zone-no">D</span> Metrics</h2>
+        <span class="label">@Ui.Plural(Model.Metrics.Count, "measure") · unit on the right</span>
+    </div>
+    <p class="lead dim-text">This is how we gauge universes, civilizations and powers. Some have many planets or ring worlds, others might be measured by their progress to higher spheres of existence. This is not a competition, though.</p>
+    <ul class="legend">
+        @foreach (var metric in Model.Metrics) {
+            var unit = !ValueFormat.IsNumeric(metric) ? "Text"
+                : ValueFormat.IsLadder(metric) ? (ValueFormat.IsPrefixUnit(metric) ? metric.Unit + " " : "") + ValueFormat.RangeText(metric)
+                : metric.Unit;
+            <li><a href="@Ui.MetricUrl(metric.SeoName)">@metric.Title</a><span>@unit</span></li>
+        }
+    </ul>
+    <div class="table-foot"><span>Metric definitions carry type, unit and value range</span><a href="/Metric">The metrics →</a></div>
+</section>
+
+<section class="zone" id="wanted">
+    <div class="zone-head">
+        <h2><span class="zone-no">E</span> Universes we want</h2>
+        <span class="label">Hatched = not yet surveyed</span>
+    </div>
+    <div class="chips">
+        @foreach (var (name, universeId) in IndexModel.WantedUniverses) {
+            var universe = universeId != null ? Model.App.Data.GetUniverse(universeId) : null;
+            if (universe != null && universe.Tags.Contains(Ui.IndexTag)) {
+                <a class="have" href="@Ui.UniverseUrl(universe)">@name</a>
+            } else {
+                <span>@name</span>
+            }
+        }
+    </div>
+    <p class="dim-text wanted-note">There is so much more. Tell us <a href="@Ui.Discord">here</a> or <a href="@fork">contribute on GitHub</a>.</p>
+</section>
+
+<section class="zone" id="contribute">
+    <div class="zone-head">
+        <h2><span class="zone-no">F</span> General notes</h2>
+        <span class="label">Read before contributing</span>
+    </div>
+    <div class="notes">
+        <article class="note" data-no="Note 1">
+            <h3>An open source project</h3>
+            <p>The C# IDE is our CMS. GitHub Actions is our deployment. Content in YAML and Markdown files. Built-in issue tracker.</p>
+            <p class="mono stack">dotnet · docker · github actions · nginx</p>
+            <div class="links"><a href="@Ui.GitHubRepo">Source on GitHub</a><a href="@Ui.GitHubData">Content</a><a href="@Ui.GitHubRepo/issues">Issue tracker</a></div>
+        </article>
+        <article class="note" data-no="Note 2">
+            <h3>Discord</h3>
+            <p>Talk about universes and how to measure stuff. Request new measurements and comparisons. Is there any universe still missing?</p>
+            <div class="links"><a href="@Ui.Discord">Join the Discord</a></div>
+        </article>
+        <article class="note" data-no="Note 3">
+            <h3>Contributing</h3>
+            <p>Missing a universe or a civilization? Check out the list of proposals. Propose a universe in Discord. Even better: fork, edit, pull-request on GitHub.</p>
+            <div class="links"><a href="@Ui.GitHubData/universes">Proposals</a><a href="@Ui.Discord">Propose in Discord</a><a href="@fork">Fork on GitHub</a></div>
+        </article>
+        <article class="note" data-no="Note 4">
+            <h3>Inspiration</h3>
+            <p>Here are lists for your inspiration. Which of these do we really need? All of them?</p>
+            <div class="links"><a href="https://en.wikipedia.org/wiki/List_of_science_fiction_universes">List of science fiction universes</a><a href="https://en.wikipedia.org/wiki/Category:Science_fiction_franchises">Science fiction franchises</a></div>
+        </article>
+    </div>
+</section>
+
+@await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(Model.Config.AppAcronym + " — Survey of fictional universes", Model.Universes.Cast<BaseModel>().Concat(Model.Civilizations), Ui.GitHubData))
+
+@section Scripts {
+    <script type="application/json" id="plot-data">@Html.Raw(Model.PlotData)</script>
+    <script src="~/js/plots.js" asp-append-version="true"></script>
+}

@@ -1,12 +1,15 @@
-﻿@inject LinkGenerator Links
+﻿@inject FutrApp App
 @using Microsoft.AspNetCore.Http
-@using n3q.Tools
+@{
+    var path = Context.Request.Path.Value ?? "/";
+    string Current(string prefix) => path.StartsWith(prefix, StringComparison.OrdinalIgnoreCase) ? "page" : null!;
+}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@Model.Config.LongAppTitle - @ViewData["Title"]</title>
+    <title>@App.Config.LongAppTitle - @ViewData["Title"]</title>
 
     <meta name="description" content="@(ViewData["MetaDescription"])" />
     <meta property="og:title" content="@(ViewData["MetaTitle"])" />
@@ -20,6 +23,7 @@
     <meta name="twitter:description" content="@(ViewData["MetaDescription"])" />
     <meta name="twitter:image" content="@("https://" + Context.Request.Host)@(ViewData["MetaImage"])" />
 
+    <script>try { if (localStorage.getItem('futr-bp-theme') === 'paper') document.documentElement.setAttribute('data-theme', 'paper'); } catch (e) { }</script>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="icon" type="image/x-icon" href="~/images/favicon.png" />
 
@@ -27,33 +31,46 @@
 </head>
 
 <body>
-    <div class="my-header">
-        <a class="my-brand-text" asp-area="" asp-page="/Index">@Model.Config.AppTitle</a>
+    <div class="frame">
 
-@*         <ul class="my-site-menu">
-            <li>
-                <a class="button" asp-area="" asp-page="/Universe" asp-route-id="">Universes</a>
-            </li>
-            <li>
-                <a class="button" asp-area="" asp-page="/Metric" asp-route-id="">Metrics</a>
-            </li>
-        </ul> *@
-    </div>
+        <header class="hdr">
+            <a class="brand" href="/" aria-label="@App.Config.AppAcronym home">
+                <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+                    <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.2" />
+                    <circle cx="22" cy="22" r="12" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3" />
+                    <circle cx="22" cy="22" r="3" fill="currentColor" />
+                    <line x1="22" y1="0" x2="22" y2="8" stroke="currentColor" /><line x1="22" y1="36" x2="22" y2="44" stroke="currentColor" />
+                    <line x1="0" y1="22" x2="8" y2="22" stroke="currentColor" /><line x1="36" y1="22" x2="44" y2="22" stroke="currentColor" />
+                    <circle cx="34" cy="22" r="2" fill="none" stroke="currentColor" />
+                </svg>
+                <span class="brand-text">
+                    <span class="big">@App.Config.AppAcronym</span>
+                    <span class="small">@App.Config.AppTitle</span>
+                </span>
+            </a>
+            <nav class="nav" aria-label="Primary">
+                <a href="/Universe" aria-current="@Current("/Universe")">Universes</a>
+                <a href="/Civilization" aria-current="@Current("/Civilization")">Civilizations</a>
+                <a href="/Power" aria-current="@Current("/Power")">Powers</a>
+                <a href="/Metric" aria-current="@Current("/Metric")">Metrics</a>
+                <a href="/#contribute">Contribute</a>
+                <a href="@Ui.Discord">Discord</a>
+                <a href="@Ui.GitHubRepo">GitHub</a>
+            </nav>
+            <div class="hdr-tools">
+                <button class="btn" type="button" data-toggle-theme aria-pressed="false">Paper mode</button>
+            </div>
+        </header>
 
-    <div class="my-main">
-        @RenderBody()
-    </div>
+        <div class="inner">
+            @RenderBody()
 
-    <div class="my-footer">
-        <p>
-            &copy; 2023 
-            - 
-            @Model.Config.LongAppTitle
-            - 
-            <a asp-area="" asp-page="/Imprint">Imprint</a>
-           -
-           <a asp-area="" asp-page="/Privacy">Privacy</a>
-        </p>
+            <footer class="footer">
+                <span>&copy; 2023 - @App.Config.LongAppTitle</span>
+                <a href="/Imprint">Imprint</a>
+                <a href="/Privacy">Privacy</a>
+            </footer>
+        </div>
     </div>
 
     <script src="~/js/site.js" asp-append-version="true"></script>

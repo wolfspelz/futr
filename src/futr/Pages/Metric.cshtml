@@ -1,61 +1,210 @@
 ﻿@page "{id?}"
+@using futr.Pages.Shared
 @model MetricModel
 @{
     @if (string.IsNullOrEmpty(Model.Id)) {
         ViewData["Title"] = "Metrics";
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Metrics";
-        ViewData["MetaDescription"] = "Metrics include: " + string.Join("^, ", Model.List.Where(x => x.Tags.Contains("index")).OrderBy(x => x.Order).ThenBy(x => x.Title).Select(x => x.Title).ToArray());
+        ViewData["MetaDescription"] = "Metrics include: " + string.Join(", ", Model.List.Where(x => x.Tags.Contains("index")).OrderBy(x => x.Order).ThenBy(x => x.Title).Select(x => x.Title).ToArray());
         ViewData["MetaImage"] = "/images/cover.jpg";
         ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
     } else {
         ViewData["Title"] = "Metric " + Model.Item.Title;
-        ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Universe " + Model.Item.Title;
-        ViewData["MetaDescription"] = Model.Item.Readme.Replace("\r", " ").Replace("\n", " ");
+        ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Metric " + Model.Item.Title;
+        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
         ViewData["MetaImage"] = "/images/cover.jpg";
         ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
     }
 }
 
 @if (string.IsNullOrEmpty(Model.Id)) {
-    <h1>Metrics</h1>
-    <div class="my-textblock">
-        @foreach (var metric in Model.List.Where(x => x.Tags.Contains("index")).OrderBy(x => x.Order).ThenBy(x => x.Title)) {
-            <div>
-                <a asp-page="Metric" asp-route-id="@metric.SeoName">@metric.Title</a>
+    var metrics = Model.List.Where(x => x.Tags.Contains(Ui.IndexTag)).OrderBy(x => x.Title).ToList();
+
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Metrics") })
+
+    <section class="dwg-head solo">
+        <div>
+            <span class="label kicker">Index</span>
+            <h1>Metrics</h1>
+            <div class="meta">
+                <span class="callout">@Ui.Plural(metrics.Count, "metric").ToUpper()</span>
             </div>
-        }
-    </div>
-} else {
-    <h1>@Model.Item.Title</h1>
+            <p class="lead dim-text">This is how we gauge universes, civilizations and powers. Some have many planets or ring worlds, others might be measured by their progress to higher spheres of existence. This is not a competition, though.</p>
+        </div>
+    </section>
 
-    @await Html.PartialAsync("_ModelTagsLinksImages", Model.Item)
-
-    <div class="my-textblock">
-        <div><span>Type</span>: <span>@Model.Item.Type</span></div>
-        @if (!string.IsNullOrEmpty(Model.Item.Unit)) {
-            <div><span>Unit</span>: <span>@Model.Item.Unit</span></div>
-        }
-        @if (!string.IsNullOrEmpty(Model.Item.Range)) {
-            <div><span>Range</span>: <span>@Model.Item.Range</span></div>
-        }
-    </div>
-
-    <div class="my-textblock">
-        <h2>Civilizations</h2>
-        @foreach (var group in Model.App.Data.Civilizations.Values
-            .Where(c => c.Datapoints.ContainsKey(Model.Item.SeoName))
-            .OrderByDescending(c => c.Order)
-            .ThenBy(c => c.Universe.Title)
-            .ThenBy(c => c.Year)
-            .GroupBy(c => c.Universe)) {
-            <div><a asp-page="/Universe" asp-route-id="@group.Key.SeoName">@group.Key.Title</a></div>
-            @foreach (var civ in group) {
-                <div style="padding-left: 1.5em">
-                    <a asp-page="/Civilization" asp-route-id="@civ.SeoName">@civ.Title</a>: @civ.Datapoints[Model.Item.SeoName].Value
+    <section class="zone" id="metrics">
+        <div class="zone-head">
+            <h2><span class="zone-no">A</span> All metrics</h2>
+            <span class="label">Definitions of the available datapoints</span>
+        </div>
+        <div class="toolbar">
+            <label class="field"><span class="label">Find</span><input type="search" placeholder="Filter metrics…" data-filter="#metrictiles" aria-label="Filter metrics"></label>
+            <div class="seg" role="group" aria-label="Sort" data-sort-target="#metrictiles">
+                <button class="on" type="button" data-sort-key="name">A–Z</button>
+                <button type="button" data-sort-key="count" data-sort-desc>Most used</button>
+            </div>
+            <span class="label"><span data-filter-count="#metrictiles">@metrics.Count</span> of @Ui.Plural(metrics.Count, "metric")</span>
+        </div>
+        <div class="components" id="metrictiles">
+            @foreach (var metric in metrics) {
+                Model.UseCounts.TryGetValue(metric.SeoName, out var count);
+                <div class="component" data-name="@metric.Title @metric.Id @metric.Unit" data-count="@count">
+                    <span class="symbol" style="--symbol:url(@Symbols.ForMetric(metric))" aria-hidden="true"></span>
+                    <div>
+                        <span class="label">Metric · @Ui.Plural(count, "civilization")</span>
+                        <h3><a href="@Ui.MetricUrl(metric.SeoName)">@metric.Title</a></h3>
+                        <ul class="specs">
+                            <li><span class="k">Type</span>@metric.Type</li>
+                            @if (!string.IsNullOrEmpty(metric.Unit)) {
+                                <li><span class="k">Unit</span>@metric.Unit</li>
+                            }
+                            @if (!string.IsNullOrEmpty(metric.Range)) {
+                                <li><span class="k">Range</span>@ValueFormat.RangeText(metric)</li>
+                            }
+                        </ul>
+                    </div>
                 </div>
             }
-        }
-    </div>
+        </div>
+        <div class="table-foot"><span></span><a href="@Ui.GitHubData/metrics">Propose a metric →</a></div>
+    </section>
 
-    @await Html.PartialAsync("_BaseModelReadme", Model.Item)
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For("Metrics", metrics, Ui.GitHubData + "/metrics"))
+
+} else {
+    var metric = Model.Item;
+    var numeric = ValueFormat.IsNumeric(metric);
+    var figures = metric.Images.Take(10).ToList();
+    var zone = 'A';
+    var fig = 1;
+
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Metrics", "/Metric"), new Crumb(metric.Title ?? "") })
+
+    <section class="dwg-head solo">
+        <div>
+            <span class="label kicker">Metric</span>
+            <h1>@metric.Title</h1>
+            <div class="meta">
+                @foreach (var tag in metric.Tags) {
+                    <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
+                }
+                <span class="callout">@Ui.Plural(Model.Values.Count, "civilization").ToUpper()</span>
+            </div>
+
+            <ul class="refs facts">
+                <li><span class="no">Type</span><span>@metric.Type</span></li>
+                @if (!string.IsNullOrEmpty(metric.Unit)) {
+                    <li><span class="no">Unit</span><span>@metric.Unit</span></li>
+                }
+                @if (!string.IsNullOrEmpty(metric.Range)) {
+                    <li><span class="no">Range</span><span>@ValueFormat.RangeText(metric)</span></li>
+                }
+            </ul>
+            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", metric.Links.Take(20).Select(l => (l.Text, l.Link))))
+        </div>
+    </section>
+
+    @if (Model.Scale != null) {
+        var height = Model.Levels * 13 + 8;
+        <section class="zone" id="scale">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Scale</h2>
+                <span class="label">@Model.Dots.Count civilizations · @(Model.Scale.IsLog ? "logarithmic" : "linear") · filled = Reality</span>
+            </div>
+            <div class="strip" style="--strip-h:@(height)px" aria-label="All civilizations on the @metric.Title scale">
+                <div class="strip-dots">
+                    @foreach (var dot in Model.Dots) {
+                        <a class="dot @(dot.Reality ? "acid" : null)" href="@Ui.CivilizationUrl(dot.Civilization)" style="left:@(dot.Left.ToString(CultureInfo.InvariantCulture))%;bottom:@(dot.Level * 13)px" title="@dot.Civilization.Title · @dot.Civilization.Universe.Title · @dot.Text"><span class="sr">@dot.Civilization.Title @dot.Text</span></a>
+                    }
+                </div>
+                <div class="strip-axis">
+                    @foreach (var tick in Model.Scale.Ticks) {
+                        <span class="mk" style="left:@(tick.Position.ToString(CultureInfo.InvariantCulture))%"><span>@tick.Label</span></span>
+                    }
+                </div>
+            </div>
+        </section>
+    }
+
+    @if (Model.Values.Count > 0) {
+        <section class="zone" id="values">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Civilizations</h2>
+                <span class="label">Sorted by universe and date</span>
+            </div>
+            <div class="toolbar">
+                <label class="field"><span class="label">Find</span><input type="search" placeholder="Filter civilizations…" data-filter="#valuerows" aria-label="Filter civilizations"></label>
+                <span class="label"><span data-filter-count="#valuerows">@Model.Values.Count</span> of @Ui.Plural(Model.Values.Count, "civilization")</span>
+            </div>
+            <div class="table-wrap">
+                <table class="parts">
+                    <thead>
+                        <tr>
+                            <th class="item l">Item</th>
+                            <th class="l" data-sort>Civilization</th>
+                            <th class="@(numeric ? null : "l")" data-sort>Value</th>
+                            @if (numeric) {
+                                <th data-sort>Min</th>
+                                <th data-sort>Max</th>
+                            }
+                            <th class="l" data-sort>Confidence</th>
+                            <th class="l" data-sort>Universe</th>
+                        </tr>
+                    </thead>
+                    <tbody id="valuerows">
+                        @foreach (var (civ, dp) in Model.Values) {
+                            var conf = Ui.ConfidenceInfo(dp.Confidence);
+                            <tr data-name="@civ.Title @civ.Universe.Title">
+                                <td class="item"></td>
+                                <td class="l name"><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a></td>
+                                @if (numeric) {
+                                    foreach (var (label, raw) in new[] { ("Value", dp.Value), ("Min", dp.Min), ("Max", dp.Max) }) {
+                                        if (ValueFormat.TryParse(raw, out var number)) {
+                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@raw">@ValueFormat.Display(raw, metric)</td>
+                                        } else {
+                                            <td class="na" data-label="@label">@(string.IsNullOrEmpty(raw) ? "—" : raw)</td>
+                                        }
+                                    }
+                                } else {
+                                    <td class="l txt wide" data-label="Value" title="@dp.Value">@dp.Value</td>
+                                }
+                                <td class="l" data-label="Confidence" data-v="@conf.Meter"><span class="stamp flat @conf.Css">@conf.Label</span></td>
+                                <td class="l sub" data-label="Universe"><a href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <div class="table-foot"><span>Click a column head to sort · raw values in cell tooltips</span><span></span></div>
+        </section>
+    }
+
+    @if (!string.IsNullOrWhiteSpace(metric.Readme)) {
+        <section class="zone" id="definition">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Definition</h2>
+                <span class="label">How this metric is measured</span>
+            </div>
+            <div class="readme md wide">
+                @Html.Raw(MarkdownHelper.ToHtml(metric.Readme))
+            </div>
+        </section>
+    }
+
+    @if (figures.Count > 0) {
+        <section class="zone" id="figures">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Figures</h2>
+                <span class="label">Credits in the captions and tooltips</span>
+            </div>
+            <div class="figs">
+                @foreach (var image in figures) {
+                    @await Html.PartialAsync("_Figure", new FigureModel(image, fig++))
+                }
+            </div>
+        </section>
+    }
+
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(metric, Ui.DataUrl(metric)))
 }

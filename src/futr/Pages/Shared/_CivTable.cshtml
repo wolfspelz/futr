@@ -1,0 +1,92 @@
+@model futr.Pages.Shared.CivTableModel
+@inject FutrApp App
+@{
+    var civs = Model.Civilizations.ToList();
+    var metrics = Model.Metrics.Select(id => (Id: id, Metric: App.Data.GetMetric(id))).ToList();
+
+    // the latest snapshot of each power, civilizations without a power count on their own
+    var latest = new HashSet<Civilization>(civs
+        .GroupBy(c => c.Power != null ? "p:" + c.Power.SeoName : "c:" + c.SeoName)
+        .Select(g => g.OrderByDescending(c => c.Year).First()));
+    var showToggle = Model.ShowLatestToggle && latest.Count < civs.Count;
+}
+@if (civs.Count > 0) {
+    <div class="toolbar">
+        <label class="field"><span class="label">Find</span><input type="search" placeholder="Filter @(Model.Noun)s…" data-filter="#@Model.Id" aria-label="Filter @(Model.Noun)s"></label>
+        @if (showToggle) {
+            <div class="seg" role="group" aria-label="Time" data-latest-target="#@Model.Id">
+                <button class="on" type="button" data-latest="all">All dates</button>
+                <button type="button" data-latest="latest">Latest only</button>
+            </div>
+        }
+        <span class="label"><span data-filter-count="#@Model.Id">@civs.Count</span> of @Ui.Plural(civs.Count, Model.Noun)</span>
+    </div>
+    <div class="table-wrap">
+        <table class="parts">
+            <thead>
+                <tr>
+                    <th class="item l">Item</th>
+                    <th class="sym"></th>
+                    <th class="l" data-sort>Civilization</th>
+                    @if (Model.ShowUniverse) {
+                        <th class="l" data-sort>Universe</th>
+                    }
+                    @if (Model.ShowPower) {
+                        <th class="l" data-sort>Power</th>
+                    }
+                    <th data-sort>Date</th>
+                    @foreach (var (id, metric) in metrics) {
+                        var unit = ValueFormat.IsLadder(metric) ? ValueFormat.RangeText(metric) : ValueFormat.UnitSuffix(metric);
+                        <th class="@(ValueFormat.IsNumeric(metric) ? null : "l")" data-sort>@id @if (unit != "") {<span class="unit">@unit</span>}</th>
+                    }
+                </tr>
+            </thead>
+            <tbody id="@Model.Id">
+                @foreach (var civ in civs) {
+                    <tr data-name="@civ.Title @civ.Universe.Title @civ.Power?.Title" data-latest="@(latest.Contains(civ) ? "1" : null)">
+                        <td class="item"></td>
+                        @{ var pick = Symbols.ForCivilization(App.Data, civ); }
+                        <td class="sym">@if (pick != null) {<a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@pick.Title" aria-label="@pick.Title"></a>}</td>
+                        <td class="l name"><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a></td>
+                        @if (Model.ShowUniverse) {
+                            <td class="l sub" data-label="Universe"><a href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></td>
+                        }
+                        @if (Model.ShowPower) {
+                            if (civ.Power != null) {
+                                <td class="l sub" data-label="Power"><a href="@Ui.PowerUrl(civ.Power)">@civ.Power.Title</a></td>
+                            } else {
+                                <td class="l na" data-label="Power">—</td>
+                            }
+                        }
+                        @if (civ.Year != long.MinValue) {
+                            <td data-label="Date" data-v="@civ.Year" title="@civ.Date">@ValueFormat.DateText(civ.Date)</td>
+                        } else {
+                            <td data-label="Date">@civ.Date</td>
+                        }
+                        @foreach (var (id, metric) in metrics) {
+                            civ.Datapoints.TryGetValue(id, out var datapoint);
+                            if (datapoint == null || datapoint.Value == "") {
+                                <td class="na @(ValueFormat.IsNumeric(metric) ? null : "l")" data-label="@id">—</td>
+                            } else if (ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(datapoint.Value, out var number)) {
+                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@datapoint.Value">@ValueFormat.Display(datapoint.Value, metric)</td>
+                            } else {
+                                <td class="l txt" data-label="@id" title="@datapoint.Value">@datapoint.Value</td>
+                            }
+                        }
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <div class="table-foot">
+        <span>Click a column head to sort · raw values in cell tooltips</span>
+        @if (metrics.Count > 0) {
+            <span class="foot-links">
+                Metrics:
+                @foreach (var (id, metric) in metrics) {
+                    <a href="@Ui.MetricUrl(id)">@id</a>
+                }
+            </span>
+        }
+    </div>
+}

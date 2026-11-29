@@ -1,0 +1,15 @@
+@model IEnumerable<futr.Pages.Shared.Crumb>
+<nav class="tree" aria-label="Breadcrumb">
+    @{ var first = true; }
+    @foreach (var crumb in Model) {
+        if (!first) {
+            <span class="sep">/</span>
+        }
+        first = false;
+        if (crumb.Href != null) {
+            <a href="@crumb.Href">@crumb.Text</a>
+        } else {
+            <span class="cur">@crumb.Text</span>
+        }
+    }
+</nav>

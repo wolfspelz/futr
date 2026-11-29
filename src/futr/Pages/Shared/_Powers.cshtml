@@ -1,0 +1,28 @@
+@model IEnumerable<futr.Models.Power>
+@inject FutrApp App
+<div class="components">
+    @foreach (var power in Model) {
+        var snapshots = power.Universe.Civilizations.Values.Where(c => c.Power == power).OrderBy(c => c.Year).ThenBy(c => c.Title).ToList();
+        // the symbol of the newest snapshot, the same one it has in the civilization tables
+        var newest = snapshots.OrderByDescending(c => c.Year).ThenBy(c => c.Title).FirstOrDefault();
+        var pick = newest == null ? null : Symbols.ForCivilization(App.Data, newest);
+        <div class="component">
+            @if (pick != null) {
+                <a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@newest!.Title · @pick.Title" aria-label="@pick.Title"></a>
+            } else {
+                <span class="symbol" style="--symbol:url(@Symbols.Fallback)" aria-hidden="true"></span>
+            }
+            <div>
+                <span class="label">Power · @Ui.Plural(snapshots.Count, "snapshot")</span>
+                <h3><a href="@Ui.PowerUrl(power)">@power.Title</a></h3>
+                @if (snapshots.Count > 0) {
+                    <ul>
+                        @foreach (var civ in snapshots) {
+                            <li><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a></li>
+                        }
+                    </ul>
+                }
+            </div>
+        </div>
+    }
+</div>

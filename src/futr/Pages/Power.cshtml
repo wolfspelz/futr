@@ -1,28 +1,110 @@
 ﻿@page "{id?}"
+@using futr.Pages.Shared
 @model PowerModel
 @{
     @if (Model.Item != null) {
         ViewData["Title"] = "Power " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Power " + Model.Item.Title;
-        ViewData["MetaDescription"] = Model.Item.Readme.Replace("\r", " ").Replace("\n", " ");
-        ViewData["MetaImage"] = "/images/cover.jpg";
-        ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
+        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
+    } else {
+        ViewData["Title"] = "Powers";
+        ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Powers";
+        ViewData["MetaDescription"] = "Powers include: " + string.Join(", ", Model.Universes.SelectMany(u => u.Powers.Values).Select(x => x.Title));
     }
+    ViewData["MetaImage"] = "/images/cover.jpg";
+    ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
 }
 
-@if (@Model.Item != null) {
-    <h1>@Model.Item.Title</h1>
+@if (Model.Item == null) {
+    var powers = Model.Universes.SelectMany(u => u.Powers.Values).ToList();
 
-    <div class="my-textblock">
-        <span>Universe</span>:
-        <span>
-            <a asp-page="Universe" asp-route-id="@Model.Item.Universe.SeoName">@Model.Item.Universe.Title</a>
-        </span>
-    </div>
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Powers") })
 
-    @await Html.PartialAsync("_ModelTagsLinksImages", Model.Item)
+    <section class="dwg-head solo">
+        <div>
+            <span class="label kicker">Index</span>
+            <h1>Powers</h1>
+            <div class="meta">
+                <span class="callout">@Ui.Plural(powers.Count, "power").ToUpper() · @Ui.Plural(Model.Universes.Count, "universe").ToUpper()</span>
+            </div>
+            <p class="lead dim-text">A power is a named people, planet or empire of a universe. It persists over longer periods while civilizations are snapshots in time.</p>
+        </div>
+    </section>
 
-    @await Html.PartialAsync("_CivilizationList", (Model.Item.Universe.Civilizations.Values.Where(c => c.Power == Model.Item), Model.Item.Universe.ShowcaseMetrics))
+    @foreach (var universe in Model.Universes) {
+        <section class="zone">
+            <div class="zone-head">
+                <h2><a href="@Ui.UniverseUrl(universe)">@universe.Title</a></h2>
+                <span class="label">@Ui.Plural(universe.Powers.Count, "power")</span>
+            </div>
+            @await Html.PartialAsync("_Powers", universe.Powers.Values.OrderBy(x => x.Order).ThenBy(x => x.Title))
+        </section>
+    }
 
-    @await Html.PartialAsync("_BaseModelReadme", Model.Item)
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For("Powers", powers, Ui.GitHubData + "/universes"))
+
+} else {
+    var power = Model.Item;
+    var civs = power.Universe.Civilizations.Values.Where(c => c.Power == power).OrderBy(x => x.Year).ThenBy(x => x.Title).ToList();
+    var figures = power.Images.Where(i => i != power.Tile).Take(10).ToList();
+    var zone = 'A';
+    var fig = 2;
+
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Powers", "/Power"), new Crumb(power.Universe.Title ?? "", Ui.UniverseUrl(power.Universe)), new Crumb(power.Title ?? "") })
+
+    <section class="dwg-head @(power.Tile == null ? "solo" : null)">
+        <div>
+            <span class="label kicker">Power</span>
+            <h1>@power.Title</h1>
+            <div class="meta">
+                @foreach (var tag in power.Tags) {
+                    <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
+                }
+                <span class="callout">@Ui.Plural(civs.Count, "snapshot").ToUpper()</span>
+            </div>
+
+            <ul class="refs facts">
+                <li><span class="no">Universe</span><a href="@Ui.UniverseUrl(power.Universe)">@power.Universe.Title</a></li>
+            </ul>
+
+            <div class="readme md">
+                @Html.Raw(MarkdownHelper.ToHtml(power.Readme))
+            </div>
+            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", power.Links.Take(20).Select(l => (l.Text, l.Link))))
+            @await Html.PartialAsync("_LinkList", new LinkListModel("References", power.References.Select(r => (r.Text, r.Link))))
+        </div>
+        @if (power.Tile != null) {
+            @await Html.PartialAsync("_Figure", new FigureModel(power.Tile, 1, true))
+        }
+    </section>
+
+    @if (civs.Count > 0) {
+        <section class="zone" id="civilizations">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Civilizations</h2>
+                <span class="label">Snapshots of this power in time</span>
+            </div>
+            @await Html.PartialAsync("_CivTable", new CivTableModel {
+                Civilizations = civs,
+                Metrics = power.Universe.ShowcaseMetrics,
+                Noun = "snapshot",
+            })
+        </section>
+    }
+
+    @if (figures.Count > 0) {
+        <section class="zone" id="figures">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Figures</h2>
+                <span class="label">Credits in the captions and tooltips</span>
+            </div>
+            <div class="figs">
+                @foreach (var image in figures) {
+                    @await Html.PartialAsync("_Figure", new FigureModel(image, fig++))
+                }
+            </div>
+        </section>
+    }
+
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(power, Ui.DataUrl(power)))
 }

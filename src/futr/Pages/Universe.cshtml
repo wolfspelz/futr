@@ -1,4 +1,5 @@
 ﻿@page "{id?}"
+@using futr.Pages.Shared
 @model UniverseModel
 @{
     @if (string.IsNullOrEmpty(Model.Id)) {
@@ -10,33 +11,107 @@
     } else {
         ViewData["Title"] = "Universe " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Universe " + Model.Item.Title;
-        ViewData["MetaDescription"] = Model.Item.Readme.Replace("\r", " ").Replace("\n", " ");
+        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
         ViewData["MetaImage"] = "/images/cover.jpg";
         ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
     }
 }
 
 @if (string.IsNullOrEmpty(Model.Id)) {
-    <h1>Universes</h1>
+    var universes = Model.List.Where(x => x.Tags.Contains(Ui.IndexTag)).OrderBy(x => x.Title).ToList();
 
-    @foreach (var universe in Model.List.Where(x => x.Tags.Contains("index")).OrderBy(x => x.Title)) {
-        <div class="my-tile">
-            <a asp-page="Universe" asp-route-id="@universe.SeoName"><img src="@(universe.Tile?.Src ?? "/images/universe-default-tile.jpg")" title="@universe.Tile?.Text
-@universe.Tile?.Link@(string.IsNullOrEmpty(universe.Tile?.Author) ? "" : $"\nAuthor: {universe.Tile.Author}")@(string.IsNullOrEmpty(universe.Tile?.License) ? "" : $"\nLicense: {universe.Tile.License}")@(string.IsNullOrEmpty(universe.Tile?.Legal) ? "" : $"\nLegal: {universe.Tile.Legal}")" /></a>
-            <div class="my-title">
-                @universe.Title
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Universes") })
+
+    <section class="dwg-head solo">
+        <div>
+            <span class="label kicker">Index</span>
+            <h1>Universes</h1>
+            <div class="meta">
+                <span class="callout">@Ui.Plural(universes.Count, "universe").ToUpper() · @Ui.Plural(universes.Sum(u => u.Civilizations.Count), "civilization").ToUpper()</span>
             </div>
+            <p class="lead dim-text">These are the universes. Find your favourite franchise, your world, your setting.</p>
         </div>
-    }
+    </section>
+
+    <section class="zone" id="universes">
+        <div class="zone-head">
+            <h2><span class="zone-no">A</span> All universes</h2>
+            <span class="label">Click a tile to open the universe</span>
+        </div>
+        @await Html.PartialAsync("_Tiles", new TilesModel(universes))
+    </section>
+
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For("Universes", universes, Ui.GitHubData + "/universes"))
 
 } else {
-    <h1>@Model.Item.Title</h1>
+    var universe = Model.Item;
+    var civs = universe.Civilizations.Values.OrderBy(x => x.Year).ThenBy(x => x.Title).ToList();
+    var powers = universe.Powers.Values.OrderBy(x => x.Order).ThenBy(x => x.Title).ToList();
+    var figures = universe.Images.Where(i => i != universe.Tile).Take(10).ToList();
+    var zone = 'A';
+    var fig = 2;
 
-    @await Html.PartialAsync("_ModelTagsLinksImages", Model.Item)
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Universes", "/Universe"), new Crumb(universe.Title ?? "") })
 
-    @await Html.PartialAsync("_PowerList", Model.Item.Powers.Values.AsEnumerable())
+    <section class="dwg-head @(universe.Tile == null ? "solo" : null)">
+        <div>
+            <span class="label kicker">Universe</span>
+            <h1>@universe.Title</h1>
+            <div class="meta">
+                @foreach (var tag in universe.Tags) {
+                    <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
+                }
+                <span class="callout">@Ui.Plural(powers.Count, "power").ToUpper() · @Ui.Plural(civs.Count, "civilization").ToUpper() · @Ui.Plural(civs.Sum(c => c.Datapoints.Count), "datapoint").ToUpper()</span>
+            </div>
+            <div class="readme md">
+                @Html.Raw(MarkdownHelper.ToHtml(universe.Readme))
+            </div>
+            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", universe.Links.Take(20).Select(l => (l.Text, l.Link))))
+            @await Html.PartialAsync("_LinkList", new LinkListModel("References", universe.References.Select(r => (r.Text, r.Link))))
+        </div>
+        @if (universe.Tile != null) {
+            @await Html.PartialAsync("_Figure", new FigureModel(universe.Tile, 1, true))
+        }
+    </section>
 
-    @await Html.PartialAsync("_CivilizationList", (Model.Item.Civilizations.Values.AsEnumerable(), Model.Item.ShowcaseMetrics))
+    @if (civs.Count > 0) {
+        <section class="zone" id="civilizations">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Civilizations</h2>
+                <span class="label">A civilization is a power at a point in time</span>
+            </div>
+            @await Html.PartialAsync("_CivTable", new CivTableModel {
+                Civilizations = civs,
+                Metrics = universe.ShowcaseMetrics,
+                ShowPower = powers.Count > 0,
+                ShowLatestToggle = true,
+            })
+        </section>
+    }
 
-    @await Html.PartialAsync("_BaseModelReadme", Model.Item)
+    @if (powers.Count > 0) {
+        <section class="zone" id="powers">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Powers</h2>
+                <span class="label">Persistent entities, each with snapshots in time</span>
+            </div>
+            @await Html.PartialAsync("_Powers", powers.AsEnumerable())
+        </section>
+    }
+
+    @if (figures.Count > 0) {
+        <section class="zone" id="figures">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Figures</h2>
+                <span class="label">Credits in the captions and tooltips</span>
+            </div>
+            <div class="figs">
+                @foreach (var image in figures) {
+                    @await Html.PartialAsync("_Figure", new FigureModel(image, fig++))
+                }
+            </div>
+        </section>
+    }
+
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(universe, Ui.DataUrl(universe)))
 }

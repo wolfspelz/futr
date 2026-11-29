@@ -4,7 +4,7 @@ namespace futr.Models;
 
 public class Datapoint : BaseModel
 {
-    public enum ConfidenceLevel { Canon, Calculated, InformedGuess, CalculatedGuess, WildGuess, Unknown }
+    public enum ConfidenceLevel { Canon, SemiCanon, Calculated, InformedGuess, CalculatedGuess, WildGuess, Unknown }
 
     public Civilization Civilization { get; set; }
 
@@ -37,6 +37,9 @@ public class Datapoint : BaseModel
         var confidence = node["confidence"].AsString.Trim();
         Confidence = confidence.Trim().ToLower() switch {
             "canon" => ConfidenceLevel.Canon,
+            "semicanon" => ConfidenceLevel.SemiCanon,
+            "semi canon" => ConfidenceLevel.SemiCanon,
+            "semi-canon" => ConfidenceLevel.SemiCanon,
             "calculated" => ConfidenceLevel.Calculated,
             "informedguess" => ConfidenceLevel.InformedGuess,
             "informed guess" => ConfidenceLevel.InformedGuess,

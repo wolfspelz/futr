@@ -1,0 +1,8 @@
+@model futr.Pages.Shared.TitleBlockModel
+<div class="titleblock" aria-label="Title block">
+    <div><span class="k">Title</span><span class="v big">@Model.Title</span></div>
+    <div><span class="k">History</span><span class="v"><a href="@Model.HistoryUrl">Changes on GitHub →</a></span></div>
+    <div><span class="k">Created</span><span class="v">@Ui.Date(Model.Created)</span></div>
+    <div><span class="k">Changed</span><span class="v">@Ui.Date(Model.Changed)</span></div>
+    <div><span class="k">Data source</span><span class="v"><a href="@Model.DataUrl">GitHub data folder</a></span></div>
+</div>

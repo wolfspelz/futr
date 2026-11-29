@@ -4,11 +4,16 @@
     ViewData["Title"] = "Privacy";
 }
 
-<h1>
-    Datenschutzerklärung
-</h1>
+@await Html.PartialAsync("_Crumbs", new[] { new futr.Pages.Shared.Crumb("FUTR", "/"), new futr.Pages.Shared.Crumb("Privacy") })
 
-<div id="iTarget">
+<section class="dwg-head solo">
+    <div>
+        <span class="label kicker">Legal</span>
+        <h1>Datenschutzerklärung</h1>
+    </div>
+</section>
+
+<div id="iTarget" class="sheet-text">
     <pre id="iSource">
 # Allgemein
 

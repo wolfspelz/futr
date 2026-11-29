@@ -1,60 +1,168 @@
 ﻿@page "{id?}"
-@using futr.Pages.Shared;
+@using futr.Pages.Shared
 @model CivilizationModel
 @{
     @if (Model.Item != null) {
         ViewData["Title"] = "Civilization " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Civilization " + Model.Item.Title;
-        ViewData["MetaDescription"] = Model.Item.Readme.Replace("\r", " ").Replace("\n", " ");
-        ViewData["MetaImage"] = "/images/cover.jpg";
-        ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
+        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
+    } else {
+        ViewData["Title"] = "Civilizations";
+        ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Civilizations";
+        ViewData["MetaDescription"] = "Civilizations include: " + string.Join(", ", Model.List.Select(x => x.Title));
     }
+    ViewData["MetaImage"] = "/images/cover.jpg";
+    ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
 }
 
-@if (@Model.Item != null) {
-    <h1>@Model.Item.Title</h1>
+@if (Model.Item == null) {
+    var civs = Model.List;
 
-    <div class="my-textblock">
-        <span>Universe</span>:
-        <span>
-            <a asp-page="Universe" asp-route-id="@Model.Item.Universe.SeoName">@Model.Item.Universe.Title</a>
-        </span>
-    </div>
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Civilizations") })
 
-    @if (Model.Item.Power != null) {
-        <div class="my-textblock">
-            <span>Power</span>:
-            <span>
-                <a asp-page="Power" asp-route-id="@Model.Item.Power.SeoName">@Model.Item.Power.Title</a>
-            </span>
+    <section class="dwg-head solo">
+        <div>
+            <span class="label kicker">Index</span>
+            <h1>Civilizations</h1>
+            <div class="meta">
+                <span class="callout">@Ui.Plural(civs.Count, "civilization").ToUpper() · @Ui.Plural(civs.Select(c => c.Universe).Distinct().Count(), "universe").ToUpper() · @Ui.Plural(civs.Sum(c => c.Datapoints.Count), "datapoint").ToUpper()</span>
+            </div>
+            <p class="lead dim-text">Every civilization of every universe in one table. A civilization is a power at a specific point in time.</p>
         </div>
+    </section>
+
+    <section class="zone" id="civilizations">
+        <div class="zone-head">
+            <h2><span class="zone-no">A</span> All civilizations</h2>
+            <span class="label">Sorted by universe and date</span>
+        </div>
+        @await Html.PartialAsync("_CivTable", new CivTableModel {
+            Civilizations = civs,
+            Metrics = CivilizationModel.ListMetrics,
+            ShowUniverse = true,
+        })
+    </section>
+
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For("Civilizations", civs, Ui.GitHubData + "/universes"))
+
+} else {
+    var civ = Model.Item;
+    var datapoints = civ.Datapoints.Values.ToList();
+    var figures = civ.Images.Where(i => i != civ.Tile).Take(10).ToList();
+    var withRange = datapoints.Count(d => d.Min != "" || d.Max != "");
+    var metricCount = Ui.ListedMetrics(Model.App.Data).Count;
+    var zone = 'A';
+    var fig = 2;
+    var no = 1;
+
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Universes", "/Universe"), new Crumb(civ.Universe.Title ?? "", Ui.UniverseUrl(civ.Universe)), new Crumb(civ.Title ?? "") })
+
+    <section class="dwg-head @(civ.Tile == null ? "solo" : null)">
+        <div>
+            <span class="label kicker">Civilization</span>
+            <h1>@civ.Title</h1>
+            <div class="meta">
+                @foreach (var tag in civ.Tags) {
+                    <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
+                }
+                <span class="callout">@Ui.Plural(datapoints.Count, "datapoint").ToUpper() · @withRange WITH RANGE</span>
+            </div>
+
+            <ul class="refs facts">
+                <li><span class="no">Universe</span><a href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></li>
+                @if (civ.Power != null) {
+                    <li><span class="no">Power</span><a href="@Ui.PowerUrl(civ.Power)">@civ.Power.Title</a></li>
+                }
+                @if (civ.Date != "") {
+                    <li><span class="no">Date</span><span title="@civ.Date">@ValueFormat.DateText(civ.Date)</span></li>
+                }
+            </ul>
+
+            <div class="readme md">
+                @Html.Raw(MarkdownHelper.ToHtml(civ.Readme))
+            </div>
+            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", civ.Links.Take(20).Select(l => (l.Text, l.Link))))
+            @await Html.PartialAsync("_LinkList", new LinkListModel("References", civ.References.Select(r => (r.Text, r.Link))))
+        </div>
+        @if (civ.Tile != null) {
+            @await Html.PartialAsync("_Figure", new FigureModel(civ.Tile, 1, true))
+        }
+    </section>
+
+    @if (datapoints.Count > 0) {
+        <section class="zone" id="overview">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Overview</h2>
+                <span class="label">Each row leads to its datapoint below</span>
+            </div>
+            <div class="summary cols" aria-label="Datapoint overview">
+                @foreach (var dp in datapoints) {
+                    var metric = Model.App.Data.GetMetric(dp.Metric);
+                    var numeric = ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(dp.Value, out _);
+                    var tolerance = numeric ? ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max) : "";
+                    var symbol = Symbols.ForValue(Model.App.Data, dp.Metric, dp.Value);
+                    <a class="row" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@dp.Value">@ValueFormat.Display(dp.Value, metric) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
+                }
+            </div>
+        </section>
+
+        no = 1;
+        <section class="zone" id="datapoints">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Datapoints</h2>
+                <span class="label">Ranges are one standard deviation · stamps give confidence</span>
+            </div>
+            <div class="partlist">
+                @foreach (var dp in datapoints) {
+                    @await Html.PartialAsync("_Datapoint", new DatapointModel(dp, Model.App.Data.GetMetric(dp.Metric), no++))
+                }
+            </div>
+            <div class="table-foot"><span>@datapoints.Count of @metricCount metrics measured for this civilization</span><a href="@Ui.DataUrl(civ)">Propose a missing datapoint →</a></div>
+        </section>
     }
 
-    @await Html.PartialAsync("_ModelTagsLinksImages", Model.Item)
+    @if (Model.Comparison.Count > 0) {
+        <section class="zone" id="compare">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Comparison</h2>
+                <span class="label">Against @(Model.Siblings.Count == 1 ? "the other civilization" : "the " + Model.Siblings.Count + " nearest in time") of @civ.Universe.Title · hatched = others</span>
+            </div>
+            <div class="compare">
+                @foreach (var row in Model.Comparison) {
+                    <div class="cmp-row">
+                        <span class="nm"><a href="@Ui.MetricUrl(row.MetricId)">@row.MetricId</a> @if (row.IsLog) {<small>log</small>}</span>
+                        <div class="cmp-bars">
+                            @foreach (var bar in row.Bars) {
+                                <div class="cmp-bar @(bar.Me ? "me" : null)">
+                                    @if (bar.Me) {
+                                        <span class="who">@bar.Civilization.Title</span>
+                                    } else {
+                                        <a class="who" href="@Ui.CivilizationUrl(bar.Civilization)">@bar.Civilization.Title</a>
+                                    }
+                                    <div class="trk"><i style="width:@(bar.Width.ToString(CultureInfo.InvariantCulture))%"></i></div>
+                                    <span class="num" title="@bar.Raw">@bar.Text</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </section>
+    }
 
-    <div class="my-card-container">
+    @if (figures.Count > 0) {
+        <section class="zone" id="figures">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Figures</h2>
+                <span class="label">Credits in the captions and tooltips</span>
+            </div>
+            <div class="figs">
+                @foreach (var image in figures) {
+                    @await Html.PartialAsync("_Figure", new FigureModel(image, fig++))
+                }
+            </div>
+        </section>
+    }
 
-        @foreach (var (datapointId, datapoint) in Model.Item.Datapoints) {
-            var readme = "";
-            if (!string.IsNullOrEmpty(datapoint.Readme)) {
-                readme = "<div>" + futr.MarkdownHelper.ToHtml(datapoint.Readme) + "</div>";
-            }
-
-            @await Html.PartialAsync("_Card", new Shared.Card.Model{
-    Title = $"{datapoint.Metric}",
-    Text = ""
-    + $"<p>\n"
-    + $"<span>Value</span>: <span>{datapoint.Value}</span><br/>\n"
-    + (string.IsNullOrEmpty(datapoint.Min) ? "" : $"<span>Min</span>: <span>{datapoint.Min}</span><br/>\n")
-    + (string.IsNullOrEmpty(datapoint.Max) ? "" : $"<span>Max</span>: <span>{datapoint.Max}</span><br/>\n")
-    + $"<span>Confidence</span>: <span>{datapoint.Confidence}</span>\n"
-    + $"</p>\n"
-    + (datapoint.References.Count() < 1 ? "" : "<p>\n<span>References</span>:\n<ul>\n" + string.Join("", datapoint.References.Select(x => $"<li><a href='{x.Link}''>{x.Text}</a></li>\n").ToArray()) + "</ul>\n</p>\n")
-    + readme
-    ,
-    })
-        }
-    </div>
-
-    @await Html.PartialAsync("_BaseModelReadme", Model.Item)
+    @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(civ, Ui.DataUrl(civ)))
 }

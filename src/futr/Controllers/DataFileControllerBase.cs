@@ -26,7 +26,8 @@ namespace futr.Controllers
                 return BadRequest();
             }
 
-            var folder = Path.Combine(Config.DataFolder, subfolder);
+            // the folder the data was loaded from (in production Config.DataFolder, in tests the repository data)
+            var folder = Path.Combine(App.Data.FolderPath, subfolder);
             var filePath = Path.Combine(folder, path.Replace('/', Path.DirectorySeparatorChar));
 
             if (!System.IO.File.Exists(filePath)) {

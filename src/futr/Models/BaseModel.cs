@@ -31,6 +31,13 @@ public class BaseModel
         Title = id;
     }
 
+    // Data files use both "link" and "src" for the address of a link or reference
+    private static string LinkOrSrc(JsonPath.Node node)
+    {
+        var link = node["link"].AsString;
+        return link != "" ? link : node["src"].AsString;
+    }
+
     public JsonPath.Node fromYaml(string yaml)
     {
         var node = Node.FromYaml(yaml, new YamlDeserializer.Options { LowerCaseDictKeys = true });
@@ -97,7 +104,7 @@ public class BaseModel
             foreach (var imageNode in linkList) {
                 var link = new LinkModel();
                 if (imageNode.IsDictionary) {
-                    link.Link = imageNode["link"].AsString;
+                    link.Link = LinkOrSrc(imageNode);
                     link.Text = imageNode["text"].AsString;
                 } else {
                     link.Link = imageNode.AsString;
@@ -112,7 +119,7 @@ public class BaseModel
             foreach (var referenceNode in referenceList) {
                 var reference = new ReferenceModel();
                 if (referenceNode.IsDictionary) {
-                    reference.Link = referenceNode["link"].AsString;
+                    reference.Link = LinkOrSrc(referenceNode);
                     reference.Text = referenceNode["text"].AsString;
                 } else {
                     reference.Link = referenceNode.AsString;
