@@ -1,6 +1,6 @@
 title: Reach
 created: 2026-10-18
-changed: 2026-11-29
+changed: 2026-12-02
 editors: [anthropic-claude]
 order: 0.2
 tags: [index]
@@ -10,28 +10,29 @@ range: 1-20
 symbols:                  # drawings in this folder, see data/metrics/readme.md
   typical: "10"           # stands for the metric as such, e.g. on its tile
   round: true             # round the value to a whole number first
+  tooltip: "{name} ({value})"   # tooltip of a value: level name and number
   rows: false     # not chosen as the symbol of a civilization in tables
-  levels:                 # from this value on (up to the next): symbol file without .svg
-    - { from: 1, symbol: "01" }
-    - { from: 2, symbol: "02" }
-    - { from: 3, symbol: "03" }
-    - { from: 4, symbol: "04" }
-    - { from: 5, symbol: "05" }
-    - { from: 6, symbol: "06" }
-    - { from: 7, symbol: "07" }
-    - { from: 8, symbol: "08" }
-    - { from: 9, symbol: "09" }
-    - { from: 10, symbol: "10" }
-    - { from: 11, symbol: "11" }
-    - { from: 12, symbol: "12" }
-    - { from: 13, symbol: "13" }
-    - { from: 14, symbol: "14" }
-    - { from: 15, symbol: "15" }
-    - { from: 16, symbol: "16" }
-    - { from: 17, symbol: "17" }
-    - { from: 18, symbol: "18" }
-    - { from: 19, symbol: "19" }
-    - { from: 20, symbol: "20" }
+  levels:                 # from this value on (up to the next): symbol file without .svg, name for tooltips
+    - { from: 1, symbol: "01", name: "Individual" }
+    - { from: 2, symbol: "02", name: "Local" }
+    - { from: 3, symbol: "03", name: "City" }
+    - { from: 4, symbol: "04", name: "Regional" }
+    - { from: 5, symbol: "05", name: "Continental" }
+    - { from: 6, symbol: "06", name: "Global" }
+    - { from: 7, symbol: "07", name: "Planetary" }
+    - { from: 8, symbol: "08", name: "Interplanetary" }
+    - { from: 9, symbol: "09", name: "System" }
+    - { from: 10, symbol: "10", name: "Multi-System" }
+    - { from: 11, symbol: "11", name: "Interstellar Dominion" }
+    - { from: 12, symbol: "12", name: "Interstellar Empire" }
+    - { from: 13, symbol: "13", name: "Galactic Power" }
+    - { from: 14, symbol: "14", name: "Galactic Sector" }
+    - { from: 15, symbol: "15", name: "Galactic" }
+    - { from: 16, symbol: "16", name: "Intergalactic" }
+    - { from: 17, symbol: "17", name: "Supercluster" }
+    - { from: 18, symbol: "18", name: "Cosmic" }
+    - { from: 19, symbol: "19", name: "Multiverse" }
+    - { from: 20, symbol: "20", name: "Absolute" }
 readme: |
   # Description
 

@@ -69,6 +69,49 @@ public class SymbolTableTest
 
     [TestMethod]
     [TestCategory("futr.Symbols")]
+    public void Levels_with_a_name_give_it_to_the_tooltip()
+    {
+        var domain = Load("Domain");
+        Assert.AreEqual("Interstellar Empire", domain.Symbols.Name("12"));
+        Assert.AreEqual("Interstellar Empire", domain.Symbols.Name("12.4"));
+        Assert.IsNull(domain.Symbols.Name("0"));
+        Assert.IsNull(domain.Symbols.Name(""));
+
+        // the tooltip pattern of the info.yaml puts name and number together
+        Assert.AreEqual("{name} ({value})", domain.Symbols.Tooltip);
+        Assert.AreEqual("Individual (1)", ValueFormat.Hover("1", domain));
+        Assert.AreEqual("Absolute (20)", ValueFormat.Hover("20", Load("Reach")));
+        Assert.AreEqual("FTL (TL 9)", ValueFormat.Hover("9", Load("Techlevel")));
+        Assert.AreEqual("Nanotech (TL 7.5)", ValueFormat.Hover("7.5", Load("Techlevel")));
+        Assert.AreEqual("0", ValueFormat.Hover("0", domain));
+
+        // without a pattern the tooltip keeps the raw value, even if the levels have names
+        var plain = Load("Domain");
+        plain.Symbols.Tooltip = "";
+        Assert.AreEqual("12", ValueFormat.Hover("12", plain));
+        Assert.IsNull(ValueFormat.LevelText("12", plain));
+
+        // metrics without level names keep the raw value
+        Assert.IsNull(Load("Population").Symbols.Name("8e9"));
+        Assert.AreEqual("8e9", ValueFormat.Hover(" 8e9 ", Load("Population")));
+        Assert.AreEqual("8e9", ValueFormat.Hover("8e9", null));
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Symbols")]
+    public void Every_level_of_a_ladder_with_names_has_one()
+    {
+        foreach (var id in new[] { "Domain", "Reach", "Techlevel" }) {
+            var metric = Load(id);
+            var range = ValueFormat.ParseRange(metric.Range)!.Value;
+            Assert.AreEqual((int)range.Max, metric.Symbols.Levels.Count, id);
+            Assert.IsTrue(metric.Symbols.Levels.All(l => l.Name != ""), id);
+            Assert.AreEqual("{name} ({value})", metric.Symbols.Tooltip, id);
+        }
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Symbols")]
     public void Every_symbol_of_a_table_is_a_file_in_the_metric_folder()
     {
         foreach (var folder in Directory.GetDirectories(MetricsFolder)) {

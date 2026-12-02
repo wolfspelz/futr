@@ -1,6 +1,6 @@
 title: Techlevel
 created: 2026-02-09
-changed: 2026-11-29
+changed: 2026-12-02
 editors: [anthropic-claude]
 order: 0.1
 tags: [index]
@@ -10,22 +10,23 @@ range: 1-15
 symbols:                  # drawings in this folder, see data/metrics/readme.md
   typical: "08"           # stands for the metric as such, e.g. on its tile
   round: true             # round the value to a whole number first
-  levels:                 # from this value on (up to the next): symbol file without .svg
-    - { from: 1, symbol: "01" }
-    - { from: 2, symbol: "02" }
-    - { from: 3, symbol: "03" }
-    - { from: 4, symbol: "04" }
-    - { from: 5, symbol: "05" }
-    - { from: 6, symbol: "06" }
-    - { from: 7, symbol: "07" }
-    - { from: 8, symbol: "08" }
-    - { from: 9, symbol: "09" }
-    - { from: 10, symbol: "10" }
-    - { from: 11, symbol: "11" }
-    - { from: 12, symbol: "12" }
-    - { from: 13, symbol: "13" }
-    - { from: 14, symbol: "14" }
-    - { from: 15, symbol: "15" }
+  tooltip: "{name} ({value})"   # tooltip of a value: level name and number
+  levels:                 # from this value on (up to the next): symbol file without .svg, name for tooltips
+    - { from: 1, symbol: "01", name: "Pre-Tool" }
+    - { from: 2, symbol: "02", name: "Primitive" }
+    - { from: 3, symbol: "03", name: "Metal" }
+    - { from: 4, symbol: "04", name: "Mechanical" }
+    - { from: 5, symbol: "05", name: "Industrial" }
+    - { from: 6, symbol: "06", name: "Atomic" }
+    - { from: 7, symbol: "07", name: "Fusion" }
+    - { from: 8, symbol: "08", name: "Nanotech" }
+    - { from: 9, symbol: "09", name: "FTL" }
+    - { from: 10, symbol: "10", name: "Matter Mastery" }
+    - { from: 11, symbol: "11", name: "Exotic Matter" }
+    - { from: 12, symbol: "12", name: "Wormhole Engineering" }
+    - { from: 13, symbol: "13", name: "Spacetime Mastery" }
+    - { from: 14, symbol: "14", name: "Universe Engineering" }
+    - { from: 15, symbol: "15", name: "Transcendent" }
 readme: |
   # Concept
 

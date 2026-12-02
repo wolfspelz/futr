@@ -101,7 +101,7 @@
                     var numeric = ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(dp.Value, out _);
                     var tolerance = numeric ? ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max) : "";
                     var symbol = Symbols.ForValue(Model.App.Data, dp.Metric, dp.Value);
-                    <a class="row" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@dp.Value">@ValueFormat.Display(dp.Value, metric) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
+                    <a class="row" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@ValueFormat.Hover(dp.Value, metric)">@ValueFormat.Display(dp.Value, metric) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
                 }
             </div>
         </section>
@@ -140,7 +140,7 @@
                                         <a class="who" href="@Ui.CivilizationUrl(bar.Civilization)">@bar.Civilization.Title</a>
                                     }
                                     <div class="trk"><i style="width:@(bar.Width.ToString(CultureInfo.InvariantCulture))%"></i></div>
-                                    <span class="num" title="@bar.Raw">@bar.Text</span>
+                                    <span class="num" title="@bar.Hover">@bar.Text</span>
                                 </div>
                             }
                         </div>

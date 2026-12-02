@@ -23,7 +23,7 @@
 <article class="part" id="p@(Model.Number)">
     <div class="part-head">
         @if (symbol != null) {
-            <a class="symbol" href="@Ui.MetricUrl(dp.Metric)" style="--symbol:url(@symbol)" title="@dp.Metric: @dp.Value" aria-label="@dp.Metric"></a>
+            <a class="symbol" href="@Ui.MetricUrl(dp.Metric)" style="--symbol:url(@symbol)" title="@dp.Metric: @ValueFormat.Hover(dp.Value, metric)" aria-label="@dp.Metric"></a>
         } else {
             <span class="bal">@Model.Number</span>
         }
@@ -34,7 +34,7 @@
     @if (numeric) {
         var tolerance = ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max);
         <div class="part-value">
-            <div class="callout" title="@dp.Value">
+            <div class="callout" title="@ValueFormat.Hover(dp.Value, metric)">
                 @ValueFormat.Display(dp.Value, metric)
                 @if (unit != "") {<span class="u">@unit</span>}
                 @if (tolerance != "") {<span class="tol">@tolerance</span>}
@@ -43,7 +43,7 @@
                 var pos = ValueFormat.Position(value, min, max).ToString(CultureInfo.InvariantCulture);
                 var labelPos = Math.Clamp(ValueFormat.Position(value, min, max), 14, 86).ToString(CultureInfo.InvariantCulture);
                 <div class="range" aria-label="Range @dp.Min to @dp.Max, value @dp.Value">
-                    <span class="lbl l" title="@dp.Min">MIN @ValueFormat.Display(dp.Min, metric)</span><span class="lbl r" title="@dp.Max">MAX @ValueFormat.Display(dp.Max, metric)</span>
+                    <span class="lbl l" title="@ValueFormat.Hover(dp.Min, metric)">MIN @ValueFormat.Display(dp.Min, metric)</span><span class="lbl r" title="@ValueFormat.Hover(dp.Max, metric)">MAX @ValueFormat.Display(dp.Max, metric)</span>
                     <span class="ext l"></span><span class="ext r"></span>
                     <div class="bar"><span class="tick" style="left:@(pos)%"></span><span class="lbl v" style="left:@(labelPos)%"><b>@ValueFormat.Display(dp.Value, metric)</b></span></div>
                 </div>
@@ -52,9 +52,9 @@
         @if (!(hasMin && hasMax && max > min)) {
             <div class="single">
                 @if (hasMin) {
-                    <span title="@dp.Min">Min @ValueFormat.Display(dp.Min, metric)</span>
+                    <span title="@ValueFormat.Hover(dp.Min, metric)">Min @ValueFormat.Display(dp.Min, metric)</span>
                 } else if (hasMax) {
-                    <span title="@dp.Max">Max @ValueFormat.Display(dp.Max, metric)</span>
+                    <span title="@ValueFormat.Hover(dp.Max, metric)">Max @ValueFormat.Display(dp.Max, metric)</span>
                 } else {
                     <span>No range given</span>
                 }

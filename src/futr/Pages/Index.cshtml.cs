@@ -93,8 +93,17 @@ namespace futr.Pages
                     ["name"] = c.Title,
                     ["href"] = Ui.CivilizationUrl(c),
                 };
+                // tooltip texts of metrics with named levels: Domain 12 is "Interstellar Empire (12)"
+                var names = new Dictionary<string, string>();
                 foreach (var (key, metric) in PlotMetrics) {
                     civ[key] = c.Datapoints.TryGetValue(metric, out var dp) ? ValueFormat.Parse(dp.Value) : null;
+                    var name = dp == null ? null : ValueFormat.LevelText(dp.Value, App.Data.GetMetric(metric));
+                    if (name != null) {
+                        names[key] = name;
+                    }
+                }
+                if (names.Count > 0) {
+                    civ["names"] = names;
                 }
                 return civ;
             });

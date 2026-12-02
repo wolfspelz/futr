@@ -68,7 +68,7 @@
                             if (datapoint == null || datapoint.Value == "") {
                                 <td class="na @(ValueFormat.IsNumeric(metric) ? null : "l")" data-label="@id">—</td>
                             } else if (ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(datapoint.Value, out var number)) {
-                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@datapoint.Value">@ValueFormat.Display(datapoint.Value, metric)</td>
+                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(datapoint.Value, metric)">@ValueFormat.Display(datapoint.Value, metric)</td>
                             } else {
                                 <td class="l txt" data-label="@id" title="@datapoint.Value">@datapoint.Value</td>
                             }
@@ -79,7 +79,7 @@
         </table>
     </div>
     <div class="table-foot">
-        <span>Click a column head to sort · raw values in cell tooltips</span>
+        <span>Click a column head to sort · raw values, level names in cell tooltips</span>
         @if (metrics.Count > 0) {
             <span class="foot-links">
                 Metrics:
