@@ -33,13 +33,19 @@ symbols:
   typical: "05"                       # stands for the metric as such, e.g. on its tile
   round: true                         # optional: round the value to a whole number first
   rows: false                         # optional: never the symbol of a civilization in tables
+  tooltip: "{name} ({value})"         # optional: how a value reads in tooltips, see below
   levels:                             # numbers: each entry from its value on up to the next one, in rising order
     - { from: 0, symbol: "00" }       # an entry without from covers everything below the next one
     - { from: 1e4, symbol: "01" }
+    - { from: 1e6, symbol: "02", name: "Large" }  # optional name of the level, used by tooltip
   words:                              # texts: the first pattern found in the value (regular expression, any case)
     - { match: 'monarch|kingdom', symbol: monarchy }
     - { symbol: other }               # an entry without match takes the rest
 ```
+
+`tooltip` is the pattern for the tooltips of a value: `{name}` is the name of its level, `{value}` the readable value.
+Domain 12 with `"{name} ({value})"` reads "Interstellar Empire (12)". Without `tooltip`, or for a level without a name,
+tooltips show the raw value.
 
 Values below the first `from` get no symbol. The site serves the drawings at `/metrics/<metric>/<symbol>.svg`.
 

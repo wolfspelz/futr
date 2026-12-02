@@ -10,7 +10,7 @@ public class CivilizationModel : FutrPageModel
     public const int MaxSiblings = 4;
     public const int MaxCompareMetrics = 8;
 
-    public record CompareBar(Civilization Civilization, bool Me, double Width, string Text, string Raw);
+    public record CompareBar(Civilization Civilization, bool Me, double Width, string Text, string Hover);
     public record CompareRow(string MetricId, bool IsLog, List<CompareBar> Bars);
 
     public Models.Civilization? Item { get; private set; }
@@ -68,7 +68,7 @@ public class CivilizationModel : FutrPageModel
 
             var scale = ValueScale.For(values.Select(x => x.Value), metric);
             var bars = values
-                .Select(x => new CompareBar(x.Civ, x.Civ == me, scale.Position(x.Value), ValueFormat.Display(x.Raw, metric), x.Raw))
+                .Select(x => new CompareBar(x.Civ, x.Civ == me, scale.Position(x.Value), ValueFormat.Display(x.Raw, metric), ValueFormat.Hover(x.Raw, metric)))
                 .ToList();
             Comparison.Add(new CompareRow(metricId, scale.IsLog, bars));
             if (Comparison.Count >= MaxCompareMetrics) {

@@ -83,7 +83,7 @@ public class MetricModel : FutrPageModel
             var height = Math.Max(StackHeight, (int)Math.Ceiling(dots.Count / (double)room));
             for (var i = 0; i < dots.Count; i++) {
                 var n = dots[i];
-                Dots.Add(new Dot(n.Civ, (bin + i / height) * BinWidth, i % height, ValueFormat.Display(n.Dp.Value, metric), n.Civ.Universe.Id == Ui.RealityUniverse));
+                Dots.Add(new Dot(n.Civ, (bin + i / height) * BinWidth, i % height, ValueFormat.LevelText(n.Dp.Value, metric) ?? ValueFormat.Display(n.Dp.Value, metric), n.Civ.Universe.Id == Ui.RealityUniverse));
             }
             Levels = Math.Max(Levels, Math.Min(height, dots.Count));
         }

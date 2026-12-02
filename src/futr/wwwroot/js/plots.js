@@ -1,7 +1,8 @@
 /* FUTR — hero plots on the home page, plain SVG + JS, no libraries.
    Several plots over the same civilization set, switched by a tab bar.
    The data comes from the page: <script type="application/json" id="plot-data">
-   { universes: [{ id, name, acid }], civs: [{ u, name, href, pop, k, tl, dom, reach, pl, ships }] } */
+   { universes: [{ id, name, acid }], civs: [{ u, name, href, pop, k, tl, dom, reach, pl, ships, names }] }
+   names holds the tooltip texts of metrics with named levels, e.g. { tl: 'FTL (TL 9)', dom: 'Interstellar Empire (12)' }. */
 (function () {
   'use strict';
 
@@ -189,7 +190,7 @@
       title.textContent = `${c.name} · ${u.name}`;
       const show = () => {
         tip.innerHTML = `<b>${esc(c.name)}</b><span class="u">${esc(u.name)}</span>` +
-          [plot.x, plot.y, plot.size].map(k => `${UNITS[k]} ${fmtVal(k, c[k])}`).join('<br>');
+          [plot.x, plot.y, plot.size].map(k => `${UNITS[k]} ${esc(c.names && c.names[k] || fmtVal(k, c[k]))}`).join('<br>');
         const bb = circ.getBoundingClientRect(), rb = root.getBoundingClientRect();
         tip.style.left = (bb.left - rb.left + bb.width / 2) + 'px';
         tip.style.top = (bb.top - rb.top) + 'px';
