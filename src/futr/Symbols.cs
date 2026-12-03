@@ -31,7 +31,8 @@ public static class Symbols
         for (var i = 0; i < levels.Count; i++) {
             var from = levels[i].From;
             var next = i + 1 < levels.Count ? levels[i + 1].From : null;
-            var label = from != null ? "from " + ValueFormat.Readable(from.Value)
+            var label = from != null && ValueFormat.LevelText(ValueFormat.Raw(from.Value), metric) is string text ? text
+                : from != null ? "from " + ValueFormat.Readable(from.Value)
                 : next != null ? "below " + ValueFormat.Readable(next.Value)
                 : "any value";
             result.Add((Url(metric, levels[i].Symbol), label));
@@ -95,7 +96,7 @@ public static class Symbols
         var key = Key(civilization);
         return civilization.Datapoints
             .Where(kv => data.GetMetric(kv.Key)?.Symbols.Rows ?? false)
-            .Select(kv => (Id: kv.Key, Text: kv.Value.Value?.Trim() ?? "", Url: ForValue(data, kv.Key, kv.Value.Value)))
+            .Select(kv => (Id: kv.Key, Text: ValueFormat.Hover(kv.Value.Value, data.GetMetric(kv.Key)), Url: ForValue(data, kv.Key, kv.Value.Value)))
             .Where(p => p.Url != null)
             .OrderBy(p => Hash(key + "|" + p.Id))
             .ThenBy(p => p.Id, StringComparer.Ordinal)

@@ -169,7 +169,7 @@
                                 @if (numeric) {
                                     foreach (var (label, raw) in new[] { ("Value", dp.Value), ("Min", dp.Min), ("Max", dp.Max) }) {
                                         if (ValueFormat.TryParse(raw, out var number)) {
-                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@raw">@ValueFormat.Display(raw, metric)</td>
+                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(raw, metric)">@ValueFormat.Display(raw, metric)</td>
                                         } else {
                                             <td class="na" data-label="@label">@(string.IsNullOrEmpty(raw) ? "—" : raw)</td>
                                         }
@@ -184,7 +184,7 @@
                     </tbody>
                 </table>
             </div>
-            <div class="table-foot"><span>Click a column head to sort · raw values in cell tooltips</span><span></span></div>
+            <div class="table-foot"><span>Click a column head to sort · raw values, level names in cell tooltips</span><span></span></div>
         </section>
     }
 

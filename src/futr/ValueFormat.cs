@@ -93,6 +93,25 @@ public static class ValueFormat
         return IsPrefixUnit(metric) ? metric!.Unit + " " + text : text;
     }
 
+    /// <summary>Tooltip of a value. Metrics with a tooltip pattern and named levels show both:
+    /// "Interstellar Empire (12)" for Domain 12, "FTL (TL 9)" for Techlevel 9. All others show the raw value.</summary>
+    public static string Hover(string? raw, Metric? metric)
+    {
+        return LevelText(raw, metric) ?? (raw ?? "").Trim();
+    }
+
+    /// <summary>A value written in the tooltip pattern of its metric (symbols.tooltip in info.yaml).
+    /// Null if the metric has no pattern or the value lies in no named level.</summary>
+    public static string? LevelText(string? raw, Metric? metric)
+    {
+        var pattern = metric?.Symbols.Tooltip;
+        var name = metric?.Symbols.Name(raw);
+        if (string.IsNullOrEmpty(pattern) || name == null) {
+            return null;
+        }
+        return pattern.Replace("{name}", name).Replace("{value}", Display(raw, metric));
+    }
+
     /// <summary>Date of a civilization. Plain years stay as they are, "-1.2e6" becomes "−1.2 million", text like "1903 PD" is untouched.</summary>
     public static string DateText(string? date)
     {
