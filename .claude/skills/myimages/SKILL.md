@@ -1,112 +1,84 @@
 ---
 name: myimages
-description: Replace copyrighted images with generated first-party artwork, one image at a time, with the user approving every prompt and picture
+description: Replace copyrighted images one at a time. Claude presents an image, the user supplies a replacement (stored in data/artwork) or skips it (the image is dropped)
 ---
 
-# Replace images with generated artwork
+# Replace copyrighted images
 
-Interactive loop that replaces images from sources that do not allow copying with
-images generated through the OpenAI Images API. The user approves every prompt and
-every picture. Tool: `tools/imagegen/imagegen.py` (run from the repo root).
+Process defined by the user on 2026-12-03. Claude presents one image at a time. For each
+one the user decides:
+
+- **Replace**: the user makes a replacement image by hand and provides it. Claude stores it
+  in `data/artwork/` and it takes the place of the old image.
+- **Skip**: the user passes over the image. There is no replacement and the image is dropped.
+
+Claude does not generate images and does not write prompts unless the user asks.
+Tool: `tools/imagegen/imagegen.py` (run from the repo root).
 
 ## Rules
 
 - Never commit. Never run `/mypublish`. The user asks for both.
-- Never print, log or echo the API key. The tool reads it from `OPENAI_API_KEY_FILE`
-  (`S:\keys\openai-futr-key.txt`; if missing, list `S:\keys` for the exact name).
-- Replace only images whose policy is `replace`. Never touch `keep`. Settle `ask` with the user first.
-- One API call per round. Do not generate variants on your own; the user decides when to retry.
-- Budget: two rounds per image, then apply the better one or `remove` it. Say so when the budget is used.
-- Attribution is fixed by the tool: author "Heiner Wolf (generated with ChatGPT)", CC BY-SA 4.0. Do not change it.
-- The proxy folder stays a mirror of external URLs. Generated images go to `data/artwork/`.
+- One image per turn. Present it, then end the turn and wait for the decision.
+- Drop an image only after the user has skipped that image. No answer, a question or a change
+  of topic is not a skip.
+- Present only images whose policy is `replace`. Never touch `keep`. Settle `ask` with the user first.
+- The same source can be used by several entities. Present it once, list all places, and
+  apply the decision to all of them.
+- Attribution is written by the tool: author "Heiner Wolf (generated with ChatGPT)", CC BY-SA 4.0.
+  If the user says an image was made another way, settle the attribution before applying.
+- The proxy folder stays a mirror of external URLs. Replacement images go to `data/artwork/`.
 
-## How prompts work (read this first)
+## Step 1: queue
 
-The image model knows nothing about any universe. In ChatGPT a chat model translates
-"Manticoran warship" into geometry before the image model sees it; in this loop that
-translation is yours. Every universe gets a glossary `data/universes/<Universe>/artstyle.md`
-with literal shapes, proportions, colours and uniforms. If it does not exist yet, write it
-with the user before the first image of that universe, from their own successful prompts
-where available.
-
-- Generate fresh by default: text only, no reference image (`--no-original`). Every round
-  is a new generation from a revised prompt, never an edit of the previous candidate.
-  Edits inherit the previous candidate's mistakes; a reference image overrides the text.
-- Use a reference only when the user wants a specific picture's style, then as the single
-  `--ref` with a short prompt. Never send the copyrighted original as reference.
-- Subject first: the main object large and in front, described with glossary words.
-  Context second: where, when, faction, what happens. Style line last, from the glossary.
-- Quality `high` is the default. Small background objects lose their shape at `medium`.
-
-## Manual path (current default)
-
-The user generates images in ChatGPT and hands over the file, entity, index, caption
-and prompt. Then skip steps 2 and 3 and run `apply` (step 4) with `--file` pointing at
-that file; the prompt stored in the yaml is the one the user typed in ChatGPT. Use
-`--insert --tags "[main]"` to add rather than replace, `remove` to drop an image.
-Open `data/image-replacement.md` for the list of entity and index values.
-
-## Step 1: inventory
-
-Read `data/image-replacement.md` first: it records the host decisions, what was done and the lessons. Update its status section at the end of a session.
+Read `data/image-replacement.md` (host decisions, status), then get the open list:
 
 ```bash
-python tools/imagegen/imagegen.py inventory --policy all
+python tools/imagegen/imagegen.py inventory
 ```
 
-If the output lists undecided hosts, ask the user per host, at most four hosts per
-question, showing the image count and the suggested policy. Record each answer:
+Work by universe in the order of the list, unless the user names another one. Do not rely on
+remembered index values: they shift after every `remove`, so run `inventory` again each time.
+
+## Step 2: present one image
+
+Show the picture itself inline: the file under `data/proxy/...`, or for an external URL a
+download in the scratchpad. If it cannot be loaded, say so and give the URL. Add:
+
+- entity and index, plus every other entity that uses the same source;
+- caption, source host and rights holder;
+- whether it is the tile image (`tags: [main]`, or first in the list if none has the tag);
+- how many images are still open.
+
+Then ask: replacement or skip?
+
+## Step 3a: replace
+
+The user provides the file as a path or a chat attachment. Caption and prompt are optional:
+propose a caption that describes the new picture, and pass `--prompt ""` if there is none.
+Look at the file before applying it.
 
 ```bash
-python tools/imagegen/imagegen.py source --host HOST --policy keep|replace --reason "..."
+python tools/imagegen/imagegen.py apply --entity "data/universes/<Universe>/<Entity>" --index N --file "<file>" --text "<caption>" --prompt "<prompt>"
 ```
 
-Then run `inventory` (default: replace list) to get the work queue. Work in this order:
-hotlinked external hosts first, proxied copies second, grouped by universe.
+This converts to JPEG, writes `data/artwork/<universe-slug>/<slug>.jpg`, rewrites the image
+block in every info.yaml that used the old source, keeps the tags, bumps `changed`, and deletes
+the old proxy copy if nothing references it any more.
 
-## Step 2: draft the prompt
-
-For the next entity on the list, read `artstyle.md` of its universe, the entity readme
-and the old caption, and look at the original image once to learn what it depicted
-(Read the proxy file or fetch the URL into the scratchpad). Then write a prompt that
-depicts the same subject or role (tile, fleet, place, people) as an original scene:
-
-- subject sentence with the glossary geometry pasted in, large and in front;
-- context sentence: universe, era, faction, what is happening;
-- the glossary style line; no text, no logos, no likeness of a real person, no cover layout.
-
-Show the user: entity, index, old caption and source host, the draft prompt, the size the
-tool will pick (matches the original aspect) and the quality. Wait for approval or edits.
-Do not call the API before the user says go.
-
-## Step 3: generate and show
+## Step 3b: skip
 
 ```bash
-python tools/imagegen/imagegen.py generate --entity "data/universes/<Universe>/<Entity>" --index N --no-original --prompt "..."
+python tools/imagegen/imagegen.py remove --entity "data/universes/<Universe>/<Entity>" --index N --everywhere
 ```
 
-The tool prints the path under `data/inbox/`. Show that image to the user (Read it so it
-renders inline, or SendUserFile). Ask: ok, or what to change.
+If it was the tile image, the first remaining image becomes the tile. Say so, and say when an
+entity has no image left.
 
-- Change requested: revise the prompt (usually: make the missed detail the subject,
-  spell out its geometry), show it, generate fresh again. Only when the user says
-  "like this, but ..." add `--ref <previous png>` as the single reference.
-- Ok: continue with step 4.
+## Step 4: next
 
-## Step 4: apply
+Report what changed in one or two lines, then present the next image (step 2).
 
-```bash
-python tools/imagegen/imagegen.py apply --entity "<same>" --index N --file data/inbox/<file>.png --text "<caption>" --prompt "<final prompt>"
-```
+## Finish
 
-The tool converts to JPEG quality 80, writes `data/artwork/<universe-slug>/<slug>.jpg`,
-rewrites the image block (src, text, link, author, license, legal, prompt, kept tags) in
-this entity and in every other info.yaml that used the same old src, bumps `changed`, and
-removes the old proxy copy if nothing references it any more. Show the user the lines
-it printed and `git diff --stat`. Then take the next entity.
-
-## Step 5: finish
-
-At the end of a session: run `inventory` again, report how many images were replaced
-and how many remain, and remind that nothing is committed. Leave `data/inbox/` as is;
-it is gitignored.
+At the end of a session, run `inventory` again, update the status and the open list in
+`data/image-replacement.md`, and report how many were replaced, dropped and are still open.

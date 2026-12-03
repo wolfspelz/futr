@@ -15,7 +15,6 @@ data/
 ├── image-replacement.md                    # Decisions and open list of images to replace
 └── universes/{UniverseName}/
     ├── info.yaml
-    ├── artstyle.md                     # Visual glossary for image prompts (optional)
     ├── _powers/{PowerName}/info.yaml
     └── {CivilizationName}/
         ├── info.yaml
@@ -281,7 +280,7 @@ Generated images carry this attribution and the prompt used:
     prompt: "the final prompt, so the image can be regenerated"
 ```
 
-Each universe can have an `artstyle.md` with literal shapes, colours and uniforms; image prompts paste from it, since the image model knows no lore. Which sources must be replaced is decided per host in `data/image-sources.yaml`; the human-readable record with the open list is `data/image-replacement.md`. Use the
+Which sources must be replaced is decided per host in `data/image-sources.yaml`; the human-readable record with the open list is `data/image-replacement.md`. Use the
 `/myimages` skill and `tools/imagegen/imagegen.py` for the replacement loop; never write
 these blocks by hand.
 

@@ -462,8 +462,6 @@ def cmd_generate(args):
         k += 1
     out = INBOX / f"{stem}-v{k}.png"
 
-    if not (DATA / "universes" / universe / "artstyle.md").exists():
-        print(f"note: no artstyle.md for {universe}; prompts should carry the geometry themselves", file=sys.stderr)
     print(f"generating {size} {args.quality} for {universe}/{info.parent.name} #{args.index}"
           f" with {len(refs)} reference image(s) ...", file=sys.stderr)
     data, usage = call_images_api(key, args.prompt, size, args.quality, refs)
@@ -632,7 +630,7 @@ def main():
     p.add_argument("--size", default="auto", choices=["auto", "1024x1024", "1024x1536", "1536x1024"])
     p.add_argument("--quality", default="high", choices=["low", "medium", "high"])
     p.add_argument("--ref", action="append", help="additional reference image (repeatable): a previous candidate or a style/shape reference")
-    p.add_argument("--no-original", action="store_true", help="do not send the image being replaced as reference (recommended; see artstyle.md)")
+    p.add_argument("--no-original", action="store_true", help="do not send the image being replaced as reference (recommended)")
     p.set_defaults(fn=cmd_generate)
 
     p = sub.add_parser("apply", help="store a candidate as artwork and rewrite the yaml")

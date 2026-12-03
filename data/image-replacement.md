@@ -8,7 +8,6 @@ Record of which proxied or hotlinked images must be replaced by first-party artw
 - Tool: `tools/imagegen/imagegen.py` (`inventory`, `source`, `generate`, `apply`, `remove`)
 - Skill for the interactive loop: `/myimages` (`.claude/skills/myimages/SKILL.md`)
 - Generated results: `data/artwork/<universe-slug>/`, served at `/artwork/...`
-- Per-universe prompt glossary: `data/universes/<Universe>/artstyle.md` (exists for Honorverse)
 - Candidates not yet applied: `data/inbox/` (gitignored, local only)
 - Log of every generate/apply/remove: `data/image-generation.log`
 
@@ -66,29 +65,19 @@ Images with a free licence in their own yaml (Public Domain, CC0, CC BY, CC BY-S
 | keep | 86 |
 | replace, still open | 66 |
 
-Done so far: the Honorverse universe tile (Mattingly cover from mythcreants.com) was removed without replacement; the Baen cover `0743435710-med.jpg` was replaced by `data/artwork/honorverse/honor-beneath-manticoran-warships.jpg` (Honorverse and Haven 1903 PD). Ten candidates for a new Honorverse tile and three for the Haven power tile sit in `data/inbox/`, none applied.
+Done so far: the Honorverse universe tile (Mattingly cover from mythcreants.com) was removed without replacement; the Baen cover `0743435710-med.jpg` was replaced by `data/artwork/honorverse/honor-beneath-manticoran-warships.jpg` (Honorverse and Haven 1903 PD). The candidates from the Honorverse trials were never applied and are no longer in `data/inbox/`.
 
-Lesson from the trials: generate fresh, text only, at high quality, with the geometry spelled out from `artstyle.md`; do not iterate by editing the previous candidate and do not send the copyrighted original as reference. Details in the skill.
+Lesson from the trials: images generated from prompts with spelled-out geometry were not good. That approach was dropped on 2026-12-02.
 
-# Chosen way forward: create in ChatGPT, apply here
+# Process (since 2026-12-03)
 
-The images are made by hand in ChatGPT (which translates lore into geometry better
-than the raw API), saved as PNG, then applied with the tool. Per image:
+Claude presents one image at a time (`/myimages`). For each one Heiner Wolf decides:
 
-1. Generate in ChatGPT, save the PNG (for example to the Desktop).
-2. Tell Claude: the entity and index from the list below, the file, a caption, and
-   the prompt used in ChatGPT.
-3. Claude runs `apply`, which converts to JPEG, stores it under `data/artwork/`,
-   rewrites every yaml block that used the old source, stores the prompt, and deletes
-   an orphaned proxy copy:
+- **Replace**: Heiner makes a replacement image by hand and provides it. Claude stores it in
+  `data/artwork/` and it takes the place of the old image (`imagegen.py apply`).
+- **Skip**: there is no replacement and the image is dropped (`imagegen.py remove --everywhere`).
 
-```bash
-python tools/imagegen/imagegen.py apply --entity "data/universes/<Universe>/<Entity>" --index N --file "C:/Users/wolf/Desktop/<file>.png" --text "<caption>" --prompt "<ChatGPT prompt>"
-```
-
-`--insert --tags "[main]"` adds a new image at a position instead of replacing one.
-`remove --entity ... --index N` drops an image without replacement.
-Attribution is always "Heiner Wolf (generated with ChatGPT)", CC BY-SA 4.0.
+A source used by several entities is presented once, and the decision applies to all of them.
 
 # Images still to replace
 
