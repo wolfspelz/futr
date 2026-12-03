@@ -67,6 +67,8 @@ Images with a free licence in their own yaml (Public Domain, CC0, CC BY, CC BY-S
 
 Done so far: the Honorverse universe tile (Mattingly cover from mythcreants.com) was removed without replacement; the Baen cover `0743435710-med.jpg` was replaced by `data/artwork/honorverse/honor-beneath-manticoran-warships.jpg` (Honorverse and Haven 1903 PD). The candidates from the Honorverse trials were never applied and are no longer in `data/inbox/`.
 
+Honorverse done on 2026-12-03: artwork Hammerhead Broadside, Hammerhead Shot and Haven Octagon added; all Baen covers removed.
+
 Lesson from the trials: images generated from prompts with spelled-out geometry were not good. That approach was dropped on 2026-12-02.
 
 # Process (since 2026-12-03)
@@ -101,22 +103,6 @@ Entity paths are under `data/universes/`. `#n` is the 1-based index in the entit
 | Alliance 2517 | 2 | static.wikia.nocookie.net | IAV Dortmunder (Alliance patrol vessel) |
 | Alliance 2517 | 4 | m.media-amazon.com | Firefly promotional poster |
 | Alliance 2517 | 5 | static.wikia.nocookie.net | Anglo-Sino Alliance Navy fleet |
-
-## Honorverse
-
-| Entity | # | Host | Caption |
-|---|---|---|---|
-| _powers/People's Republic of Haven | 1 | www.baen.com | In Enemy Hands - Honor captured by Haven, the most Haven-centric novel |
-| _powers/People's Republic of Haven | 2 | www.baen.com | The Short Victorious War - Haven launches war against Manticore |
-| _powers/People's Republic of Haven | 3 | www.baen.com | War of Honor - diplomatic breakdown, war resumes between Haven and Manticore |
-| _powers/People's Republic of Haven | 4 | www.baen.com | At All Costs - massive fleet battles between Haven and Manticore |
-| _powers/People's Republic of Haven | 5 | www.baen.com | Echoes of Honor - Honor escapes Haven's prison planet Hades |
-| _powers/People's Republic of Haven | 6 | www.baen.com | Ashes of Victory - Haven's Committee of Public Safety collapses, Republic restored |
-| _powers/People's Republic of Haven | 7 | www.baen.com | Mission of Honor - diplomatic mission to Haven for peace negotiations |
-| Haven 1903 PD | 1 | www.baen.com | The Short Victorious War - Haven launches war against Manticore (1905 PD) |
-| Haven 1903 PD | 2 | www.baen.com | The Honor of the Queen - exact era (1903 PD), Haven's alliance with Masada |
-| Haven 1903 PD | 4 | www.baen.com | In Enemy Hands - Honor captured by Haven |
-| Manticore 1903 PD | 1 | www.baen.com | The Honor of the Queen book cover |
 
 ## Perry Rhodan
 
