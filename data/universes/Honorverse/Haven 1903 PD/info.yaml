@@ -1,24 +1,18 @@
 title: Haven 1903 PD
 created: 2026-02-22
-changed: 2026-10-18
+changed: 2026-12-03
 order: 10
 date: 1903
 power: People's Republic of Haven
 tags: [index, new]
 images:
-  - src: https://www.baen.com/media/catalog/product/0/7/0743435737-med_1.jpg
-    text: The Short Victorious War - Haven launches war against Manticore (1905 PD)
-    link: https://www.baen.com/the-short-victorious-war.html
-    author: David Mattingly
-    license: "(c) Baen Books"
-    legal: "Copyrighted book cover art by David Mattingly, © Baen Books. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the publisher. Rights holders can request removal via the Imprint page."
+  - src: /artwork/honorverse/hammerhead-broadside.jpg
+    text: "Hammerhead warships in a broadside duel - illustration"
+    link: /artwork/honorverse/hammerhead-broadside.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
-  - src: https://www.baen.com/media/catalog/product/0/7/0743435729-med.jpg
-    text: The Honor of the Queen - exact era (1903 PD), Haven's alliance with Masada
-    link: https://www.baen.com/the-honor-of-the-queen.html
-    author: David Mattingly
-    license: "(c) Baen Books"
-    legal: "Copyrighted book cover art by David Mattingly, © Baen Books. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the publisher. Rights holders can request removal via the Imprint page."
   - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships - illustration
     link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg

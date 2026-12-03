@@ -1,17 +1,24 @@
 title: Manticore 1903 PD
 created: 2026-02-04
-changed: 2026-10-18
+changed: 2026-12-03
 order: 0
 date: 1903
 power: Star Kingdom of Manticore
 tags: [index, new]
 images:
-  - src: https://www.baen.com/media/catalog/product/0/7/0743435729-med.jpg
-    text: The Honor of the Queen book cover
-    link: https://www.baen.com/the-honor-of-the-queen.html
-    author: David Mattingly
-    license: © Baen Books
-    legal: "Copyrighted book cover art by David Mattingly, © Baen Books. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the publisher. Rights holders can request removal via the Imprint page."
+  - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    text: Honor beneath Manticoran warships - illustration
+    link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    tags: [main]
+  - src: /artwork/honorverse/hammerhead-shot.jpg
+    text: "Hammerhead warship firing a beam - illustration"
+    link: /artwork/honorverse/hammerhead-shot.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
 links:
   - link: https://honorverse.fandom.com/wiki/Timeline
     text: Honorverse Timeline

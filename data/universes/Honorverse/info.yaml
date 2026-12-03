@@ -1,12 +1,25 @@
 title: Honorverse
 created: 2026-02-04
-changed: 2026-11-29
+changed: 2026-12-03
 order: 0
 tags: [featured, index, new]
 images:
   - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships - illustration
     link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    tags: [main]
+  - src: /artwork/honorverse/hammerhead-broadside.jpg
+    text: "Hammerhead warships in a broadside duel - illustration"
+    link: /artwork/honorverse/hammerhead-broadside.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+  - src: /artwork/honorverse/hammerhead-shot.jpg
+    text: "Hammerhead warship firing a beam - illustration"
+    link: /artwork/honorverse/hammerhead-shot.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
