@@ -23,6 +23,12 @@ images:
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+  - src: /artwork/honorverse/haven-modern.jpg
+    text: "Haven Modern - illustration"
+    link: /artwork/honorverse/haven-modern.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /proxy/upload.wikimedia.org/wikipedia/commons/d/d5/The_Honor_Harrington_Universe.PNG
     text: Map of the Honorverse
     link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.PNG
