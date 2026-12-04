@@ -26,6 +26,16 @@ Tool: `tools/imagegen/imagegen.py` (run from the repo root).
   apply the decision to all of them.
 - Attribution is written by the tool: author "Heiner Wolf (generated with ChatGPT)", CC BY-SA 4.0.
   If the user says an image was made another way, settle the attribution before applying.
+- Kept without replacement (decided 2026-12-04): DVD and Blu-ray box covers (reason "DVD cover")
+  and official promotional posters and photos (reason "promotional"). Do not ask: add a `keep`
+  entry with the image's full path (e.g. `static.thcdn.com/productimg/.../x.jpg`, without
+  `/proxy/`) and the reason to `data/image-sources.yaml`, tell the user, and move on.
+  Fan art, screenshots, concept art and renders are not covered.
+- Host rule (decided 2026-12-04): images hosted by fandom wikis or by news/magazine sites are
+  kept, because those sites use them themselves. When the next image comes from such a host,
+  switch the host to `keep` in `data/image-sources.yaml` (reason as for the others), tell the
+  user, and move on.
+- "Skip" with a reason like "it is fine where it is" means keep, not drop. If unclear, ask.
 - The proxy folder stays a mirror of external URLs. Replacement images go to `data/artwork/`.
 
 ## Step 1: queue

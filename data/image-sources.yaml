@@ -14,6 +14,14 @@
 # CC BY-SA is kept regardless of host policy. Images under /artwork are always kept.
 #
 # `suggested` is only a proposal for an undecided host and has no effect.
+#
+# `host` may carry a path prefix (e.g. static.wikia.nocookie.net/scifi). The longest
+# matching prefix wins over the bare host entry. A full file path keeps a single image.
+#
+# Content rules (2026-12-04): kept without replacement are
+#   - DVD and Blu-ray box covers (reason "DVD cover")
+#   - official promotional posters and promotional photos (reason "promotional")
+# Each one is recorded here by its full path.
 
 sources:
   - host: en.wikipedia.org
@@ -68,6 +76,14 @@ sources:
     policy: keep
     reason: project assets
     decided: 2026-10-18
+  - host: static.thcdn.com/productimg/1600/1600/11518354-1344834007919477.jpg
+    policy: keep
+    reason: DVD cover
+    decided: 2026-12-04
+  - host: m.media-amazon.com/images/S/pv-target-images/d4567b2700b835348fb70a1631a4171a2bf0fa8038a78561a737143b32037091.png
+    policy: keep
+    reason: promotional
+    decided: 2026-12-04
   - host: upload.wikimedia.org
     policy: keep
     reason: Wikimedia Commons, licence per image (PD, CC)
@@ -81,9 +97,9 @@ sources:
     reason: Games Workshop promotional images
     decided: 2026-10-18
   - host: bilder.deutschlandfunk.de
-    policy: replace
-    reason: broadcaster's press images
-    decided: 2026-10-18
+    policy: keep
+    reason: news site uses the images itself, accepted as OK
+    decided: 2026-12-04
   - host: deviantart.com
     policy: replace
     reason: fan art, individual artists' copyright
@@ -129,13 +145,13 @@ sources:
     reason: retail CDN
     decided: 2026-10-18
   - host: static.wikia.nocookie.net
-    policy: replace
-    reason: fandom CDN, mixed publisher material
-    decided: 2026-10-18
+    policy: keep
+    reason: fandom wikis use these images themselves, accepted as OK
+    decided: 2026-12-04
   - host: static0.gamerantimages.com
-    policy: replace
-    reason: news site CDN
-    decided: 2026-10-18
+    policy: keep
+    reason: news site uses the images itself, accepted as OK
+    decided: 2026-12-04
   - host: wh40k.lexicanum.com
     policy: replace
     reason: Games Workshop material

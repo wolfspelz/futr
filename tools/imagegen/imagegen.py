@@ -162,6 +162,11 @@ def policy_for(image, reg):
     lic = image.get("license", "") or ""
     if FREE_LICENSE.search(lic):
         return "keep", f"free licence: {lic}"
+    # entries like "static.wikia.nocookie.net/scifi" match a path prefix and win over the bare host
+    path = src[len("/proxy/"):] if src.startswith("/proxy/") else re.sub(r"^https?://", "", src)
+    prefixes = [k for k in reg if "/" in k and (path == k or path.startswith(k + "/"))]
+    if prefixes:
+        host = max(prefixes, key=len)
     e = reg.get(host)
     if not e:
         return "ask", f"host {host} not in register"
