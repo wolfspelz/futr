@@ -1,29 +1,81 @@
 title: Orks M41
 created: 2026-01-27
-changed: 2026-10-18
+changed: 2026-12-06
 order: 0
 date: 41000
 power: Orks
 tags: [index, new]
 images:
+  - src: /artwork/warhammer-40-000/orks-title.jpg
+    text: "Ork glyph emblem"
+    link: /artwork/warhammer-40-000/orks-title.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+    tags: [main]
   - src: https://assets.warhammer-community.com/articles/3f4b8f62-4868-4f77-ba82-0485dbe02395/r7sfbpmqkmto3u62.jpg
     text: Ork WAAAGH!
     link: https://www.warhammer-community.com/en-gb/articles/7cJUmBPc/warhammer-40000-faction-focus-orks/
     author: Games Workshop
     license: © Games Workshop
     legal: Copyrighted by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
-  - src: https://wh40k.lexicanum.com/mediawiki/images/a/a5/OrkActivity8th.jpg
-    text: Primary Ork Domains in the galaxy
-    link: https://wh40k.lexicanum.com/wiki/Ork
-    author: Games Workshop
-    license: © Games Workshop
-    legal: Copyrighted by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
-  - src: https://wh40k.lexicanum.com/mediawiki/images/8/8f/Orks9thArt.jpg
-    text: Orks artwork
-    link: https://wh40k.lexicanum.com/wiki/Ork
-    author: Games Workshop
-    license: © Games Workshop
-    legal: Copyrighted by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
+  - src: /artwork/warhammer-40-000/orks-street-life.jpg
+    text: "Ork town at dusk, street life"
+    link: /artwork/warhammer-40-000/orks-street-life.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-street-level.jpg
+    text: "Muddy street in an Ork town"
+    link: /artwork/warhammer-40-000/orks-street-level.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-market.jpg
+    text: "Ork market with teef exchange"
+    link: /artwork/warhammer-40-000/orks-market.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-rnr.jpg
+    text: "Ork mess hall, rest and recreation"
+    link: /artwork/warhammer-40-000/orks-rnr.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-factory.jpg
+    text: "Mekboyz workshop"
+    link: /artwork/warhammer-40-000/orks-factory.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-machinery.jpg
+    text: "Ork smelter and machinery"
+    link: /artwork/warhammer-40-000/orks-machinery.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-industrial.jpg
+    text: "Ork scrap yard and rail depot"
+    link: /artwork/warhammer-40-000/orks-industrial.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/orks-farming.jpg
+    text: "Ork fungus farm with squig pens"
+    link: /artwork/warhammer-40-000/orks-farming.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
 links:
   - link: https://wh40k.lexicanum.com/wiki/Ork
     text: "Ork - Lexicanum"

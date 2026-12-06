@@ -1,28 +1,59 @@
 title: Posbis
 created: 2026-02-09
-changed: 2026-10-18
+changed: 2026-12-06
 tags: [index]
 order: 0
 images:
-  - src: /proxy/www.perrypedia.de/mediawiki/images/c/c8/PR1858.jpg
-    text: Ein Posbi auf dem Titelbild von Perry Rhodan Heft 1858
-    link: https://www.perrypedia.de/wiki/Datei:PR1858.jpg
-    author: Swen Papenbrock
-    license: "© Pabel-Moewig Verlag"
-    legal: "Copyrighted by Heinrich Bauer Verlag KG / Pabel-Moewig Verlag GmbH. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+  - src: /artwork/perry-rhodan/fragmentraumer-ueber-wolkenwelt.jpg
+    text: "Fragmentraumer über einer Wolkenwelt"
+    link: /artwork/perry-rhodan/fragmentraumer-ueber-wolkenwelt.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
     tags: [main]
-  - src: /proxy/www.perrypedia.de/mediawiki/images/a/aa/PR3031Illu.jpg
-    text: Die TELTRAIM trifft auf ein Posbi-Fragmentraumschiff
-    link: https://www.perrypedia.de/wiki/Datei:PR3031Illu.jpg
-    author: Dirk Schulz
-    license: "© Pabel-Moewig Verlag"
-    legal: "Copyrighted by Heinrich Bauer Verlag KG / Pabel-Moewig Verlag GmbH. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-  - src: /proxy/www.perrypedia.de/mediawiki/images/d/d3/PR0130Illu4A_2.jpg
-    text: Die ALTA-663 auf dem Posbiplaneten Frago mit Posbi-Raupen
-    link: https://www.perrypedia.de/wiki/Datei:PR0130Illu4A_2.jpg
-    author: Themistokles Kanellakis
-    license: "© Pabel-Moewig Verlag"
-    legal: "Copyrighted by Heinrich Bauer Verlag KG / Pabel-Moewig Verlag GmbH. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+  - src: /artwork/perry-rhodan/fragmentraumer-flotte.jpg
+    text: "Fragmentraumer-Flotte nähert sich einem Planeten mit Lichtring"
+    link: /artwork/perry-rhodan/fragmentraumer-flotte.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/posbis-on-the-surface.jpg
+    text: "Posbis on the Surface 1"
+    link: /artwork/perry-rhodan/posbis-on-the-surface.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/posbis-on-the-surface-2.jpg
+    text: "Posbis on the Surface 2"
+    link: /artwork/perry-rhodan/posbis-on-the-surface-2.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/posbis-on-the-surface-3.jpg
+    text: "Posbis on the Surface 3"
+    link: /artwork/perry-rhodan/posbis-on-the-surface-3.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/posbis-on-the-surface-4.jpg
+    text: "Posbis on the Surface 4"
+    link: /artwork/perry-rhodan/posbis-on-the-surface-4.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/posbi-stadt-unter-kuenstlichen-sonnen.jpg
+    text: "Posbi-Stadt unter künstlichen Sonnen"
+    link: /artwork/perry-rhodan/posbi-stadt-unter-kuenstlichen-sonnen.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
 links:
   - link: https://www.perrypedia.de/wiki/Posbis
     text: Perrypedia - Posbis

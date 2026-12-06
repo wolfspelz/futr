@@ -1,6 +1,6 @@
 title: Firefly
 created: 2026-02-21
-changed: 2026-12-04
+changed: 2026-12-06
 tags: [featured, index, new]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Domain, Reach, Techlevel]
@@ -15,6 +15,12 @@ images:
     text: UK DVD cover
     link: https://www.zavvi.com/blu-ray/firefly-complete-series-blu-ray/11518354.html
     author: "20th Century Fox"
+    license: "(c) 20th Century Fox"
+    legal: "Copyrighted by 20th Century Fox. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+  - src: /proxy/images.immediate.co.uk/production/volatile/sites/3/2017/09/635798922093559607-firefly.jpg
+    text: Firefly crew promotional photo
+    link: https://www.radiotimes.com/tv/sci-fi/firefly/
+    author: "20th Century Fox Television"
     license: "(c) 20th Century Fox"
     legal: "Copyrighted by 20th Century Fox. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
   - src: /proxy/m.media-amazon.com/images/S/pv-target-images/d4567b2700b835348fb70a1631a4171a2bf0fa8038a78561a737143b32037091.png

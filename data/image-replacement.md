@@ -36,11 +36,11 @@ python tools/imagegen/imagegen.py inventory
 | raw.githubusercontent.com | keep | project assets |
 | upload.wikimedia.org | keep | Wikimedia Commons, licence per image (PD, CC) |
 | www.orionsarm.com | keep | Orion's Arm content is CC BY-NC-SA, attribution required |
-| assets.warhammer-community.com | replace | Games Workshop promotional images |
+| assets.warhammer-community.com | keep | official Games Workshop promotional images (changed from replace on 2026-12-06) |
 | bilder.deutschlandfunk.de | keep | news site uses the images itself, accepted as OK (changed from replace on 2026-12-04) |
 | deviantart.com | replace | fan art, individual artists' copyright |
 | encrypted-tbn0.gstatic.com | replace | Google image thumbnails, unknown origin |
-| hips.hearstapps.com | replace | magazine publisher CDN |
+| hips.hearstapps.com | keep | magazine site (Popular Mechanics) uses the images itself (changed from replace on 2026-12-06) |
 | i.redd.it | replace | Reddit upload, unknown origin |
 | images.immediate.co.uk | replace | magazine publisher CDN |
 | images.prismic.io | replace | CDN of a commercial site |
@@ -56,16 +56,18 @@ python tools/imagegen/imagegen.py inventory
 | www.modelermagic.com | replace | individual photographer's copyright |
 | www.perrypedia.de | replace | wiki text is CC BY-NC-SA, but cover scans are publisher copyright |
 
-**Content rules (2026-12-04):** kept without replacement are DVD and Blu-ray box covers (reason "DVD cover") and official promotional posters and photos (reason "promotional"). Each one gets a full-path `keep` entry in `data/image-sources.yaml`.
+**Content rules (2026-12-04):** kept without replacement are DVD and Blu-ray box covers (reason "DVD cover") and official promotional posters and photos (reason "promotional"). Each one gets a full-path `keep` entry in `data/image-sources.yaml`. Single images the user chose to keep (OPA logo, OPA mech fan art, Imperial Aquila) are recorded the same way.
 
 Images with a free licence in their own yaml (Public Domain, CC0, CC BY, CC BY-SA) are kept regardless of host. Images under `/artwork/` are always kept.
 
-# Status on 2026-10-20
+# Status on 2026-12-06
 
 | | Images |
 |---|---|
-| keep | 86 |
-| replace, still open | 66 |
+| keep | 154 |
+| replace, still open | 0 |
+
+The loop is complete. Run 2026-12-04 to 2026-12-06: 22 apply operations (replacements plus a few added images) and 5 removals (the Firefly crew photo was restored afterwards), in Firefly, Perry Rhodan and Warhammer 40,000. The rest, including all of Star Trek and The Expanse, were closed by keep rules or by single keep decisions. Earlier status on 2026-10-20: keep 86, open 66.
 
 Done so far: the Honorverse universe tile (Mattingly cover from mythcreants.com) was removed without replacement; the Baen cover `0743435710-med.jpg` was replaced by `data/artwork/honorverse/honor-beneath-manticoran-warships.jpg` (Honorverse and Haven 1903 PD). The candidates from the Honorverse trials were never applied and are no longer in `data/inbox/`.
 
@@ -85,85 +87,4 @@ A source used by several entities is presented once, and the decision applies to
 
 # Images still to replace
 
-Entity paths are under `data/universes/`. `#n` is the 1-based index in the entity's `images:` list, as the tool uses it. The same source appears several times when several entities share it; one `apply` fixes all of them.
-
-
-## Firefly
-
-| Entity | # | Host | Caption |
-|---|---|---|---|
-| Firefly | 1 | static.wikia.nocookie.net | Firefly series logo |
-| Firefly | 2 | static.thcdn.com | Firefly Blu-ray box set cover art |
-| Firefly | 3 | images.immediate.co.uk | Firefly crew promotional photo |
-| Firefly | 4 | m.media-amazon.com | Firefly promotional poster |
-| Firefly | 5 | roadtovrlive-5ea0.kxcdn.com | Serenity ship in space |
-| Firefly | 6 | www.modelermagic.com | Serenity ship render |
-| _powers/Union of Allied Planets | 2 | static.wikia.nocookie.net | Anglo-Sino Alliance Navy fleet |
-| _powers/Union of Allied Planets | 3 | static.wikia.nocookie.net | IAV Dortmunder (Alliance patrol vessel) |
-| _powers/Union of Allied Planets | 4 | static0.gamerantimages.com | Firefly-class transport landing |
-| Alliance 2517 | 1 | static0.gamerantimages.com | Firefly-class transport landing |
-| Alliance 2517 | 2 | static.wikia.nocookie.net | IAV Dortmunder (Alliance patrol vessel) |
-| Alliance 2517 | 4 | m.media-amazon.com | Firefly promotional poster |
-| Alliance 2517 | 5 | static.wikia.nocookie.net | Anglo-Sino Alliance Navy fleet |
-
-## Perry Rhodan
-
-| Entity | # | Host | Caption |
-|---|---|---|---|
-| Perry Rhodan | 1 | bilder.deutschlandfunk.de | Perry Rhodan - Noch immer im Weltraum unterwegs |
-| _powers/Arkoniden | 1 | perrypedia.de | Arkonidische Trichterbauten (Titelbild Atlan Blauband 32) |
-| _powers/Posbis | 1 | www.perrypedia.de | Ein Posbi auf dem Titelbild von Perry Rhodan Heft 1858 |
-| _powers/Posbis | 2 | www.perrypedia.de | Die TELTRAIM trifft auf ein Posbi-Fragmentraumschiff |
-| _powers/Posbis | 3 | www.perrypedia.de | Die ALTA-663 auf dem Posbiplaneten Frago mit Posbi-Raupen |
-| _powers/Solares Imperium | 1 | deviantart.com | Kugelraumer at sunset |
-| Großes Imperium 2040 | 1 | deviantart.com | Kugelraumer-Flotte patrouilliert - arkonidische Raumschifftechnologie |
-| Posbis 2114 | 1 | www.perrypedia.de | Titelbild Perry Rhodan Heft 148 "Sprung in den Interkosmos", Ankunft an der Hundertsonnenwelt |
-| Posbis 2114 | 2 | www.perrypedia.de | Die Hundertsonnenwelt mit ihren künstlichen Atomsonnen |
-| Posbis 2114 | 3 | www.perrypedia.de | Silberband 16 "Die Posbis" |
-| Solares Imperium 2040 | 1 | deviantart.com | Ships for eternity - Kugelraumer fleet |
-
-## Star Trek
-
-| Entity | # | Host | Caption |
-|---|---|---|---|
-| Star Trek | 1 | hips.hearstapps.com | The iconic starship |
-| Star Trek | 2 | images.prismic.io | Captains |
-| _powers/Klingons | 1 | images.prismic.io | Klingon Empire promotional art from startrek.com |
-| Klingon Empire 2161 | 1 | images.prismic.io | Klingon Empire promotional art from startrek.com |
-
-## The Expanse
-
-| Entity | # | Host | Caption |
-|---|---|---|---|
-| The Expanse | 1 | static.wikia.nocookie.net | MCRN Tachi in original military livery, concept art by Ryan Dening / North Front Studio |
-| The Expanse | 2 | static.wikia.nocookie.net | Rocinante in flight with PDCs deployed, Season 3 screenshot |
-| The Expanse | 5 | static.wikia.nocookie.net | OPA ship Tynan, a battered retrofitted freighter with Epstein drive |
-| The Expanse | 6 | static.wikia.nocookie.net | Tycho Station and the LDSS Nauvoo under construction, CGI from the TV series |
-| The Expanse | 7 | static.wikia.nocookie.net | MCRN Tachi docked in the Donnager's hangar bay |
-| The Expanse | 11 | static.wikia.nocookie.net | Tycho Station in the Belt, screenshot from Season 5 Episode 1 |
-| _powers/Belter | 1 | encrypted-tbn0.gstatic.com | OPA logo, the split-circle anarchist A emblem |
-| _powers/Belter | 2 | static.wikia.nocookie.net | OPA ship Tynan, a battered retrofitted freighter with Epstein drive |
-| _powers/Belter | 3 | i.redd.it | OPA mech with Tycho Manufacturing patch, 3D fan art |
-| Outer Planets Alliance 2350 | 1 | static.wikia.nocookie.net | Tycho Station and the LDSS Nauvoo under construction, CGI from the TV series |
-| Outer Planets Alliance 2350 | 2 | static.wikia.nocookie.net | Tycho Station in the Belt, screenshot from Season 5 Episode 1 |
-| Outer Planets Alliance 2350 | 3 | static.wikia.nocookie.net | OPA ship Tynan, a battered retrofitted freighter with Epstein drive |
-| Outer Planets Alliance 2350 | 4 | encrypted-tbn0.gstatic.com | OPA logo, the split-circle anarchist A emblem |
-
-## Warhammer 40,000
-
-| Entity | # | Host | Caption |
-|---|---|---|---|
-| Warhammer 40,000 | 1 | assets.warhammer-community.com | Space Marines wallpaper |
-| Warhammer 40,000 | 2 | wh40k.lexicanum.com | The Emperor confronting Horus |
-| Warhammer 40,000 | 3 | wh40k.lexicanum.com | The Emperor on the Golden Throne |
-| Warhammer 40,000 | 4 | wh40k.lexicanum.com | Galaxy map of the Imperium |
-| _powers/Imperium of Man | 1 | wh40k.lexicanum.com | The Imperial Aquila, symbol of the Imperium |
-| _powers/Orks | 1 | assets.warhammer-community.com | Ork Boyz |
-| _powers/Orks | 2 | wh40k.lexicanum.com | An Ork Mob |
-| _powers/Orks | 3 | wh40k.lexicanum.com | Orks battle Blood Angels Space Marines |
-| _powers/Orks | 4 | wh40k.lexicanum.com | Ork Battlewagon |
-| Imperium of Man M41 | 1 | wh40k.lexicanum.com | The God-Emperor entombed upon the Golden Throne |
-| Imperium of Man M41 | 2 | wh40k.lexicanum.com | Map of the Imperium before the Great Rift |
-| Orks M41 | 1 | assets.warhammer-community.com | Ork WAAAGH! |
-| Orks M41 | 2 | wh40k.lexicanum.com | Primary Ork Domains in the galaxy |
-| Orks M41 | 3 | wh40k.lexicanum.com | Orks artwork |
+None as of 2026-12-06. Run `python tools/imagegen/imagegen.py inventory` to check for new ones after content changes.

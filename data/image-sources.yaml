@@ -84,6 +84,30 @@ sources:
     policy: keep
     reason: promotional
     decided: 2026-12-04
+  - host: images.prismic.io/star-trek-untold/YTc3NDMxMGUtNjI2ZC00OGRmLWEwNDgtOTBjOTc4NjY1NDlj_st_quiz_header_which_captain_are_you_01_option1.jpg
+    policy: keep
+    reason: promotional
+    decided: 2026-12-06
+  - host: "images.prismic.io/star-trek-untold/YmRjNTc0NDEtMjkzNy00ZDVjLWE2Y2MtOTliNDgxYjM2ODE3_66fae5b05c0f64c4d2bdcdf1ad85f7b2.jpeg?auto=compress,format&rect=0,0,2800,1178&w=2800&h=1178"
+    policy: keep
+    reason: promotional
+    decided: 2026-12-06
+  - host: encrypted-tbn0.gstatic.com/opa_logo.png
+    policy: keep
+    reason: series logo, kept by decision of the user
+    decided: 2026-12-06
+  - host: i.redd.it/opa-mech.jpg
+    policy: keep
+    reason: fan art, kept by decision of the user
+    decided: 2026-12-06
+  - host: wh40k.lexicanum.com/mediawiki/images/f/f1/Imperial_Eagle.jpg
+    policy: keep
+    reason: symbol, kept by decision of the user
+    decided: 2026-12-06
+  - host: images.immediate.co.uk/production/volatile/sites/3/2017/09/635798922093559607-firefly.jpg
+    policy: keep
+    reason: promotional
+    decided: 2026-12-06
   - host: upload.wikimedia.org
     policy: keep
     reason: Wikimedia Commons, licence per image (PD, CC)
@@ -93,9 +117,9 @@ sources:
     reason: Orion's Arm content is CC BY-NC-SA, attribution required
     decided: 2026-10-18
   - host: assets.warhammer-community.com
-    policy: replace
-    reason: Games Workshop promotional images
-    decided: 2026-10-18
+    policy: keep
+    reason: official Games Workshop promotional images (content rule "promotional")
+    decided: 2026-12-06
   - host: bilder.deutschlandfunk.de
     policy: keep
     reason: news site uses the images itself, accepted as OK
@@ -109,9 +133,9 @@ sources:
     reason: Google image thumbnails, unknown origin
     decided: 2026-10-18
   - host: hips.hearstapps.com
-    policy: replace
-    reason: magazine publisher CDN
-    decided: 2026-10-18
+    policy: keep
+    reason: magazine site (Popular Mechanics) uses the images itself, accepted as OK
+    decided: 2026-12-06
   - host: i.redd.it
     policy: replace
     reason: Reddit upload, unknown origin

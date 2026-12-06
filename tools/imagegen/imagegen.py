@@ -532,7 +532,7 @@ def cmd_apply(args):
     info, universe = resolve_entity(args.entity)
     text = read_text(info)
     blocks, indent = image_blocks(text)
-    if not 1 <= args.index <= len(blocks):
+    if not args.insert and not 1 <= args.index <= len(blocks):
         die(f"index {args.index} out of range, entity has {len(blocks)} image blocks")
     if args.insert:
         if not 0 <= args.index - 1 <= len(blocks):
