@@ -9,6 +9,8 @@
                 "build",
                 "${workspaceFolder}/src/futr/futr.csproj",
                 "/property:GenerateFullPaths=true",
+                "/property:CustomAfterMicrosoftCommonTargets=",
+                "/property:CustomAfterMicrosoftCommonCrossTargetingTargets=",
                 "/consoleloggerparameters:NoSummary;ForceNoAlign"
             ],
             "problemMatcher": "$msCompile"
