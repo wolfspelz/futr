@@ -1,30 +1,40 @@
 title: Posbis 2114
 created: 2026-02-09
-changed: 2026-10-18
+changed: 2026-12-06
 date: 2114
 power: Posbis
 tags: [index, new]
 order: 0
 images:
-  - src: /proxy/www.perrypedia.de/mediawiki/images/9/91/PR0148.jpg
-    text: Titelbild Perry Rhodan Heft 148 "Sprung in den Interkosmos", Ankunft an der Hundertsonnenwelt
-    link: https://www.perrypedia.de/wiki/Datei:PR0148.jpg
-    author: Johnny Bruck
-    license: "© Pabel-Moewig Verlag"
-    legal: "Copyrighted by Heinrich Bauer Verlag KG / Pabel-Moewig Verlag GmbH. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+  - src: /artwork/perry-rhodan/hundertsonnenwelt.jpg
+    text: "Hundertsonnenwelt"
+    link: /artwork/perry-rhodan/hundertsonnenwelt.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
     tags: [main]
-  - src: /proxy/www.perrypedia.de/mediawiki/images/0/08/PR2986Illu.jpg
-    text: Die Hundertsonnenwelt mit ihren künstlichen Atomsonnen
-    link: https://www.perrypedia.de/wiki/Datei:PR2986Illu.jpg
-    author: Swen Papenbrock
-    license: "© Pabel-Moewig Verlag"
-    legal: "Copyrighted by Pabel-Moewig Verlag KG / Heinrich Bauer Verlag KG. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-  - src: /proxy/www.perrypedia.de/mediawiki/images/0/01/HC16.jpg
-    text: Silberband 16 "Die Posbis"
-    link: https://www.perrypedia.de/wiki/Datei:HC16.jpg
-    author: Johnny Bruck
-    license: "© Pabel-Moewig Verlag"
-    legal: "Copyrighted by Heinrich Bauer Verlag KG / Pabel-Moewig Verlag GmbH. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+  - src: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-1.jpg
+    text: "Hundertsonnen von der Oberfläche 1"
+    link: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-1.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-2.jpg
+    text: "Hundertsonnen von der Oberfläche 2"
+    link: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-2.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/perry-rhodan/hundertsonnenwelt-mit-sonnenringen.jpg
+    text: "Hundertsonnenwelt mit Sonnenringen"
+    link: /artwork/perry-rhodan/hundertsonnenwelt-mit-sonnenringen.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
 links:
   - link: https://www.perrypedia.de/wiki/Die_Posbis_(Zyklus)
     text: "Perrypedia: Die Posbis (Zyklus)"

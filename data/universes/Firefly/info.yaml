@@ -1,18 +1,18 @@
 title: Firefly
 created: 2026-02-21
-changed: 2026-11-29
+changed: 2026-12-06
 tags: [featured, index, new]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Domain, Reach, Techlevel]
 images:
   - src: /proxy/static.wikia.nocookie.net/scifi/images/d/d2/Firefly_Serie_Logo.jpg
-    text: Firefly series logo
+    text: DVD box cover of the series
     link: https://scifi.fandom.com/de/wiki/Firefly
     author: "20th Century Fox Television"
     license: "(c) 20th Century Fox"
     legal: "Copyrighted by 20th Century Fox. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
   - src: /proxy/static.thcdn.com/productimg/1600/1600/11518354-1344834007919477.jpg
-    text: Firefly Blu-ray box set cover art
+    text: UK DVD cover
     link: https://www.zavvi.com/blu-ray/firefly-complete-series-blu-ray/11518354.html
     author: "20th Century Fox"
     license: "(c) 20th Century Fox"
@@ -29,18 +29,19 @@ images:
     author: "20th Century Fox Television"
     license: "(c) 20th Century Fox"
     legal: "Copyrighted by 20th Century Fox. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-  - src: /proxy/roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2018/04/firefly-serenity-vr.jpg
-    text: Serenity ship in space
-    link: https://www.roadtovr.com/firefly-serenity-vr-experience/
+  - src: /artwork/firefly/serenity-in-space-above-a-planet.jpg
+    text: "Serenity in space above a planet"
+    link: https://en.wikipedia.org/wiki/File:Serenityship.jpg
     author: "Fox / OTOY"
     license: "(c) Fox / OTOY"
-    legal: "Copyrighted. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-  - src: /proxy/www.modelermagic.com/wp-content/uploads/2013/06/Serenity_21.jpg
-    text: Serenity ship render
-    link: https://www.modelermagic.com/serenity-firefly/
-    author: "Modeler Magic"
-    license: "(c) Modeler Magic"
-    legal: "Copyrighted. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+    legal: "Copyrighted image of the Serenity by Fox / OTOY. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
+  - src: /artwork/firefly/serenity-twin-engine-desert-flight.jpg
+    text: "Serenity twin-engine desert flight"
+    link: /artwork/firefly/serenity-twin-engine-desert-flight.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
 links:
   - link: https://firefly.fandom.com/wiki/Firefly_Wiki
     text: Firefly Wiki (Fandom)
