@@ -1,6 +1,6 @@
 title: Klingon Empire 2161
 created: 2026-02-23
-changed: 2026-10-18
+changed: 2026-12-08
 order: 0
 date: 2161
 power: Klingons
@@ -12,12 +12,26 @@ images:
     author: Paramount Global / CBS Studios
     license: "(c) Paramount Global"
     legal: "Copyrighted by Paramount Global. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-    tags: [main]
   - src: /proxy/upload.wikimedia.org/wikipedia/commons/0/02/Klingon_Empire_Flag.png
     text: "Flag of the Klingon Empire"
     link: https://commons.wikimedia.org/wiki/File:Klingon_Empire_Flag.svg
     author: Oren neu dag
     license: "Public Domain"
+  - src: /artwork/star-trek/klingon-d5-over-qonos.jpg
+    text: "Ein D5-Kreuzer über Qo’noS"
+    link: /artwork/star-trek/klingon-d5-over-qonos.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelner Kreuzer zieht über die Tag-Nacht-Grenze der Heimatwelt. Das Streiflicht zeichnet die Schiffssilhouette nach. Der Blickwinkel lässt Bug, Rumpf und seitliche Triebwerke klar erkennen."
+    tags: [main]
+  - src: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
+    text: "Klingonische Raumwerft beim Schichtbeginn"
+    link: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Von einer verglasten Leitwarte fällt der Blick auf einen D5 im offenen Dock. Im Vordergrund besprechen eine Werftmeisterin und ein Techniker ein ausgebautes Bauteil. Dahinter steht eine einzelne Rumpfplatte offen."
     legal: "This work is ineligible for copyright and therefore in the public domain."
 links:
   - link: https://memory-alpha.fandom.com/wiki/Klingon_Empire
