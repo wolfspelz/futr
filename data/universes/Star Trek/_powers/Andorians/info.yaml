@@ -1,15 +1,66 @@
 title: Andorians
 created: 2026-01-26
-changed: 2026-02-22
+changed: 2026-12-08
 order: 0
 tags: [index]
 images:
-  - src: https://upload.wikimedia.org/wikipedia/commons/0/03/StarTrek.Andorian.01.jpg
-    text: "Andorian at Star Trek Experience"
-    link: https://commons.wikimedia.org/wiki/File:StarTrek.Andorian.01.jpg
-    author: Unknown
-    license: CC BY 2.0
-    legal: "Licensed under Creative Commons Attribution 2.0: https://creativecommons.org/licenses/by/2.0/"
+  - src: /artwork/star-trek/andorian-imperial-guard-beneath-glacial-ice.jpg
+    text: "Andorian Imperial Guard Beneath Glacial Ice"
+    link: /artwork/star-trek/andorian-imperial-guard-beneath-glacial-ice.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+    tags: [main]
+  - src: /artwork/star-trek/andorian-ice-city-beneath-the-glacier.jpg
+    text: "Andorian Ice City Beneath the Glacier"
+    link: /artwork/star-trek/andorian-ice-city-beneath-the-glacier.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/star-trek/andorian-market-beneath-the-ice.jpg
+    text: "Andorian Market Beneath the Ice"
+    link: /artwork/star-trek/andorian-market-beneath-the-ice.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/star-trek/andorian-team-studies-an-ice-core.jpg
+    text: "Andorian Team Studies an Ice Core"
+    link: /artwork/star-trek/andorian-team-studies-an-ice-core.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/star-trek/andorian-family-baking-bread.jpg
+    text: "Andorian Family Baking Bread"
+    link: /artwork/star-trek/andorian-family-baking-bread.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/star-trek/andorian-cruiser-over-icy-andoria-2.jpg
+    text: "Andorian Cruiser Over Icy Andoria"
+    link: /artwork/star-trek/andorian-cruiser-over-icy-andoria-2.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/star-trek/andorian-graphite-cruiser-in-orbital-dry-dock.jpg
+    text: "Andorian Graphite Cruiser in Orbital Dry Dock"
+    link: /artwork/star-trek/andorian-graphite-cruiser-in-orbital-dry-dock.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/star-trek/andorian-geothermal-station-beneath-the-ice.jpg
+    text: "Andorian Geothermal Station Beneath the Ice"
+    link: /artwork/star-trek/andorian-geothermal-station-beneath-the-ice.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
 links:
   - link: https://memory-alpha.fandom.com/wiki/Andorian
     text: "Memory Alpha - Andorian"
