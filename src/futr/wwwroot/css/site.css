@@ -565,7 +565,8 @@ h1.with-symbol .symbol { flex: none; width: 1.2em; height: 1.2em; margin-top: -0
 .readme p { color: var(--ink); }
 
 /* power components */
-.components { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+/* at most three columns: a tile is never wider than a third, also when a universe has only one or two powers */
+.components { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(min(280px, 100%), calc((100% - 36px) / 3)), 1fr)); gap: 18px; }
 .component { border: 1px solid var(--line-strong); padding: 16px 18px; background: var(--paper-raised); display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; }
 .component svg { width: 56px; height: 56px; color: var(--ink); }
 /* a symbol file drawn in the ink colour: the drawing is the mask */
@@ -594,7 +595,7 @@ a.symbol:hover { background: var(--cyan); }
 .component.linked:hover .symbol, .component.linked:focus-within .symbol { background: var(--cyan); }
 .component.linked:hover h3 a { color: var(--cyan); }
 /* power tile with a preview of the power's main image: flush with the right edge, as high as the tile, adds no height */
-.components:has(.has-preview) { grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr)); }
+.components:has(.has-preview) { grid-template-columns: repeat(auto-fill, minmax(max(min(330px, 100%), calc((100% - 36px) / 3)), 1fr)); }
 .component.has-preview { grid-template-columns: 56px 1fr 104px; }
 .component .preview { position: relative; align-self: stretch; margin: -16px -18px -16px 0; border-left: 1px solid var(--line-strong); background: var(--paper-deep); overflow: hidden; }
 .component .preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
