@@ -6,7 +6,7 @@
         // the symbol of the newest snapshot, the same one it has in the civilization tables
         var newest = snapshots.OrderByDescending(c => c.Year).ThenBy(c => c.Title).FirstOrDefault();
         var pick = newest == null ? null : Symbols.ForCivilization(App.Data, newest);
-        <div class="component">
+        <div class="component @(power.Tile != null ? "has-preview" : null)">
             @if (pick != null) {
                 <a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@newest!.Title · @pick.Title" aria-label="@pick.Title"></a>
             } else {
@@ -23,6 +23,9 @@
                     </ul>
                 }
             </div>
+            @if (power.Tile != null) {
+                <a class="preview" href="@Ui.PowerUrl(power)" tabindex="-1" aria-hidden="true"><img src="@power.Tile.Src" alt="" loading="lazy" title="@Ui.ImageTitle(power.Tile)"></a>
+            }
         </div>
     }
 </div>
