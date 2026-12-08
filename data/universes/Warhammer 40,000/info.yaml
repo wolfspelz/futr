@@ -1,6 +1,6 @@
 title: Warhammer 40,000
 created: 2026-01-27
-changed: 2026-12-06
+changed: 2026-12-08
 order: 0
 tags: [featured, index, new]
 showcaseMetrics: [Population, Planets, Government, Techlevel, Domain, Reach]
@@ -30,6 +30,13 @@ images:
   - src: /artwork/warhammer-40-000/imperium-of-man-galactic-charter.jpg
     text: "Imperium of Man galactic charter"
     link: /artwork/warhammer-40-000/imperium-of-man-galactic-charter.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/imperial-fleet-over-holy-terra.jpg
+    text: "Imperial Fleet Over Holy Terra"
+    link: /artwork/warhammer-40-000/imperial-fleet-over-holy-terra.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

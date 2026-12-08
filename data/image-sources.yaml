@@ -100,10 +100,6 @@ sources:
     policy: keep
     reason: fan art, kept by decision of the user
     decided: 2026-12-06
-  - host: wh40k.lexicanum.com/mediawiki/images/f/f1/Imperial_Eagle.jpg
-    policy: keep
-    reason: symbol, kept by decision of the user
-    decided: 2026-12-06
   - host: images.immediate.co.uk/production/volatile/sites/3/2017/09/635798922093559607-firefly.jpg
     policy: keep
     reason: promotional

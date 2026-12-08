@@ -1,6 +1,6 @@
 title: Imperium of Man
 created: 2026-02-04
-changed: 2026-12-06
+changed: 2026-12-08
 order: 0
 tags: [index]
 images:
@@ -12,12 +12,27 @@ images:
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: https://wh40k.lexicanum.com/mediawiki/images/f/f1/Imperial_Eagle.jpg
-    text: The Imperial Aquila, symbol of the Imperium
-    link: https://wh40k.lexicanum.com/wiki/Imperium_of_Man
-    author: Games Workshop
-    license: © Games Workshop
-    legal: Copyrighted by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
+  - src: /artwork/warhammer-40-000/imperial-aquila-antique-gold-on-oxblood-red.jpg
+    text: "Imperial Aquila in antique gold on oxblood red"
+    link: /artwork/warhammer-40-000/imperial-aquila-antique-gold-on-oxblood-red.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Doppeladler des Imperium of Man als plastisches Metallwappen in gebürstetem Altgold und Bronze."
+  - src: /artwork/warhammer-40-000/imperial-palace-above-a-rocky-gorge.jpg
+    text: "Imperial Palace"
+    link: /artwork/warhammer-40-000/imperial-palace-above-a-rocky-gorge.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /artwork/warhammer-40-000/imperial-fleet-over-holy-terra.jpg
+    text: "Imperial Fleet Over Holy Terra"
+    link: /artwork/warhammer-40-000/imperial-fleet-over-holy-terra.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
 links:
   - link: https://wh40k.lexicanum.com/wiki/Imperium_of_Man
     text: "Imperium of Man - Lexicanum"
