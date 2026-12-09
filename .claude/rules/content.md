@@ -11,8 +11,8 @@ data/
 ├── metrics/{MetricName}/info.yaml
 ├── proxy/{host}/{path}/{filename}          # Proxied images (see Image Proxy)
 ├── artwork/{universe-slug}/{slug}.jpg        # First-party images, generated or hand-made (see Artwork)
-├── image-sources.yaml                      # Per-host policy: keep or replace (tools/imagegen)
-├── image-replacement.md                    # Decisions and open list of images to replace
+├── image-sources.yaml                      # Per-host policy: keep or replace (tools/images)
+├── image-replacement.md                    # Host decisions for images to replace
 └── universes/{UniverseName}/
     ├── info.yaml
     ├── _powers/{PowerName}/info.yaml
@@ -280,8 +280,8 @@ Generated images carry this attribution and the prompt used:
     prompt: "the final prompt, so the image can be regenerated"
 ```
 
-Which sources must be replaced is decided per host in `data/image-sources.yaml`; the human-readable record with the open list is `data/image-replacement.md`. Use the
-`/myimages` skill and `tools/imagegen/imagegen.py` for the replacement loop; never write
+Which sources must be replaced is decided per host in `data/image-sources.yaml`; the human-readable record is `data/image-replacement.md`. Use the
+`/myimages` skill and `tools/images/images.py` for the replacement loop; never write
 these blocks by hand.
 
 ## Allowed Tools

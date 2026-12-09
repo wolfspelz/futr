@@ -21,7 +21,7 @@ FUTR (Fictional Universe Taxonomy Research) collects and analyzes statistical da
   `Copyrighted <what> by <author/holder>. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.`
 - Such images need a content relation on the page (the work is a source or subject of the text), not decoration only.
 - The takedown contact lives on `/Imprint` (`src/futr/Pages/Imprint.cshtml`).
-- Replacement of copyrighted images by generated artwork: decisions and open list in `data/image-replacement.md`; skill `/myimages`, tool `tools/imagegen/imagegen.py`, host policies in `data/image-sources.yaml`, results in `data/artwork/` (served at `/artwork/`). `data/proxy/` holds only copies of external URLs.
+- Replacement of copyrighted images by generated artwork: host decisions in `data/image-replacement.md`; skill `/myimages`, tool `tools/images/images.py`, host policies in `data/image-sources.yaml`, results in `data/artwork/` (served at `/artwork/`). `data/proxy/` holds only copies of external URLs.
 
 ## Tools
 

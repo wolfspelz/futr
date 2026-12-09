@@ -1,20 +1,18 @@
-# Image replacement: decisions and status
+# Image replacement: decisions
 
-Record of which proxied or hotlinked images must be replaced by first-party artwork and which may stay. Decided by Heiner Wolf on 2026-10-18, loop paused on 2026-10-20 after the Honorverse trials.
+Record of which proxied or hotlinked images must be replaced by first-party artwork and which may stay. Decided by Heiner Wolf on 2026-10-18.
 
 **Where things live**
 
 - Host policies (the source of truth, machine-read): `data/image-sources.yaml`
-- Tool: `tools/imagegen/imagegen.py` (`inventory`, `source`, `generate`, `apply`, `remove`)
+- Tool: `tools/images/images.py` (`inventory`, `source`, `apply`, `remove`)
 - Skill for the interactive loop: `/myimages` (`.claude/skills/myimages/SKILL.md`)
 - Generated results: `data/artwork/<universe-slug>/`, served at `/artwork/...`
-- Candidates not yet applied: `data/inbox/` (gitignored, local only)
-- Log of every generate/apply/remove: `data/image-generation.log`
 
-Regenerate the list below any time with:
+List the images and their policy with:
 
 ```bash
-python tools/imagegen/imagegen.py inventory
+python tools/images/images.py inventory
 ```
 
 # Host decisions
@@ -60,31 +58,12 @@ python tools/imagegen/imagegen.py inventory
 
 Images with a free licence in their own yaml (Public Domain, CC0, CC BY, CC BY-SA) are kept regardless of host. Images under `/artwork/` are always kept.
 
-# Status on 2026-12-06
-
-| | Images |
-|---|---|
-| keep | 154 |
-| replace, still open | 0 |
-
-The loop is complete. Run 2026-12-04 to 2026-12-06: 22 apply operations (replacements plus a few added images) and 5 removals (the Firefly crew photo was restored afterwards), in Firefly, Perry Rhodan and Warhammer 40,000. The rest, including all of Star Trek and The Expanse, were closed by keep rules or by single keep decisions. Earlier status on 2026-10-20: keep 86, open 66.
-
-Done so far: the Honorverse universe tile (Mattingly cover from mythcreants.com) was removed without replacement; the Baen cover `0743435710-med.jpg` was replaced by `data/artwork/honorverse/honor-beneath-manticoran-warships.jpg` (Honorverse and Haven 1903 PD). The candidates from the Honorverse trials were never applied and are no longer in `data/inbox/`.
-
-Honorverse done on 2026-12-03: artwork Hammerhead Broadside, Hammerhead Shot and Haven Octagon added; all Baen covers removed.
-
-Lesson from the trials: images generated from prompts with spelled-out geometry were not good. That approach was dropped on 2026-12-02.
-
 # Process (since 2026-12-03)
 
 Claude presents one image at a time (`/myimages`). For each one Heiner Wolf decides:
 
 - **Replace**: Heiner makes a replacement image by hand and provides it. Claude stores it in
-  `data/artwork/` and it takes the place of the old image (`imagegen.py apply`).
-- **Skip**: there is no replacement and the image is dropped (`imagegen.py remove --everywhere`).
+  `data/artwork/` and it takes the place of the old image (`images.py apply`).
+- **Skip**: there is no replacement and the image is dropped (`images.py remove --everywhere`).
 
 A source used by several entities is presented once, and the decision applies to all of them.
-
-# Images still to replace
-
-None as of 2026-12-06. Run `python tools/imagegen/imagegen.py inventory` to check for new ones after content changes.

@@ -1,7 +1,7 @@
 # Image source register
 #
 # Decides per host whether images from that source may stay or must be replaced
-# by first-party artwork (data/artwork). Maintained by tools/imagegen/imagegen.py
+# by first-party artwork (data/artwork). Maintained by tools/images/images.py
 # and the /myimages skill. Every host not listed here is "ask".
 # Human-readable record and open list: data/image-replacement.md
 #

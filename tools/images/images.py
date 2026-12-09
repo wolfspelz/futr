@@ -1,49 +1,30 @@
 """
-FUTR image generation tool
+FUTR image replacement tool
 
-Replaces images from sources that do not allow copying with first-party artwork
-generated through the OpenAI Images API. Works on the info.yaml files under data/
-without reformatting them (text-based block replacement).
+Replaces images from sources that do not allow copying with first-party artwork.
+Works on the info.yaml files under data/ without reformatting them (text-based
+block replacement).
 
 Usage (run from the repo root):
 
-    python tools/imagegen/imagegen.py inventory [--policy replace|keep|ask|all] [--universe NAME]
-    python tools/imagegen/imagegen.py source --host HOST --policy keep|replace|ask [--reason TEXT]
-    python tools/imagegen/imagegen.py generate --entity PATH --index N --prompt TEXT
-                                      [--size auto|1024x1024|1024x1536|1536x1024]
-                                      [--quality low|medium|high] [--ref FILE] [--no-original]
-
-  generate sends the image being replaced as a reference image to the edits endpoint
-  together with the prompt, so the result keeps subject and composition while being
-  re-interpreted. --no-original switches to text-only generation.
-    python tools/imagegen/imagegen.py apply --entity PATH --index N --file FILE --text CAPTION --prompt TEXT
+    python tools/images/images.py inventory [--policy replace|keep|ask|all] [--universe NAME]
+    python tools/images/images.py source --host HOST --policy keep|replace|ask [--reason TEXT]
+    python tools/images/images.py apply --entity PATH --index N --file FILE --text CAPTION --prompt TEXT
                                       [--slug NAME] [--keep-old] [--insert] [--tags "[main]"]
-    python tools/imagegen/imagegen.py remove --entity PATH --index N [--everywhere]
+    python tools/images/images.py remove --entity PATH --index N [--everywhere]
 
   --entity  folder of a universe, power or civilization (the one with info.yaml)
   --index   1-based position of the image in that entity's images list (see inventory)
 
-Key: read from the file named by OPENAI_API_KEY_FILE, else from OPENAI_API_KEY.
-The key is never printed, logged or passed on a command line.
-
 Files:
   data/image-sources.yaml      per-host policy register
-  data/inbox/                  generated candidates (gitignored)
   data/artwork/<universe>/     applied first-party images, served at /artwork/...
-  data/image-generation.log    one JSON line per generate/apply
 """
 
 import argparse
-import base64
 import datetime as dt
-import io
-import json
-import os
 import re
 import sys
-import urllib.request
-import urllib.error
-import uuid
 from pathlib import Path
 
 try:
@@ -54,15 +35,11 @@ except ImportError:  # pragma: no cover
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 REGISTER = DATA / "image-sources.yaml"
-INBOX = DATA / "inbox"
 ARTWORK = DATA / "artwork"
-LOG = DATA / "image-generation.log"
 
 AUTHOR = "Heiner Wolf (generated with ChatGPT)"
 LICENSE = "CC BY-SA 4.0"
 LEGAL = "https://creativecommons.org/licenses/by-sa/4.0/"
-MODEL = "gpt-image-1"
-API = "https://api.openai.com/v1"
 
 FREE_LICENSE = re.compile(r"public domain|\bpd\b|cc0|cc[ -]by", re.I)
 TODAY = dt.date.today().isoformat()
@@ -87,26 +64,6 @@ def read_text(p):
 def write_text(p, s):
     Path(p).write_text(s, encoding="utf-8", newline="\n")
 
-
-def log(record):
-    record["time"] = dt.datetime.now().isoformat(timespec="seconds")
-    with LOG.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(record, ensure_ascii=False) + "\n")
-
-
-def api_key():
-    path = os.environ.get("OPENAI_API_KEY_FILE")
-    if path:
-        p = Path(path)
-        if not p.exists():
-            die(f"OPENAI_API_KEY_FILE points to {path}, which does not exist (safe drive mounted?)")
-        key = p.read_text(encoding="utf-8").strip()
-        if key:
-            return key
-    key = os.environ.get("OPENAI_API_KEY", "").strip()
-    if not key:
-        die("no API key: set OPENAI_API_KEY_FILE (path to key file) or OPENAI_API_KEY")
-    return key
 
 
 def host_of(src):
@@ -336,7 +293,7 @@ def cmd_inventory(args):
     print()
     print(f"total: keep {counts['keep']}, replace {counts['replace']}, ask {counts['ask']}")
     if undecided:
-        print("\nundecided hosts (decide with: imagegen.py source --host H --policy keep|replace):")
+        print("\nundecided hosts (decide with: images.py source --host H --policy keep|replace):")
         for host, refs in sorted(undecided.items(), key=lambda kv: -len(kv[1])):
             sug = reg.get(host, {}).get("suggested", "")
             print(f"  {host:35} {len(refs):3} images" + (f"   suggested: {sug}" if sug else ""))
@@ -353,129 +310,6 @@ def cmd_source(args):
     save_register(reg)
     print(f"{args.host}: {args.policy}")
 
-
-def fetch_original(src):
-    """Return the bytes of the image being replaced, or None."""
-    try:
-        if src.startswith("/proxy/") or src.startswith("/artwork/"):
-            return (DATA / src.lstrip("/")).read_bytes()
-        req = urllib.request.Request(src, headers={
-            "User-Agent": "Mozilla/5.0 (compatible; futr-imagegen)", "Accept": "image/*,*/*"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.read(20_000_000)
-    except Exception as ex:  # noqa: BLE001
-        print(f"note: cannot fetch original ({ex})", file=sys.stderr)
-        return None
-
-
-def size_of(data):
-    """Pick the gpt-image size matching the aspect of the given image bytes."""
-    if not data:
-        return "1024x1024"
-    try:
-        from PIL import Image
-        w, h = Image.open(io.BytesIO(data)).size
-    except Exception as ex:  # noqa: BLE001
-        print(f"note: cannot read original ({ex}); using 1024x1024", file=sys.stderr)
-        return "1024x1024"
-    if h > w * 1.15:
-        return "1024x1536"
-    if w > h * 1.15:
-        return "1536x1024"
-    return "1024x1024"
-
-
-def to_png(data):
-    """Normalise reference bytes to PNG (max 2048 px) for the edits endpoint."""
-    from PIL import Image
-    im = Image.open(io.BytesIO(data))
-    im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
-    im.thumbnail((2048, 2048))
-    buf = io.BytesIO()
-    im.save(buf, "PNG")
-    return buf.getvalue()
-
-
-def call_images_api(key, prompt, size, quality, ref=None):
-    """ref: list of PNG byte strings for the edits endpoint, or None for text-only generation."""
-    if not ref:
-        body = json.dumps({
-            "model": MODEL, "prompt": prompt, "size": size, "quality": quality,
-            "n": 1, "output_format": "png",
-        }).encode("utf-8")
-        req = urllib.request.Request(f"{API}/images/generations", data=body, method="POST")
-        req.add_header("Content-Type", "application/json")
-    else:
-        boundary = "----futr" + uuid.uuid4().hex
-        parts = []
-
-        def field(name, value):
-            parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n{value}\r\n".encode("utf-8"))
-
-        field("model", MODEL)
-        field("prompt", prompt)
-        field("size", size)
-        field("quality", quality)
-        field("n", "1")
-        for i, ref_bytes in enumerate(ref):
-            parts.append(
-                f"--{boundary}\r\nContent-Disposition: form-data; name=\"image[]\"; filename=\"ref{i}.png\"\r\n"
-                f"Content-Type: image/png\r\n\r\n".encode("utf-8") + ref_bytes + b"\r\n")
-        parts.append(f"--{boundary}--\r\n".encode("utf-8"))
-        body = b"".join(parts)
-        req = urllib.request.Request(f"{API}/images/edits", data=body, method="POST")
-        req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
-    req.add_header("Authorization", f"Bearer {key}")
-    try:
-        with urllib.request.urlopen(req, timeout=300) as r:
-            doc = json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as ex:
-        detail = ex.read().decode("utf-8", "replace")[:800]
-        die(f"API {ex.code}: {detail}")
-    b64 = doc["data"][0]["b64_json"]
-    usage = doc.get("usage", {})
-    return base64.b64decode(b64), usage
-
-
-def cmd_generate(args):
-    info, universe = resolve_entity(args.entity)
-    images = load_images(info)
-    if not 1 <= args.index <= len(images):
-        die(f"index {args.index} out of range, entity has {len(images)} images")
-    img = images[args.index - 1]
-    src = img.get("src", "")
-    original = fetch_original(src)
-    size = args.size if args.size != "auto" else size_of(original)
-    key = api_key()
-
-    # reference images: the original being replaced (default) and/or a previous candidate
-    refs = []
-    ref_names = []
-    if original and not args.no_original:
-        refs.append(to_png(original))
-        ref_names.append(src)
-    elif not args.no_original:
-        print("note: original not available, generating from text only", file=sys.stderr)
-    for ref in args.ref or []:
-        refs.append(to_png(Path(ref).read_bytes()))
-        ref_names.append(ref)
-
-    INBOX.mkdir(parents=True, exist_ok=True)
-    stem = f"{slugify(universe)}--{slugify(info.parent.name)}-{args.index}"
-    k = 1
-    while (INBOX / f"{stem}-v{k}.png").exists():
-        k += 1
-    out = INBOX / f"{stem}-v{k}.png"
-
-    print(f"generating {size} {args.quality} for {universe}/{info.parent.name} #{args.index}"
-          f" with {len(refs)} reference image(s) ...", file=sys.stderr)
-    data, usage = call_images_api(key, args.prompt, size, args.quality, refs)
-    out.write_bytes(data)
-    out.with_suffix(".txt").write_text(args.prompt + "\n", encoding="utf-8")
-    log({"op": "generate", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
-         "size": size, "quality": args.quality, "refs": ref_names, "file": str(out.relative_to(ROOT)),
-         "prompt": args.prompt, "usage": usage})
-    print(out.relative_to(ROOT).as_posix())
 
 
 def drop_orphaned_proxy(old_src):
@@ -519,8 +353,6 @@ def cmd_remove(args):
             write_text(path, bump_changed(t))
             touched.append(path.relative_to(ROOT).as_posix())
     removed = drop_orphaned_proxy(old_src)
-    log({"op": "remove", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
-         "old_src": old_src, "touched": touched, "removed_proxy": removed})
     print(f"removed: {old_src}")
     for tpath in touched:
         print(f"updated: {tpath}")
@@ -597,9 +429,6 @@ def cmd_apply(args):
 
     removed = "" if (args.keep_old or args.insert) else drop_orphaned_proxy(old_src)
 
-    log({"op": "apply", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
-         "old_src": old_src, "new_src": new_src, "artwork": str(dest.relative_to(ROOT)),
-         "touched": touched, "removed_proxy": removed, "prompt": args.prompt})
     print(f"artwork: {dest.relative_to(ROOT).as_posix()}")
     print(f"src:     {new_src}")
     for tpath in touched:
@@ -628,17 +457,8 @@ def main():
     p.add_argument("--reason")
     p.set_defaults(fn=cmd_source)
 
-    p = sub.add_parser("generate", help="generate a candidate into data/inbox")
-    p.add_argument("--entity", required=True)
-    p.add_argument("--index", required=True, type=int)
-    p.add_argument("--prompt", required=True)
-    p.add_argument("--size", default="auto", choices=["auto", "1024x1024", "1024x1536", "1536x1024"])
-    p.add_argument("--quality", default="high", choices=["low", "medium", "high"])
-    p.add_argument("--ref", action="append", help="additional reference image (repeatable): a previous candidate or a style/shape reference")
-    p.add_argument("--no-original", action="store_true", help="do not send the image being replaced as reference (recommended)")
-    p.set_defaults(fn=cmd_generate)
 
-    p = sub.add_parser("apply", help="store a candidate as artwork and rewrite the yaml")
+    p = sub.add_parser("apply", help="store an image as artwork and rewrite the yaml")
     p.add_argument("--entity", required=True)
     p.add_argument("--index", required=True, type=int)
     p.add_argument("--file", required=True)

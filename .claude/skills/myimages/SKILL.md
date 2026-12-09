@@ -13,7 +13,7 @@ one the user decides:
 - **Skip**: the user passes over the image. There is no replacement and the image is dropped.
 
 Claude does not generate images and does not write prompts unless the user asks.
-Tool: `tools/imagegen/imagegen.py` (run from the repo root).
+Tool: `tools/images/images.py` (run from the repo root).
 
 ## Rules
 
@@ -40,10 +40,10 @@ Tool: `tools/imagegen/imagegen.py` (run from the repo root).
 
 ## Step 1: queue
 
-Read `data/image-replacement.md` (host decisions, status), then get the open list:
+Read `data/image-replacement.md` (host decisions), then get the open list:
 
 ```bash
-python tools/imagegen/imagegen.py inventory
+python tools/images/images.py inventory
 ```
 
 Work by universe in the order of the list, unless the user names another one. Do not rely on
@@ -68,7 +68,7 @@ propose a caption that describes the new picture, and pass `--prompt ""` if ther
 Look at the file before applying it.
 
 ```bash
-python tools/imagegen/imagegen.py apply --entity "data/universes/<Universe>/<Entity>" --index N --file "<file>" --text "<caption>" --prompt "<prompt>"
+python tools/images/images.py apply --entity "data/universes/<Universe>/<Entity>" --index N --file "<file>" --text "<caption>" --prompt "<prompt>"
 ```
 
 This converts to JPEG, writes `data/artwork/<universe-slug>/<slug>.jpg`, rewrites the image
@@ -78,7 +78,7 @@ the old proxy copy if nothing references it any more.
 ## Step 3b: skip
 
 ```bash
-python tools/imagegen/imagegen.py remove --entity "data/universes/<Universe>/<Entity>" --index N --everywhere
+python tools/images/images.py remove --entity "data/universes/<Universe>/<Entity>" --index N --everywhere
 ```
 
 If it was the tile image, the first remaining image becomes the tile. Say so, and say when an
@@ -90,5 +90,5 @@ Report what changed in one or two lines, then present the next image (step 2).
 
 ## Finish
 
-At the end of a session, run `inventory` again, update the status and the open list in
-`data/image-replacement.md`, and report how many were replaced, dropped and are still open.
+At the end of a session, run `inventory` again and report how many were replaced, dropped and
+are still open.
