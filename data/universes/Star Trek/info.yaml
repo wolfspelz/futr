@@ -1,6 +1,6 @@
 title: Star Trek
 created: 2023-09-17
-changed: 2026-11-29
+changed: 2026-12-09
 tags: [featured, new, index]
 order: 1000
 icons:
@@ -20,6 +20,76 @@ images:
       author: CBS/Paramount
       license: © Paramount Global
       legal: Copyrighted by Paramount Global. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
+    - src: /artwork/star-trek/federation-diplomatic-star-seal.jpg
+      text: "Federation Diplomatic Star Seal"
+      link: /artwork/star-trek/federation-diplomatic-star-seal.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: ""
+    - src: /artwork/star-trek/klingon-empire-trefoil-emblem.jpg
+      text: "Klingon Empire Trefoil Emblem"
+      link: /artwork/star-trek/klingon-empire-trefoil-emblem.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: ""
+    - src: /artwork/star-trek/andorian-cruiser-over-icy-andoria-2.jpg
+      text: "Andorian Cruiser Over Icy Andoria"
+      link: /artwork/star-trek/andorian-cruiser-over-icy-andoria-2.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: ""
+    - src: /artwork/star-trek/klingon-d5-over-qonos.jpg
+      text: "Ein D5-Kreuzer über Qo’noS"
+      link: /artwork/star-trek/klingon-d5-over-qonos.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelner Kreuzer zieht über die Tag-Nacht-Grenze der Heimatwelt. Das Streiflicht zeichnet die Schiffssilhouette nach. Der Blickwinkel lässt Bug, Rumpf und seitliche Triebwerke klar erkennen."
+    - src: /artwork/star-trek/klingon-courier-before-the-high-council.jpg
+      text: "Ein Kurier vor dem Hohen Rat"
+      link: /artwork/star-trek/klingon-courier-before-the-high-council.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Über die Schulter eines staubbedeckten Kuriers blicken wir in den Ratssaal auf Qo’noS. Ein Ratsmitglied beugt sich vor, um seine Nachricht zu hören. Die übrigen Gesichter bleiben im Halbdunkel."
+    - src: /artwork/star-trek/federation-vulcan-first-contact-at-bozeman.jpg
+      text: "Erster Kontakt in Bozeman"
+      link: /artwork/star-trek/federation-vulcan-first-contact-at-bozeman.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Historischer Rückblick auf den 5. April 2063. Auf einer nächtlichen Lichtung in Montana empfängt Zefram Cochrane die Besucher der vulkanischen T’Plana-Hath."
+    - src: /artwork/star-trek/federation-deep-space-nine-at-the-wormhole.jpg
+      text: "Deep Space Nine am bajoranischen Wurmloch"
+      link: /artwork/star-trek/federation-deep-space-nine-at-the-wormhole.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Hinter den gebogenen Pylonen der Station öffnet sich der Durchgang zum Gamma-Quadranten."
+    - src: /artwork/star-trek/federation-voyager-passes-icy-planetary-rings.jpg
+      text: "USS Voyager im Delta-Quadranten"
+      link: /artwork/star-trek/federation-voyager-passes-icy-planetary-rings.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Die Voyager zieht über die Eisringe eines fernen Planeten. Das flache Sonnenlicht lässt einzelne Brocken im Ringsystem aufleuchten."
+    - src: /artwork/star-trek/federation-vulcan-addresses-the-federation-council.jpg
+      text: "Sitzung des Föderationsrats"
+      link: /artwork/star-trek/federation-vulcan-addresses-the-federation-council.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Eine vulkanische Delegierte ergreift im weiten Plenarsaal das Wort."
+    - src: /artwork/star-trek/federation-borg-cube-over-earth.jpg
+      text: "Die Schlacht um Sektor 001, 2373"
+      link: /artwork/star-trek/federation-borg-cube-over-earth.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Vor der Erde wirken die Schiffe der Sternenflotte winzig neben dem Borg-Kubus."
 links:
     - link: https://www.startrek.com/en-un
       text: Official website

@@ -1,8 +1,122 @@
 title: Vulcans 2063
 created: 2023-09-17
-changed: 2026-01-29
+changed: 2026-12-09
 order: 0
 tags: [index]
 power: Vulcans
 date: 2063
 
+images:
+  - src: /artwork/star-trek/vulcan-idic-heraldic-emblem.jpg
+    text: "Vulcan IDIC Heraldic Emblem"
+    link: /artwork/star-trek/vulcan-idic-heraldic-emblem.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+    tags: [main]
+  - src: /artwork/star-trek/vulcan-2063-a03-unterricht-im-innenhof.jpg
+    text: "Unterricht im Innenhof"
+    link: /artwork/star-trek/vulcan-2063-a03-unterricht-im-innenhof.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Mit Steinen auf einem Raster untersucht eine Lerngruppe, welche Züge noch möglich sind."
+  - src: /artwork/star-trek/vulcan-2063-a04-nach-der-kernbohrung.jpg
+    text: "Nach der Kernbohrung"
+    link: /artwork/star-trek/vulcan-2063-a04-nach-der-kernbohrung.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein Feldteam vergleicht Bohrkerne aus den freiliegenden Schichten eines Canyons."
+  - src: /artwork/star-trek/vulcan-2063-a06-schicht-in-der-giesshalle.jpg
+    text: "Schicht in der Gießhalle"
+    link: /artwork/star-trek/vulcan-2063-a06-schicht-in-der-giesshalle.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein Brückenkran hebt ein abgekühltes Rumpfsegment aus seiner Gussform."
+  - src: /artwork/star-trek/vulcan-2063-a07-vermessung-am-raumhafen.jpg
+    text: "Vermessung am Raumhafen"
+    link: /artwork/star-trek/vulcan-2063-a07-vermessung-am-raumhafen.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Zwei kleine Vermessungsschiffe stehen auf getrennten Wartungsplätzen am Wüstenrand."
+  - src: /artwork/star-trek/vulcan-2063-a08-wartung-im-orbit.jpg
+    text: "Wartung im Orbit"
+    link: /artwork/star-trek/vulcan-2063-a08-wartung-im-orbit.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Eine offene Wartungsstation zieht über die Tagseite Vulkans. Ihre Bauform ist frei entworfen."
+  - src: /artwork/star-trek/vulcan-2063-a09-die-nachtwache.jpg
+    text: "Die Nachtwache"
+    link: /artwork/star-trek/vulcan-2063-a09-die-nachtwache.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Auf einem abgelegenen Außenposten richtet sich eine Antenne auf ein neues Beobachtungsfeld aus."
+  - src: /artwork/star-trek/vulcan-2063-b01-vulkan-vom-orbit-aus.jpg
+    text: "Vulkan vom Orbit aus"
+    link: /artwork/star-trek/vulcan-2063-b01-vulkan-vom-orbit-aus.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Auf der Tagseite der Heimatwelt zeichnen sich trockene Becken und helle Gebirgskämme ab."
+  - src: /artwork/star-trek/vulcan-2063-b02-die-schmiede.jpg
+    text: "Die Schmiede"
+    link: /artwork/star-trek/vulcan-2063-b02-die-schmiede.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein trockener Pass führt durch die vulkanische Wüstenregion, die als »Die Schmiede« bekannt ist."
+  - src: /artwork/star-trek/vulcan-2063-b03-mount-seleya.jpg
+    text: "Mount Seleya"
+    link: /artwork/star-trek/vulcan-2063-b03-mount-seleya.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Vom Zugang zum Heiligtum aus verliert sich der Felsgrat des Mount Seleya im Dunst."
+  - src: /artwork/star-trek/vulcan-2063-b04-das-kloster-pjem.jpg
+    text: "Das Kloster P’Jem"
+    link: /artwork/star-trek/vulcan-2063-b04-das-kloster-pjem.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Hinter alten Steinmauern liegt P’Jem, ein vulkanisches Kloster fern der Heimatwelt."
+  - src: /artwork/star-trek/vulcan-2063-b05-carbon-creek-ruckblick-1957.jpg
+    text: "Carbon Creek · Rückblick 1957"
+    link: /artwork/star-trek/vulcan-2063-b05-carbon-creek-ruckblick-1957.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "In T’Pols Familiengeschichte leben vulkanische Schiffbrüchige unerkannt in einer Bergbaustadt in Pennsylvania."
+  - src: /artwork/star-trek/vulcan-2063-b06-die-phoenix-auf-warpkurs.jpg
+    text: "Die Phoenix auf Warpkurs"
+    link: /artwork/star-trek/vulcan-2063-b06-die-phoenix-auf-warpkurs.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Am 5. April 2063 erprobt Zefram Cochrane den Warpantrieb der Phoenix. Das Signal macht ein vulkanisches Schiff auf die Erde aufmerksam."
+  - src: /artwork/star-trek/vulcan-2063-b07-bozeman-vor-der-landung.jpg
+    text: "Bozeman vor der Landung"
+    link: /artwork/star-trek/vulcan-2063-b07-bozeman-vor-der-landung.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Zwischen Werkstätten und Wohnwagen sammeln sich die Menschen im Lager von Bozeman."
+  - src: /artwork/star-trek/vulcan-2063-b08-die-tplana-hath.jpg
+    text: "Die T’Plana-Hath"
+    link: /artwork/star-trek/vulcan-2063-b08-die-tplana-hath.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Das vulkanische Vermessungsschiff setzt am Abend des 5. April 2063 bei Bozeman auf."
+  - src: /artwork/star-trek/vulcan-2063-b09-der-erste-handschlag.jpg
+    text: "Der erste Handschlag"
+    link: /artwork/star-trek/vulcan-2063-b09-der-erste-handschlag.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Zefram Cochrane reicht dem vulkanischen Besucher die Hand. Der Handschlag besiegelt die erste offizielle Begegnung."

@@ -1,11 +1,19 @@
 title: Klingon Empire 2161
 created: 2026-02-23
-changed: 2026-12-08
+changed: 2026-12-09
 order: 0
 date: 2161
 power: Klingons
 tags: [index, new]
 images:
+  - src: /artwork/star-trek/klingon-empire-trefoil-emblem.jpg
+    text: "Klingon Empire Trefoil Emblem"
+    link: /artwork/star-trek/klingon-empire-trefoil-emblem.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+    tags: [main]
   - src: https://images.prismic.io/star-trek-untold/YmRjNTc0NDEtMjkzNy00ZDVjLWE2Y2MtOTliNDgxYjM2ODE3_66fae5b05c0f64c4d2bdcdf1ad85f7b2.jpeg?auto=compress,format&rect=0,0,2800,1178&w=2800&h=1178
     text: "Klingon Empire promotional art from startrek.com"
     link: https://www.startrek.com/news/boldly-go-into-the-klingon-empire
@@ -24,7 +32,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelner Kreuzer zieht über die Tag-Nacht-Grenze der Heimatwelt. Das Streiflicht zeichnet die Schiffssilhouette nach. Der Blickwinkel lässt Bug, Rumpf und seitliche Triebwerke klar erkennen."
-    tags: [main]
   - src: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
     text: "Klingonische Raumwerft beim Schichtbeginn"
     link: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
