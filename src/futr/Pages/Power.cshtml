@@ -46,7 +46,7 @@
 } else {
     var power = Model.Item;
     var civs = power.Universe.Civilizations.Values.Where(c => c.Power == power).OrderBy(x => x.Year).ThenBy(x => x.Title).ToList();
-    var figures = power.Images.Where(i => i != power.Tile).Take(10).ToList();
+    var figures = power.Images.Where(i => i != power.Tile).ToList();
     var zone = 'A';
     var fig = 2;
 

@@ -48,7 +48,7 @@
 } else {
     var civ = Model.Item;
     var datapoints = civ.Datapoints.Values.ToList();
-    var figures = civ.Images.Where(i => i != civ.Tile).Take(10).ToList();
+    var figures = civ.Images.Where(i => i != civ.Tile).ToList();
     var withRange = datapoints.Count(d => d.Min != "" || d.Max != "");
     var metricCount = Ui.ListedMetrics(Model.App.Data).Count;
     var zone = 'A';

@@ -47,7 +47,7 @@
     var universe = Model.Item;
     var civs = universe.Civilizations.Values.OrderBy(x => x.Year).ThenBy(x => x.Title).ToList();
     var powers = universe.Powers.Values.OrderBy(x => x.Order).ThenBy(x => x.Title).ToList();
-    var figures = universe.Images.Where(i => i != universe.Tile).Take(10).ToList();
+    var figures = universe.Images.Where(i => i != universe.Tile).ToList();
     var zone = 'A';
     var fig = 2;
 

@@ -75,7 +75,7 @@
 } else {
     var metric = Model.Item;
     var numeric = ValueFormat.IsNumeric(metric);
-    var figures = metric.Images.Take(10).ToList();
+    var figures = metric.Images.ToList();
     var zone = 'A';
     var fig = 1;
 
