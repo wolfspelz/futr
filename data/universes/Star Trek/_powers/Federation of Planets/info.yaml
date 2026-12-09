@@ -1,9 +1,17 @@
 title: United Federation of Planets
 created: 2023-09-17
-changed: 2026-12-08
+changed: 2026-12-10
 order: 0
 tags: [featured]
 images:
+  - src: /artwork/star-trek/federation-vulcan-addresses-the-federation-council.jpg
+    text: "Sitzung des Föderationsrats"
+    link: /artwork/star-trek/federation-vulcan-addresses-the-federation-council.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Eine vulkanische Delegierte ergreift im weiten Plenarsaal das Wort."
+    tags: [main]
   - src: /artwork/star-trek/federation-earth-spacedock-above-earths-blue-limb.jpg
     text: "Raumdock über der Erde"
     link: /artwork/star-trek/federation-earth-spacedock-above-earths-blue-limb.jpg
@@ -11,7 +19,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein anfliegendes Sternenschiff wirkt winzig neben den beleuchteten Hangars."
-    tags: [main]
   - src: /artwork/star-trek/federation-dawn-over-the-mountain-spaceport.jpg
     text: "Raumhafen einer Mitgliedswelt"
     link: /artwork/star-trek/federation-dawn-over-the-mountain-spaceport.jpg
