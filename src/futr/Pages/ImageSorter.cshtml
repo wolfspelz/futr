@@ -73,7 +73,9 @@
         .isort-open { font-size: 0.8rem; color: var(--ink-faint); }
         .isort-grid { display: flex; flex-wrap: wrap; gap: 10px; padding: 10px; min-height: 120px; }
         .isort-area.collapsed .isort-grid { display: none; }
-        .isort-area.drop-hover { outline: 2px dashed var(--cyan); outline-offset: -2px; }
+        .isort-area.temp-open { outline: 2px dashed var(--cyan); outline-offset: -2px; }
+        .isort-area.flash header { animation: isort-flash .9s ease-out; }
+        @@keyframes isort-flash { from { background: var(--cyan-dim); } to { background: transparent; } }
         .isort-grid:empty::after { content: "Bilder hierher ziehen"; flex: 1; display: flex; align-items: center; justify-content: center; min-height: 96px; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-faint); border: 1px dashed var(--ink-faint); }
         .isort-tile { position: relative; width: 150px; cursor: grab; user-select: none; background: var(--paper-raised); border: 1px solid var(--ink-faint); padding: 3px; }
         .isort-tile img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; pointer-events: none; background: var(--paper); }
@@ -83,6 +85,8 @@
         .isort-area .isort-grid > .isort-tile:first-child .isort-main { display: block; }
         .isort-tile.changed::after { content: ""; position: absolute; top: 5px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--pencil); box-shadow: 0 0 0 2px var(--paper-deep); }
         .isort-tile.sortable-ghost { opacity: .35; border-style: dashed; }
+        .isort.copy-mode .isort-tile.sortable-ghost { opacity: .7; border-color: var(--pencil); }
+        .isort.copy-mode .isort-tile.sortable-ghost::before { content: "+ Kopie"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; background: var(--pencil); color: var(--paper-deep); padding: 2px 6px; }
         .isort-group { margin-bottom: 10px; }
         .isort-group > .isort-area { margin-bottom: 0; }
         .isort-civs { margin-left: 22px; padding: 10px 0 0 12px; border-left: 1px solid var(--line); }
@@ -133,9 +137,9 @@
         </div>
         <div class="isort-hint">
             <span><b>Ziehen</b> verschiebt oder sortiert</span>
-            <span><b>Strg + Ziehen</b> kopiert</span>
+            <span><b>Strg beim Ablegen</b> kopiert (beim Start gedrückt: Original bleibt sichtbar)</span>
             <span><b>Erstes Bild</b> = Main</span>
-            <span><b>Über eingeklappten Bereich halten</b> klappt auf</span>
+            <span><b>Auf eingeklappte Titelzeile ziehen</b> klappt vorübergehend auf</span>
             <span><span style="color:var(--pencil)">●</span> geändert</span>
         </div>
         <div class="isort-result" id="isort-result" hidden></div>

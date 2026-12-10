@@ -47,44 +47,111 @@
     }
     areas.forEach(area => {
         area.querySelector('.isort-toggle').addEventListener('click', () => setCollapsed(area, !area.classList.contains('collapsed')));
-
-        // Holding a dragged image over a collapsed area opens it
-        const header = area.querySelector('header');
-        let timer = 0;
-        header.addEventListener('dragenter', () => {
-            if (!area.classList.contains('collapsed')) return;
-            area.classList.add('drop-hover');
-            clearTimeout(timer);
-            timer = setTimeout(() => { area.classList.remove('drop-hover'); setCollapsed(area, false); }, 450);
-        });
-        header.addEventListener('dragleave', e => {
-            if (header.contains(e.relatedTarget)) return;
-            clearTimeout(timer);
-            area.classList.remove('drop-hover');
-        });
-        header.addEventListener('drop', () => { clearTimeout(timer); area.classList.remove('drop-hover'); });
     });
+
+    // Dragging an image onto the header of a collapsed area opens it temporarily.
+    // It closes again on drop or as soon as the pointer leaves the area.
+    const tempOpen = new Set();
+    let dragging = false;
+    let flashArea = null;
+
+    function closeTemp(except) {
+        tempOpen.forEach(a => {
+            if (a === except) return;
+            tempOpen.delete(a);
+            a.classList.remove('temp-open');
+            setCollapsed(a, true);
+        });
+    }
+
+    // Ctrl at the start of a drag leaves the original standing while dragging.
+    // Ctrl at drop time decides in the end: copy (original stays or comes back)
+    // or move (original goes). Native drag and drop delivers no key events,
+    // so read ctrlKey from pointerdown, dragstart, dragover and drop.
+    let ctrl = false;
+    let startCtrl = false;
+    const readStartCtrl = e => { if (!dragging) startCtrl = e.ctrlKey; };
+    document.addEventListener('pointerdown', readStartCtrl, true);
+    document.addEventListener('dragstart', readStartCtrl, true);
+    function trackCtrl(e) {
+        if (!dragging) return;
+        ctrl = e.ctrlKey;
+        root.classList.toggle('copy-mode', ctrl);
+    }
+    document.addEventListener('drop', trackCtrl, true);
+
+    // Capture phase: Sortable stops dragover from bubbling out of its lists
+    document.addEventListener('dragover', e => {
+        trackCtrl(e);
+        if (!dragging || !(e.target instanceof Element)) return;
+        const area = e.target.closest('.isort-area');
+        closeTemp(area);
+        if (area && area.classList.contains('collapsed') && e.target.closest('header')) {
+            setCollapsed(area, false);
+            area.classList.add('temp-open');
+            tempOpen.add(area);
+        }
+    }, true);
+
+    function dragStart() {
+        dragging = true;
+        ctrl = startCtrl;
+        root.classList.toggle('copy-mode', ctrl);
+    }
+    function dragEnd() {
+        dragging = false;
+        root.classList.remove('copy-mode');
+        closeTemp(null);
+        if (flashArea) {
+            const a = flashArea;
+            flashArea = null;
+            a.classList.add('flash');
+            setTimeout(() => a.classList.remove('flash'), 900);
+        }
+    }
+
+    // Leave a copy of a moved tile at its old place
+    function copyBack(e) {
+        const copy = e.item.cloneNode(true);
+        copy.classList.remove('sortable-chosen', 'sortable-ghost', 'sortable-drag');
+        copy.removeAttribute('style');
+        copy.removeAttribute('draggable');
+        e.from.insertBefore(copy, e.from.children[e.oldIndex] || null);
+    }
 
     // Drag and drop: move, reorder, Ctrl = copy
     [...areas.map(gridOf), trash].forEach(grid => {
-        Sortable.create(grid, {
+        const sortable = Sortable.create(grid, {
             group: {
                 name: 'images',
-                pull: (to, from, dragEl, evt) => (evt && evt.ctrlKey && grid !== trash) ? 'clone' : true,
+                pull: () => (startCtrl && grid !== trash) ? 'clone' : true,
                 put: true,
             },
             animation: 150,
+            revertOnSpill: true,
+            onStart: () => {
+                dragStart();
+                // Copy mode from the start: the original stays, so no reordering in its own area
+                if (startCtrl && grid !== trash) sortable.option('sort', false);
+            },
+            onEnd: () => {
+                sortable.option('sort', true);
+                dragEnd();
+            },
             onAdd: e => {
                 const src = e.item.dataset.src;
                 const duplicate = e.to !== trash && [...e.to.children].some(t => t !== e.item && t.dataset.src === src);
+                const cloned = e.pullMode === 'clone';
                 if (duplicate) {
-                    if (e.pullMode === 'clone') {
-                        e.item.remove();
-                    } else {
-                        e.from.insertBefore(e.item, e.from.children[e.oldIndex] || null);
-                    }
+                    if (cloned) e.item.remove();
+                    else e.from.insertBefore(e.item, e.from.children[e.oldIndex] || null);
                 } else {
+                    const copy = ctrl && e.from !== trash && e.to !== trash;
+                    if (copy && !cloned) copyBack(e);
+                    if (!copy && cloned) e.clone.remove();
                     e.item.classList.add('changed');
+                    const area = e.to.closest('.isort-area');
+                    if (area && tempOpen.has(area)) flashArea = area;
                 }
                 refresh();
             },
