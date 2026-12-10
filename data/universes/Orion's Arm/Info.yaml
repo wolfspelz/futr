@@ -1,5 +1,5 @@
 created: 2023-10-06
-changed: 2026-11-29
+changed: 2026-12-11
 tags: [featured, new, index]
 order: 0
 links:
@@ -13,6 +13,12 @@ images:
       license: All rights reserved
       legal: © Orion's Arm Universe Project
       tags: [main]
+    - src: /proxy/www.orionsarm.com/im_store/Milkyway.png
+      text: Milky Way
+      link: https://www.orionsarm.com/eg-article/475d6da7d5413
+      author: Steve Bowers
+      license: All rights reserved
+      legal: © 2026 Orion's Arm Universe Project Inc.
     - src: https://www.orionsarm.com/im_store/med_voidfactory1.jpg
       text: Void Factory
       link: https://www.orionsarm.com/eg-article/56a75bc63a599
