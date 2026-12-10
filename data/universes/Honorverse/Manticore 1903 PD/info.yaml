@@ -1,6 +1,6 @@
 title: Manticore 1903 PD
 created: 2026-02-04
-changed: 2026-12-03
+changed: 2026-12-10
 order: 0
 date: 1903
 power: Star Kingdom of Manticore
@@ -16,6 +16,40 @@ images:
   - src: /artwork/honorverse/hammerhead-shot.jpg
     text: "Hammerhead warship firing a beam - illustration"
     link: /artwork/honorverse/hammerhead-shot.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+  - src: /artwork/honorverse/manticore-1903-freight-terminal.jpg
+    text: "A dockworker guides an oversized freight module across a gap while grav platforms carry cargo through the terminal - illustration"
+    link: /artwork/honorverse/manticore-1903-freight-terminal.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Edit the supplied photo of a Manticoran freight terminal. Keep the recognizable documentary perspective from the raised concrete loading bay and the dockworker with raised gloved hand at lower left. Transform the facility into a truly colossal high-throughput interstellar container port. The nearest single container is now a giant interstellar cargo module, about 30 metres long, 6 metres high, twice the size of terrestrial boxes, strongly reinforced with numerous steel ribs, multiple locking points, long flank receding towards the right; keep it legible as a single module, with small access hatch, ladder rungs and tiny worker on a neighboring deck providing unambiguous scale. Its massive load is carried by a clearly separate low wheel-less antigravity platform in midair over the gap. Beyond it, open up the view into a vast deep freight yard with literally hundreds of distinct weathered containers in orderly immense stacks and parallel aisles vanishing into the far distance. Clearly show at least ten OTHER separate loaded and empty grav platforms in active transport, crossing open spans between decks or hovering above separate transit lanes at different depths; show the air gap and cast shadows, a few empty sleds expose their functional surfaces, different sizes and orientations. Keep strategically open channels for readable traffic. Antigrav freight sleds are the main means of transport, no trucks or forklifts. Colored industrial containers, subdued natural pigment with wear, rivets, scrapes, busy but believable operating port, neutral daytime sunlight matched to original. Strict photoreal RAW logistics reportage, credible proportions, convincing contact and cast shadows, natural haze and perspective, no artificial sci-fi glow or graphic overlays, 16:9 horizontal edge-to-edge."
+  - src: /artwork/honorverse/manticore-1903-landing.jpg
+    text: "Mount Royal overlooks Landing, where glass towers, floating buildings and holographic displays rise above the river - illustration"
+    link: /artwork/honorverse/manticore-1903-landing.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Edit this exact panoramic daylight photograph of Landing. Preserve the left-side historic palace hill entirely, the foreground old town, river, framing and photographic exposure. Major replacement of the city across the river on the right, removing the two classical floating strips and mushroom tower. Build a rich, densely inhabited HIGH TECHNOLOGY ANTI-GRAVITY metropolis occupying the right half from quayside all the way up near the upper edge of the frame. Dozens of distinct modern buildings in overlapping layers at river level, midair and high in sky; evoke the earlier city of slender futuristic spires and flowing arched waterfront infrastructure, now extended vertically. Brushed stainless steel exoskeletons, smoked and clear glass curtain walls reflecting sky, curved glass towers, forked needles, stacked colorful volumes, upward-flaring inhabited towers, separate asymmetrical glass-and-steel floating buildings with unmistakable daylight gaps underneath, high skybridges and a few tiny grav taxis. Distinct architecture for each district; organic irregular skyline with depth and negative spaces. Several huge luminous translucent HOLOGRAPHIC DISPLAYS, legible as holograms in a daylight photograph: a monumental coral-orange projected koi in mid-air above a shopping terrace, a cyan transit diagram floating in front of one facade with architecture visible through it, a large vertical magenta fashion portrait. Color accents in glass, enameled fins, sky gardens and the displays. Visually sumptuous and bustling, still plausible understated natural daylight illumination, haze softening distant buildings, correct shadows and reflections, fine scale details. Keep clear sightline to the palace; right side unmistakably ultra-modern, not classical villas. Full-bleed 16:9 photoreal editorial landscape photograph, no overlays on photograph."
+  - src: /artwork/honorverse/manticore-1903-hephaestus.jpg
+    text: "Hephaestus Station and its shipyard berths above Manticore - illustration"
+    link: /artwork/honorverse/manticore-1903-hephaestus.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Exterior orbital industrial station Hephaestus in full spatial context above blue-white curvature of Manticore; immense elongated constructed spine with symmetrical dock extensions, closed production modules, sparsely illuminated windows; single nearby small tender, clear hard sun, no fantasy sky. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+  - src: /artwork/honorverse/manticore-1903-junction-transit.jpg
+    text: "A merchant ship deploys its Warshawski sails for a wormhole transit - illustration"
+    link: /artwork/honorverse/manticore-1903-junction-transit.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Isolated immense long merchant spindle in three-quarter side view at wormhole transit; two enormous very thin translucent circular gravitational sail discs perpendicular to hull axis centered near fore and aft, briefly catching pale light, absolutely empty deep black background. No built gate, no vortex. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+  - src: /artwork/honorverse/hammerhead-broadside.jpg
+    text: "Hammerhead warships in a broadside duel - illustration"
+    link: /artwork/honorverse/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
