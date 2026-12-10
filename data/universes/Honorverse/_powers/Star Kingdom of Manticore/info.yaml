@@ -11,19 +11,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
-  - src: /artwork/honorverse/hammerhead-shot.jpg
-    text: "Hammerhead warship firing a beam - illustration"
-    link: /artwork/honorverse/hammerhead-shot.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /artwork/honorverse/manticore-1903-rampant-manticore.jpg
-    text: "A gold winged manticore in relief, a heraldic interpretation for the Star Kingdom - illustration"
-    link: /artwork/honorverse/manticore-1903-rampant-manticore.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Square 1:1, transparent PNG. Single freestanding die-struck warm gold rampant winged manticore in strict profile facing left, leonine head, clearly distinct bat wings, four feline limbs, long recurved scorpion tail; readable silhouette, no lettering or shield. Frontal museum object photograph, even wide clear margins around every extremity, tiny tooling marks, raking soft daylight. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
   - src: /artwork/honorverse/manticore-1903-sphinx-treecat-branch.jpg
     text: "A six-limbed treecat on a branch on Sphinx - illustration"
     link: /artwork/honorverse/manticore-1903-sphinx-treecat-branch.jpg
@@ -38,6 +25,27 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Honorverse HMS Minotaur first dedicated LAC carrier in 1912, colossal broad cigar/spindle-shaped naval hull with rounded hammerheads, flanks lined with stacked rows of rectangular enclosed docking cells, one compact wingless spindle-shaped light attack craft emerging sideways. No flight deck. Oblique view down her long flank and tiny floodlights, physically convincing space photography. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+  - src: /artwork/honorverse/manticore-1903-astro-control.jpg
+    text: "Civilian Astro Control personnel monitor transit clearances - illustration"
+    link: /artwork/honorverse/manticore-1903-astro-control.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Civil space traffic control watch floor on a dark shift, acoustic ceiling, seated controllers facing restrained practical luminous track displays with widely spaced route points and very little text, observational wide architecture photo. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+  - src: /artwork/honorverse/manticore-1903-gravbus.jpg
+    text: "Commuters board a gravbus on a wet morning on Manticore - illustration"
+    link: /artwork/honorverse/manticore-1903-gravbus.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Street reportage, one wheel-less passenger gravbus hovering 40cm above wet pavement with separate shadow, people boarding from level platform; dignified lived-in contemporary masonry mixed with advanced civic architecture, cool early morning. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+  - src: /artwork/honorverse/manticore-1903-blackbird.jpg
+    text: "Manticoran and Grayson personnel escort freed prisoners through Blackbird base - illustration"
+    link: /artwork/honorverse/manticore-1903-blackbird.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Documentary reconstruction of liberation of prisoners on moon Blackbird, distant oblique wide shot along enclosed scarred base embarkation passage with pressure windows revealing airless lunar terrain and black sky, rescued adults helped to safety by uniformed navy rescue crew, quiet, no weapons or injuries. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
 links:
   - link: https://honorverse.fandom.com/wiki/Star_Kingdom_of_Manticore
     text: Honorverse Wiki - Star Kingdom of Manticore
