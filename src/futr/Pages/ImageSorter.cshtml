@@ -1,0 +1,179 @@
+@page "{id?}"
+@using futr.Pages.Shared
+@model ImageSorterModel
+@{
+    ViewData["Title"] = Model.Item == null ? "Image Sorter" : "Image Sorter " + Model.Item.Title;
+    ViewData["MetaTitle"] = ViewData["Title"];
+    ViewData["MetaDescription"] = "Image Sorter (localhost only)";
+    ViewData["MetaImage"] = "/images/cover.jpg";
+    ViewData["MetaImageAlt"] = "";
+
+    string EntityUrl(ImageSorter.Area area) => area.Entity switch {
+        Models.Universe u => Ui.UniverseUrl(u),
+        Models.Power p => Ui.PowerUrl(p),
+        Models.Civilization c => Ui.CivilizationUrl(c),
+        _ => "#"
+    };
+
+    void RenderArea(ImageSorter.Area area, bool collapsed)
+    {
+        var first = area.Images.FirstOrDefault();
+        <section class="isort-area @(collapsed ? "collapsed" : null)" data-key="@area.Key">
+            <header>
+                <button type="button" class="isort-toggle" aria-expanded="@(collapsed ? "false" : "true")">
+                    <span class="isort-caret" aria-hidden="true"></span>
+                    <span class="isort-kind">@area.Kind</span>
+                    <span class="isort-title">@area.Title</span>
+                </button>
+                @if (first != null) {
+                    <img class="isort-peek" src="@first.Src" alt="" loading="lazy" />
+                }
+                <span class="isort-count">@area.Images.Count</span>
+                <a class="isort-open" href="@EntityUrl(area)" target="_blank" title="Seite öffnen">↗</a>
+            </header>
+            <div class="isort-grid">
+                @foreach (var image in area.Images) {
+                    var caption = image.Text.EndsWith(" - illustration") ? image.Text[..^" - illustration".Length] : image.Text;
+                    <div class="isort-tile" data-src="@image.Src" title="@caption">
+                        <img src="@image.Src" alt="" loading="lazy" />
+                        <span class="isort-main">MAIN</span>
+                        <div class="isort-cap">@caption</div>
+                    </div>
+                }
+            </div>
+        </section>
+    }
+}
+
+@section Styles {
+    <style>
+        .isort { margin-top: 12px; }
+        .isort-bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: var(--paper-deep); border: 1px solid var(--line); padding: 10px 12px; margin-bottom: 10px; }
+        .isort-bar h1 { font-size: 1.1rem; font-weight: 600; margin: 0; }
+        .isort-bar h1 .dim { color: var(--ink-dim); font-weight: 400; }
+        .isort-status { font-family: var(--font-mono); font-size: 0.72rem; color: var(--pencil); margin-left: auto; }
+        .isort-status.clean { color: var(--ink-faint); }
+        .isort-status.error { color: var(--red-stamp); }
+        .isort-bar .btn:disabled { opacity: .35; cursor: default; }
+        .isort-hint { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-dim); display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 14px; }
+        .isort-hint b { color: var(--ink); font-weight: 500; }
+        .isort-result { font-family: var(--font-mono); font-size: 0.72rem; color: var(--cyan); border: 1px dashed var(--cyan-dim); padding: 8px 12px; margin: 0 0 14px; white-space: pre-wrap; }
+        .isort-result.error { color: var(--red-stamp); border-color: var(--red-stamp); }
+        .isort-area { border: 1px solid var(--line); background: var(--paper-deep); margin-bottom: 10px; }
+        .isort-area header { display: flex; gap: 10px; align-items: center; padding: 5px 10px; border-bottom: 1px dashed var(--ink-faint); }
+        .isort-area.collapsed header { border-bottom: none; }
+        .isort-toggle { display: flex; gap: 10px; align-items: baseline; background: none; border: none; color: inherit; font: inherit; cursor: pointer; padding: 2px 0; text-align: left; }
+        .isort-caret { display: inline-block; width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--ink-dim); transform: translateY(-2px); }
+        .isort-area.collapsed .isort-caret { transform: rotate(-90deg) translateX(2px); }
+        .isort-kind { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); min-width: 92px; }
+        .isort-title { font-weight: 600; }
+        .isort-peek { display: none; height: 22px; aspect-ratio: 16/10; object-fit: cover; border: 1px solid var(--ink-faint); }
+        .isort-area.collapsed .isort-peek { display: block; }
+        .isort-count { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-faint); margin-left: auto; }
+        .isort-open { font-size: 0.8rem; color: var(--ink-faint); }
+        .isort-grid { display: flex; flex-wrap: wrap; gap: 10px; padding: 10px; min-height: 120px; }
+        .isort-area.collapsed .isort-grid { display: none; }
+        .isort-area.drop-hover { outline: 2px dashed var(--cyan); outline-offset: -2px; }
+        .isort-grid:empty::after { content: "Bilder hierher ziehen"; flex: 1; display: flex; align-items: center; justify-content: center; min-height: 96px; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-faint); border: 1px dashed var(--ink-faint); }
+        .isort-tile { position: relative; width: 150px; cursor: grab; user-select: none; background: var(--paper-raised); border: 1px solid var(--ink-faint); padding: 3px; }
+        .isort-tile img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; pointer-events: none; background: var(--paper); }
+        .isort-cap { font-size: 0.7rem; line-height: 1.25; color: var(--ink-dim); padding: 3px 1px 1px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; height: 2.6em; }
+        .isort-main { display: none; position: absolute; top: -1px; left: -1px; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: .12em; font-weight: 600; background: var(--cyan); color: var(--paper-deep); padding: 1px 5px; }
+        .isort-area .isort-grid > .isort-tile:first-child { border: 2px solid var(--cyan); padding: 2px; box-shadow: 0 0 0 3px var(--cyan-dim); }
+        .isort-area .isort-grid > .isort-tile:first-child .isort-main { display: block; }
+        .isort-tile.changed::after { content: ""; position: absolute; top: 5px; right: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--pencil); box-shadow: 0 0 0 2px var(--paper-deep); }
+        .isort-tile.sortable-ghost { opacity: .35; border-style: dashed; }
+        .isort-group { margin-bottom: 10px; }
+        .isort-group > .isort-area { margin-bottom: 0; }
+        .isort-civs { margin-left: 22px; padding: 10px 0 0 12px; border-left: 1px solid var(--line); }
+        .isort-civs > .isort-area:last-child { margin-bottom: 0; }
+        .isort-label { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin: 4px 0 6px; }
+        .isort-trash { border: 1px dashed var(--red-stamp); margin-top: 6px; }
+        .isort-trash header { color: var(--red-stamp); border-bottom-color: var(--red-stamp); padding: 6px 10px; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: .14em; text-transform: uppercase; }
+        .isort-trash .isort-grid { min-height: 70px; }
+        .isort-trash .isort-grid:empty::after { content: "Hierher ziehen = aus dem Bereich entfernen (die Datei bleibt in data/artwork)"; min-height: 50px; color: var(--red-stamp); border-color: var(--red-stamp); }
+        .isort-trash .isort-grid > .isort-tile:first-child { border: 1px solid var(--ink-faint); padding: 3px; box-shadow: none; }
+        .isort-trash .isort-grid > .isort-tile:first-child .isort-main { display: none; }
+        .isort-list a { display: block; padding: 4px 0; }
+    </style>
+}
+
+@if (Model.Item == null) {
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Image Sorter") })
+    <section class="dwg-head solo">
+        <div>
+            <span class="label kicker">Localhost</span>
+            <h1>Image Sorter</h1>
+            <p class="lead dim-text">Bilder innerhalb eines Universe verschieben, kopieren und sortieren. Universe wählen:</p>
+            <div class="isort-list">
+                @foreach (var universe in Model.List) {
+                    <a href="/ImageSorter/@Uri.EscapeDataString(universe.Id ?? "")">@universe.Title <span class="dim-text">(@(universe.Images.Count + universe.Powers.Values.Sum(p => p.Images.Count) + universe.Civilizations.Values.Sum(c => c.Images.Count)) Bilder)</span></a>
+                }
+            </div>
+        </div>
+    </section>
+} else {
+    var universe = Model.Item;
+    var areas = Model.Areas.ToDictionary(a => a.Key);
+    var powers = Model.Sorter!.Powers;
+    var civs = Model.Sorter!.Civilizations;
+    var orphans = civs.Where(c => c.Power == null).ToList();
+
+    @await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Image Sorter", "/ImageSorter"), new Crumb(universe.Title ?? "", Ui.UniverseUrl(universe)) })
+
+    <div class="isort" id="isort"
+         data-version="@Model.Version"
+         data-save-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Save">
+        @Html.AntiForgeryToken()
+        <div class="isort-bar">
+            <h1>Image Sorter <span class="dim">· @universe.Title</span></h1>
+            <span class="isort-status clean" id="isort-status">keine Änderungen</span>
+            <button class="btn" type="button" id="isort-discard" disabled>Verwerfen</button>
+            <button class="btn primary" type="button" id="isort-save" disabled>Speichern</button>
+        </div>
+        <div class="isort-hint">
+            <span><b>Ziehen</b> verschiebt oder sortiert</span>
+            <span><b>Strg + Ziehen</b> kopiert</span>
+            <span><b>Erstes Bild</b> = Main</span>
+            <span><b>Über eingeklappten Bereich halten</b> klappt auf</span>
+            <span><span style="color:var(--pencil)">●</span> geändert</span>
+        </div>
+        <div class="isort-result" id="isort-result" hidden></div>
+
+        @{ RenderArea(areas[ImageSorter.UniverseKey], false); }
+
+        @foreach (var power in powers) {
+            var powerCivs = civs.Where(c => c.Power == power).ToList();
+            <div class="isort-group">
+                @{ RenderArea(areas[ImageSorter.PowerPrefix + power.Id], !Model.ExpandAll); }
+                @if (powerCivs.Count > 0) {
+                    <div class="isort-civs">
+                        @foreach (var civ in powerCivs) {
+                            RenderArea(areas[ImageSorter.CivPrefix + civ.Id], !Model.ExpandAll);
+                        }
+                    </div>
+                }
+            </div>
+        }
+
+        @if (orphans.Count > 0) {
+            <div class="isort-group">
+                <div class="isort-label">Civilizations ohne Power</div>
+                @foreach (var civ in orphans) {
+                    RenderArea(areas[ImageSorter.CivPrefix + civ.Id], !Model.ExpandAll);
+                }
+            </div>
+        }
+
+        <section class="isort-trash">
+            <header>Papierkorb</header>
+            <div class="isort-grid" id="isort-trash"></div>
+        </section>
+    </div>
+
+}
+
+@section Scripts {
+    <script src="~/lib/sortablejs/Sortable.min.js"></script>
+    <script src="~/js/imagesorter.js" asp-append-version="true"></script>
+}
