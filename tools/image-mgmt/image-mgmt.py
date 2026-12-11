@@ -1,51 +1,34 @@
 """
-FUTR image generation tool
+FUTR image tool
 
-Replaces images from sources that do not allow copying with first-party artwork
-generated through the OpenAI Images API. Works on the info.yaml files under data/
-without reformatting them (text-based block replacement).
+Lists the images of all universes with the policy of their source, removes images
+from sources that do not allow copying (proxied or hotlinked) and adds first-party
+artwork. Images are not replaced: removing and adding are separate steps. Works on
+the info.yaml files under data/ without reformatting them (text-based block editing).
 
 Usage (run from the repo root):
 
-    python tools/imagegen/imagegen.py inventory [--policy replace|keep|ask|all] [--universe NAME]
-    python tools/imagegen/imagegen.py source --host HOST --policy keep|replace|ask [--reason TEXT]
-    python tools/imagegen/imagegen.py generate --entity PATH --index N --prompt TEXT
-                                      [--size auto|1024x1024|1024x1536|1536x1024]
-                                      [--quality low|medium|high] [--ref FILE] [--no-original]
-
-  generate sends the image being replaced as a reference image to the edits endpoint
-  together with the prompt, so the result keeps subject and composition while being
-  re-interpreted. --no-original switches to text-only generation.
-    python tools/imagegen/imagegen.py apply --entity PATH --index N --file FILE --text CAPTION --prompt TEXT
-                                      [--slug NAME] [--keep-old] [--insert] [--tags "[main]"]
-    python tools/imagegen/imagegen.py remove --entity PATH --index N [--everywhere]
+    python tools/image-mgmt/image-mgmt.py inventory [--policy remove|keep|ask|all] [--universe NAME]
+    python tools/image-mgmt/image-mgmt.py source --host HOST --policy keep|remove|ask [--reason TEXT]
+    python tools/image-mgmt/image-mgmt.py add --entity PATH --file FILE --text CAPTION --prompt TEXT
+                                      [--index N] [--slug NAME] [--tags "[main]"]
+    python tools/image-mgmt/image-mgmt.py remove --entity PATH --index N [--everywhere]
 
   --entity  folder of a universe, power or civilization (the one with info.yaml)
-  --index   1-based position of the image in that entity's images list (see inventory)
-
-Key: read from the file named by OPENAI_API_KEY_FILE, else from OPENAI_API_KEY.
-The key is never printed, logged or passed on a command line.
+  --index   1-based position of the image in that entity's images list (see inventory);
+            for add the position of the new image, default: after the last one
 
 Files:
   data/image-sources.yaml      per-host policy register
-  data/inbox/                  generated candidates (gitignored)
-  data/artwork/<universe>/     applied first-party images, served at /artwork/...
-  data/artwork/<universe>/unused.yaml  metadata of the own images that no info.yaml uses
+  data/universes/<universe>/artwork/   first-party images, served at /universes/<slug>/artwork/...
+  data/universes/<universe>/artwork/unused.yaml  metadata of the own images that no info.yaml uses
                                (shared with the Image Sorter, sorted by src, no main tag)
-  data/image-generation.log    one JSON line per generate/apply
 """
 
 import argparse
-import base64
 import datetime as dt
-import io
-import json
-import os
 import re
 import sys
-import urllib.request
-import urllib.error
-import uuid
 from pathlib import Path
 
 try:
@@ -56,15 +39,11 @@ except ImportError:  # pragma: no cover
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 REGISTER = DATA / "image-sources.yaml"
-INBOX = DATA / "inbox"
-ARTWORK = DATA / "artwork"
-LOG = DATA / "image-generation.log"
+UNIVERSES = DATA / "universes"
 
 AUTHOR = "Heiner Wolf (generated with ChatGPT)"
 LICENSE = "CC BY-SA 4.0"
 LEGAL = "https://creativecommons.org/licenses/by-sa/4.0/"
-MODEL = "gpt-image-1"
-API = "https://api.openai.com/v1"
 
 FREE_LICENSE = re.compile(r"public domain|\bpd\b|cc0|cc[ -]by", re.I)
 TODAY = dt.date.today().isoformat()
@@ -82,6 +61,31 @@ def slugify(text):
     return s or "image"
 
 
+def artwork_dir(universe):
+    """Folder of the first-party images of a universe (folder name as in data/universes)."""
+    return UNIVERSES / universe / "artwork"
+
+
+def artwork_url(universe):
+    """URL prefix of the first-party images of a universe, same as FutrData.ArtworkUrl in src/futr/FutrData.cs."""
+    return f"/universes/{slugify(universe)}/artwork/"
+
+
+def is_artwork(src):
+    return re.match(r"^/universes/[^/]+/artwork/", src) is not None
+
+
+def artwork_file(src):
+    """Local file of an artwork src, or None if no universe has that slug."""
+    m = re.match(r"^/universes/([^/]+)/artwork/(.+)$", src)
+    if not m:
+        return None
+    for u in UNIVERSES.iterdir():
+        if u.is_dir() and slugify(u.name) == m.group(1):
+            return artwork_dir(u.name) / m.group(2)
+    return None
+
+
 def read_text(p):
     return Path(p).read_text(encoding="utf-8")
 
@@ -90,29 +94,8 @@ def write_text(p, s):
     Path(p).write_text(s, encoding="utf-8", newline="\n")
 
 
-def log(record):
-    record["time"] = dt.datetime.now().isoformat(timespec="seconds")
-    with LOG.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(record, ensure_ascii=False) + "\n")
-
-
-def api_key():
-    path = os.environ.get("OPENAI_API_KEY_FILE")
-    if path:
-        p = Path(path)
-        if not p.exists():
-            die(f"OPENAI_API_KEY_FILE points to {path}, which does not exist (safe drive mounted?)")
-        key = p.read_text(encoding="utf-8").strip()
-        if key:
-            return key
-    key = os.environ.get("OPENAI_API_KEY", "").strip()
-    if not key:
-        die("no API key: set OPENAI_API_KEY_FILE (path to key file) or OPENAI_API_KEY")
-    return key
-
-
 def host_of(src):
-    if src.startswith("/artwork/"):
+    if is_artwork(src):
         return "artwork"
     if src.startswith("/proxy/"):
         return src.split("/")[2]
@@ -301,7 +284,7 @@ def render_block(indent, src, text, tags, prompt):
 def unused_header(universe):
     # same text as ImageSorter.UnusedHeader in src/futr/ImageSorter.cs
     return (f"# Unused images of the universe {universe}: in no info.yaml of the universe, its powers or civilizations.\n"
-            "# Kept by the Image Sorter and tools/imagegen/imagegen.py. The site does not read this file.\n"
+            "# Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.\n"
             "images:\n")
 
 
@@ -326,8 +309,8 @@ def unused_block(block):
 
 
 def unused_upsert(universe, block):
-    """Store an image block in data/artwork/<universe-slug>/unused.yaml, replacing an entry with the same src."""
-    path = ARTWORK / slugify(universe) / "unused.yaml"
+    """Store an image block in data/universes/<universe>/artwork/unused.yaml, replacing an entry with the same src."""
+    path = artwork_dir(universe) / "unused.yaml"
     text = read_text(path) if path.exists() else unused_header(universe)
     if not text.endswith("\n"):
         text += "\n"
@@ -354,7 +337,7 @@ def unused_upsert(universe, block):
 def keep_if_unused(universe, src, block):
     """Own artwork that no entity of the universe uses any more keeps its metadata in unused.yaml.
     Returns the path of unused.yaml if it was written."""
-    if not src.startswith("/artwork/"):
+    if not is_artwork(src):
         return None
     for path, _u, _e in entity_files(universe):
         t = read_text(path)
@@ -388,7 +371,7 @@ def cmd_inventory(args):
     reg = load_register()
     rows = []
     undecided = {}
-    counts = {"keep": 0, "replace": 0, "ask": 0}
+    counts = {"keep": 0, "remove": 0, "ask": 0}
     for info, universe, entity in entity_files(args.universe):
         for i, img in enumerate(load_images(info), start=1):
             pol, why = policy_for(img, reg)
@@ -401,9 +384,9 @@ def cmd_inventory(args):
     for r in rows:
         print(f"[{r[0]:7}] {r[1]} / {r[2]} #{r[3]:<2} {r[4]:35} {str(r[5])[:22]:22} {r[6]}")
     print()
-    print(f"total: keep {counts['keep']}, replace {counts['replace']}, ask {counts['ask']}")
+    print(f"total: keep {counts['keep']}, remove {counts['remove']}, ask {counts['ask']}")
     if undecided:
-        print("\nundecided hosts (decide with: imagegen.py source --host H --policy keep|replace):")
+        print("\nundecided hosts (decide with: image-mgmt.py source --host H --policy keep|remove):")
         for host, refs in sorted(undecided.items(), key=lambda kv: -len(kv[1])):
             sug = reg.get(host, {}).get("suggested", "")
             print(f"  {host:35} {len(refs):3} images" + (f"   suggested: {sug}" if sug else ""))
@@ -421,157 +404,33 @@ def cmd_source(args):
     print(f"{args.host}: {args.policy}")
 
 
-def fetch_original(src):
-    """Return the bytes of the image being replaced, or None."""
-    try:
-        if src.startswith("/proxy/") or src.startswith("/artwork/"):
-            return (DATA / src.lstrip("/")).read_bytes()
-        req = urllib.request.Request(src, headers={
-            "User-Agent": "Mozilla/5.0 (compatible; futr-imagegen)", "Accept": "image/*,*/*"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.read(20_000_000)
-    except Exception as ex:  # noqa: BLE001
-        print(f"note: cannot fetch original ({ex})", file=sys.stderr)
-        return None
-
-
-def size_of(data):
-    """Pick the gpt-image size matching the aspect of the given image bytes."""
-    if not data:
-        return "1024x1024"
-    try:
-        from PIL import Image
-        w, h = Image.open(io.BytesIO(data)).size
-    except Exception as ex:  # noqa: BLE001
-        print(f"note: cannot read original ({ex}); using 1024x1024", file=sys.stderr)
-        return "1024x1024"
-    if h > w * 1.15:
-        return "1024x1536"
-    if w > h * 1.15:
-        return "1536x1024"
-    return "1024x1024"
-
-
-def to_png(data):
-    """Normalise reference bytes to PNG (max 2048 px) for the edits endpoint."""
-    from PIL import Image
-    im = Image.open(io.BytesIO(data))
-    im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
-    im.thumbnail((2048, 2048))
-    buf = io.BytesIO()
-    im.save(buf, "PNG")
-    return buf.getvalue()
-
-
-def call_images_api(key, prompt, size, quality, ref=None):
-    """ref: list of PNG byte strings for the edits endpoint, or None for text-only generation."""
-    if not ref:
-        body = json.dumps({
-            "model": MODEL, "prompt": prompt, "size": size, "quality": quality,
-            "n": 1, "output_format": "png",
-        }).encode("utf-8")
-        req = urllib.request.Request(f"{API}/images/generations", data=body, method="POST")
-        req.add_header("Content-Type", "application/json")
-    else:
-        boundary = "----futr" + uuid.uuid4().hex
-        parts = []
-
-        def field(name, value):
-            parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n{value}\r\n".encode("utf-8"))
-
-        field("model", MODEL)
-        field("prompt", prompt)
-        field("size", size)
-        field("quality", quality)
-        field("n", "1")
-        for i, ref_bytes in enumerate(ref):
-            parts.append(
-                f"--{boundary}\r\nContent-Disposition: form-data; name=\"image[]\"; filename=\"ref{i}.png\"\r\n"
-                f"Content-Type: image/png\r\n\r\n".encode("utf-8") + ref_bytes + b"\r\n")
-        parts.append(f"--{boundary}--\r\n".encode("utf-8"))
-        body = b"".join(parts)
-        req = urllib.request.Request(f"{API}/images/edits", data=body, method="POST")
-        req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
-    req.add_header("Authorization", f"Bearer {key}")
-    try:
-        with urllib.request.urlopen(req, timeout=300) as r:
-            doc = json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as ex:
-        detail = ex.read().decode("utf-8", "replace")[:800]
-        die(f"API {ex.code}: {detail}")
-    b64 = doc["data"][0]["b64_json"]
-    usage = doc.get("usage", {})
-    return base64.b64decode(b64), usage
-
-
-def cmd_generate(args):
-    info, universe = resolve_entity(args.entity)
-    images = load_images(info)
-    if not 1 <= args.index <= len(images):
-        die(f"index {args.index} out of range, entity has {len(images)} images")
-    img = images[args.index - 1]
-    src = img.get("src", "")
-    original = fetch_original(src)
-    size = args.size if args.size != "auto" else size_of(original)
-    key = api_key()
-
-    # reference images: the original being replaced (default) and/or a previous candidate
-    refs = []
-    ref_names = []
-    if original and not args.no_original:
-        refs.append(to_png(original))
-        ref_names.append(src)
-    elif not args.no_original:
-        print("note: original not available, generating from text only", file=sys.stderr)
-    for ref in args.ref or []:
-        refs.append(to_png(Path(ref).read_bytes()))
-        ref_names.append(ref)
-
-    INBOX.mkdir(parents=True, exist_ok=True)
-    stem = f"{slugify(universe)}--{slugify(info.parent.name)}-{args.index}"
-    k = 1
-    while (INBOX / f"{stem}-v{k}.png").exists():
-        k += 1
-    out = INBOX / f"{stem}-v{k}.png"
-
-    print(f"generating {size} {args.quality} for {universe}/{info.parent.name} #{args.index}"
-          f" with {len(refs)} reference image(s) ...", file=sys.stderr)
-    data, usage = call_images_api(key, args.prompt, size, args.quality, refs)
-    out.write_bytes(data)
-    out.with_suffix(".txt").write_text(args.prompt + "\n", encoding="utf-8")
-    log({"op": "generate", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
-         "size": size, "quality": args.quality, "refs": ref_names, "file": str(out.relative_to(ROOT)),
-         "prompt": args.prompt, "usage": usage})
-    print(out.relative_to(ROOT).as_posix())
-
-
-def drop_orphaned_proxy(old_src):
-    """Delete the proxy copy of old_src if no info.yaml references it any more. Returns old_src or ""."""
-    if not old_src.startswith("/proxy/"):
+def drop_orphaned_proxy(src):
+    """Delete the proxy copy of src if no info.yaml references it any more. Returns src or ""."""
+    if not src.startswith("/proxy/"):
         return ""
-    if any(old_src in read_text(p) for p, _u, _e in entity_files()):
+    if any(src in read_text(p) for p, _u, _e in entity_files()):
         return ""
-    old_file = DATA / old_src.lstrip("/")
-    if not old_file.exists():
+    file = DATA / src.lstrip("/")
+    if not file.exists():
         return ""
-    old_file.unlink()
-    d = old_file.parent
+    file.unlink()
+    d = file.parent
     while d != DATA / "proxy" and d.exists() and not any(d.iterdir()):
         d.rmdir()
         d = d.parent
-    return old_src
+    return src
 
 
 def cmd_remove(args):
-    """Remove an image block without replacement, here and (with --everywhere) in all other entities."""
+    """Remove an image block, here and (with --everywhere) in all other entities."""
     info, universe = resolve_entity(args.entity)
     text = read_text(info)
-    blocks, indent = image_blocks(text)
+    blocks, _indent = image_blocks(text)
     if not 1 <= args.index <= len(blocks):
         die(f"index {args.index} out of range, entity has {len(blocks)} image blocks")
     s0, e0 = blocks[args.index - 1]
-    old_block = text[s0:e0]
-    old_src = block_field(old_block, "src")
+    block = text[s0:e0]
+    src = block_field(block, "src")
     touched = []
     for path, _u, _e in entity_files():
         if path != info and not args.everywhere:
@@ -580,42 +439,38 @@ def cmd_remove(args):
         bl, _ind = image_blocks(t)
         changed = False
         for bs, be in reversed(bl):
-            if block_field(t[bs:be], "src") == old_src:
+            if block_field(t[bs:be], "src") == src:
                 t = t[:bs] + t[be:]
                 changed = True
         if changed:
             write_text(path, bump_changed(t))
             touched.append(path.relative_to(ROOT).as_posix())
-    kept = keep_if_unused(universe, old_src, old_block)
+    kept = keep_if_unused(universe, src, block)
     if kept:
         touched.append(kept)
-    removed = drop_orphaned_proxy(old_src)
-    log({"op": "remove", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
-         "old_src": old_src, "touched": touched, "removed_proxy": removed})
-    print(f"removed: {old_src}")
+    removed = drop_orphaned_proxy(src)
+    print(f"removed: {src}")
     for tpath in touched:
         print(f"updated: {tpath}")
     if removed:
         print(f"deleted: data{removed}")
 
 
-def cmd_apply(args):
+def cmd_add(args):
+    """Store a file as artwork of the universe and insert its image block into the entity."""
     info, universe = resolve_entity(args.entity)
     text = read_text(info)
     blocks, indent = image_blocks(text)
-    if not args.insert and not 1 <= args.index <= len(blocks):
-        die(f"index {args.index} out of range, entity has {len(blocks)} image blocks")
-    if args.insert:
-        if not 0 <= args.index - 1 <= len(blocks):
-            die(f"insert position {args.index} out of range (1..{len(blocks) + 1})")
-        old_src, tags = "", args.tags or ""
+    index = args.index if args.index is not None else len(blocks) + 1
+    if not 1 <= index <= len(blocks) + 1:
+        die(f"position {index} out of range (1..{len(blocks) + 1})")
+    if blocks:
+        pos = blocks[index - 1][0] if index <= len(blocks) else blocks[-1][1]
     else:
-        s, e = blocks[args.index - 1]
-        old_block = text[s:e]
-        old_src = block_field(old_block, "src")
-        tags = args.tags or block_field(old_block, "tags")
-        if not old_src:
-            die("could not read src of the image block")
+        m = re.search(r"^images:\s*(#.*)?$", text, re.M)
+        if not m:
+            die("entity has no images: key")
+        pos = m.end() + 1
 
     # convert and store artwork
     from PIL import Image
@@ -624,9 +479,8 @@ def cmd_apply(args):
         src_file = ROOT / src_file
     if not src_file.exists():
         die(f"file not found: {args.file}")
-    uslug = slugify(universe)
     slug = slugify(args.slug or args.text)
-    dest_dir = ARTWORK / uslug
+    dest_dir = artwork_dir(universe)
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest = dest_dir / f"{slug}.jpg"
     n = 2
@@ -635,52 +489,14 @@ def cmd_apply(args):
         n += 1
     im = Image.open(src_file).convert("RGB")
     im.save(dest, "JPEG", quality=80, optimize=True, progressive=True)
-    new_src = f"/artwork/{uslug}/{dest.name}"
+    src = artwork_url(universe) + dest.name
 
-    touched = []
-    if args.insert:
-        # insert a new block at position index (1 = first) in this entity only
-        if blocks:
-            pos = blocks[args.index - 1][0] if args.index - 1 < len(blocks) else blocks[-1][1]
-        else:
-            m = re.search(r"^images:\s*(#.*)?$", text, re.M)
-            if not m:
-                die("entity has no images: key")
-            pos = m.end() + 1
-        text = text[:pos] + render_block(indent, new_src, args.text, tags, args.prompt) + text[pos:]
-        write_text(info, bump_changed(text))
-        touched.append(info.relative_to(ROOT).as_posix())
-    # replace in the entity and in every other info.yaml that uses the same old src
-    for path, _u, _e in entity_files():
-        if args.insert:
-            break
-        t = read_text(path)
-        bl, ind = image_blocks(t)
-        changed = False
-        for bs, be in reversed(bl):
-            b = t[bs:be]
-            if block_field(b, "src") == old_src:
-                t = t[:bs] + render_block(ind, new_src, args.text, block_field(b, "tags") or (tags if path == info else ""), args.prompt) + t[be:]
-                changed = True
-        if changed:
-            write_text(path, bump_changed(t))
-            touched.append(path.relative_to(ROOT).as_posix())
+    text = text[:pos] + render_block(indent, src, args.text, args.tags or "", args.prompt) + text[pos:]
+    write_text(info, bump_changed(text))
 
-    kept = None if args.insert else keep_if_unused(universe, old_src, old_block)
-    if kept:
-        touched.append(kept)
-
-    removed = "" if (args.keep_old or args.insert) else drop_orphaned_proxy(old_src)
-
-    log({"op": "apply", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
-         "old_src": old_src, "new_src": new_src, "artwork": str(dest.relative_to(ROOT)),
-         "touched": touched, "removed_proxy": removed, "prompt": args.prompt})
     print(f"artwork: {dest.relative_to(ROOT).as_posix()}")
-    print(f"src:     {new_src}")
-    for tpath in touched:
-        print(f"updated: {tpath}")
-    if removed:
-        print(f"removed: data{removed}")
+    print(f"src:     {src}")
+    print(f"updated: {info.relative_to(ROOT).as_posix()}")
 
 
 def main():
@@ -693,39 +509,27 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("inventory", help="list images with their policy")
-    p.add_argument("--policy", default="replace", choices=["replace", "keep", "ask", "all"])
+    p.add_argument("--policy", default="remove", choices=["remove", "keep", "ask", "all"])
     p.add_argument("--universe")
     p.set_defaults(fn=cmd_inventory)
 
     p = sub.add_parser("source", help="record a host decision in data/image-sources.yaml")
     p.add_argument("--host", required=True)
-    p.add_argument("--policy", required=True, choices=["keep", "replace", "ask"])
+    p.add_argument("--policy", required=True, choices=["keep", "remove", "ask"])
     p.add_argument("--reason")
     p.set_defaults(fn=cmd_source)
 
-    p = sub.add_parser("generate", help="generate a candidate into data/inbox")
+    p = sub.add_parser("add", help="store a file as artwork and add its image block to the entity")
     p.add_argument("--entity", required=True)
-    p.add_argument("--index", required=True, type=int)
-    p.add_argument("--prompt", required=True)
-    p.add_argument("--size", default="auto", choices=["auto", "1024x1024", "1024x1536", "1536x1024"])
-    p.add_argument("--quality", default="high", choices=["low", "medium", "high"])
-    p.add_argument("--ref", action="append", help="additional reference image (repeatable): a previous candidate or a style/shape reference")
-    p.add_argument("--no-original", action="store_true", help="do not send the image being replaced as reference (recommended)")
-    p.set_defaults(fn=cmd_generate)
-
-    p = sub.add_parser("apply", help="store a candidate as artwork and rewrite the yaml")
-    p.add_argument("--entity", required=True)
-    p.add_argument("--index", required=True, type=int)
+    p.add_argument("--index", type=int, help="position of the new image, 1 = first (default: after the last one)")
     p.add_argument("--file", required=True)
     p.add_argument("--text", required=True, help="caption")
     p.add_argument("--prompt", required=True, help="final prompt, stored in the yaml")
     p.add_argument("--slug", help="file name without extension (default: from caption)")
-    p.add_argument("--keep-old", action="store_true", help="do not delete the old proxy copy")
-    p.add_argument("--insert", action="store_true", help="insert as a new image at position --index instead of replacing")
-    p.add_argument("--tags", help="tags for the block, e.g. '[main]' (default: keep the replaced block's tags)")
-    p.set_defaults(fn=cmd_apply)
+    p.add_argument("--tags", help="tags for the block, e.g. '[main]'")
+    p.set_defaults(fn=cmd_add)
 
-    p = sub.add_parser("remove", help="drop an image block without replacement")
+    p = sub.add_parser("remove", help="drop an image block")
     p.add_argument("--entity", required=True)
     p.add_argument("--index", required=True, type=int)
     p.add_argument("--everywhere", action="store_true", help="also drop the same src in all other entities")

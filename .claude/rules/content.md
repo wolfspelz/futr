@@ -10,12 +10,11 @@ paths:
 data/
 ├── metrics/{MetricName}/info.yaml
 ├── proxy/{host}/{path}/{filename}          # Proxied images (see Image Proxy)
-├── artwork/{universe-slug}/{slug}.jpg        # First-party images, generated or hand-made (see Artwork)
-├── artwork/{universe-slug}/unused.yaml       # Metadata of own images that no info.yaml uses
-├── image-sources.yaml                      # Per-host policy: keep or replace (tools/imagegen)
-├── image-replacement.md                    # Decisions and open list of images to replace
+├── image-sources.yaml                      # Per-host policy: keep or remove (tools/image-mgmt)
 └── universes/{UniverseName}/
     ├── info.yaml
+    ├── artwork/{slug}.jpg                  # First-party images, generated or hand-made (see Artwork)
+    ├── artwork/unused.yaml                 # Metadata of own images that no info.yaml uses
     ├── _powers/{PowerName}/info.yaml
     └── {CivilizationName}/
         ├── info.yaml
@@ -266,25 +265,27 @@ images:
 
 ## Artwork (first-party images)
 
-Images we made ourselves, generated through the OpenAI Images API or hand-made, live in
-`data/artwork/{universe-slug}/{slug}.jpg` and are served at `/artwork/...` by ArtworkController.
+Images we made ourselves, generated with ChatGPT or hand-made, live in
+`data/universes/{UniverseName}/artwork/{slug}.jpg` and are served at `/universes/{universe-slug}/artwork/...` by ArtworkController
+(universe-slug: the universe folder name in lower case, other characters than a-z and 0-9 become `-`, e.g. `warhammer-40-000`).
+The folder name `artwork` is reserved: it is not loaded as a civilization.
 The proxy folder is only for copies of external URLs and keeps their path.
 
-All own images of a universe live in its artwork folder. Their metadata is either in the info.yaml of the universe, power or civilization that uses them, or, for images that no entity of the universe uses, in `data/artwork/{universe-slug}/unused.yaml` (same block format, sorted by src, no `main` tag), so captions and prompts survive without git history. The Image Sorter (localhost, `/ImageSorter`) shows these in its "Unbenutzt" area: images moved there are written to unused.yaml, images used again leave it. `imagegen.py remove` and `apply` move the metadata of artwork that becomes unused there too. The site does not read the file.
+All own images of a universe live in its artwork folder. Their metadata is either in the info.yaml of the universe, power or civilization that uses them, or, for images that no entity of the universe uses, in `data/universes/{UniverseName}/artwork/unused.yaml` (same block format, sorted by src, no `main` tag), so captions and prompts survive without git history. The Image Sorter (localhost, `/ImageSorter`) shows these in its "Unbenutzt" area: images moved there are written to unused.yaml, images used again leave it. `image-mgmt.py remove` moves the metadata of artwork that becomes unused there too. The site does not read the file.
 
 Generated images carry this attribution and the prompt used:
 ```yaml
-  - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+  - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: "Honor beneath Manticoran warships - illustration"
-    link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "the final prompt, so the image can be regenerated"
 ```
 
-Which sources must be replaced is decided per host in `data/image-sources.yaml`; the human-readable record with the open list is `data/image-replacement.md`. Use the
-`/myimages` skill and `tools/imagegen/imagegen.py` for the replacement loop; never write
+Images are not replaced: copyrighted images are removed from the proxy or from hotlinking, and own images are added to the artwork folder as a separate step. Which hosts may stay (`keep`) and which must go (`remove`) is decided per host in `data/image-sources.yaml`. Use `tools/image-mgmt/image-mgmt.py` for both
+(`inventory` lists the images with their policy, `remove` drops one, `add` stores a file as artwork and writes its block); never write
 these blocks by hand.
 
 ## Allowed Tools

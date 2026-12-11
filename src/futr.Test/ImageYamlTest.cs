@@ -13,11 +13,11 @@ public class ImageYamlTest
         changed: 2026-01-01
         tags: [index]
         images:
-          - src: /artwork/a.jpg
+          - src: /universes/u/artwork/a.jpg
             text: "A - illustration"
             author: X
             tags: [main]
-          - src: /artwork/b.jpg
+          - src: /universes/u/artwork/b.jpg
             text: B
             prompt: "draw b"
         links:
@@ -45,8 +45,8 @@ public class ImageYamlTest
     {
         var section = ImageYaml.Parse(Universe);
         Assert.AreEqual(2, section.Blocks.Count);
-        Assert.AreEqual("/artwork/a.jpg", section.Blocks[0].Src);
-        Assert.AreEqual("/artwork/b.jpg", section.Blocks[1].Src);
+        Assert.AreEqual("/universes/u/artwork/a.jpg", section.Blocks[0].Src);
+        Assert.AreEqual("/universes/u/artwork/b.jpg", section.Blocks[1].Src);
         Assert.AreEqual(2, section.Indent);
         Assert.AreEqual(4, section.Blocks[0].Lines.Count);
     }
@@ -59,7 +59,7 @@ public class ImageYamlTest
         var result = ImageYaml.SetImages(Universe, new[] { blocks[1], blocks[0] }, Today);
 
         var after = Blocks(result);
-        Assert.AreEqual("/artwork/b.jpg", after[0].Src);
+        Assert.AreEqual("/universes/u/artwork/b.jpg", after[0].Src);
         StringAssert.Contains(string.Join("\n", after[0].Lines), "tags: [main]");
         Assert.IsFalse(string.Join("\n", after[1].Lines).Contains("tags:"), "main removed, empty tags line dropped");
         StringAssert.Contains(result, "changed: " + Today);
@@ -87,7 +87,7 @@ public class ImageYamlTest
         var lines = result.Split('\n');
         var tags = Array.IndexOf(lines, "tags: [index]");
         Assert.AreEqual("images:", lines[tags + 1]);
-        Assert.AreEqual("  - src: /artwork/b.jpg", lines[tags + 2]);
+        Assert.AreEqual("  - src: /universes/u/artwork/b.jpg", lines[tags + 2]);
         StringAssert.Contains(result, "    tags: [main]");
         Assert.AreEqual(1, Blocks(result).Count);
         StringAssert.Contains(result, "changed: " + Today);
@@ -110,7 +110,7 @@ public class ImageYamlTest
         var target = "title: T\nchanged: 2026-01-01\nimages:\n- src: /x.jpg\n  text: X\nlinks: []\n";
         var block = Blocks(Universe)[1];
         var result = ImageYaml.SetImages(target, new[] { Blocks(target)[0], block }, Today);
-        StringAssert.Contains(result, "\n- src: /artwork/b.jpg\n  text: B\n  prompt: \"draw b\"\nlinks: []");
+        StringAssert.Contains(result, "\n- src: /universes/u/artwork/b.jpg\n  text: B\n  prompt: \"draw b\"\nlinks: []");
         StringAssert.Contains(result, "- src: /x.jpg\n  text: X\n  tags: [main]\n");
     }
 

@@ -6,9 +6,9 @@ date: 2161
 power: Klingons
 tags: [index, new]
 images:
-  - src: /artwork/star-trek/klingon-empire-trefoil-emblem.jpg
+  - src: /universes/star-trek/artwork/klingon-empire-trefoil-emblem.jpg
     text: "Klingon Empire Trefoil Emblem"
-    link: /artwork/star-trek/klingon-empire-trefoil-emblem.jpg
+    link: /universes/star-trek/artwork/klingon-empire-trefoil-emblem.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -25,16 +25,16 @@ images:
     link: https://commons.wikimedia.org/wiki/File:Klingon_Empire_Flag.svg
     author: Oren neu dag
     license: "Public Domain"
-  - src: /artwork/star-trek/klingon-d5-over-qonos.jpg
+  - src: /universes/star-trek/artwork/klingon-d5-over-qonos.jpg
     text: "Ein D5-Kreuzer über Qo’noS"
-    link: /artwork/star-trek/klingon-d5-over-qonos.jpg
+    link: /universes/star-trek/artwork/klingon-d5-over-qonos.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelner Kreuzer zieht über die Tag-Nacht-Grenze der Heimatwelt. Das Streiflicht zeichnet die Schiffssilhouette nach. Der Blickwinkel lässt Bug, Rumpf und seitliche Triebwerke klar erkennen."
-  - src: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
+  - src: /universes/star-trek/artwork/klingon-shipyard-shift-at-qonos.jpg
     text: "Klingonische Raumwerft beim Schichtbeginn"
-    link: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
+    link: /universes/star-trek/artwork/klingon-shipyard-shift-at-qonos.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

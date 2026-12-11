@@ -1,7 +1,5 @@
 using System.Security.Cryptography;
 using System.Text;
-using System.Text.Json;
-using System.Text.RegularExpressions;
 using futr.Models;
 
 namespace futr;
@@ -17,11 +15,11 @@ public class ImageSorter
     public const string CivPrefix = "civ:";
     public const string UnusedKey = "unused";
 
-    // All own images of a universe live in data/artwork/<slug>. Their metadata is either in the info.yaml of an area
-    // (universe, power, civilization) or, for images no area uses, in data/artwork/<slug>/unused.yaml. The site does not read it.
+    // All own images of a universe live in data/universes/<universe>/artwork. Their metadata is either in the info.yaml of an area
+    // (universe, power, civilization) or, for images no area uses, in data/universes/<universe>/artwork/unused.yaml. The site does not read it.
     public const string UnusedFileName = "unused.yaml";
 
-    // Same values as tools/imagegen/imagegen.py
+    // Same values as tools/image-mgmt/image-mgmt.py
     private const string ArtworkAuthor = "Heiner Wolf (generated with ChatGPT)";
     private const string ArtworkLicense = "CC BY-SA 4.0";
     private const string ArtworkLegal = "https://creativecommons.org/licenses/by-sa/4.0/";
@@ -73,21 +71,16 @@ public class ImageSorter
         return _data.FindCaseInsensitiveFile(Path.Combine(new[] { UniverseFolder }.Concat(segments).Append(_data.YamlInfoFileName).ToArray()));
     }
 
-    // First-party artwork of a universe lives in data/artwork/<slug of the universe id>, served at /artwork/<slug>/
-    public static string Slugify(string text)
-    {
-        var s = Regex.Replace(text.ToLowerInvariant(), "[^a-z0-9]+", "-").Trim('-');
-        return s == "" ? "image" : s;
-    }
-    private string ArtworkFolder => Path.Combine(_data.FolderPath, "artwork", Slugify(_universe.Id ?? ""));
-    private string ArtworkUrl => "/artwork/" + Slugify(_universe.Id ?? "") + "/";
+    // First-party artwork of a universe lives in data/universes/<universe>/artwork, served at /universes/<slug>/artwork/
+    private string ArtworkFolder => _data.ArtworkFolder(_universe);
+    private string ArtworkUrl => FutrData.ArtworkUrl(_universe);
     private string UnusedFile => Path.Combine(ArtworkFolder, UnusedFileName);
     private bool IsOwnArtwork(string src) => src.StartsWith(ArtworkUrl, StringComparison.OrdinalIgnoreCase);
     private bool ArtworkExists(string src) => System.IO.File.Exists(Path.Combine(ArtworkFolder, src[ArtworkUrl.Length..]));
 
     private string UnusedHeader =>
         $"# Unused images of the universe {_universe.Id}: in no info.yaml of the universe, its powers or civilizations.\n" +
-        "# Kept by the Image Sorter and tools/imagegen/imagegen.py. The site does not read this file.\n" +
+        "# Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.\n" +
         "images:\n";
 
     public List<Power> Powers => _universe.Powers.Values.OrderBy(x => x.Order).ThenBy(x => x.Title).ToList();
@@ -168,19 +161,17 @@ public class ImageSorter
         var files = Directory.GetFiles(ArtworkFolder)
             .Where(f => ImageExtensions.Contains(Path.GetExtension(f).ToLowerInvariant()))
             .OrderBy(f => f, StringComparer.OrdinalIgnoreCase);
-        Dictionary<string, string>? prompts = null;
         foreach (var file in files) {
             var src = ArtworkUrl + Path.GetFileName(file);
             if (!known.Contains(src)) {
-                prompts ??= LoggedPrompts();
-                result.Add(ArtworkBlock(src, prompts.GetValueOrDefault(src, "")));
+                result.Add(ArtworkBlock(src));
             }
         }
         return result;
     }
 
-    // An image block for an artwork file without one: caption from the file name, prompt from the image generation log
-    private static ImageYaml.Block ArtworkBlock(string src, string prompt)
+    // An image block for an artwork file without one: caption from the file name
+    private static ImageYaml.Block ArtworkBlock(string src)
     {
         var name = Path.GetFileNameWithoutExtension(src).Replace('-', ' ').Replace('_', ' ');
         var text = (name.Length > 0 ? char.ToUpperInvariant(name[0]) + name[1..] : src) + " - illustration";
@@ -192,33 +183,7 @@ public class ImageSorter
             "    license: " + ArtworkLicense,
             "    legal: " + ImageYaml.Quote(ArtworkLegal),
         };
-        if (prompt != "") {
-            lines.Add("    prompt: " + ImageYaml.Quote(prompt));
-        }
         return new ImageYaml.Block { Src = src, Indent = 2, Lines = lines };
-    }
-
-    // new_src -> prompt from data/image-generation.log, the last entry wins
-    private Dictionary<string, string> LoggedPrompts()
-    {
-        var result = new Dictionary<string, string>();
-        var log = Path.Combine(_data.FolderPath, "image-generation.log");
-        if (!System.IO.File.Exists(log)) {
-            return result;
-        }
-        foreach (var line in System.IO.File.ReadLines(log)) {
-            try {
-                using var doc = JsonDocument.Parse(line);
-                var root = doc.RootElement;
-                if (root.TryGetProperty("new_src", out var src) && src.ValueKind == JsonValueKind.String
-                    && root.TryGetProperty("prompt", out var prompt) && prompt.ValueKind == JsonValueKind.String
-                    && prompt.GetString() is { Length: > 0 } p) {
-                    result[src.GetString() ?? ""] = p;
-                }
-            } catch (JsonException) {
-            }
-        }
-        return result;
     }
 
     /// <summary>Fingerprint of all info.yaml files of the universe entities, to detect edits made since the page was loaded.</summary>

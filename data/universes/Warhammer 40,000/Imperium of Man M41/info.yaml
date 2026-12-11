@@ -6,73 +6,73 @@ date: 41000
 power: Imperium of Man
 tags: [index, new]
 images:
-  - src: /artwork/warhammer-40-000/imperium-of-man-title.jpg
+  - src: /universes/warhammer-40-000/artwork/imperium-of-man-title.jpg
     text: "Imperium of Man emblem with Imperial Aquila"
-    link: /artwork/warhammer-40-000/imperium-of-man-title.jpg
+    link: /universes/warhammer-40-000/artwork/imperium-of-man-title.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: /artwork/warhammer-40-000/emperor-on-terras-golden-throne.jpg
+  - src: /universes/warhammer-40-000/artwork/emperor-on-terras-golden-throne.jpg
     text: "The Emperor on Terra's Golden Throne"
-    link: /artwork/warhammer-40-000/emperor-on-terras-golden-throne.jpg
+    link: /universes/warhammer-40-000/artwork/emperor-on-terras-golden-throne.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-high-society.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-high-society.jpg
     text: "Hive city upper levels, high society"
-    link: /artwork/warhammer-40-000/iom-high-society.jpg
+    link: /universes/warhammer-40-000/artwork/iom-high-society.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-business-district.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-business-district.jpg
     text: "Hive city business district and cargo terminal"
-    link: /artwork/warhammer-40-000/iom-business-district.jpg
+    link: /universes/warhammer-40-000/artwork/iom-business-district.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-highrise.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-highrise.jpg
     text: "Hive city highrise with market terraces"
-    link: /artwork/warhammer-40-000/iom-highrise.jpg
+    link: /universes/warhammer-40-000/artwork/iom-highrise.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-street-level.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-street-level.jpg
     text: "Hive city street level"
-    link: /artwork/warhammer-40-000/iom-street-level.jpg
+    link: /universes/warhammer-40-000/artwork/iom-street-level.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-tank-factory.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-tank-factory.jpg
     text: "Forge world tank factory"
-    link: /artwork/warhammer-40-000/iom-tank-factory.jpg
+    link: /universes/warhammer-40-000/artwork/iom-tank-factory.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-industrial-megastructure.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-industrial-megastructure.jpg
     text: "Industrial megastructure under a golden sky"
-    link: /artwork/warhammer-40-000/iom-industrial-megastructure.jpg
+    link: /universes/warhammer-40-000/artwork/iom-industrial-megastructure.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-terraced-agri-megastructure.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-terraced-agri-megastructure.jpg
     text: "Terraced agri-industrial megastructure"
-    link: /artwork/warhammer-40-000/iom-terraced-agri-megastructure.jpg
+    link: /universes/warhammer-40-000/artwork/iom-terraced-agri-megastructure.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/iom-harvesters-golden-fields.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-harvesters-golden-fields.jpg
     text: "Harvesters in the golden fields of an agri world"
-    link: /artwork/warhammer-40-000/iom-harvesters-golden-fields.jpg
+    link: /universes/warhammer-40-000/artwork/iom-harvesters-golden-fields.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

@@ -6,59 +6,59 @@ tags: [featured, new, index]
 power: Federation of Planets
 date: 2373
 images:
-  - src: /artwork/star-trek/federation-diplomatic-star-seal.jpg
+  - src: /universes/star-trek/artwork/federation-diplomatic-star-seal.jpg
     text: "Federation Diplomatic Star Seal"
-    link: /artwork/star-trek/federation-diplomatic-star-seal.jpg
+    link: /universes/star-trek/artwork/federation-diplomatic-star-seal.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: /artwork/star-trek/federation-deep-space-nine-at-the-wormhole.jpg
+  - src: /universes/star-trek/artwork/federation-deep-space-nine-at-the-wormhole.jpg
     text: "Deep Space Nine am bajoranischen Wurmloch"
-    link: /artwork/star-trek/federation-deep-space-nine-at-the-wormhole.jpg
+    link: /universes/star-trek/artwork/federation-deep-space-nine-at-the-wormhole.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Hinter den gebogenen Pylonen der Station öffnet sich der Durchgang zum Gamma-Quadranten."
-  - src: /artwork/star-trek/federation-starfleet-academy-in-golden-california-light.jpg
+  - src: /universes/star-trek/artwork/federation-starfleet-academy-in-golden-california-light.jpg
     text: "Sternenflottenakademie in San Francisco"
-    link: /artwork/star-trek/federation-starfleet-academy-in-golden-california-light.jpg
+    link: /universes/star-trek/artwork/federation-starfleet-academy-in-golden-california-light.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Kadetten überqueren den Campus. Zwischen den hellen Akademiegebäuden ist ein Turm der Golden Gate Bridge zu sehen."
-  - src: /artwork/star-trek/federation-voyager-passes-icy-planetary-rings.jpg
+  - src: /universes/star-trek/artwork/federation-voyager-passes-icy-planetary-rings.jpg
     text: "USS Voyager im Delta-Quadranten"
-    link: /artwork/star-trek/federation-voyager-passes-icy-planetary-rings.jpg
+    link: /universes/star-trek/artwork/federation-voyager-passes-icy-planetary-rings.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Die Voyager zieht über die Eisringe eines fernen Planeten. Das flache Sonnenlicht lässt einzelne Brocken im Ringsystem aufleuchten."
-  - src: /artwork/star-trek/federation-utopia-planitia-shipyards-above-mars.jpg
+  - src: /universes/star-trek/artwork/federation-utopia-planitia-shipyards-above-mars.jpg
     text: "Utopia Planitia über dem Mars"
-    link: /artwork/star-trek/federation-utopia-planitia-shipyards-above-mars.jpg
+    link: /universes/star-trek/artwork/federation-utopia-planitia-shipyards-above-mars.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Offene Baudocks und unfertige Schiffsrümpfe ziehen sich über den roten Horizont."
-  - src: /artwork/star-trek/federation-vulcan-addresses-the-federation-council.jpg
+  - src: /universes/star-trek/artwork/federation-vulcan-addresses-the-federation-council.jpg
     text: "Sitzung des Föderationsrats"
-    link: /artwork/star-trek/federation-vulcan-addresses-the-federation-council.jpg
+    link: /universes/star-trek/artwork/federation-vulcan-addresses-the-federation-council.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Eine vulkanische Delegierte ergreift im weiten Plenarsaal das Wort."
-  - src: /artwork/star-trek/federation-starfleet-survey-on-a-rocky-coast.jpg
+  - src: /universes/star-trek/artwork/federation-starfleet-survey-on-a-rocky-coast.jpg
     text: "Außenteam an einer fremden Küste"
-    link: /artwork/star-trek/federation-starfleet-survey-on-a-rocky-coast.jpg
+    link: /universes/star-trek/artwork/federation-starfleet-survey-on-a-rocky-coast.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Eine Trill und ihre Kollegin untersuchen mit dem Tricorder mineralische Ablagerungen."
-  - src: /artwork/star-trek/federation-borg-cube-over-earth.jpg
+  - src: /universes/star-trek/artwork/federation-borg-cube-over-earth.jpg
     text: "Die Schlacht um Sektor 001, 2373"
-    link: /artwork/star-trek/federation-borg-cube-over-earth.jpg
+    link: /universes/star-trek/artwork/federation-borg-cube-over-earth.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

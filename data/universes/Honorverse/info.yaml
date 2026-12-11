@@ -4,23 +4,23 @@ changed: 2026-12-11
 order: 0
 tags: [featured, index, new]
 images:
-  - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+  - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships - illustration
-    link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
-  - src: /artwork/honorverse/manticore-1903-home-fleet.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-home-fleet.jpg
     text: "Three superdreadnoughts of the Royal Manticoran Navy’s Home Fleet - illustration"
-    link: /artwork/honorverse/manticore-1903-home-fleet.jpg
+    link: /universes/honorverse/artwork/manticore-1903-home-fleet.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Exactly three classic Honorverse superdreadnoughts long thick spindle hulls with blunt expanded hammerhead ends fore and aft and two impeller node bands, pale ceramic grey, banks of recessed broadside ports; one strongly resolved oblique broadside, two far smaller in depth. No wings, fins, conning towers, exhaust or battle. Long-lens fleet archive photography. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /artwork/honorverse/manticore-1903-landing.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-landing.jpg
     text: "Mount Royal overlooks Landing, where glass towers, floating buildings and holographic displays rise above the river - illustration"
-    link: /artwork/honorverse/manticore-1903-landing.jpg
+    link: /universes/honorverse/artwork/manticore-1903-landing.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -31,50 +31,50 @@ images:
     author: "Michał Świerczek"
     license: CC BY-SA 3.0
     legal: "https://creativecommons.org/licenses/by-sa/3.0/"
-  - src: /artwork/honorverse/manticore-1903-hephaestus.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-hephaestus.jpg
     text: "Hephaestus Station and its shipyard berths above Manticore - illustration"
-    link: /artwork/honorverse/manticore-1903-hephaestus.jpg
+    link: /universes/honorverse/artwork/manticore-1903-hephaestus.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Exterior orbital industrial station Hephaestus in full spatial context above blue-white curvature of Manticore; immense elongated constructed spine with symmetrical dock extensions, closed production modules, sparsely illuminated windows; single nearby small tender, clear hard sun, no fantasy sky. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /artwork/honorverse/manticore-1903-junction-transit.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-junction-transit.jpg
     text: "A merchant ship deploys its Warshawski sails for a wormhole transit - illustration"
-    link: /artwork/honorverse/manticore-1903-junction-transit.jpg
+    link: /universes/honorverse/artwork/manticore-1903-junction-transit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Isolated immense long merchant spindle in three-quarter side view at wormhole transit; two enormous very thin translucent circular gravitational sail discs perpendicular to hull axis centered near fore and aft, briefly catching pale light, absolutely empty deep black background. No built gate, no vortex. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /artwork/honorverse/manticore-1903-asteroid-mining.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-asteroid-mining.jpg
     text: "Mining in microgravity: tugs, anchored mining head and netted ore on an asteroid - illustration"
-    link: /artwork/honorverse/manticore-1903-asteroid-mining.jpg
+    link: /universes/honorverse/artwork/manticore-1903-asteroid-mining.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Fundamentally revise the selected asteroid mining image to depict MINING IN MICROGRAVITY. Preserve recognizable grey irregular asteroid, white industrial modules and oblique inspection-camera photography. Recompose with the rugged asteroid limb running diagonally across frame, generous black vacuum visible BEHIND the working craft, with no universal up or down. Erase every crane, truck, excavator, wheel, roadway, terraced open pit, handrail, pole and level floor. Replace all quarry benches with untouched angular Bennu-like boulders and fissured coherent dark bedrock at a small active cut. Three unmistakably FREE-FLYING compact industrial cargo gliders at very different attitudes, no wings, wheels, legs or arms. One tug silhouetted against the black sky pulls a large irregular rock enclosed snugly in a recognisable woven cargo net on a short TAUT towline behind it, not dangling underneath, relative angles skewed to the asteroid. Another glider is aligned sideways a few metres off the surface beside an anchored mining head. The mining head attaches flush to solid rock via three clearly visible widely spaced anchor pads and tensioned guy lines, no boom. A broad fine-weave containment hood locally encloses freshly loosened fragments and feeds a sealed canister; a few discrete released chips drift outward in vacuum, no hazy dust cloud. The third smaller industrial glider transfers a sealed canister away. White tanks and processing equipment bolted directly to slanting rock, in an orientation different from the cargo tugs, no foundations. Visually readable separated silhouettes, scientifically grounded spacecraft hardware, hard single-direction sunlight, pitch dark crisp shadow, naturally battered materials and slightly warm grey mineral surface. Serious in-universe Honorverse survey photograph, authentic RAW camera quality, no text, 16:9 horizontal. Priority: the viewer instantly sees gliding, anchoring and netting as the operating principle."
-  - src: /artwork/honorverse/manticore-1903-rampant-manticore.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-rampant-manticore.jpg
     text: "A gold winged manticore in relief, a heraldic interpretation for the Star Kingdom - illustration"
-    link: /artwork/honorverse/manticore-1903-rampant-manticore.jpg
+    link: /universes/honorverse/artwork/manticore-1903-rampant-manticore.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Square 1:1, transparent PNG. Single freestanding die-struck warm gold rampant winged manticore in strict profile facing left, leonine head, clearly distinct bat wings, four feline limbs, long recurved scorpion tail; readable silhouette, no lettering or shield. Frontal museum object photograph, even wide clear margins around every extremity, tiny tooling marks, raking soft daylight. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /artwork/honorverse/haven-modern.jpg
+  - src: /universes/honorverse/artwork/haven-modern.jpg
     text: "Haven Modern - illustration"
-    link: /artwork/honorverse/haven-modern.jpg
+    link: /universes/honorverse/artwork/haven-modern.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /artwork/honorverse/manticore-1903-sphinx-harvest.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-sphinx-harvest.jpg
     text: "Farm workers load a hovering harvest sled at the edge of a Sphinx forest - illustration"
-    link: /artwork/honorverse/manticore-1903-sphinx-harvest.jpg
+    link: /universes/honorverse/artwork/manticore-1903-sphinx-harvest.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single 16:9 horizontal authentic documentary photograph, a working fruit orchard on a heavily forested cool habitable planet. Long rows of small apple trees and two harvest workers tipping apples into wooden crates on a wheel-less antigravity load sled visibly hovering just above a muddy lane. In background ONLY a continuous dense tall forest and a small tool shed. Flat grey northern light, natural colour, no monuments, no sculpture, no fantasy architecture. Sharp realistic RAW photograph."
-  - src: /artwork/honorverse/hammerhead-broadside.jpg
+  - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
     text: "Hammerhead warships in a broadside duel - illustration"
-    link: /artwork/honorverse/hammerhead-broadside.jpg
+    link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

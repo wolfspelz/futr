@@ -5,38 +5,38 @@ order: 0
 tags: [featured, index, new]
 showcaseMetrics: [Population, Planets, Government, Techlevel, Domain, Reach]
 images:
-  - src: /artwork/warhammer-40-000/warhammer-40000-title.jpg
+  - src: /universes/warhammer-40-000/artwork/warhammer-40000-title.jpg
     text: "Warhammer 40,000 title art with Imperial Aquila and skull"
-    link: /artwork/warhammer-40-000/warhammer-40000-title.jpg
+    link: /universes/warhammer-40-000/artwork/warhammer-40000-title.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: /artwork/warhammer-40-000/emperor-and-horus-final-confrontation.jpg
+  - src: /universes/warhammer-40-000/artwork/emperor-and-horus-final-confrontation.jpg
     text: "The Emperor and Horus, final confrontation"
-    link: /artwork/warhammer-40-000/emperor-and-horus-final-confrontation.jpg
+    link: /universes/warhammer-40-000/artwork/emperor-and-horus-final-confrontation.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/emperor-on-terras-golden-throne.jpg
+  - src: /universes/warhammer-40-000/artwork/emperor-on-terras-golden-throne.jpg
     text: "The Emperor on Terra's Golden Throne"
-    link: /artwork/warhammer-40-000/emperor-on-terras-golden-throne.jpg
+    link: /universes/warhammer-40-000/artwork/emperor-on-terras-golden-throne.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/imperium-of-man-galactic-charter.jpg
+  - src: /universes/warhammer-40-000/artwork/imperium-of-man-galactic-charter.jpg
     text: "Imperium of Man galactic charter"
-    link: /artwork/warhammer-40-000/imperium-of-man-galactic-charter.jpg
+    link: /universes/warhammer-40-000/artwork/imperium-of-man-galactic-charter.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/imperial-fleet-over-holy-terra.jpg
+  - src: /universes/warhammer-40-000/artwork/imperial-fleet-over-holy-terra.jpg
     text: "Imperial Fleet Over Holy Terra"
-    link: /artwork/warhammer-40-000/imperial-fleet-over-holy-terra.jpg
+    link: /universes/warhammer-40-000/artwork/imperial-fleet-over-holy-terra.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

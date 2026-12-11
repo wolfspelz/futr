@@ -32,6 +32,17 @@ public class FutrDataTest
 
     [TestMethod]
     [TestCategory("futr.Data")]
+    public void Artwork_folder_is_no_civilization()
+    {
+        var universe = _data.GetUniverse("Warhammer 40,000");
+        Assert.IsNotNull(universe);
+        Assert.IsFalse(universe.Civilizations.Keys.Any(k => k.Equals("artwork", StringComparison.OrdinalIgnoreCase)));
+        Assert.AreSame(universe, _data.GetUniverseBySlug("warhammer-40-000"));
+        Assert.AreEqual("/universes/warhammer-40-000/artwork/", FutrData.ArtworkUrl(universe));
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Data")]
     public void Power_HasCorrectSeoName()
     {
         var power = _data.GetPower("Star Trek Federation of Planets");
