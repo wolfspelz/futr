@@ -49,6 +49,9 @@ sources:
     policy: ask
     suggested: keep
     reason: NASA imagery is public domain
+  - host: static.tvtropes.org
+    policy: ask
+    reason: fan wiki, licence unclear
   - host: warhammer40k.fandom.com
     policy: ask
     suggested: remove
@@ -69,10 +72,46 @@ sources:
     policy: ask
     suggested: remove
     reason: forum upload, unknown origin
+  - host: assets.warhammer-community.com
+    policy: keep
+    reason: official Games Workshop promotional images (content rule "promotional")
+    decided: 2026-12-06
+  - host: bilder.deutschlandfunk.de
+    policy: keep
+    reason: news site uses the images itself, accepted as OK
+    decided: 2026-12-04
+  - host: encrypted-tbn0.gstatic.com/opa_logo.png
+    policy: keep
+    reason: series logo, kept by decision of the user
+    decided: 2026-12-06
   - host: github.com
     policy: keep
     reason: project assets
     decided: 2026-10-18
+  - host: hips.hearstapps.com
+    policy: keep
+    reason: magazine site (Popular Mechanics) uses the images itself, accepted as OK
+    decided: 2026-12-06
+  - host: i.redd.it/opa-mech.jpg
+    policy: keep
+    reason: fan art, kept by decision of the user
+    decided: 2026-12-06
+  - host: images.immediate.co.uk/production/volatile/sites/3/2017/09/635798922093559607-firefly.jpg
+    policy: keep
+    reason: promotional
+    decided: 2026-12-06
+  - host: images.prismic.io/star-trek-untold/YTc3NDMxMGUtNjI2ZC00OGRmLWEwNDgtOTBjOTc4NjY1NDlj_st_quiz_header_which_captain_are_you_01_option1.jpg
+    policy: keep
+    reason: promotional
+    decided: 2026-12-06
+  - host: images.prismic.io/star-trek-untold/YmRjNTc0NDEtMjkzNy00ZDVjLWE2Y2MtOTliNDgxYjM2ODE3_66fae5b05c0f64c4d2bdcdf1ad85f7b2.jpeg?auto=compress,format&rect=0,0,2800,1178&w=2800&h=1178
+    policy: keep
+    reason: promotional
+    decided: 2026-12-06
+  - host: m.media-amazon.com/images/S/pv-target-images/d4567b2700b835348fb70a1631a4171a2bf0fa8038a78561a737143b32037091.png
+    policy: keep
+    reason: promotional
+    decided: 2026-12-04
   - host: orionsarm.com
     policy: keep
     reason: same as www.orionsarm.com
@@ -85,30 +124,14 @@ sources:
     policy: keep
     reason: DVD cover
     decided: 2026-12-04
-  - host: m.media-amazon.com/images/S/pv-target-images/d4567b2700b835348fb70a1631a4171a2bf0fa8038a78561a737143b32037091.png
+  - host: static.wikia.nocookie.net
     policy: keep
-    reason: promotional
+    reason: fandom wikis use these images themselves, accepted as OK
     decided: 2026-12-04
-  - host: images.prismic.io/star-trek-untold/YTc3NDMxMGUtNjI2ZC00OGRmLWEwNDgtOTBjOTc4NjY1NDlj_st_quiz_header_which_captain_are_you_01_option1.jpg
+  - host: static0.gamerantimages.com
     policy: keep
-    reason: promotional
-    decided: 2026-12-06
-  - host: "images.prismic.io/star-trek-untold/YmRjNTc0NDEtMjkzNy00ZDVjLWE2Y2MtOTliNDgxYjM2ODE3_66fae5b05c0f64c4d2bdcdf1ad85f7b2.jpeg?auto=compress,format&rect=0,0,2800,1178&w=2800&h=1178"
-    policy: keep
-    reason: promotional
-    decided: 2026-12-06
-  - host: encrypted-tbn0.gstatic.com/opa_logo.png
-    policy: keep
-    reason: series logo, kept by decision of the user
-    decided: 2026-12-06
-  - host: i.redd.it/opa-mech.jpg
-    policy: keep
-    reason: fan art, kept by decision of the user
-    decided: 2026-12-06
-  - host: images.immediate.co.uk/production/volatile/sites/3/2017/09/635798922093559607-firefly.jpg
-    policy: keep
-    reason: promotional
-    decided: 2026-12-06
+    reason: news site uses the images itself, accepted as OK
+    decided: 2026-12-04
   - host: upload.wikimedia.org
     policy: keep
     reason: Wikimedia Commons, licence per image (PD, CC)
@@ -117,14 +140,6 @@ sources:
     policy: keep
     reason: Orion's Arm content is CC BY-NC-SA, attribution required
     decided: 2026-10-18
-  - host: assets.warhammer-community.com
-    policy: keep
-    reason: official Games Workshop promotional images (content rule "promotional")
-    decided: 2026-12-06
-  - host: bilder.deutschlandfunk.de
-    policy: keep
-    reason: news site uses the images itself, accepted as OK
-    decided: 2026-12-04
   - host: deviantart.com
     policy: remove
     reason: fan art, individual artists' copyright
@@ -133,10 +148,6 @@ sources:
     policy: remove
     reason: Google image thumbnails, unknown origin
     decided: 2026-10-18
-  - host: hips.hearstapps.com
-    policy: keep
-    reason: magazine site (Popular Mechanics) uses the images itself, accepted as OK
-    decided: 2026-12-06
   - host: i.redd.it
     policy: remove
     reason: Reddit upload, unknown origin
@@ -169,14 +180,6 @@ sources:
     policy: remove
     reason: retail CDN
     decided: 2026-10-18
-  - host: static.wikia.nocookie.net
-    policy: keep
-    reason: fandom wikis use these images themselves, accepted as OK
-    decided: 2026-12-04
-  - host: static0.gamerantimages.com
-    policy: keep
-    reason: news site uses the images itself, accepted as OK
-    decided: 2026-12-04
   - host: wh40k.lexicanum.com
     policy: remove
     reason: Games Workshop material
