@@ -1,34 +1,28 @@
 title: People's Republic of Haven
 created: 2026-02-22
-changed: 2026-12-03
+changed: 2026-12-11
 order: 10
 tags: [index]
 images:
-  - src: /artwork/honorverse/haven-octagon.jpg
+  - src: /universes/honorverse/artwork/haven-octagon.jpg
     text: "Haven Octagon - illustration"
-    link: /artwork/honorverse/haven-octagon.jpg
+    link: /universes/honorverse/artwork/haven-octagon.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
-  - src: /artwork/honorverse/hammerhead-broadside.jpg
+  - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
     text: "Hammerhead warships in a broadside duel - illustration"
-    link: /artwork/honorverse/hammerhead-broadside.jpg
+    link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /artwork/honorverse/haven-modern.jpg
+  - src: /universes/honorverse/artwork/haven-modern.jpg
     text: "Haven Modern - illustration"
-    link: /artwork/honorverse/haven-modern.jpg
+    link: /universes/honorverse/artwork/haven-modern.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /proxy/upload.wikimedia.org/wikipedia/commons/d/d5/The_Honor_Harrington_Universe.PNG
-    text: Original Honorverse map showing Haven and surrounding star nations
-    link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.PNG
-    author: "Michał Świerczek"
-    license: CC BY-SA 3.0
-    legal: "https://creativecommons.org/licenses/by-sa/3.0/"
 links:
   - link: https://honorverse.fandom.com/wiki/Republic_of_Haven
     text: Honorverse Wiki - Republic of Haven

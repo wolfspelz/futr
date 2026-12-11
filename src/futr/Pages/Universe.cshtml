@@ -68,6 +68,9 @@
             </div>
             @await Html.PartialAsync("_LinkList", new LinkListModel("Links", universe.Links.Take(20).Select(l => (l.Text, l.Link))))
             @await Html.PartialAsync("_LinkList", new LinkListModel("References", universe.References.Select(r => (r.Text, r.Link))))
+            @if (ImageSorter.IsAllowed(Model.HttpContext)) {
+                <p style="margin: 22px 0 0"><a class="btn" href="/ImageSorter/@Uri.EscapeDataString(universe.Id ?? "")">Image Sorter</a></p>
+            }
         </div>
         @if (universe.Tile != null) {
             @await Html.PartialAsync("_Figure", new FigureModel(universe.Tile, 1, true))

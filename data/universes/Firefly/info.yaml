@@ -29,15 +29,15 @@ images:
     author: "20th Century Fox Television"
     license: "(c) 20th Century Fox"
     legal: "Copyrighted by 20th Century Fox. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-  - src: /artwork/firefly/serenity-in-space-above-a-planet.jpg
+  - src: /universes/firefly/artwork/serenity-in-space-above-a-planet.jpg
     text: "Serenity in space above a planet"
     link: https://en.wikipedia.org/wiki/File:Serenityship.jpg
     author: "Fox / OTOY"
     license: "(c) Fox / OTOY"
     legal: "Copyrighted image of the Serenity by Fox / OTOY. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
-  - src: /artwork/firefly/serenity-twin-engine-desert-flight.jpg
+  - src: /universes/firefly/artwork/serenity-twin-engine-desert-flight.jpg
     text: "Serenity twin-engine desert flight"
-    link: /artwork/firefly/serenity-twin-engine-desert-flight.jpg
+    link: /universes/firefly/artwork/serenity-twin-engine-desert-flight.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

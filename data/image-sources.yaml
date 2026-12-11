@@ -1,27 +1,32 @@
 # Image source register
 #
-# Decides per host whether images from that source may stay or must be replaced
-# by first-party artwork (data/artwork). Maintained by tools/images/images.py
-# and the /myimages skill. Every host not listed here is "ask".
-# Human-readable record and open list: data/image-replacement.md
+# Decides per host whether images from that source may stay or must go.
+# Maintained by tools/image-mgmt/image-mgmt.py. Every host not listed here is "ask".
+#
+# Images are not replaced. An image that must go is removed (image-mgmt.py remove);
+# own images are added separately to data/universes/<universe>/artwork (image-mgmt.py add).
 #
 # policy:
 #   keep     source allows copying or quotation, images stay
-#   replace  images from this host are replaced by generated artwork
-#   ask      not decided yet; the tool lists it and the skill asks the user
+#   remove   images from this host must go
+#   ask      not decided yet; the tool lists it
 #
 # Licence override: an image whose own `license` is Public Domain, CC0, CC BY or
-# CC BY-SA is kept regardless of host policy. Images under /artwork are always kept.
+# CC BY-SA is kept regardless of host policy. Own artwork (/universes/<slug>/artwork) is always kept.
 #
 # `suggested` is only a proposal for an undecided host and has no effect.
 #
 # `host` may carry a path prefix (e.g. static.wikia.nocookie.net/scifi). The longest
 # matching prefix wins over the bare host entry. A full file path keeps a single image.
 #
-# Content rules (2026-12-04): kept without replacement are
+# Content rules (2026-12-04): kept are
 #   - DVD and Blu-ray box covers (reason "DVD cover")
 #   - official promotional posters and promotional photos (reason "promotional")
-# Each one is recorded here by its full path.
+# Each one is recorded here by its full path. Fan art, screenshots, concept art and
+# renders are not covered.
+#
+# Host rule (2026-12-04): images hosted by fandom wikis or by news/magazine sites are
+# kept, because those sites use them themselves.
 
 sources:
   - host: en.wikipedia.org
@@ -30,15 +35,15 @@ sources:
     reason: Wikipedia, licence per image (PD, CC)
   - host: honorverse.fandom.com
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: fandom wiki, uploads are mostly publisher material
   - host: memory-alpha.fandom.com
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: fandom wiki, Paramount material
   - host: memory-beta.fandom.com
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: fandom wiki, Paramount material
   - host: science.nasa.gov
     policy: ask
@@ -46,7 +51,7 @@ sources:
     reason: NASA imagery is public domain
   - host: warhammer40k.fandom.com
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: fandom wiki, Games Workshop material
   - host: wiki.fed-space.com
     policy: ask
@@ -54,15 +59,15 @@ sources:
     reason: fan wiki, licence unclear
   - host: www.ex-astris-scientia.org
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: fan site, Paramount material
   - host: www.quora.com
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: user upload, unknown origin
   - host: www.trekbbs.com
     policy: ask
-    suggested: replace
+    suggested: remove
     reason: forum upload, unknown origin
   - host: github.com
     policy: keep
@@ -121,11 +126,11 @@ sources:
     reason: news site uses the images itself, accepted as OK
     decided: 2026-12-04
   - host: deviantart.com
-    policy: replace
+    policy: remove
     reason: fan art, individual artists' copyright
     decided: 2026-10-18
   - host: encrypted-tbn0.gstatic.com
-    policy: replace
+    policy: remove
     reason: Google image thumbnails, unknown origin
     decided: 2026-10-18
   - host: hips.hearstapps.com
@@ -133,35 +138,35 @@ sources:
     reason: magazine site (Popular Mechanics) uses the images itself, accepted as OK
     decided: 2026-12-06
   - host: i.redd.it
-    policy: replace
+    policy: remove
     reason: Reddit upload, unknown origin
     decided: 2026-10-18
   - host: images.immediate.co.uk
-    policy: replace
+    policy: remove
     reason: magazine publisher CDN
     decided: 2026-10-18
   - host: images.prismic.io
-    policy: replace
+    policy: remove
     reason: CDN of a commercial site
     decided: 2026-10-18
   - host: m.media-amazon.com
-    policy: replace
+    policy: remove
     reason: Amazon product images
     decided: 2026-10-18
   - host: mythcreants.com
-    policy: replace
+    policy: remove
     reason: blog, reposts publisher covers
     decided: 2026-10-18
   - host: perrypedia.de
-    policy: replace
+    policy: remove
     reason: same as www.perrypedia.de
     decided: 2026-10-18
   - host: roadtovrlive-5ea0.kxcdn.com
-    policy: replace
+    policy: remove
     reason: news site CDN
     decided: 2026-10-18
   - host: static.thcdn.com
-    policy: replace
+    policy: remove
     reason: retail CDN
     decided: 2026-10-18
   - host: static.wikia.nocookie.net
@@ -173,18 +178,18 @@ sources:
     reason: news site uses the images itself, accepted as OK
     decided: 2026-12-04
   - host: wh40k.lexicanum.com
-    policy: replace
+    policy: remove
     reason: Games Workshop material
     decided: 2026-10-18
   - host: www.baen.com
-    policy: replace
+    policy: remove
     reason: publisher cover images, hotlinked
     decided: 2026-10-18
   - host: www.modelermagic.com
-    policy: replace
+    policy: remove
     reason: individual photographer's copyright
     decided: 2026-10-18
   - host: www.perrypedia.de
-    policy: replace
+    policy: remove
     reason: wiki text is CC BY-NC-SA, but cover scans are publisher copyright
     decided: 2026-10-18

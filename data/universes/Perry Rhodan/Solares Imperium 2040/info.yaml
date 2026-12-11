@@ -6,9 +6,9 @@ power: Solares Imperium
 tags: [index, new]
 order: 0
 images:
-  - src: /artwork/perry-rhodan/kugelraumer-gefecht-in-orbit.jpg
+  - src: /universes/perry-rhodan/artwork/kugelraumer-gefecht-in-orbit.jpg
     text: "Kugelraumer Gefecht in Orbit"
-    link: /artwork/perry-rhodan/kugelraumer-gefecht-in-orbit.jpg
+    link: /universes/perry-rhodan/artwork/kugelraumer-gefecht-in-orbit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

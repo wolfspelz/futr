@@ -17,58 +17,58 @@ images:
     author: Maximilian Reininghaus
     license: "CC BY 3.0"
     legal: "https://creativecommons.org/licenses/by/3.0/"
-  - src: /artwork/star-trek/klingon-courier-before-the-high-council.jpg
+  - src: /universes/star-trek/artwork/klingon-courier-before-the-high-council.jpg
     text: "Ein Kurier vor dem Hohen Rat"
-    link: /artwork/star-trek/klingon-courier-before-the-high-council.jpg
+    link: /universes/star-trek/artwork/klingon-courier-before-the-high-council.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Über die Schulter eines staubbedeckten Kuriers blicken wir in den Ratssaal auf Qo’noS. Ein Ratsmitglied beugt sich vor, um seine Nachricht zu hören. Die übrigen Gesichter bleiben im Halbdunkel."
-  - src: /artwork/star-trek/klingon-botanists-study-an-alien-seed-pod.jpg
+  - src: /universes/star-trek/artwork/klingon-botanists-study-an-alien-seed-pod.jpg
     text: "Eine Biologin an der Universität"
-    link: /artwork/star-trek/klingon-botanists-study-an-alien-seed-pod.jpg
+    link: /universes/star-trek/artwork/klingon-botanists-study-an-alien-seed-pod.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Eine ältere Klingonin schiebt einem jungen Kollegen das Okular eines Analysegeräts hin. Auf dem Arbeitstisch liegt eine geöffnete Samenkapsel. Seitliches Fensterlicht macht die unterschiedlichen Stirnkämme und die feinen Strukturen der Probe sichtbar."
-  - src: /artwork/star-trek/klingon-galley-meal-on-the-raptor.jpg
+  - src: /universes/star-trek/artwork/klingon-galley-meal-on-the-raptor.jpg
     text: "Abendessen auf einem klingonischen Schiff"
-    link: /artwork/star-trek/klingon-galley-meal-on-the-raptor.jpg
+    link: /universes/star-trek/artwork/klingon-galley-meal-on-the-raptor.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "In einer engen Kombüse reicht der Koch einer müden Wachoffizierin eine Metallschale. Hinter einer vergitterten Tür steht ein lebender Targ. Abgegriffene Griffe und blank gescheuerte Arbeitsflächen erzählen vom langen Dienst an Bord."
-  - src: /artwork/star-trek/klingon-advocate-before-the-tribunal.jpg
+  - src: /universes/star-trek/artwork/klingon-advocate-before-the-tribunal.jpg
     text: "Der Verteidiger vor dem Tribunal"
-    link: /artwork/star-trek/klingon-advocate-before-the-tribunal.jpg
+    link: /universes/star-trek/artwork/klingon-advocate-before-the-tribunal.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein ergrauter Anwalt tritt einen Schritt vor seinen Mandanten und spricht zum erhöht sitzenden Richter. Die Kamera bleibt auf Augenhöhe des Angeklagten. Hier zeigt sich klingonischer Mut im Wort eines Einzelnen."
-  - src: /artwork/star-trek/klingon-shift-change-at-rura-penthe.jpg
+  - src: /universes/star-trek/artwork/klingon-shift-change-at-rura-penthe.jpg
     text: "Schichtwechsel bei den Dilithiumminen von Rura Penthe"
-    link: /artwork/star-trek/klingon-shift-change-at-rura-penthe.jpg
+    link: /universes/star-trek/artwork/klingon-shift-change-at-rura-penthe.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Aus dem warm beleuchteten Stolleneingang tritt eine Gruppe Gefangener in den Eiswind. Im Vordergrund kontrolliert ein klingonischer Aufseher die Rückkehrenden. Eine weite Einstellung zeigt, wie klein die Figuren in der gefrorenen Landschaft sind."
-  - src: /artwork/star-trek/klingon-d5-over-qonos.jpg
+  - src: /universes/star-trek/artwork/klingon-d5-over-qonos.jpg
     text: "Ein D5-Kreuzer über Qo’noS"
-    link: /artwork/star-trek/klingon-d5-over-qonos.jpg
+    link: /universes/star-trek/artwork/klingon-d5-over-qonos.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelner Kreuzer zieht über die Tag-Nacht-Grenze der Heimatwelt. Das Streiflicht zeichnet die Schiffssilhouette nach. Der Blickwinkel lässt Bug, Rumpf und seitliche Triebwerke klar erkennen."
-  - src: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
+  - src: /universes/star-trek/artwork/klingon-shipyard-shift-at-qonos.jpg
     text: "Klingonische Raumwerft beim Schichtbeginn"
-    link: /artwork/star-trek/klingon-shipyard-shift-at-qonos.jpg
+    link: /universes/star-trek/artwork/klingon-shipyard-shift-at-qonos.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Von einer verglasten Leitwarte fällt der Blick auf einen D5 im offenen Dock. Im Vordergrund besprechen eine Werftmeisterin und ein Techniker ein ausgebautes Bauteil. Dahinter steht eine einzelne Rumpfplatte offen."
-  - src: /artwork/star-trek/klingon-family-after-supper.jpg
+  - src: /universes/star-trek/artwork/klingon-family-after-supper.jpg
     text: "Drei Generationen erzählen von Kahless"
-    link: /artwork/star-trek/klingon-family-after-supper.jpg
+    link: /universes/star-trek/artwork/klingon-family-after-supper.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

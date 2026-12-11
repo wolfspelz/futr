@@ -1,24 +1,28 @@
 """
-FUTR image replacement tool
+FUTR image tool
 
-Replaces images from sources that do not allow copying with first-party artwork.
-Works on the info.yaml files under data/ without reformatting them (text-based
-block replacement).
+Lists the images of all universes with the policy of their source, removes images
+from sources that do not allow copying (proxied or hotlinked) and adds first-party
+artwork. Images are not replaced: removing and adding are separate steps. Works on
+the info.yaml files under data/ without reformatting them (text-based block editing).
 
 Usage (run from the repo root):
 
-    python tools/images/images.py inventory [--policy replace|keep|ask|all] [--universe NAME]
-    python tools/images/images.py source --host HOST --policy keep|replace|ask [--reason TEXT]
-    python tools/images/images.py apply --entity PATH --index N --file FILE --text CAPTION --prompt TEXT
-                                      [--slug NAME] [--keep-old] [--insert] [--tags "[main]"]
-    python tools/images/images.py remove --entity PATH --index N [--everywhere]
+    python tools/image-mgmt/image-mgmt.py inventory [--policy remove|keep|ask|all] [--universe NAME]
+    python tools/image-mgmt/image-mgmt.py source --host HOST --policy keep|remove|ask [--reason TEXT]
+    python tools/image-mgmt/image-mgmt.py add --entity PATH --file FILE --text CAPTION --prompt TEXT
+                                      [--index N] [--slug NAME] [--tags "[main]"]
+    python tools/image-mgmt/image-mgmt.py remove --entity PATH --index N [--everywhere]
 
   --entity  folder of a universe, power or civilization (the one with info.yaml)
-  --index   1-based position of the image in that entity's images list (see inventory)
+  --index   1-based position of the image in that entity's images list (see inventory);
+            for add the position of the new image, default: after the last one
 
 Files:
   data/image-sources.yaml      per-host policy register
-  data/artwork/<universe>/     applied first-party images, served at /artwork/...
+  data/universes/<universe>/artwork/   first-party images, served at /universes/<slug>/artwork/...
+  data/universes/<universe>/artwork/unused.yaml  metadata of the own images that no info.yaml uses
+                               (shared with the Image Sorter, sorted by src, no main tag)
 """
 
 import argparse
@@ -35,7 +39,7 @@ except ImportError:  # pragma: no cover
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 REGISTER = DATA / "image-sources.yaml"
-ARTWORK = DATA / "artwork"
+UNIVERSES = DATA / "universes"
 
 AUTHOR = "Heiner Wolf (generated with ChatGPT)"
 LICENSE = "CC BY-SA 4.0"
@@ -57,6 +61,31 @@ def slugify(text):
     return s or "image"
 
 
+def artwork_dir(universe):
+    """Folder of the first-party images of a universe (folder name as in data/universes)."""
+    return UNIVERSES / universe / "artwork"
+
+
+def artwork_url(universe):
+    """URL prefix of the first-party images of a universe, same as FutrData.ArtworkUrl in src/futr/FutrData.cs."""
+    return f"/universes/{slugify(universe)}/artwork/"
+
+
+def is_artwork(src):
+    return re.match(r"^/universes/[^/]+/artwork/", src) is not None
+
+
+def artwork_file(src):
+    """Local file of an artwork src, or None if no universe has that slug."""
+    m = re.match(r"^/universes/([^/]+)/artwork/(.+)$", src)
+    if not m:
+        return None
+    for u in UNIVERSES.iterdir():
+        if u.is_dir() and slugify(u.name) == m.group(1):
+            return artwork_dir(u.name) / m.group(2)
+    return None
+
+
 def read_text(p):
     return Path(p).read_text(encoding="utf-8")
 
@@ -65,9 +94,8 @@ def write_text(p, s):
     Path(p).write_text(s, encoding="utf-8", newline="\n")
 
 
-
 def host_of(src):
-    if src.startswith("/artwork/"):
+    if is_artwork(src):
         return "artwork"
     if src.startswith("/proxy/"):
         return src.split("/")[2]
@@ -253,6 +281,71 @@ def render_block(indent, src, text, tags, prompt):
     return "\n".join(lines) + "\n"
 
 
+def unused_header(universe):
+    # same text as ImageSorter.UnusedHeader in src/futr/ImageSorter.cs
+    return (f"# Unused images of the universe {universe}: in no info.yaml of the universe, its powers or civilizations.\n"
+            "# Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.\n"
+            "images:\n")
+
+
+def unused_block(block):
+    """An image block as unused.yaml stores it: item indent of two spaces, no main tag."""
+    lines = block.rstrip("\n").split("\n")
+    delta = 2 - (len(lines[0]) - len(lines[0].lstrip(" ")))
+    out = []
+    for ln in lines:
+        if ln.strip():
+            lead = len(ln) - len(ln.lstrip(" "))
+            ln = " " * delta + ln if delta >= 0 else ln[min(-delta, lead):]
+        m = re.match(r"^(\s*(?:- )?)tags:\s*\[(.*)\]\s*$", ln)
+        if m:
+            tags = [t.strip().strip("\"'") for t in m.group(2).split(",")]
+            tags = [t for t in tags if t and t != "main"]
+            if not tags and "-" not in m.group(1):
+                continue
+            ln = f"{m.group(1)}tags: [{', '.join(tags)}]"
+        out.append(ln)
+    return "\n".join(out) + "\n"
+
+
+def unused_upsert(universe, block):
+    """Store an image block in data/universes/<universe>/artwork/unused.yaml, replacing an entry with the same src."""
+    path = artwork_dir(universe) / "unused.yaml"
+    text = read_text(path) if path.exists() else unused_header(universe)
+    if not text.endswith("\n"):
+        text += "\n"
+    text = re.sub(r"^images:\s*\[\s*\]", "images:", text, count=1, flags=re.M)  # an emptied list stays as "images: []"
+    if not re.search(r"^images:.*\n", text, re.M):
+        text += "images:\n"
+    blocks, _indent = image_blocks(text)
+    items = {}
+    for s, e in blocks:
+        b = text[s:e]
+        items[block_field(b, "src")] = b if b.endswith("\n") else b + "\n"
+    items[block_field(block, "src")] = unused_block(block)
+    body = "".join(items[k] for k in sorted(items, key=str.lower))
+    if blocks:
+        text = text[:blocks[0][0]] + body + text[blocks[-1][1]:]
+    else:
+        m = re.search(r"^images:.*\n", text, re.M)
+        text = text[:m.end()] + body + text[m.end():]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_text(path, text)
+    return path.relative_to(ROOT).as_posix()
+
+
+def keep_if_unused(universe, src, block):
+    """Own artwork that no entity of the universe uses any more keeps its metadata in unused.yaml.
+    Returns the path of unused.yaml if it was written."""
+    if not is_artwork(src):
+        return None
+    for path, _u, _e in entity_files(universe):
+        t = read_text(path)
+        if any(block_field(t[bs:be], "src") == src for bs, be in image_blocks(t)[0]):
+            return None
+    return unused_upsert(universe, block)
+
+
 def bump_changed(text):
     if re.search(r"^changed:", text, re.M):
         return re.sub(r"^changed:.*$", f"changed: {TODAY}", text, count=1, flags=re.M)
@@ -278,7 +371,7 @@ def cmd_inventory(args):
     reg = load_register()
     rows = []
     undecided = {}
-    counts = {"keep": 0, "replace": 0, "ask": 0}
+    counts = {"keep": 0, "remove": 0, "ask": 0}
     for info, universe, entity in entity_files(args.universe):
         for i, img in enumerate(load_images(info), start=1):
             pol, why = policy_for(img, reg)
@@ -291,9 +384,9 @@ def cmd_inventory(args):
     for r in rows:
         print(f"[{r[0]:7}] {r[1]} / {r[2]} #{r[3]:<2} {r[4]:35} {str(r[5])[:22]:22} {r[6]}")
     print()
-    print(f"total: keep {counts['keep']}, replace {counts['replace']}, ask {counts['ask']}")
+    print(f"total: keep {counts['keep']}, remove {counts['remove']}, ask {counts['ask']}")
     if undecided:
-        print("\nundecided hosts (decide with: images.py source --host H --policy keep|replace):")
+        print("\nundecided hosts (decide with: image-mgmt.py source --host H --policy keep|remove):")
         for host, refs in sorted(undecided.items(), key=lambda kv: -len(kv[1])):
             sug = reg.get(host, {}).get("suggested", "")
             print(f"  {host:35} {len(refs):3} images" + (f"   suggested: {sug}" if sug else ""))
@@ -311,33 +404,33 @@ def cmd_source(args):
     print(f"{args.host}: {args.policy}")
 
 
-
-def drop_orphaned_proxy(old_src):
-    """Delete the proxy copy of old_src if no info.yaml references it any more. Returns old_src or ""."""
-    if not old_src.startswith("/proxy/"):
+def drop_orphaned_proxy(src):
+    """Delete the proxy copy of src if no info.yaml references it any more. Returns src or ""."""
+    if not src.startswith("/proxy/"):
         return ""
-    if any(old_src in read_text(p) for p, _u, _e in entity_files()):
+    if any(src in read_text(p) for p, _u, _e in entity_files()):
         return ""
-    old_file = DATA / old_src.lstrip("/")
-    if not old_file.exists():
+    file = DATA / src.lstrip("/")
+    if not file.exists():
         return ""
-    old_file.unlink()
-    d = old_file.parent
+    file.unlink()
+    d = file.parent
     while d != DATA / "proxy" and d.exists() and not any(d.iterdir()):
         d.rmdir()
         d = d.parent
-    return old_src
+    return src
 
 
 def cmd_remove(args):
-    """Remove an image block without replacement, here and (with --everywhere) in all other entities."""
+    """Remove an image block, here and (with --everywhere) in all other entities."""
     info, universe = resolve_entity(args.entity)
     text = read_text(info)
-    blocks, indent = image_blocks(text)
+    blocks, _indent = image_blocks(text)
     if not 1 <= args.index <= len(blocks):
         die(f"index {args.index} out of range, entity has {len(blocks)} image blocks")
     s0, e0 = blocks[args.index - 1]
-    old_src = block_field(text[s0:e0], "src")
+    block = text[s0:e0]
+    src = block_field(block, "src")
     touched = []
     for path, _u, _e in entity_files():
         if path != info and not args.everywhere:
@@ -346,37 +439,38 @@ def cmd_remove(args):
         bl, _ind = image_blocks(t)
         changed = False
         for bs, be in reversed(bl):
-            if block_field(t[bs:be], "src") == old_src:
+            if block_field(t[bs:be], "src") == src:
                 t = t[:bs] + t[be:]
                 changed = True
         if changed:
             write_text(path, bump_changed(t))
             touched.append(path.relative_to(ROOT).as_posix())
-    removed = drop_orphaned_proxy(old_src)
-    print(f"removed: {old_src}")
+    kept = keep_if_unused(universe, src, block)
+    if kept:
+        touched.append(kept)
+    removed = drop_orphaned_proxy(src)
+    print(f"removed: {src}")
     for tpath in touched:
         print(f"updated: {tpath}")
     if removed:
         print(f"deleted: data{removed}")
 
 
-def cmd_apply(args):
+def cmd_add(args):
+    """Store a file as artwork of the universe and insert its image block into the entity."""
     info, universe = resolve_entity(args.entity)
     text = read_text(info)
     blocks, indent = image_blocks(text)
-    if not args.insert and not 1 <= args.index <= len(blocks):
-        die(f"index {args.index} out of range, entity has {len(blocks)} image blocks")
-    if args.insert:
-        if not 0 <= args.index - 1 <= len(blocks):
-            die(f"insert position {args.index} out of range (1..{len(blocks) + 1})")
-        old_src, tags = "", args.tags or ""
+    index = args.index if args.index is not None else len(blocks) + 1
+    if not 1 <= index <= len(blocks) + 1:
+        die(f"position {index} out of range (1..{len(blocks) + 1})")
+    if blocks:
+        pos = blocks[index - 1][0] if index <= len(blocks) else blocks[-1][1]
     else:
-        s, e = blocks[args.index - 1]
-        old_block = text[s:e]
-        old_src = block_field(old_block, "src")
-        tags = args.tags or block_field(old_block, "tags")
-        if not old_src:
-            die("could not read src of the image block")
+        m = re.search(r"^images:\s*(#.*)?$", text, re.M)
+        if not m:
+            die("entity has no images: key")
+        pos = m.end() + 1
 
     # convert and store artwork
     from PIL import Image
@@ -385,9 +479,8 @@ def cmd_apply(args):
         src_file = ROOT / src_file
     if not src_file.exists():
         die(f"file not found: {args.file}")
-    uslug = slugify(universe)
     slug = slugify(args.slug or args.text)
-    dest_dir = ARTWORK / uslug
+    dest_dir = artwork_dir(universe)
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest = dest_dir / f"{slug}.jpg"
     n = 2
@@ -396,45 +489,14 @@ def cmd_apply(args):
         n += 1
     im = Image.open(src_file).convert("RGB")
     im.save(dest, "JPEG", quality=80, optimize=True, progressive=True)
-    new_src = f"/artwork/{uslug}/{dest.name}"
+    src = artwork_url(universe) + dest.name
 
-    touched = []
-    if args.insert:
-        # insert a new block at position index (1 = first) in this entity only
-        if blocks:
-            pos = blocks[args.index - 1][0] if args.index - 1 < len(blocks) else blocks[-1][1]
-        else:
-            m = re.search(r"^images:\s*(#.*)?$", text, re.M)
-            if not m:
-                die("entity has no images: key")
-            pos = m.end() + 1
-        text = text[:pos] + render_block(indent, new_src, args.text, tags, args.prompt) + text[pos:]
-        write_text(info, bump_changed(text))
-        touched.append(info.relative_to(ROOT).as_posix())
-    # replace in the entity and in every other info.yaml that uses the same old src
-    for path, _u, _e in entity_files():
-        if args.insert:
-            break
-        t = read_text(path)
-        bl, ind = image_blocks(t)
-        changed = False
-        for bs, be in reversed(bl):
-            b = t[bs:be]
-            if block_field(b, "src") == old_src:
-                t = t[:bs] + render_block(ind, new_src, args.text, block_field(b, "tags") or (tags if path == info else ""), args.prompt) + t[be:]
-                changed = True
-        if changed:
-            write_text(path, bump_changed(t))
-            touched.append(path.relative_to(ROOT).as_posix())
-
-    removed = "" if (args.keep_old or args.insert) else drop_orphaned_proxy(old_src)
+    text = text[:pos] + render_block(indent, src, args.text, args.tags or "", args.prompt) + text[pos:]
+    write_text(info, bump_changed(text))
 
     print(f"artwork: {dest.relative_to(ROOT).as_posix()}")
-    print(f"src:     {new_src}")
-    for tpath in touched:
-        print(f"updated: {tpath}")
-    if removed:
-        print(f"removed: data{removed}")
+    print(f"src:     {src}")
+    print(f"updated: {info.relative_to(ROOT).as_posix()}")
 
 
 def main():
@@ -447,30 +509,27 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("inventory", help="list images with their policy")
-    p.add_argument("--policy", default="replace", choices=["replace", "keep", "ask", "all"])
+    p.add_argument("--policy", default="remove", choices=["remove", "keep", "ask", "all"])
     p.add_argument("--universe")
     p.set_defaults(fn=cmd_inventory)
 
     p = sub.add_parser("source", help="record a host decision in data/image-sources.yaml")
     p.add_argument("--host", required=True)
-    p.add_argument("--policy", required=True, choices=["keep", "replace", "ask"])
+    p.add_argument("--policy", required=True, choices=["keep", "remove", "ask"])
     p.add_argument("--reason")
     p.set_defaults(fn=cmd_source)
 
-
-    p = sub.add_parser("apply", help="store an image as artwork and rewrite the yaml")
+    p = sub.add_parser("add", help="store a file as artwork and add its image block to the entity")
     p.add_argument("--entity", required=True)
-    p.add_argument("--index", required=True, type=int)
+    p.add_argument("--index", type=int, help="position of the new image, 1 = first (default: after the last one)")
     p.add_argument("--file", required=True)
     p.add_argument("--text", required=True, help="caption")
     p.add_argument("--prompt", required=True, help="final prompt, stored in the yaml")
     p.add_argument("--slug", help="file name without extension (default: from caption)")
-    p.add_argument("--keep-old", action="store_true", help="do not delete the old proxy copy")
-    p.add_argument("--insert", action="store_true", help="insert as a new image at position --index instead of replacing")
-    p.add_argument("--tags", help="tags for the block, e.g. '[main]' (default: keep the replaced block's tags)")
-    p.set_defaults(fn=cmd_apply)
+    p.add_argument("--tags", help="tags for the block, e.g. '[main]'")
+    p.set_defaults(fn=cmd_add)
 
-    p = sub.add_parser("remove", help="drop an image block without replacement")
+    p = sub.add_parser("remove", help="drop an image block")
     p.add_argument("--entity", required=True)
     p.add_argument("--index", required=True, type=int)
     p.add_argument("--everywhere", action="store_true", help="also drop the same src in all other entities")

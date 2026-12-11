@@ -11,13 +11,16 @@ public class FutrData
     public string MetricsSubfolder = "metrics";
     public string UniversesSubfolder = "universes";
     public string PowersSubfolder = "_powers";
+    public string ArtworkSubfolder = "artwork";
     public string YamlInfoFileName = "info.yaml";
     public string ReadmeFileName = "readme.md";
+    public string WantedFileName = "wanted.yaml";
 
     public Dictionary<string, Metric> Metrics = new();
     public Dictionary<string, Universe> Universes = new();
     public Dictionary<string, Civilization> Civilizations = new();
     public Dictionary<string, Power> Powers = new();
+    public List<WantedUniverse> WantedUniverses = new();
 
     public FutrData()
     {
@@ -30,6 +33,7 @@ public class FutrData
 
         LoadMetrics(Path.Combine(folderPath, MetricsSubfolder));
         LoadUniverses(Path.Combine(folderPath, UniversesSubfolder));
+        LoadWantedUniverses(Path.Combine(folderPath, UniversesSubfolder, WantedFileName));
 
         ExtractCivilizations();
         ExtractPowers();
@@ -46,6 +50,7 @@ public class FutrData
         Universes = new();
         Civilizations = new();
         Powers = new();
+        WantedUniverses = new();
     }
 
     public void Reload()
@@ -145,6 +150,23 @@ public class FutrData
         }
     }
 
+    private void LoadWantedUniverses(string filePath)
+    {
+        Log.Info($"{filePath}");
+
+        var path = FindCaseInsensitiveFile(filePath);
+        if (!DataProvider.HasData(path)) {
+            Log.Warning($"{WantedFileName} not found.");
+            return;
+        }
+
+        try {
+            WantedUniverses = WantedUniverse.ListFromYaml(DataProvider.GetData(path));
+        } catch (Exception ex) {
+            Log.Error($"{WantedFileName}: {ex.Message}");
+        }
+    }
+
     private Universe LoadUniverse(string folderPath, string universeId)
     {
         Log.Info($"{folderPath}/{universeId}");
@@ -168,7 +190,7 @@ public class FutrData
         var universeSubFolders = StructureProvider.EnumerateFolders(universeFolderPath);
         foreach (var universeSubPath in universeSubFolders) {
             var civilizationId = Path.GetFileName(universeSubPath).Trim();
-            if (civilizationId.StartsWith("_")) {
+            if (civilizationId.StartsWith("_") || civilizationId.Equals(ArtworkSubfolder, StringComparison.OrdinalIgnoreCase)) {
                 continue;
             }
 
@@ -308,6 +330,22 @@ public class FutrData
             return Universes[id];
         }
         return null;
+    }
+
+    // First-party artwork of a universe lives in data/universes/<universe>/artwork, served at /universes/<slug>/artwork/
+    public static string Slugify(string text)
+    {
+        var s = System.Text.RegularExpressions.Regex.Replace(text.ToLowerInvariant(), "[^a-z0-9]+", "-").Trim('-');
+        return s == "" ? "image" : s;
+    }
+
+    public string ArtworkFolder(Universe universe) => Path.Combine(FolderPath, UniversesSubfolder, universe.Id ?? "", ArtworkSubfolder);
+
+    public static string ArtworkUrl(Universe universe) => "/universes/" + Slugify(universe.Id ?? "") + "/artwork/";
+
+    public Universe? GetUniverseBySlug(string slug)
+    {
+        return Universes.Values.FirstOrDefault(u => Slugify(u.Id ?? "") == slug.ToLowerInvariant());
     }
 
     public Power? GetPower(string id)

@@ -6,9 +6,9 @@ date: 41000
 power: Orks
 tags: [index, new]
 images:
-  - src: /artwork/warhammer-40-000/orks-title.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-title.jpg
     text: "Ork glyph emblem"
-    link: /artwork/warhammer-40-000/orks-title.jpg
+    link: /universes/warhammer-40-000/artwork/orks-title.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -20,58 +20,58 @@ images:
     author: Games Workshop
     license: © Games Workshop
     legal: Copyrighted by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
-  - src: /artwork/warhammer-40-000/orks-street-life.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-street-life.jpg
     text: "Ork town at dusk, street life"
-    link: /artwork/warhammer-40-000/orks-street-life.jpg
+    link: /universes/warhammer-40-000/artwork/orks-street-life.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-street-level.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-street-level.jpg
     text: "Muddy street in an Ork town"
-    link: /artwork/warhammer-40-000/orks-street-level.jpg
+    link: /universes/warhammer-40-000/artwork/orks-street-level.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-market.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-market.jpg
     text: "Ork market with teef exchange"
-    link: /artwork/warhammer-40-000/orks-market.jpg
+    link: /universes/warhammer-40-000/artwork/orks-market.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-rnr.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-rnr.jpg
     text: "Ork mess hall, rest and recreation"
-    link: /artwork/warhammer-40-000/orks-rnr.jpg
+    link: /universes/warhammer-40-000/artwork/orks-rnr.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-factory.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-factory.jpg
     text: "Mekboyz workshop"
-    link: /artwork/warhammer-40-000/orks-factory.jpg
+    link: /universes/warhammer-40-000/artwork/orks-factory.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-machinery.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-machinery.jpg
     text: "Ork smelter and machinery"
-    link: /artwork/warhammer-40-000/orks-machinery.jpg
+    link: /universes/warhammer-40-000/artwork/orks-machinery.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-industrial.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-industrial.jpg
     text: "Ork scrap yard and rail depot"
-    link: /artwork/warhammer-40-000/orks-industrial.jpg
+    link: /universes/warhammer-40-000/artwork/orks-industrial.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/orks-farming.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-farming.jpg
     text: "Ork fungus farm with squig pens"
-    link: /artwork/warhammer-40-000/orks-farming.jpg
+    link: /universes/warhammer-40-000/artwork/orks-farming.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

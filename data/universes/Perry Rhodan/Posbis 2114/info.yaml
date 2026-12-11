@@ -6,31 +6,31 @@ power: Posbis
 tags: [index, new]
 order: 0
 images:
-  - src: /artwork/perry-rhodan/hundertsonnenwelt.jpg
+  - src: /universes/perry-rhodan/artwork/hundertsonnenwelt.jpg
     text: "Hundertsonnenwelt"
-    link: /artwork/perry-rhodan/hundertsonnenwelt.jpg
+    link: /universes/perry-rhodan/artwork/hundertsonnenwelt.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-1.jpg
+  - src: /universes/perry-rhodan/artwork/hundertsonnen-von-der-oberflaeche-1.jpg
     text: "Hundertsonnen von der Oberfläche 1"
-    link: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-1.jpg
+    link: /universes/perry-rhodan/artwork/hundertsonnen-von-der-oberflaeche-1.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-2.jpg
+  - src: /universes/perry-rhodan/artwork/hundertsonnen-von-der-oberflaeche-2.jpg
     text: "Hundertsonnen von der Oberfläche 2"
-    link: /artwork/perry-rhodan/hundertsonnen-von-der-oberflaeche-2.jpg
+    link: /universes/perry-rhodan/artwork/hundertsonnen-von-der-oberflaeche-2.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/perry-rhodan/hundertsonnenwelt-mit-sonnenringen.jpg
+  - src: /universes/perry-rhodan/artwork/hundertsonnenwelt-mit-sonnenringen.jpg
     text: "Hundertsonnenwelt mit Sonnenringen"
-    link: /artwork/perry-rhodan/hundertsonnenwelt-mit-sonnenringen.jpg
+    link: /universes/perry-rhodan/artwork/hundertsonnenwelt-mit-sonnenringen.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

@@ -67,6 +67,17 @@ public class SitePagesTest
 
     [TestMethod]
     [TestCategory("futr.Site")]
+    public async Task Universe_artwork_folders_serve_their_images_but_not_unused_yaml()
+    {
+        var jpg = await _client.GetAsync("/universes/warhammer-40-000/artwork/emperor-on-terras-golden-throne.jpg");
+        Assert.AreEqual(HttpStatusCode.OK, jpg.StatusCode);
+        Assert.AreEqual("image/jpeg", jpg.Content.Headers.ContentType?.MediaType);
+        Assert.AreEqual(HttpStatusCode.NotFound, (await _client.GetAsync("/universes/honorverse/artwork/unused.yaml")).StatusCode);
+        Assert.AreEqual(HttpStatusCode.NotFound, (await _client.GetAsync("/universes/no-such-universe/artwork/a.jpg")).StatusCode);
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Site")]
     public async Task A_civilization_has_the_same_symbol_on_every_page()
     {
         var symbols = new Dictionary<string, string>();

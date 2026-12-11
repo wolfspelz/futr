@@ -4,24 +4,24 @@ changed: 2026-12-06
 order: 0
 tags: [index]
 images:
-  - src: /artwork/warhammer-40-000/orks-title.jpg
+  - src: /universes/warhammer-40-000/artwork/orks-title.jpg
     text: "Ork glyph emblem"
-    link: /artwork/warhammer-40-000/orks-title.jpg
+    link: /universes/warhammer-40-000/artwork/orks-title.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: /artwork/warhammer-40-000/ork-horde-assault-on-gothic-ruins.jpg
+  - src: /universes/warhammer-40-000/artwork/ork-horde-assault-on-gothic-ruins.jpg
     text: "Ork horde assault on Gothic ruins"
-    link: /artwork/warhammer-40-000/ork-horde-assault-on-gothic-ruins.jpg
+    link: /universes/warhammer-40-000/artwork/ork-horde-assault-on-gothic-ruins.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /artwork/warhammer-40-000/blood-angels-and-orks-forgeworld-inferno.jpg
+  - src: /universes/warhammer-40-000/artwork/blood-angels-and-orks-forgeworld-inferno.jpg
     text: "Blood Angels and Orks, forge world inferno"
-    link: /artwork/warhammer-40-000/blood-angels-and-orks-forgeworld-inferno.jpg
+    link: /universes/warhammer-40-000/artwork/blood-angels-and-orks-forgeworld-inferno.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

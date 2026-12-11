@@ -5,7 +5,7 @@ namespace futr.Controllers
 {
     /// <summary>
     /// Serves files from a subfolder of the data folder. Used by the proxy folder
-    /// (local copies of external images) and the artwork folder (first-party images).
+    /// (local copies of external images), the metric drawings and the artwork folders of the universes (first-party images).
     /// </summary>
     public abstract class DataFileControllerBase : FutrControllerBase
     {

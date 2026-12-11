@@ -1,36 +1,30 @@
 title: Haven 1903 PD
 created: 2026-02-22
-changed: 2026-12-03
+changed: 2026-12-11
 order: 10
 date: 1903
 power: People's Republic of Haven
 tags: [index, new]
 images:
-  - src: /artwork/honorverse/haven-octagon.jpg
+  - src: /universes/honorverse/artwork/haven-octagon.jpg
     text: "Haven Octagon - illustration"
-    link: /artwork/honorverse/haven-octagon.jpg
+    link: /universes/honorverse/artwork/haven-octagon.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
-  - src: /artwork/honorverse/hammerhead-broadside.jpg
+  - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
     text: "Hammerhead warships in a broadside duel - illustration"
-    link: /artwork/honorverse/hammerhead-broadside.jpg
+    link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+  - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships - illustration
-    link: /artwork/honorverse/honor-beneath-manticoran-warships.jpg
+    link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /proxy/upload.wikimedia.org/wikipedia/commons/c/c7/The_Honor_Harrington_Universe.png
-    text: High-res composite Honorverse map showing Haven territory
-    link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.png
-    author: Sawa
-    license: CC BY-SA 3.0
-    legal: "https://creativecommons.org/licenses/by-sa/3.0/"
   - src: /proxy/upload.wikimedia.org/wikipedia/commons/d/d5/The_Honor_Harrington_Universe.PNG
     text: Original Honorverse map showing Haven and surrounding star nations
     link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.PNG
