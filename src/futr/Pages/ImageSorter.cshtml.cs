@@ -13,6 +13,7 @@ public class ImageSorterModel : FutrPageModel
     public List<Models.Universe> List { get; private set; } = new();
     public ImageSorter? Sorter { get; private set; }
     public List<ImageSorter.Area> Areas { get; private set; } = new();
+    public ImageSorter.Area? Unused { get; private set; }
     public string Version { get; private set; } = "";
     public bool ExpandAll { get; private set; }
 
@@ -37,6 +38,7 @@ public class ImageSorterModel : FutrPageModel
         Item = universe;
         Sorter = new ImageSorter(App.Data, universe);
         Areas = Sorter.GetAreas();
+        Unused = Sorter.GetUnusedArea();
         Version = Sorter.Version();
         ExpandAll = universe.Powers.Count <= 1 && universe.Civilizations.Count <= 1;
         return Page();

@@ -125,6 +125,27 @@ public static class ImageYaml
         return rest != "" && !Regex.IsMatch(rest, @"^[A-Za-z_][\w-]*:(\s|$)");
     }
 
+    /// <summary>Value of a scalar key of the block, e.g. text, or "" if missing.</summary>
+    public static string ReadField(Block block, string key)
+    {
+        var rx = new Regex(@"^\s*(-\s+)?" + Regex.Escape(key) + @":\s*(.*)$");
+        foreach (var line in block.Lines) {
+            var m = rx.Match(line);
+            if (m.Success) {
+                var value = Unquote(m.Groups[2].Value);
+                return m.Groups[2].Value.TrimStart().StartsWith('"') ? value.Replace("\\\"", "\"").Replace("\\\\", "\\") : value;
+            }
+        }
+        return "";
+    }
+
+    /// <summary>Double quoted YAML scalar on one line.</summary>
+    public static string Quote(string value)
+    {
+        var v = string.Join(" ", value.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries));
+        return "\"" + v.Replace("\\", "\\\\").Replace("\"", "\\\"") + "\"";
+    }
+
     private static string Unquote(string value)
     {
         var v = value.Trim();
@@ -216,17 +237,19 @@ public static class ImageYaml
     }
 
     /// <summary>
-    /// Replaces the images: list with the given blocks. The first block becomes the main image.
+    /// Replaces the images: list with the given blocks. The first block becomes the main image,
+    /// unless firstIsMain is false, then no block is main. An empty list removes the section,
+    /// unless keepEmpty is true, then it becomes "images: []".
     /// Returns the text unchanged if nothing differs, otherwise with the changed date set to today.
     /// </summary>
-    public static string SetImages(string text, IList<Block> blocks, string today)
+    public static string SetImages(string text, IList<Block> blocks, string today, bool firstIsMain = true, bool keepEmpty = false)
     {
         var lines = SplitLines(text, out var newline);
         var section = Parse(lines);
 
         var body = new List<string>();
         for (var i = 0; i < blocks.Count; i++) {
-            var block = SetMain(Reindent(blocks[i], section.Indent), i == 0);
+            var block = SetMain(Reindent(blocks[i], section.Indent), firstIsMain && i == 0);
             body.AddRange(block.Lines);
         }
 
@@ -236,6 +259,8 @@ public static class ImageYaml
             if (blocks.Count > 0) {
                 var header = HeaderRx.Match(lines[section.Start]).Groups[1].Success ? "images:" : lines[section.Start];
                 result.InsertRange(section.Start, new[] { header }.Concat(section.Prefix).Concat(body));
+            } else if (keepEmpty) {
+                result.Insert(section.Start, "images: []");
             }
         } else if (blocks.Count > 0) {
             result.InsertRange(InsertPosition(lines), new[] { "images:" }.Concat(body));

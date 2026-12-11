@@ -18,7 +18,8 @@
     void RenderArea(ImageSorter.Area area, bool collapsed)
     {
         var first = area.Images.FirstOrDefault();
-        <section class="isort-area @(collapsed ? "collapsed" : null)" data-key="@area.Key">
+        var unused = area.Key == ImageSorter.UnusedKey;
+        <section class="isort-area @(collapsed ? "collapsed" : null) @(unused ? "isort-unused" : null)" data-key="@area.Key" id="@(unused ? "isort-unused" : null)">
             <header>
                 <button type="button" class="isort-toggle" aria-expanded="@(collapsed ? "false" : "true")">
                     <span class="isort-caret" aria-hidden="true"></span>
@@ -29,7 +30,9 @@
                     <img class="isort-peek" src="@first.Src" alt="" loading="lazy" />
                 }
                 <span class="isort-count">@area.Images.Count</span>
-                <a class="isort-open" href="@EntityUrl(area)" target="_blank" title="Seite öffnen">↗</a>
+                @if (!unused) {
+                    <a class="isort-open" href="@EntityUrl(area)" target="_blank" title="Seite öffnen">↗</a>
+                }
             </header>
             <div class="isort-grid">
                 @foreach (var image in area.Images) {
@@ -92,12 +95,13 @@
         .isort-civs { margin-left: 22px; padding: 10px 0 0 12px; border-left: 1px solid var(--line); }
         .isort-civs > .isort-area:last-child { margin-bottom: 0; }
         .isort-label { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin: 4px 0 6px; }
-        .isort-trash { border: 1px dashed var(--red-stamp); margin-top: 6px; }
-        .isort-trash header { color: var(--red-stamp); border-bottom-color: var(--red-stamp); padding: 6px 10px; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: .14em; text-transform: uppercase; }
-        .isort-trash .isort-grid { min-height: 70px; }
-        .isort-trash .isort-grid:empty::after { content: "Hierher ziehen = aus dem Bereich entfernen (die Datei bleibt in data/artwork)"; min-height: 50px; color: var(--red-stamp); border-color: var(--red-stamp); }
-        .isort-trash .isort-grid > .isort-tile:first-child { border: 1px solid var(--ink-faint); padding: 3px; box-shadow: none; }
-        .isort-trash .isort-grid > .isort-tile:first-child .isort-main { display: none; }
+        .isort-unused { border: 1px dashed var(--ink-dim); margin-top: 16px; }
+        .isort-unused .isort-kind { color: var(--ink-dim); }
+        .isort-unused .isort-title { font-weight: 400; color: var(--ink-dim); }
+        .isort-unused .isort-grid { min-height: 70px; }
+        .isort-unused .isort-grid:empty::after { content: "Hierher ziehen = aus dem Bereich entfernen. Von hier in einen Bereich ziehen = wieder verwenden"; min-height: 50px; }
+        .isort-unused .isort-grid > .isort-tile:first-child { border: 1px solid var(--ink-faint); padding: 3px; box-shadow: none; }
+        .isort-unused .isort-grid > .isort-tile:first-child .isort-main { display: none; }
         .isort-list a { display: block; padding: 4px 0; }
     </style>
 }
@@ -139,6 +143,7 @@
             <span><b>Ziehen</b> verschiebt oder sortiert</span>
             <span><b>Strg beim Ablegen</b> kopiert (beim Start gedrückt: Original bleibt sichtbar)</span>
             <span><b>Erstes Bild</b> = Main</span>
+            <span><b>Unbenutzt</b>: herausziehen = wieder verwenden</span>
             <span><b>Auf eingeklappte Titelzeile ziehen</b> klappt vorübergehend auf</span>
             <span><span style="color:var(--pencil)">●</span> geändert</span>
         </div>
@@ -169,10 +174,7 @@
             </div>
         }
 
-        <section class="isort-trash">
-            <header>Papierkorb</header>
-            <div class="isort-grid" id="isort-trash"></div>
-        </section>
+        @{ RenderArea(Model.Unused!, false); }
     </div>
 
 }

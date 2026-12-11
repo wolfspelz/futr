@@ -11,6 +11,7 @@ data/
 ├── metrics/{MetricName}/info.yaml
 ├── proxy/{host}/{path}/{filename}          # Proxied images (see Image Proxy)
 ├── artwork/{universe-slug}/{slug}.jpg        # First-party images, generated or hand-made (see Artwork)
+├── artwork/{universe-slug}/unused.yaml       # Metadata of own images that no info.yaml uses
 ├── image-sources.yaml                      # Per-host policy: keep or replace (tools/imagegen)
 ├── image-replacement.md                    # Decisions and open list of images to replace
 └── universes/{UniverseName}/
@@ -268,6 +269,8 @@ images:
 Images we made ourselves, generated through the OpenAI Images API or hand-made, live in
 `data/artwork/{universe-slug}/{slug}.jpg` and are served at `/artwork/...` by ArtworkController.
 The proxy folder is only for copies of external URLs and keeps their path.
+
+All own images of a universe live in its artwork folder. Their metadata is either in the info.yaml of the universe, power or civilization that uses them, or, for images that no entity of the universe uses, in `data/artwork/{universe-slug}/unused.yaml` (same block format, sorted by src, no `main` tag), so captions and prompts survive without git history. The Image Sorter (localhost, `/ImageSorter`) shows these in its "Unbenutzt" area: images moved there are written to unused.yaml, images used again leave it. `imagegen.py remove` and `apply` move the metadata of artwork that becomes unused there too. The site does not read the file.
 
 Generated images carry this attribution and the prompt used:
 ```yaml

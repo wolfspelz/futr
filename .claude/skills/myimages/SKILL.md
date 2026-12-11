@@ -72,8 +72,8 @@ python tools/imagegen/imagegen.py apply --entity "data/universes/<Universe>/<Ent
 ```
 
 This converts to JPEG, writes `data/artwork/<universe-slug>/<slug>.jpg`, rewrites the image
-block in every info.yaml that used the old source, keeps the tags, bumps `changed`, and deletes
-the old proxy copy if nothing references it any more.
+block in every info.yaml that used the old source, keeps the tags, bumps `changed`, moves the metadata of replaced own artwork to
+`data/artwork/<universe-slug>/unused.yaml`, and deletes the old proxy copy if nothing references it any more.
 
 ## Step 3b: skip
 

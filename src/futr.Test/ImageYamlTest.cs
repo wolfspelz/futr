@@ -144,4 +144,36 @@ public class ImageYamlTest
         var result = ImageYaml.SetImages(text, new[] { blocks[1], blocks[0] }, Today);
         Assert.IsFalse(result.Replace("\r\n", "").Contains('\n'));
     }
+
+    [TestMethod]
+    [TestCategory("futr.ImageYaml")]
+    public void NoMain_WhenFirstIsMainFalse()
+    {
+        var text = "# unused\nimages:\n";
+        var blocks = Blocks("images:\n  - src: /a.jpg\n    tags: [main]\n  - src: /b.jpg\n");
+        var result = ImageYaml.SetImages(text, blocks, Today, firstIsMain: false);
+        Assert.AreEqual("# unused\nimages:\n  - src: /a.jpg\n  - src: /b.jpg\n", result);
+    }
+
+    [TestMethod]
+    [TestCategory("futr.ImageYaml")]
+    public void KeepEmpty_LeavesEmptyList_AndRefillWorks()
+    {
+        var text = "# unused\nimages:\n  - src: /a.jpg\n";
+        var empty = ImageYaml.SetImages(text, new List<ImageYaml.Block>(), Today, firstIsMain: false, keepEmpty: true);
+        Assert.AreEqual("# unused\nimages: []\n", empty);
+        var refilled = ImageYaml.SetImages(empty, Blocks(text), Today, firstIsMain: false, keepEmpty: true);
+        Assert.AreEqual(text, refilled);
+    }
+
+    [TestMethod]
+    [TestCategory("futr.ImageYaml")]
+    public void ReadField_And_Quote_RoundTrip()
+    {
+        var value = "A \"quoted\" back\\slash";
+        var blocks = Blocks("images:\n  - src: /a.jpg\n    text: " + ImageYaml.Quote(value) + "\n    link: plain value\n");
+        Assert.AreEqual(value, ImageYaml.ReadField(blocks[0], "text"));
+        Assert.AreEqual("plain value", ImageYaml.ReadField(blocks[0], "link"));
+        Assert.AreEqual("", ImageYaml.ReadField(blocks[0], "prompt"));
+    }
 }

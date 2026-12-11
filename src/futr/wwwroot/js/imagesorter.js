@@ -7,10 +7,10 @@
     const saveBtn = document.getElementById('isort-save');
     const discardBtn = document.getElementById('isort-discard');
     const resultBox = document.getElementById('isort-result');
-    const trash = document.getElementById('isort-trash');
     const areas = [...root.querySelectorAll('.isort-area')];
     const order = grid => [...grid.children].map(t => t.dataset.src);
     const gridOf = area => area.querySelector('.isort-grid');
+    const unused = gridOf(document.getElementById('isort-unused'));
     const initial = new Map(areas.map(a => [a, order(gridOf(a)).join('\n')]));
     const resultKey = 'futr-isort-result';
     let saving = false;
@@ -120,33 +120,35 @@
     }
 
     // Drag and drop: move, reorder, Ctrl = copy
-    [...areas.map(gridOf), trash].forEach(grid => {
+    areas.map(gridOf).forEach(grid => {
         const sortable = Sortable.create(grid, {
             group: {
                 name: 'images',
-                pull: () => (startCtrl && grid !== trash) ? 'clone' : true,
+                pull: () => (startCtrl && grid !== unused) ? 'clone' : true,
                 put: true,
             },
             animation: 150,
+            sort: grid !== unused,   // the order of Unbenutzt does not matter
             revertOnSpill: true,
             onStart: () => {
                 dragStart();
                 // Copy mode from the start: the original stays, so no reordering in its own area
-                if (startCtrl && grid !== trash) sortable.option('sort', false);
+                if (startCtrl && grid !== unused) sortable.option('sort', false);
             },
             onEnd: () => {
-                sortable.option('sort', true);
+                sortable.option('sort', grid !== unused);
                 dragEnd();
             },
             onAdd: e => {
                 const src = e.item.dataset.src;
-                const duplicate = e.to !== trash && [...e.to.children].some(t => t !== e.item && t.dataset.src === src);
+                const duplicate = [...e.to.children].some(t => t !== e.item && t.dataset.src === src);
                 const cloned = e.pullMode === 'clone';
                 if (duplicate) {
-                    if (cloned) e.item.remove();
+                    // Already in Unbenutzt: the image just leaves its area. Elsewhere: undo.
+                    if (cloned || e.to === unused) e.item.remove();
                     else e.from.insertBefore(e.item, e.from.children[e.oldIndex] || null);
                 } else {
-                    const copy = ctrl && e.from !== trash && e.to !== trash;
+                    const copy = ctrl && e.from !== unused && e.to !== unused;
                     if (copy && !cloned) copyBack(e);
                     if (!copy && cloned) e.clone.remove();
                     e.item.classList.add('changed');
@@ -186,7 +188,7 @@
                 ? 'Gespeichert, ' + data.changed.length + ' Dateien geändert:\n' + data.changed.join('\n')
                 : 'Keine Änderung in den Dateien.';
             if (data.orphaned.length) {
-                text += '\n\nNicht mehr verwendet (Dateien bleiben liegen):\n' + data.orphaned.join('\n');
+                text += '\n\nJetzt unbenutzt:\n' + data.orphaned.join('\n');
             }
             try { sessionStorage.setItem(resultKey, text); } catch (e) { }
             window.removeEventListener('beforeunload', warnUnsaved);

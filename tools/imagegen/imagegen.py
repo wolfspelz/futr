@@ -30,6 +30,8 @@ Files:
   data/image-sources.yaml      per-host policy register
   data/inbox/                  generated candidates (gitignored)
   data/artwork/<universe>/     applied first-party images, served at /artwork/...
+  data/artwork/<universe>/unused.yaml  metadata of the own images that no info.yaml uses
+                               (shared with the Image Sorter, sorted by src, no main tag)
   data/image-generation.log    one JSON line per generate/apply
 """
 
@@ -296,6 +298,71 @@ def render_block(indent, src, text, tags, prompt):
     return "\n".join(lines) + "\n"
 
 
+def unused_header(universe):
+    # same text as ImageSorter.UnusedHeader in src/futr/ImageSorter.cs
+    return (f"# Unused images of the universe {universe}: in no info.yaml of the universe, its powers or civilizations.\n"
+            "# Kept by the Image Sorter and tools/imagegen/imagegen.py. The site does not read this file.\n"
+            "images:\n")
+
+
+def unused_block(block):
+    """An image block as unused.yaml stores it: item indent of two spaces, no main tag."""
+    lines = block.rstrip("\n").split("\n")
+    delta = 2 - (len(lines[0]) - len(lines[0].lstrip(" ")))
+    out = []
+    for ln in lines:
+        if ln.strip():
+            lead = len(ln) - len(ln.lstrip(" "))
+            ln = " " * delta + ln if delta >= 0 else ln[min(-delta, lead):]
+        m = re.match(r"^(\s*(?:- )?)tags:\s*\[(.*)\]\s*$", ln)
+        if m:
+            tags = [t.strip().strip("\"'") for t in m.group(2).split(",")]
+            tags = [t for t in tags if t and t != "main"]
+            if not tags and "-" not in m.group(1):
+                continue
+            ln = f"{m.group(1)}tags: [{', '.join(tags)}]"
+        out.append(ln)
+    return "\n".join(out) + "\n"
+
+
+def unused_upsert(universe, block):
+    """Store an image block in data/artwork/<universe-slug>/unused.yaml, replacing an entry with the same src."""
+    path = ARTWORK / slugify(universe) / "unused.yaml"
+    text = read_text(path) if path.exists() else unused_header(universe)
+    if not text.endswith("\n"):
+        text += "\n"
+    text = re.sub(r"^images:\s*\[\s*\]", "images:", text, count=1, flags=re.M)  # an emptied list stays as "images: []"
+    if not re.search(r"^images:.*\n", text, re.M):
+        text += "images:\n"
+    blocks, _indent = image_blocks(text)
+    items = {}
+    for s, e in blocks:
+        b = text[s:e]
+        items[block_field(b, "src")] = b if b.endswith("\n") else b + "\n"
+    items[block_field(block, "src")] = unused_block(block)
+    body = "".join(items[k] for k in sorted(items, key=str.lower))
+    if blocks:
+        text = text[:blocks[0][0]] + body + text[blocks[-1][1]:]
+    else:
+        m = re.search(r"^images:.*\n", text, re.M)
+        text = text[:m.end()] + body + text[m.end():]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_text(path, text)
+    return path.relative_to(ROOT).as_posix()
+
+
+def keep_if_unused(universe, src, block):
+    """Own artwork that no entity of the universe uses any more keeps its metadata in unused.yaml.
+    Returns the path of unused.yaml if it was written."""
+    if not src.startswith("/artwork/"):
+        return None
+    for path, _u, _e in entity_files(universe):
+        t = read_text(path)
+        if any(block_field(t[bs:be], "src") == src for bs, be in image_blocks(t)[0]):
+            return None
+    return unused_upsert(universe, block)
+
+
 def bump_changed(text):
     if re.search(r"^changed:", text, re.M):
         return re.sub(r"^changed:.*$", f"changed: {TODAY}", text, count=1, flags=re.M)
@@ -503,7 +570,8 @@ def cmd_remove(args):
     if not 1 <= args.index <= len(blocks):
         die(f"index {args.index} out of range, entity has {len(blocks)} image blocks")
     s0, e0 = blocks[args.index - 1]
-    old_src = block_field(text[s0:e0], "src")
+    old_block = text[s0:e0]
+    old_src = block_field(old_block, "src")
     touched = []
     for path, _u, _e in entity_files():
         if path != info and not args.everywhere:
@@ -518,6 +586,9 @@ def cmd_remove(args):
         if changed:
             write_text(path, bump_changed(t))
             touched.append(path.relative_to(ROOT).as_posix())
+    kept = keep_if_unused(universe, old_src, old_block)
+    if kept:
+        touched.append(kept)
     removed = drop_orphaned_proxy(old_src)
     log({"op": "remove", "entity": str(info.parent.relative_to(ROOT)), "index": args.index,
          "old_src": old_src, "touched": touched, "removed_proxy": removed})
@@ -594,6 +665,10 @@ def cmd_apply(args):
         if changed:
             write_text(path, bump_changed(t))
             touched.append(path.relative_to(ROOT).as_posix())
+
+    kept = None if args.insert else keep_if_unused(universe, old_src, old_block)
+    if kept:
+        touched.append(kept)
 
     removed = "" if (args.keep_old or args.insert) else drop_orphaned_proxy(old_src)
 
