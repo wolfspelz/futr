@@ -1,6 +1,6 @@
 title: Manticore 1903 PD
 created: 2026-02-04
-changed: 2026-12-10
+changed: 2026-12-11
 order: 0
 date: 1903
 power: Star Kingdom of Manticore
@@ -54,6 +54,12 @@ images:
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+  - src: /proxy/upload.wikimedia.org/wikipedia/commons/c/c7/The_Honor_Harrington_Universe.png
+    text: High-res composite Honorverse map showing Haven territory
+    link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.png
+    author: Sawa
+    license: CC BY-SA 3.0
+    legal: "https://creativecommons.org/licenses/by-sa/3.0/"
   - src: /artwork/honorverse/manticore-1903-cutter-bay.jpg
     text: "Deck crew inspect a naval cutter in an enclosed boat bay - illustration"
     link: /artwork/honorverse/manticore-1903-cutter-bay.jpg

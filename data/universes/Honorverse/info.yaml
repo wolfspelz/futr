@@ -1,6 +1,6 @@
 title: Honorverse
 created: 2026-02-04
-changed: 2026-12-10
+changed: 2026-12-11
 order: 0
 tags: [featured, index, new]
 images:
@@ -18,12 +18,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Exactly three classic Honorverse superdreadnoughts long thick spindle hulls with blunt expanded hammerhead ends fore and aft and two impeller node bands, pale ceramic grey, banks of recessed broadside ports; one strongly resolved oblique broadside, two far smaller in depth. No wings, fins, conning towers, exhaust or battle. Long-lens fleet archive photography. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /proxy/upload.wikimedia.org/wikipedia/commons/d/d5/The_Honor_Harrington_Universe.PNG
-    text: Map of the Honorverse
-    link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.PNG
-    author: Michał Świerczek
-    license: CC BY-SA 3.0
-    legal: "Licensed under Creative Commons Attribution-ShareAlike 3.0: https://creativecommons.org/licenses/by-sa/3.0/"
   - src: /artwork/honorverse/manticore-1903-landing.jpg
     text: "Mount Royal overlooks Landing, where glass towers, floating buildings and holographic displays rise above the river - illustration"
     link: /artwork/honorverse/manticore-1903-landing.jpg
@@ -31,6 +25,12 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Edit this exact panoramic daylight photograph of Landing. Preserve the left-side historic palace hill entirely, the foreground old town, river, framing and photographic exposure. Major replacement of the city across the river on the right, removing the two classical floating strips and mushroom tower. Build a rich, densely inhabited HIGH TECHNOLOGY ANTI-GRAVITY metropolis occupying the right half from quayside all the way up near the upper edge of the frame. Dozens of distinct modern buildings in overlapping layers at river level, midair and high in sky; evoke the earlier city of slender futuristic spires and flowing arched waterfront infrastructure, now extended vertically. Brushed stainless steel exoskeletons, smoked and clear glass curtain walls reflecting sky, curved glass towers, forked needles, stacked colorful volumes, upward-flaring inhabited towers, separate asymmetrical glass-and-steel floating buildings with unmistakable daylight gaps underneath, high skybridges and a few tiny grav taxis. Distinct architecture for each district; organic irregular skyline with depth and negative spaces. Several huge luminous translucent HOLOGRAPHIC DISPLAYS, legible as holograms in a daylight photograph: a monumental coral-orange projected koi in mid-air above a shopping terrace, a cyan transit diagram floating in front of one facade with architecture visible through it, a large vertical magenta fashion portrait. Color accents in glass, enameled fins, sky gardens and the displays. Visually sumptuous and bustling, still plausible understated natural daylight illumination, haze softening distant buildings, correct shadows and reflections, fine scale details. Keep clear sightline to the palace; right side unmistakably ultra-modern, not classical villas. Full-bleed 16:9 photoreal editorial landscape photograph, no overlays on photograph."
+  - src: /proxy/upload.wikimedia.org/wikipedia/commons/d/d5/The_Honor_Harrington_Universe.PNG
+    text: Original Honorverse map showing Haven and surrounding star nations
+    link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.PNG
+    author: "Michał Świerczek"
+    license: CC BY-SA 3.0
+    legal: "https://creativecommons.org/licenses/by-sa/3.0/"
   - src: /artwork/honorverse/manticore-1903-hephaestus.jpg
     text: "Hephaestus Station and its shipyard berths above Manticore - illustration"
     link: /artwork/honorverse/manticore-1903-hephaestus.jpg
@@ -65,13 +65,6 @@ images:
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-  - src: /artwork/honorverse/manticore-1903-gravbus.jpg
-    text: "Commuters board a gravbus on a wet morning on Manticore - illustration"
-    link: /artwork/honorverse/manticore-1903-gravbus.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Street reportage, one wheel-less passenger gravbus hovering 40cm above wet pavement with separate shadow, people boarding from level platform; dignified lived-in contemporary masonry mixed with advanced civic architecture, cool early morning. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
   - src: /artwork/honorverse/manticore-1903-sphinx-harvest.jpg
     text: "Farm workers load a hovering harvest sled at the edge of a Sphinx forest - illustration"
     link: /artwork/honorverse/manticore-1903-sphinx-harvest.jpg
