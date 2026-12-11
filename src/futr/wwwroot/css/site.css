@@ -483,6 +483,7 @@ p { margin: 0 0 1em; }
   border: 1px solid var(--line); color: var(--ink-dim);
 }
 .chips span.have, .chips a.have { border-style: dashed; color: var(--ink); background-image: var(--hatch); }
+.chips a:hover, .chips a:focus-visible { border-color: var(--cyan); color: var(--cyan); background-color: rgba(143,232,255,0.07); }
 
 /* -------- Revision list (new civilizations) -------- */
 .revlist { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); }
