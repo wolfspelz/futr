@@ -19,26 +19,6 @@ namespace futr.Pages
             ("ships", "Warships"),
         };
 
-        // name on the wish list => universe id, once it exists
-        public static readonly (string Name, string? UniverseId)[] WantedUniverses = {
-            ("Star Wars", "Star Wars"),
-            ("Star Trek", "Star Trek"),
-            ("Babylon 5", "Babylon 5"),
-            ("Dune", "Dune"),
-            ("Perryversum", "Perry Rhodan"),
-            ("The Culture (Banks)", "The Culture"),
-            ("Known Space (Niven)", "Known Space"),
-            ("Honorverse", "Honorverse"),
-            ("The Verse (Firefly)", "Firefly"),
-            ("Eve Online", "Eve Online"),
-            ("Alliance–Union (C. J. Cherryh)", "Alliance-Union"),
-            ("Technic Civilization (Poul Anderson)", "Technic Civilization"),
-            ("Zones of Thought (Vernor Vinge)", "Zones of Thought"),
-            ("TRAVELLER", "Traveller"),
-            ("PANEC", "PANEC"),
-            ("Galactic Developments", "Galactic Developments"),
-        };
-
         public List<Universe> Universes { get; private set; } = new();
         public List<Civilization> Civilizations { get; private set; } = new();
         public List<Metric> Metrics { get; private set; } = new();

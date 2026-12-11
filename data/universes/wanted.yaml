@@ -1,0 +1,145 @@
+# Universes we want: wish list on the home page, in this order.
+#   name:      text of the chip
+#   universe:  folder name in data/universes; the chip links to our page once that universe exists with tag index
+#   link:      external page (Wikipedia), used as long as we do not have the universe
+#   show:      true = chip on the home page, false = only listed here
+universes:
+  - name: Star Wars
+    universe: Star Wars
+    link: https://en.wikipedia.org/wiki/Universe_of_Star_Wars
+    show: true
+  - name: Star Trek
+    universe: Star Trek
+    link: https://en.wikipedia.org/wiki/Star_Trek
+    show: true
+  - name: Babylon 5
+    universe: Babylon 5
+    link: https://en.wikipedia.org/wiki/Babylon_5
+    show: true
+  - name: Dune
+    universe: Dune
+    link: https://en.wikipedia.org/wiki/Dune_(franchise)
+    show: true
+  - name: Perryversum
+    universe: Perry Rhodan
+    link: https://en.wikipedia.org/wiki/Perry_Rhodan
+    show: true
+  - name: The Culture (Banks)
+    universe: The Culture
+    link: https://en.wikipedia.org/wiki/The_Culture
+    show: true
+  - name: Known Space (Niven)
+    universe: Known Space
+    link: https://en.wikipedia.org/wiki/Known_Space
+    show: true
+  - name: Honorverse
+    universe: Honorverse
+    link: https://en.wikipedia.org/wiki/Honorverse
+    show: true
+  - name: The Verse (Firefly)
+    universe: Firefly
+    link: https://en.wikipedia.org/wiki/Firefly_(franchise)
+    show: true
+  - name: Eve Online
+    universe: Eve Online
+    link: https://en.wikipedia.org/wiki/Eve_Online
+    show: true
+  - name: Alliance–Union (C. J. Cherryh)
+    universe: Alliance-Union
+    link: https://en.wikipedia.org/wiki/Alliance%E2%80%93Union_universe
+    show: true
+  - name: Technic Civilization (Poul Anderson)
+    universe: Technic Civilization
+    link: https://en.wikipedia.org/wiki/Poul_Anderson_bibliography#Technic_History
+    show: true
+  - name: Zones of Thought (Vernor Vinge)
+    universe: Zones of Thought
+    link: https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep#Setting
+    show: true
+  - name: TRAVELLER
+    universe: Traveller
+    link: https://en.wikipedia.org/wiki/Traveller_(role-playing_game)
+    show: true
+  - name: PANEC
+    universe: PANEC
+    show: true
+  - name: Galactic Developments
+    universe: Galactic Developments
+    link: https://www.galactic-developments.de/
+    show: true
+  - name: Alien
+    link: https://en.wikipedia.org/wiki/Alien_(franchise)
+    show: false
+  - name: Avatar
+    link: https://en.wikipedia.org/wiki/Pandora_(Avatar)
+    show: true
+  - name: Battlestar Galactica
+    link: https://en.wikipedia.org/wiki/Battlestar_Galactica
+    show: true
+  - name: Bolo
+    link: https://en.wikipedia.org/wiki/Bolo_universe
+    show: false
+  - name: CoDominium
+    link: https://en.wikipedia.org/wiki/CoDominium
+    show: false
+  - name: Fallout
+    link: https://en.wikipedia.org/wiki/Fallout_(franchise)
+    show: false
+  - name: Farscape
+    link: https://en.wikipedia.org/wiki/Farscape
+    show: true
+  - name: Foundation
+    link: https://en.wikipedia.org/wiki/Foundation_universe
+    show: true
+  - name: Gaean Reach
+    link: https://en.wikipedia.org/wiki/Gaean_Reach
+    show: false
+  - name: Humanx Commonwealth
+    link: https://en.wikipedia.org/wiki/Humanx_Commonwealth
+    show: false
+  - name: Hyperion
+    link: https://en.wikipedia.org/wiki/Hyperion_Cantos
+    show: true
+  - name: Independence Day
+    link: https://en.wikipedia.org/wiki/Independence_Day_(franchise)
+    show: false
+  - name: "Isaac's Universe"
+    link: https://en.wikipedia.org/wiki/Isaac's_Universe
+    show: false
+  - name: Lensman
+    link: https://en.wikipedia.org/wiki/Lensman_series
+    show: false
+  - name: Mass Effect
+    link: https://en.wikipedia.org/wiki/Universe_of_Mass_Effect
+    show: true
+  - name: "Orion's Arm"
+    universe: "Orion's Arm"
+    link: https://en.wikipedia.org/wiki/Orion's_Arm
+    show: true
+  - name: Predator
+    link: https://en.wikipedia.org/wiki/Predator_(franchise)
+    show: false
+  - name: Revelation Space
+    link: https://en.wikipedia.org/wiki/Revelation_Space_series
+    show: true
+  - name: Starcraft
+    link: https://en.wikipedia.org/wiki/StarCraft
+    show: false
+  - name: StarCraft II
+    link: https://en.wikipedia.org/wiki/StarCraft_II
+    show: false
+  - name: Stargate
+    link: https://en.wikipedia.org/wiki/Stargate
+    show: true
+  - name: Starship Troopers
+    link: https://en.wikipedia.org/wiki/Starship_Troopers_(franchise)
+    show: true
+  - name: TekWar
+    link: https://en.wikipedia.org/wiki/TekWar
+    show: false
+  - name: V
+    link: https://en.wikipedia.org/wiki/V_(franchise)
+    show: false
+  - name: Xeelee
+    link: https://en.wikipedia.org/wiki/Xeelee_Sequence
+    show: true

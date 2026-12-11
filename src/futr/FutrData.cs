@@ -14,11 +14,13 @@ public class FutrData
     public string ArtworkSubfolder = "artwork";
     public string YamlInfoFileName = "info.yaml";
     public string ReadmeFileName = "readme.md";
+    public string WantedFileName = "wanted.yaml";
 
     public Dictionary<string, Metric> Metrics = new();
     public Dictionary<string, Universe> Universes = new();
     public Dictionary<string, Civilization> Civilizations = new();
     public Dictionary<string, Power> Powers = new();
+    public List<WantedUniverse> WantedUniverses = new();
 
     public FutrData()
     {
@@ -31,6 +33,7 @@ public class FutrData
 
         LoadMetrics(Path.Combine(folderPath, MetricsSubfolder));
         LoadUniverses(Path.Combine(folderPath, UniversesSubfolder));
+        LoadWantedUniverses(Path.Combine(folderPath, UniversesSubfolder, WantedFileName));
 
         ExtractCivilizations();
         ExtractPowers();
@@ -47,6 +50,7 @@ public class FutrData
         Universes = new();
         Civilizations = new();
         Powers = new();
+        WantedUniverses = new();
     }
 
     public void Reload()
@@ -143,6 +147,23 @@ public class FutrData
             var universe = LoadUniverse(folderPath, universeId);
             universe.SeoName = universeId;
             Universes.Add(universeId, universe);
+        }
+    }
+
+    private void LoadWantedUniverses(string filePath)
+    {
+        Log.Info($"{filePath}");
+
+        var path = FindCaseInsensitiveFile(filePath);
+        if (!DataProvider.HasData(path)) {
+            Log.Warning($"{WantedFileName} not found.");
+            return;
+        }
+
+        try {
+            WantedUniverses = WantedUniverse.ListFromYaml(DataProvider.GetData(path));
+        } catch (Exception ex) {
+            Log.Error($"{WantedFileName}: {ex.Message}");
         }
     }
 

@@ -125,12 +125,14 @@
         <span class="label">Hatched = already surveyed</span>
     </div>
     <div class="chips">
-        @foreach (var (name, universeId) in IndexModel.WantedUniverses) {
-            var universe = universeId != null ? Model.App.Data.GetUniverse(universeId) : null;
+        @foreach (var wanted in Model.App.Data.WantedUniverses.Where(w => w.Show)) {
+            var universe = wanted.UniverseId != "" ? Model.App.Data.GetUniverse(wanted.UniverseId) : null;
             if (universe != null && universe.Tags.Contains(Ui.IndexTag)) {
-                <a class="have" href="@Ui.UniverseUrl(universe)">@name</a>
+                <a class="have" href="@Ui.UniverseUrl(universe)">@wanted.Name</a>
+            } else if (wanted.Link != "") {
+                <a href="@wanted.Link" target="_blank" rel="noopener">@wanted.Name</a>
             } else {
-                <span>@name</span>
+                <span>@wanted.Name</span>
             }
         }
     </div>

@@ -11,14 +11,16 @@ data/
 ├── metrics/{MetricName}/info.yaml
 ├── proxy/{host}/{path}/{filename}          # Proxied images (see Image Proxy)
 ├── image-sources.yaml                      # Per-host policy: keep or remove (tools/image-mgmt)
-└── universes/{UniverseName}/
-    ├── info.yaml
-    ├── artwork/{slug}.jpg                  # First-party images, generated or hand-made (see Artwork)
-    ├── artwork/unused.yaml                 # Metadata of own images that no info.yaml uses
-    ├── _powers/{PowerName}/info.yaml
-    └── {CivilizationName}/
+└── universes/
+    ├── wanted.yaml                         # Universes we want, home page list (show: true = chip)
+    └── {UniverseName}/
         ├── info.yaml
-        └── {MetricName}/info.yaml  (datapoint)
+        ├── artwork/{slug}.jpg                  # First-party images, generated or hand-made (see Artwork)
+        ├── artwork/unused.yaml                 # Metadata of own images that no info.yaml uses
+        ├── _powers/{PowerName}/info.yaml
+        └── {CivilizationName}/
+            ├── info.yaml
+            └── {MetricName}/info.yaml  (datapoint)
 ```
 
 ## Naming Conventions
