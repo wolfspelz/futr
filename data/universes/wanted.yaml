@@ -28,11 +28,11 @@ universes:
     universe: The Culture
     link: https://en.wikipedia.org/wiki/The_Culture
     show: true
-  - name: Known Space (Niven)
+  - name: Ringworld (Niven)
     universe: Known Space
     link: https://en.wikipedia.org/wiki/Known_Space
     show: true
-  - name: Honorverse
+  - name: Honorverse (Weber)
     universe: Honorverse
     link: https://en.wikipedia.org/wiki/Honorverse
     show: true
@@ -44,15 +44,15 @@ universes:
     universe: Eve Online
     link: https://en.wikipedia.org/wiki/Eve_Online
     show: true
-  - name: Alliance–Union (C. J. Cherryh)
+  - name: Alliance–Union (Cherryh)
     universe: Alliance-Union
     link: https://en.wikipedia.org/wiki/Alliance%E2%80%93Union_universe
     show: true
-  - name: Technic Civilization (Poul Anderson)
+  - name: Technic Civilization (Anderson)
     universe: Technic Civilization
     link: https://en.wikipedia.org/wiki/Poul_Anderson_bibliography#Technic_History
     show: true
-  - name: Zones of Thought (Vernor Vinge)
+  - name: Zones of Thought (Vinge)
     universe: Zones of Thought
     link: https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep#Setting
     show: true
@@ -79,33 +79,21 @@ universes:
   - name: Bolo
     link: https://en.wikipedia.org/wiki/Bolo_universe
     show: false
-  - name: CoDominium
+  - name: CoDominium (Pournelle)
     link: https://en.wikipedia.org/wiki/CoDominium
-    show: false
-  - name: Fallout
-    link: https://en.wikipedia.org/wiki/Fallout_(franchise)
     show: false
   - name: Farscape
     link: https://en.wikipedia.org/wiki/Farscape
     show: true
-  - name: Foundation
+  - name: Foundation (Asimov)
     link: https://en.wikipedia.org/wiki/Foundation_universe
     show: true
-  - name: Gaean Reach
-    link: https://en.wikipedia.org/wiki/Gaean_Reach
-    show: false
   - name: Humanx Commonwealth
     link: https://en.wikipedia.org/wiki/Humanx_Commonwealth
-    show: false
+    show: true
   - name: Hyperion
     link: https://en.wikipedia.org/wiki/Hyperion_Cantos
     show: true
-  - name: Independence Day
-    link: https://en.wikipedia.org/wiki/Independence_Day_(franchise)
-    show: false
-  - name: "Isaac's Universe"
-    link: https://en.wikipedia.org/wiki/Isaac's_Universe
-    show: false
   - name: Lensman
     link: https://en.wikipedia.org/wiki/Lensman_series
     show: false
@@ -122,7 +110,7 @@ universes:
   - name: Revelation Space
     link: https://en.wikipedia.org/wiki/Revelation_Space_series
     show: true
-  - name: Starcraft
+  - name: StarCraft
     link: https://en.wikipedia.org/wiki/StarCraft
     show: false
   - name: StarCraft II
@@ -142,4 +130,46 @@ universes:
     show: false
   - name: Xeelee
     link: https://en.wikipedia.org/wiki/Xeelee_Sequence
+    show: true
+  - name: Bobiverse
+    link: https://de.wikipedia.org/wiki/Bobiverse
+    show: true
+  - name: Koloniewelten (Galax Acheronian)
+    link: http://www.acheronian.de/
+    show: true
+  - name: Halo
+    link: https://en.wikipedia.org/wiki/Halo_(franchise)
+    show: true
+  - name: " Hitchhiker's Guide"
+    link: https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy
+    show: true
+  - name: Doctor Who
+    link: https://en.wikipedia.org/wiki/Doctor_Who
+    show: true
+  - name: Children of Time
+    link: https://en.wikipedia.org/wiki/Children_of_Time_(novel)
+    show: true
+  - name: Eclipse Phase
+    link: https://en.wikipedia.org/wiki/Eclipse_Phase
+    show: true
+  - name: Transhuman Space
+    link: https://en.wikipedia.org/wiki/Transhuman_Space
+    show: true
+  - name: Killjoys
+    link: https://en.wikipedia.org/wiki/Killjoys
+    show: true
+  - name: The Orville
+    link: https://en.wikipedia.org/wiki/The_Orville
+    show: true
+  - name: Andromeda
+    link: https://en.wikipedia.org/wiki/Andromeda_(TV_series)
+    show: true
+  - name: Jupiter Ascending
+    link: https://en.wikipedia.org/wiki/Jupiter_Ascending
+    show: true
+  - name: Imperial Radch
+    link: https://en.wikipedia.org/wiki/Ancillary_Justice
+    show: true
+  - name: Uplift
+    link: https://en.wikipedia.org/wiki/Uplift_Universe
     show: true
