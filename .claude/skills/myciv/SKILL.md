@@ -94,6 +94,11 @@ Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
 ### Step 6: Implementation (only after the signal)
 **No images.** This skill does not research, download, create or present images, and does not run the Image Selector. Images and the emblem of a civilization come later from the user as a separate image package. Write no `images:` key into new files and leave existing `images:` lists untouched.
 
+0. **Featured question (REQUIRED, never skip)**: before any file is written, ask the user with the AskUserQuestion tool, as a question of its own in the session:
+   "Should the new civilization be featured, so that it appears on the tiles of the start page?"
+   - Ask it every time, also when the answer seems obvious and also when the universe already exists. Do not assume an answer, do not fold it into another question or into a text paragraph, and do not continue with the implementation before the user has answered.
+   - The tiles on the start page are universe tiles (`Index.cshtml` shows universes with the `featured` tag). Yes: add `featured` to the `tags` of the universe info.yaml (new universe: `tags: [index, new, featured]`; existing universe: add it and update `changed`) and to the tags of the civilization. No: no `featured` tag, an existing one stays as it is.
+   - A featured universe without images shows an empty tile until the user's image package arrives. Say this in the question.
 1. Write the readme texts for universe (if new), power (if new) and civilization, and the readme of each datapoint (how the value was derived). See Writing Style.
 2. Gather links to official/wiki pages for the `links` fields.
 3. **Metric symbols**: metrics carry SVG symbols that are chosen from the datapoint value (`symbols:` in `data/metrics/{Metric}/info.yaml`, see `data/metrics/readme.md`). Nothing has to be drawn per civilization, and the small symbol of a civilization in tables is assigned automatically from its datapoints. But check the wording of text values against the `words` patterns of the metric, first match wins:
@@ -291,4 +296,5 @@ For any civilization, try to find data on:
 - **No images**: the skill adds none (see Step 6)
 - **No files before the signal** (see Step 5)
 - **New universes and civilizations MUST have `tags: [index, new]`**
+- **The featured question was asked with AskUserQuestion and answered** (see Step 6)
 - **All info.yaml files MUST have `created` and `changed` dates** (see content.md Timestamps)
