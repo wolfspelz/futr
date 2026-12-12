@@ -1,0 +1,29 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 10.3e9
+min: 10.2e9
+max: 15.3e9
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://babylon5.fandom.com/wiki/Earth
+    text: "The Babylon Project - Earth"
+  - link: https://babylon5.fandom.com/wiki/Proxima_III
+    text: "The Babylon Project - Proxima III (130 million inhabitants)"
+  - link: https://babylon5.fandom.com/wiki/Orion_VII
+    text: "The Babylon Project - Orion VII (60 million inhabitants)"
+  - link: https://babylon5.fandom.com/wiki/Mars
+    text: "The Babylon Project - Mars"
+readme: |
+  Sum of the known worlds: Earth 10 billion, Proxima III 130 million, Orion VII 60 million, Mars a few million, and roughly 100 million for all other colonies, stations and outposts together. That gives 10.3 billion.
+
+  Earth's 10 billion is a figure from the 2260s. It is used for 2245 as well, because the losses of the Minbari war (about 250,000 dead) do not change it.
+
+  # Range
+
+  Min 10.2 billion: Earth plus the two large colonies and nothing else.
+
+  Max 15.3 billion: the Alliance as a whole is given as about 15 billion in 2258. If that number is right and not a rounding of a much smaller one, some five billion people live outside the worlds listed here. However, the population numbers of colony worlds is given in the millions, no adding up to 5 billion. 

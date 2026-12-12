@@ -8,7 +8,7 @@ argument-hint: [civilization-spec]
 
 Research and add a new civilization (power at a point in time) to the FUTR database.
 
-**IMPORTANT: At the start of every session, read `.claude/rules/content.md` for YAML schemas, directory structure, naming conventions, and image policies.**
+**IMPORTANT: At the start of every session, read `.claude/rules/content.md` for YAML schemas, directory structure, and naming conventions.**
 
 ## Input
 The user provides a **civilization specification** - a hint at universe, power, and time frame.
@@ -22,7 +22,7 @@ Examples: "Andorians from Star Trek at Federation founding", "Galactic Empire at
 3. Identify: Universe, Power, Civilization name, Date
 4. Check if the universe/power already exists in `data/universes/`
 5. Ask clarifying questions if the specification is ambiguous
-6. Ask the user which language all texts (readme fields, descriptions, image captions) should be written in (e.g., English or German)
+6. Ask the user which language all texts (readme fields, descriptions) should be written in (e.g., English or German)
 7. Confirm the identified civilization and language with the user
 
 ### Step 2: General Research
@@ -41,14 +41,22 @@ Examples: "Andorians from Star Trek at Federation founding", "Galactic Empire at
 5. **In-universe comparisons**: When sources compare to places that share real-world names (e.g., "Sol System", "Earth", "Mars"), assume they refer to the in-universe version at the same time period, not real-world data. Research the in-universe reference to properly contextualize the comparison.
 6. Gather reference URLs for all values
 
-### Step 4: Review
+### Step 4: Presentation and Discussion
 1. Present all proposed data in tables:
    - New metrics (if any)
    - Power info
    - Civilization info
    - **Datapoints table with comparisons** (see format below)
-2. Ask user to approve or adjust values
-3. Iterate until user is satisfied
+2. Discuss the values with the user. Adjust, recalculate and research again as often as needed, and show the changed values after each round.
+3. The discussion ends only when the user is satisfied with ALL metrics.
+
+### Step 5: Wait for the Signal (HARD STOP)
+Research, presentation and discussion (Steps 1 to 4) are strictly separate from the implementation (Step 6).
+
+- **Do NOT create or change any file under `data/` before the user gives the signal to implement.** No universe, power, civilization, metric or datapoint files, no directories, no readme drafts written to disk.
+- The signal is an explicit statement of the user that the implementation may start (e.g. "implement", "umsetzen", "leg los"). Approving or correcting a single value is NOT the signal. Silence on a value is NOT the signal. An approved plan is NOT the signal.
+- If the user seems satisfied but has not said so, ask once whether there is anything left to discuss and wait. Never decide yourself that the discussion is over.
+- End the turn after each presentation or answer and wait for the user.
 
 **Datapoints Comparison Table Format:**
 For EVERY datapoint, show comparable values from existing civilizations to help maintain consistency.
@@ -83,49 +91,26 @@ Per-person: 10^24 / 50e12 = 2e10 W/person (vs Earth 2023: 2,200 W/person = 9 mil
 Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
 ```
 
-### Step 5: Image Research & Attribution (REQUIRED)
-1. Find images (see content.md for approved sources and proxy instructions)
-   - **Try to find 5 images for each item** (universe, power, civilization). Search broadly: presskits, promotional material, key art, official wallpapers, concept art, production stills, poster art, maps, logos/emblems, key characters, ships/technology, book/media covers, battle scenes, cities/locations, flags/symbols, screenshots, fan art Creative Commons, etc.
-2. **For EVERY image, research and document all attribution fields:**
-   - `src`: Direct image URL (or `/proxy/...` path for proxied images)
-   - `text`: Caption/description for the image
-   - `link`: Source page URL for attribution (e.g., Wikimedia Commons file page, publisher page)
-   - `author`: Creator/artist name (search for the artist, e.g., book cover artists, map creators)
-   - `license`: Short identifier (e.g., "CC BY-SA 4.0", "Public Domain", "(c) Publisher" for copyrighted works)
-   - `legal`: Full license text or URL (e.g., "https://creativecommons.org/licenses/by-sa/4.0/" or "Copyrighted by [Publisher]. Used for commentary under Fair Use.")
-3. **Image description strategy (minimize image scanning):**
-   - **Always prefer metadata over scanning**: Use the image's alt attribute, filename, surrounding page text, caption, title attribute, or Wikimedia Commons file description to determine what the image shows
-   - Only scan or visually interpret an image if no textual metadata is available to describe it
-4. **Research strategy for attribution:**
-   - Wikimedia Commons: Fetch the file page to find author and license info
-   - Book covers: Search for "[book title] cover artist" - publishers like Baen often use known artists
-   - Fan wiki images: Check the file page for upload info and licensing
-   - Official art: Note the copyright holder (studio, publisher) and use Fair Use rationale
-5. **Proxy images from Wikimedia/Wikipedia** (see content.md Image Proxy section) before proceeding to selection
-6. **Use the Image Selector tool** to let the user visually pick images:
-   - Pipe the candidate images as a JSON array directly into the selector (do NOT create temp files):
-     `echo '<json array>' | python tools/imageselector/imageselector.py`
-   - Each object must have `src`, `text`, `link`, `author`, `license`, `legal`, and optionally `tags`
-   - For `/proxy/` images, ensure the files are downloaded to `data/proxy/` first so the tool can display them
-   - The tool opens a GUI grid showing all candidates. The user clicks to select/deselect, and drags to reorder. The first image becomes the tile/primary image.
-   - Parse the JSON output (stdout) as the final selected images. The output order matches the user's chosen order — use it directly for the `images:` list in info.yaml.
-   - If the tool exits with code 1, the user cancelled -- ask what they'd like to change
-7. **Only include images with complete attribution** in the image selector. If attribution is incomplete (missing author, license, or legal), do not add the image to the candidate list. Skip it silently or search for a better-attributed alternative.
-8. Write descriptions for power and civilization readme fields
-9. Gather links to official/wiki pages
+### Step 6: Implementation (only after the signal)
+**No images.** This skill does not research, download, create or present images, and does not run the Image Selector. Images and the emblem of a civilization come later from the user as a separate image package. Write no `images:` key into new files and leave existing `images:` lists untouched.
 
-### Step 6: Implementation
-1. Create directories and info.yaml files following schemas in content.md:
+1. Write the readme texts for universe (if new), power (if new) and civilization, and the readme of each datapoint (how the value was derived). See Writing Style.
+2. Gather links to official/wiki pages for the `links` fields.
+3. **Metric symbols**: metrics carry SVG symbols that are chosen from the datapoint value (`symbols:` in `data/metrics/{Metric}/info.yaml`, see `data/metrics/readme.md`). Nothing has to be drawn per civilization, and the small symbol of a civilization in tables is assigned automatically from its datapoints. But check the wording of text values against the `words` patterns of the metric, first match wins:
+   - Government: e.g. "Democratic federal republic" gives democracy, "... Alliance" or "Federation" gives federation
+   - Location: "sector", "cluster" or "region" in the text gives the cluster symbol before planet or system is tried. Write "Earth, Sol System", not "Earth, Sol System (Sector 100)"
+   - If this changes a value the user approved, tell the user.
+4. Create directories and info.yaml files following schemas in content.md:
    - `data/universes/{Universe}/info.yaml` (if new universe -- include `tags: [index, new]`)
    - `data/metrics/{NewMetric}/info.yaml` (if new metrics)
    - `data/universes/{Universe}/_powers/{Power}/info.yaml` (if new power)
    - `data/universes/{Universe}/{Civilization}/info.yaml` (include `tags: [index, new]`)
    - `data/universes/{Universe}/{Civilization}/{Metric}/info.yaml` (datapoints)
-2. **Update `showcaseMetrics` in Universe info.yaml** (REQUIRED):
+5. **Update `showcaseMetrics` in Universe info.yaml** (REQUIRED):
    - Check which metrics have datapoints across multiple civilizations in this universe
    - Update `showcaseMetrics` list to include all metrics that enable comparisons
    - Example: `showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Warships]`
-3. **Add `sources` to Universe info.yaml** (REQUIRED for new universes, update for existing):
+6. **Add `sources` to Universe info.yaml** (REQUIRED for new universes, update for existing):
    - Add a `sources` key listing ALL URLs that were valuable during research
    - Include every link that contained useful information, contributed to content generation, or informed metric values
    - Organize with comments by category (primary, wiki, Kardashev estimates, forums, etc.)
@@ -142,9 +127,9 @@ Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
        # Forums
        - https://forums.example.com/thread/123  # ship count estimates
      ```
-4. Verify all files created
-5. Check if `.claude/settings.local.json` was modified (new permissions added during research)
-6. Commit all changes together (data files + settings if modified) with message: "add {Civilization} civilization"
+7. Verify all files created
+8. Check if `.claude/settings.local.json` was modified (new permissions added during research)
+9. Do NOT commit. Commit only when the user explicitly asks for it (see CLAUDE.md).
 
 ## Writing Style
 - **All descriptions and readme texts MUST be written in present tense** (historisches Prasens / historical present), regardless of language. Example: "Das Imperium umfasst 50.000 Welten" (not "umfasste"), "The Empire controls 150 worlds" (not "controlled").
@@ -303,7 +288,7 @@ For any civilization, try to find data on:
 - Cross-check Kardashev against Earth 2023 (K=0.73) for sanity
 - Use existing metrics when possible before creating new ones
 - **Always update `showcaseMetrics`** in universe info.yaml to include all metrics with datapoints
-- Images should be from canonical/official sources when available
-- **All images MUST have complete attribution** (see content.md for required fields and approved sources)
+- **No images**: the skill adds none (see Step 6)
+- **No files before the signal** (see Step 5)
 - **New universes and civilizations MUST have `tags: [index, new]`**
 - **All info.yaml files MUST have `created` and `changed` dates** (see content.md Timestamps)

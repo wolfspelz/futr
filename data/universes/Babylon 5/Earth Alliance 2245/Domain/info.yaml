@@ -1,0 +1,15 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 10
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://www.lysator.liu.se/lurk/www.midwinter.com/lurk/guide/037.html
+    text: "The Lurker's Guide - \"And Now For a Word\" (ISN report: colonies in fourteen systems, over 250,000 war dead)"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+readme: |
+  Level 10, Multi-System: the Alliance governs colonies and outposts in about fourteen star systems. Outside the Sol system only Proxima III and Orion VII have large populations. Everything else is a small settlement, a mining site or a military base.

@@ -1,0 +1,30 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 0.89
+min: 0.86
+max: 0.92
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://babylon5.fandom.com/wiki/Earth
+    text: "The Babylon Project - Earth"
+  - link: https://babylon5.fandom.com/wiki/Earthforce
+    text: "The Babylon Project - Earthforce"
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+readme: |
+  Population for this calculation: 10e9. Estimated power: 80,000 W per person, 36 times Earth 2023 (2,200 W per person).
+
+  Total: 10e9 x 80,000 W = 8e14 W.
+  Kardashev: log10(8e14) / 10 - 0.6 = 14.90 / 10 - 0.6 = 0.89.
+
+  # Why 80 kW per person
+
+  Power comes from fusion and is cheap. Earth runs domed arcologies, orbital shipyards and heavy industry for a fleet of kilometre-long ships. Mars is being terraformed, and every colony outside Earth lives in sealed habitats. Jump gates need large amounts of power each time they open. On the other hand most people live on Earth under an open sky, which keeps the average well below that of a pure habitat society.
+
+  # Range
+
+  Min 0.86 corresponds to 40,000 W per person, max 0.92 to 160,000 W per person.

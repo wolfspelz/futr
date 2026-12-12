@@ -1,0 +1,19 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 2161
+min: 2156
+max: 2164
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://babylon5.fandom.com/wiki/Jumpgate
+    text: "The Babylon Project - Jumpgate"
+  - link: https://www.lysator.liu.se/lurk/www.midwinter.com/lurk/universe/timeline.html
+    text: "The Lurker's Guide - Timeline"
+  - link: https://de.wikipedia.org/wiki/Babylon-5-Universum
+    text: "Wikipedia (de) - Babylon-5-Universum"
+readme: |
+  Humans do not invent faster-than-light travel. A Centauri patrol finds Earth in 2156 (min). In 2161 the Alliance negotiates access to the Centauri jump gates, and from then on human ships travel between stars. This is the value. In 2164 the first colony outside the Sol system is founded on Proxima III (max).

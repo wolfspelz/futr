@@ -1,0 +1,23 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 50
+min: 30
+max: 100
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://babylon5.fandom.com/wiki/Proxima_III
+    text: "The Babylon Project - Proxima III (130 million inhabitants)"
+  - link: https://babylon5.fandom.com/wiki/Orion_VII
+    text: "The Babylon Project - Orion VII (60 million inhabitants)"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+readme: |
+  Diameter in light-years. The colonies whose stars are real lie close to Sol: Proxima at 4.2 light-years, Ross 614 (Orion) at 13.4 and Vega at 25. A sphere that contains them has a radius of about 25 light-years, a diameter of 50.
+
+  Deneb IV is ignored. The real Deneb is about 2,600 light-years away, far outside anything else the Alliance holds, so the name is taken to mean a different or much closer place.
+
+  Min 30 if Vega is an isolated outpost, max 100 if the unnamed outposts lie well beyond Vega. Travel times depend on the jump gate routes, not on the distance in normal space.

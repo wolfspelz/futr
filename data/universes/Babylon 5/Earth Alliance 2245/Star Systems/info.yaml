@@ -1,0 +1,19 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 14
+min: 10
+max: 16
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.lysator.liu.se/lurk/www.midwinter.com/lurk/guide/037.html
+    text: "The Lurker's Guide - \"And Now For a Word\" (ISN report: colonies in fourteen systems, over 250,000 war dead)"
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+readme: |
+  In 2259 the colonies and outposts of the Alliance lie in fourteen star systems. Known systems are Sol, Proxima, Orion (Ross 614), Vega, Deneb, Beta Durani and Jericho.
+
+  The same number is used for 2245. Until that year the Alliance expands quickly, then the war stops it, and the few systems added before 2259 (Tau Ceti in 2249) roughly balance what is given up. Min 10 if most of the later additions are new systems, max 16 if the war costs more systems than are regained.

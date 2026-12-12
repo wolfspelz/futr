@@ -1,0 +1,17 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: "Fusion-powered, jump-capable fleet. Jump gates and jump engines licensed from the Centauri, plasma and particle weapons, nuclear warheads. No artificial gravity. Telepaths regulated by Psi Corps."
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://babylon5.fandom.com/wiki/Earthforce
+    text: "The Babylon Project - Earthforce"
+  - link: https://babylon5.fandom.com/wiki/Jumpgate
+    text: "The Babylon Project - Jumpgate"
+  - link: https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
+    text: "The Wertzone - The Ships of Babylon 5: Military Vessels"
+readme: |
+  Summary of the technology of Earthforce and the civilian economy in 2245, as described for the Hyperion and Nova classes and the jump gate network.

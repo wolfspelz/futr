@@ -1,0 +1,33 @@
+created: 2026-12-12
+changed: 2026-12-12
+value: 500
+min: 200
+max: 1000
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Earth-Minbari_War
+    text: "The Babylon Project - Earth-Minbari War"
+  - link: https://babylon5.fandom.com/wiki/Battle_of_the_Line
+    text: "The Babylon Project - Battle of the Line"
+  - link: https://www.lysator.liu.se/lurk/www.midwinter.com/lurk/guide/037.html
+    text: "The Lurker's Guide - \"And Now For a Word\" (ISN report: colonies in fourteen systems, over 250,000 war dead)"
+  - link: https://babylon5.fandom.com/wiki/Earthforce
+    text: "The Babylon Project - Earthforce"
+  - link: https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
+    text: "The Wertzone - The Ships of Babylon 5: Military Vessels"
+  - link: https://forums.spacebattles.com/threads/babylon-5-help-statistics.246839/
+    text: "SpaceBattles - Babylon 5 statistics thread"
+readme: |
+  Capital ships only: cruisers, dreadnoughts and corvettes with their own crews. Fighters are not counted.
+
+  No fleet size is given for 2245. The estimate works backwards from the losses of the war that follows:
+
+  - About 250,000 people die in the war. Assume 200,000 of them are fleet crews, the rest marines, fighter pilots and colonists.
+  - A Hyperion heavy cruiser has a crew of about 350, a Nova dreadnought more. Take 400 per ship.
+  - 200,000 / 400 = 500 ships lost over three years.
+
+  The war destroys nearly the whole fleet, and ships built during the war are part of the losses. The fleet at the start of the war is therefore somewhat smaller than the total lost, unless a good part of the dead are not ship crews, which pushes the other way. 500 is kept as the value.
+
+  Min 200: larger crews per ship and more losses on the ground. Max 1000: many small ships with crews of 100 to 200.
