@@ -11,7 +11,8 @@ images:
       text: Le Moustier Neanderthals (Charles R. Knight, 1920)
       link: https://en.wikipedia.org/wiki/File:Neanderthal_Flintworkers_(Knight,_1920).jpg
       tags: [main]
-    - src: https://raw.githubusercontent.com/wolfspelz/futr/main/data/universes/Reality/Early%20Pleistocene/cavemenfamily.jpg
+    - src: /universes/reality/artwork/cavemen-family.jpg
+      link: /universes/reality/artwork/cavemen-family.jpg
       text: (Generated image, may be not scientifically correct)
     - src: /universes/reality/artwork/upright-walkers-on-the-east-african-savanna.jpg
       text: "Upright walkers on the East African savanna"

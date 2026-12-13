@@ -4,9 +4,9 @@ changed: 2026-12-13
 order: 0
 tags: [featured, new, index]
 images:
-    - src: https://github.com/wolfspelz/futr/raw/main/data/universes/Reality/earth-tile.jpg
+    - src: /universes/reality/artwork/earth-tile.jpg
       text: Earth
-      link: https://github.com/wolfspelz/futr/blob/main/data/universes/Reality/earth-tile.jpg
+      link: /universes/reality/artwork/earth-tile.jpg
       tags: [main]
     - src: /universes/reality/artwork/early-human-footprints-on-an-east-african-lakeshore.jpg
       text: "Early human footprints on an East African lakeshore"
@@ -71,7 +71,12 @@ images:
       license: CC BY-SA 4.0
       legal: "https://creativecommons.org/licenses/by-sa/4.0/"
       prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. 2023 ragt der Burj Khalifa aus dem Morgennebel über Dubai. Weite Luftaufnahme über Downtown Dubai bei tiefem Strahlungsnebel, goldblaues erstes Licht, der unverwechselbare Burj Khalifa mit spiralförmig zurückspringenden silbernen zylindrischen Flügeln bis zur einzigen nadelfeinen Spitze komplett oberhalb des Nebels sichtbar, deutlich kleinere Türme ringsum, blasser Horizont, realistische Dimensionen. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Die Nebeldecke isoliert die gestufte Silhouette und die lange Spitze des Turms. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
-    - https://upload.wikimedia.org/wikipedia/en/e/e6/JointEuropeanTorus_internal.jpg
+    - src: /universes/reality/artwork/humanity-kardashev-ratings.jpg
+      text: "Humanity kardashev ratings - illustration"
+      link: /universes/reality/artwork/humanity-kardashev-ratings.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
 links:
     - link: https://tvtropes.org/pmwiki/pmwiki.php/Main/RealLife
       text: RealLife (tvtropes)

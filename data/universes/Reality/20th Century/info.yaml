@@ -12,6 +12,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Um 1950 überragt das Empire State Building die Dächer von Midtown Manhattan. New York im Frühjahr 1950. Historische farbige Luftaufnahme von Nordosten, das komplette Empire State Building mit charakteristischen Rücksprüngen und kurzem originalem metallischem Luftschiffmast vor der späteren hohen Fernsehantenne, deutlich höchstes Gebäude. Wassertanks und dichte niedrige Häuserblocks, Hudson und New Jersey in der Ferne. Keine modernen Glastürme oder Twin Towers. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Der Dunst über dem Hudson lässt den gestuften Art-déco-Turm umso deutlicher hervortreten. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    tags: [main]
+  - src: /universes/reality/artwork/cooling-towers-over-belgian-polders.jpg
+    text: "Cooling towers over Belgian polders"
+    link: /universes/reality/artwork/cooling-towers-over-belgian-polders.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /universes/reality/artwork/tapping-a-blast-furnace-at-an-american-steelworks.jpg
     text: "Tapping a blast furnace at an American steelworks"
     link: /universes/reality/artwork/tapping-a-blast-furnace-at-an-american-steelworks.jpg

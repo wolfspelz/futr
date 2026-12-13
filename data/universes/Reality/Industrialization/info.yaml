@@ -13,6 +13,12 @@ images:
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Eine kleine grüne britische Dampflokomotive mit hohem Schornstein und kurzem Zug aus Abteilwagen verlässt um 1850 einen Backsteinbahnhof. Grüner Lack und roter Backstein rahmen den weißen Abdampf. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
     tags: [main]
+  - src: /universes/reality/artwork/historic-steam-engine-in-a-bobbin-mill.jpg
+    text: "Historic steam engine in a bobbin mill"
+    link: /universes/reality/artwork/historic-steam-engine-in-a-bobbin-mill.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /universes/reality/artwork/the-crystal-palace-at-the-great-exhibition-in-london-1851.jpg
     text: "The Crystal Palace at the Great Exhibition in London, 1851"
     link: /universes/reality/artwork/the-crystal-palace-at-the-great-exhibition-in-london-1851.jpg

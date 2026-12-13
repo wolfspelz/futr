@@ -33,6 +33,13 @@ images:
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+  - src: /universes/reality/artwork/inside-the-jet-tokamak-vacuum-vessel-2023.jpg
+    text: "Inside the JET tokamak vacuum vessel with its robotic arm, 2023"
+    link: /universes/reality/artwork/inside-the-jet-tokamak-vacuum-vessel-2023.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ultra-wide fisheye interior photograph inside the vacuum vessel of a nuclear fusion tokamak reactor, Joint European Torus. Massive central column lined with grey metallic beryllium and tungsten heat-shield tiles, curved toroidal chamber walls, intricate geometric metal paneling, divertor rings at the bottom, and a white-wrapped robotic remote-handling arm extending from the right. Industrial scientific photography, bright cool overhead laboratory lighting, sharp focus, high detail, metallic textures."
   - src: /universes/reality/artwork/the-international-space-station-in-orbit-2023.jpg
     text: "The International Space Station in orbit, 2023"
     link: /universes/reality/artwork/the-international-space-station-in-orbit-2023.jpg
@@ -47,6 +54,5 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Automatische Kräne bewegen 2023 im Hafen Tuas Container zwischen Schiff und Terminal. Containerreihen in Rot und Blau gliedern das weitläufige Hafenbecken. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
-  - src: https://upload.wikimedia.org/wikipedia/en/e/e6/JointEuropeanTorus_internal.jpg
 readme: |
     The world as we know it.
