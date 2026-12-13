@@ -136,6 +136,8 @@
     }
 
     @if (Model.Values.Count > 0) {
+        // the symbol column only if the metric has drawings for its values
+        var hasSymbols = Symbols.AllOf(metric).Count > 0;
         <section class="zone" id="values">
             <div class="zone-head">
                 <h2><span class="zone-no">@(zone++)</span> Civilizations</h2>
@@ -150,6 +152,9 @@
                     <thead>
                         <tr>
                             <th class="item l">Item</th>
+                            @if (hasSymbols) {
+                                <th class="sym"></th>
+                            }
                             <th class="l" data-sort>Civilization</th>
                             <th class="@(numeric ? null : "l")" data-sort>Value</th>
                             @if (numeric) {
@@ -165,6 +170,12 @@
                             var conf = Ui.ConfidenceInfo(dp.Confidence);
                             <tr data-name="@civ.Title @civ.Universe.Title">
                                 <td class="item"></td>
+                                @if (hasSymbols) {
+                                    var name = metric.Symbols.Find(dp.Value);
+                                    var symbol = name == null ? null : Symbols.Url(metric, name);
+                                    var hover = ValueFormat.Hover(dp.Value, metric);
+                                    <td class="sym">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" title="@hover" role="img" aria-label="@hover"></span>}</td>
+                                }
                                 <td class="l name"><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a></td>
                                 @if (numeric) {
                                     foreach (var (label, raw) in new[] { ("Value", dp.Value), ("Min", dp.Min), ("Max", dp.Max) }) {
