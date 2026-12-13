@@ -19,6 +19,9 @@ dotnet build futr.sln
 # Run web application (from repo root)
 dotnet run --project src/futr/futr.csproj
 
+# Run with auto-restart on code changes (VS Code task "watch")
+cd src/futr && DOTNET_WATCH_RESTART_ON_RUDE_EDIT=1 dotnet watch run --launch-profile http --non-interactive
+
 # Run all tests
 dotnet test futr.sln
 

@@ -14,6 +14,29 @@
                 "/consoleloggerparameters:NoSummary;ForceNoAlign"
             ],
             "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "watch",
+            "command": "dotnet",
+            "type": "process",
+            "args": [
+                "watch",
+                "run",
+                "--project",
+                "${workspaceFolder}/src/futr/futr.csproj",
+                "--launch-profile",
+                "http",
+                "--non-interactive"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/src/futr",
+                "env": {
+                    "DOTNET_WATCH_RESTART_ON_RUDE_EDIT": "1",
+                    "DOTNET_WATCH_SUPPRESS_LAUNCH_BROWSER": "1"
+                }
+            },
+            "isBackground": true,
+            "problemMatcher": "$msCompile"
         }
     ]
 }
