@@ -93,7 +93,53 @@
         }
     }, true);
 
+    // Detail view: a click on a tile (not a drag) opens the image at half the page width
+    // under the pointer. The next click anywhere closes it and does nothing else.
+    const detail = document.createElement('div');
+    detail.className = 'isort-detail';
+    detail.hidden = true;
+    const detailImg = detail.appendChild(document.createElement('img'));
+    detailImg.alt = '';
+    const detailCap = detail.appendChild(document.createElement('div'));
+    detailCap.className = 'isort-detail-cap';
+    document.body.appendChild(detail);
+
+    function closeDetail() {
+        detail.hidden = true;
+    }
+
+    function openDetail(tile, x, y) {
+        const place = () => {
+            if (detail.hidden) return;
+            const margin = 8;
+            const r = detail.getBoundingClientRect();
+            const clamp = (v, size, max) => Math.max(margin, Math.min(v - size / 2, max - size - margin));
+            detail.style.left = clamp(x, r.width, document.documentElement.clientWidth) + 'px';
+            detail.style.top = clamp(y, r.height, window.innerHeight) + 'px';
+            detail.style.visibility = '';
+        };
+        detailImg.onload = detailImg.onerror = place;
+        detailImg.src = tile.querySelector('img').src;
+        detailCap.textContent = tile.title;
+        detail.style.visibility = 'hidden';
+        detail.hidden = false;
+        if (detailImg.complete) place();
+    }
+
+    document.addEventListener('click', e => {
+        if (!detail.hidden) {
+            closeDetail();
+            e.preventDefault();
+            e.stopPropagation();
+            return;
+        }
+        const tile = e.target instanceof Element ? e.target.closest('.isort-tile') : null;
+        if (tile && root.contains(tile)) openDetail(tile, e.clientX, e.clientY);
+    }, true);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
+
     function dragStart() {
+        closeDetail();
         dragging = true;
         ctrl = startCtrl;
         root.classList.toggle('copy-mode', ctrl);

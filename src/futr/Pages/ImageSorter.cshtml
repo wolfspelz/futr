@@ -103,6 +103,10 @@
         .isort-unused .isort-grid > .isort-tile:first-child { border: 1px solid var(--ink-faint); padding: 3px; box-shadow: none; }
         .isort-unused .isort-grid > .isort-tile:first-child .isort-main { display: none; }
         .isort-list a { display: block; padding: 4px 0; }
+        .isort-detail { position: fixed; z-index: 50; box-sizing: border-box; width: 50vw; cursor: zoom-out; background: var(--paper-raised); border: 1px solid var(--cyan); padding: 4px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6); }
+        .isort-detail img { display: block; width: 100%; max-height: 85vh; object-fit: contain; background: var(--paper); }
+        .isort-detail-cap { font-size: 0.78rem; line-height: 1.3; color: var(--ink-dim); padding: 5px 2px 2px; }
+        .isort-detail-cap:empty { display: none; }
     </style>
 }
 
@@ -142,6 +146,7 @@
         <div class="isort-hint">
             <span><b>Ziehen</b> verschiebt oder sortiert</span>
             <span><b>Strg beim Ablegen</b> kopiert (beim Start gedrückt: Original bleibt sichtbar)</span>
+            <span><b>Klick</b> zeigt das Bild groß</span>
             <span><b>Erstes Bild</b> = Main</span>
             <span><b>Unbenutzt</b>: herausziehen = wieder verwenden</span>
             <span><b>Auf eingeklappte Titelzeile ziehen</b> klappt vorübergehend auf</span>
