@@ -15,8 +15,8 @@ public class ImageSorter
     public const string CivPrefix = "civ:";
     public const string UnusedKey = "unused";
 
-    // All own images of a universe live in data/universes/<universe>/artwork. Their metadata is either in the info.yaml of an area
-    // (universe, power, civilization) or, for images no area uses, in data/universes/<universe>/artwork/unused.yaml. The site does not read it.
+    // All own images of a universe live in data/universes/<universe>/_artwork. Their metadata is either in the info.yaml of an area
+    // (universe, power, civilization) or, for images no area uses, in data/universes/<universe>/_artwork/unused.yaml. The site does not read it.
     public const string UnusedFileName = "unused.yaml";
 
     // Same values as tools/image-mgmt/image-mgmt.py
@@ -71,7 +71,7 @@ public class ImageSorter
         return _data.FindCaseInsensitiveFile(Path.Combine(new[] { UniverseFolder }.Concat(segments).Append(_data.YamlInfoFileName).ToArray()));
     }
 
-    // First-party artwork of a universe lives in data/universes/<universe>/artwork, served at /universes/<slug>/artwork/
+    // First-party artwork of a universe lives in data/universes/<universe>/_artwork, served at /universes/<slug>/artwork/
     private string ArtworkFolder => _data.ArtworkFolder(_universe);
     private string ArtworkUrl => FutrData.ArtworkUrl(_universe);
     private string UnusedFile => Path.Combine(ArtworkFolder, UnusedFileName);

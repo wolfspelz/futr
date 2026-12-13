@@ -4,7 +4,7 @@
 # Maintained by tools/image-mgmt/image-mgmt.py. Every host not listed here is "ask".
 #
 # Images are not replaced. An image that must go is removed (image-mgmt.py remove);
-# own images are added separately to data/universes/<universe>/artwork (image-mgmt.py add).
+# own images are added separately to data/universes/<universe>/_artwork (image-mgmt.py add).
 #
 # policy:
 #   keep     source allows copying or quotation, images stay

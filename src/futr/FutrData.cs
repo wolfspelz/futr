@@ -11,7 +11,7 @@ public class FutrData
     public string MetricsSubfolder = "metrics";
     public string UniversesSubfolder = "universes";
     public string PowersSubfolder = "_powers";
-    public string ArtworkSubfolder = "artwork";
+    public string ArtworkSubfolder = "_artwork";
     public string YamlInfoFileName = "info.yaml";
     public string ReadmeFileName = "readme.md";
     public string WantedFileName = "wanted.yaml";
@@ -190,7 +190,7 @@ public class FutrData
         var universeSubFolders = StructureProvider.EnumerateFolders(universeFolderPath);
         foreach (var universeSubPath in universeSubFolders) {
             var civilizationId = Path.GetFileName(universeSubPath).Trim();
-            if (civilizationId.StartsWith("_") || civilizationId.Equals(ArtworkSubfolder, StringComparison.OrdinalIgnoreCase)) {
+            if (civilizationId.StartsWith("_")) {
                 continue;
             }
 
@@ -332,7 +332,7 @@ public class FutrData
         return null;
     }
 
-    // First-party artwork of a universe lives in data/universes/<universe>/artwork, served at /universes/<slug>/artwork/
+    // First-party artwork of a universe lives in data/universes/<universe>/_artwork, served at /universes/<slug>/artwork/
     public static string Slugify(string text)
     {
         var s = System.Text.RegularExpressions.Regex.Replace(text.ToLowerInvariant(), "[^a-z0-9]+", "-").Trim('-');

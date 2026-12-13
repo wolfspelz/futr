@@ -36,7 +36,8 @@ public class FutrDataTest
     {
         var universe = _data.GetUniverse("Warhammer 40,000");
         Assert.IsNotNull(universe);
-        Assert.IsFalse(universe.Civilizations.Keys.Any(k => k.Equals("artwork", StringComparison.OrdinalIgnoreCase)));
+        Assert.IsFalse(universe.Civilizations.Keys.Any(k => k.Contains("artwork", StringComparison.OrdinalIgnoreCase)));
+        Assert.IsTrue(Directory.Exists(_data.ArtworkFolder(universe)), _data.ArtworkFolder(universe));
         Assert.AreSame(universe, _data.GetUniverseBySlug("warhammer-40-000"));
         Assert.AreEqual("/universes/warhammer-40-000/artwork/", FutrData.ArtworkUrl(universe));
     }

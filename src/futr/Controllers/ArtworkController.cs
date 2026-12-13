@@ -4,7 +4,7 @@ namespace futr.Controllers
 {
     /// <summary>
     /// /universes/{universe-slug}/artwork/{file}: first-party images (generated or hand-made) owned by the project.
-    /// They lie in data/universes/{universe}/artwork. Only images, not unused.yaml.
+    /// They lie in data/universes/{universe}/_artwork. Only images, not unused.yaml.
     /// </summary>
     [Route("universes")]
     public class ArtworkController : DataFileControllerBase

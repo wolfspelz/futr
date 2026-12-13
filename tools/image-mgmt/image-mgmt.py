@@ -20,8 +20,8 @@ Usage (run from the repo root):
 
 Files:
   data/image-sources.yaml      per-host policy register
-  data/universes/<universe>/artwork/   first-party images, served at /universes/<slug>/artwork/...
-  data/universes/<universe>/artwork/unused.yaml  metadata of the own images that no info.yaml uses
+  data/universes/<universe>/_artwork/   first-party images, served at /universes/<slug>/artwork/...
+  data/universes/<universe>/_artwork/unused.yaml  metadata of the own images that no info.yaml uses
                                (shared with the Image Sorter, sorted by src, no main tag)
 """
 
@@ -63,7 +63,7 @@ def slugify(text):
 
 def artwork_dir(universe):
     """Folder of the first-party images of a universe (folder name as in data/universes)."""
-    return UNIVERSES / universe / "artwork"
+    return UNIVERSES / universe / "_artwork"
 
 
 def artwork_url(universe):
@@ -309,7 +309,7 @@ def unused_block(block):
 
 
 def unused_upsert(universe, block):
-    """Store an image block in data/universes/<universe>/artwork/unused.yaml, replacing an entry with the same src."""
+    """Store an image block in data/universes/<universe>/_artwork/unused.yaml, replacing an entry with the same src."""
     path = artwork_dir(universe) / "unused.yaml"
     text = read_text(path) if path.exists() else unused_header(universe)
     if not text.endswith("\n"):
