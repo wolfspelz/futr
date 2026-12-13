@@ -15,7 +15,7 @@ references:
     text: "Orion's Arm: Dyson Swarms (most inhabited systems have a power collection swarm)"
   - link: https://orionsarm.com/eg-article/466f39c59ef0c
     text: "Orion's Arm: Kardashev Scale (Terragens moving towards Type III, at least 100,000 years away)"
-editors: [anthropic-claude]
+editors: [wolfspelz]
 readme: |
   Orion's Arm gives no wattage for the Terragen Sphere. The value is calculated from canon star counts and an assumed share of harvested starlight, using Carl Sagan's formula K = (log10 P - 6) / 10 with P in watts.
 

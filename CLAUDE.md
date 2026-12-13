@@ -12,6 +12,14 @@ FUTR (Fictional Universe Taxonomy Research) collects and analyzes statistical da
 - Reality data covers all of humanity. When researching a value (largest ship, largest city, first invention), check all regions of the world (China, India, the Islamic world, Africa, the Americas and others), not only Europe and North America. Do not write "not checked" for a region, check it.
 - Fictional universes are treated on their own terms. Earth, humans and human history are not the default or the yardstick. Alien and machine civilizations get the same care as human ones.
 
+## People, Opinions and Discussion
+
+- FUTR is not a documentation project. It is about finding things out together: discussions, opinions and decisions.
+- The goal is not volume or as much data as possible, but as much interaction between people as possible. Opinions of people count.
+- Automatic scraping and generating datapoints only for the sake of quantity is discouraged.
+- All data should be looked at and approved by a human. A human is always responsible and is named in `editors` (see `.claude/rules/content.md`, section Editors and Assessed).
+- If data is nevertheless entered automatically, without review and opinion forming by a human, this MUST be marked. Such data then MUST carry the attribute `assessed`, which says whether a human assessed the entry (`assessed: <human>`) or a crawler, agent or other automaton did (`assessed: <agent-model-and-version>`, on behalf of a human or on behalf of another agent). This is marked separately, not folded into `editors`. Details: `.claude/rules/content.md`, section Editors and Assessed.
+
 ## Commits
 
 - Do NOT add "Co-Authored-By: Claude" to commit messages

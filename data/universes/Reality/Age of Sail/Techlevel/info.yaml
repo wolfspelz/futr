@@ -3,7 +3,8 @@ changed: 2026-02-09
 tags: [index]
 value: 4
 confidence: canon
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 readme: |
   TL 4 Mechanical. Gunpowder weapons, printing press, precision navigation, optics.
   Hardest tech: precision clockwork (chronometers), lenses, mechanical printing.

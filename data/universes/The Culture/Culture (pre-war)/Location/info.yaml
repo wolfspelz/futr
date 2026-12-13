@@ -7,6 +7,6 @@ order: 0
 references:
   - link: https://theculture.adactio.com/
     text: "Iain M. Banks: A Few Notes on the Culture"
-editors: [anthropic-claude]
+editors: [wolfspelz]
 readme: |
   Banks explicitly states the Culture exists "solely in this one galaxy." The Culture holds no contiguous territory but is dispersed across the Milky Way in a thin web of Orbitals, ships, and habitats.

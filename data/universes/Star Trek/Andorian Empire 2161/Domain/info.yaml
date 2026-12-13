@@ -3,6 +3,7 @@ changed: 2026-10-18
 tags: [index]
 value: 10
 confidence: informedGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 readme: |
   Domain 10 Multi-System. Andoria and roughly a dozen colonies and client worlds at the founding of the Federation.

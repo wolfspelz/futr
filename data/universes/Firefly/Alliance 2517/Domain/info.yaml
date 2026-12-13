@@ -3,7 +3,8 @@ changed: 2026-10-18
 tags: [index]
 value: 9
 confidence: informedGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 references:
   - link: https://firefly.fandom.com/wiki/The_Verse
     text: "The Verse (Firefly Wiki)"

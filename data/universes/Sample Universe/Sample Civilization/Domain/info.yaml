@@ -3,6 +3,7 @@ changed: 2026-10-18
 tags: [index]
 value: 10
 confidence: wildGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 readme: |
   Domain 10 Multi-System. Sample value: a handful of colonies.

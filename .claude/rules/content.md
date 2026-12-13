@@ -61,6 +61,22 @@ All info.yaml files MUST have `created` and `changed` date fields (format: `YYYY
 - **New files**: Set both `created` and `changed` to today's date
 - **Modified files**: Update only `changed` to today's date (never change `created`)
 
+## Editors and Assessed
+Applies to every info.yaml (metric, universe, power, civilization, datapoint).
+
+- `editors` names who is **responsible**. It always contains names of humans only, e.g. `[wolfspelz]` (GitHub username). A human is always responsible, also for content that a model or crawler produced on their behalf. Never write a model or agent into `editors`.
+- `assessed` names who **judged the correctness**: a human (`<human>`) or an agent (`<vendor>-<model-and-version>`, e.g. `anthropic-claude-opus-5-5`). It is a single value, not a list.
+- Default for `assessed` is the human in `editors`. If that human assessed the content, `assessed` is left out.
+- Content that no human reviewed and formed an opinion on MUST carry `assessed` with the agent (see CLAUDE.md, section People, Opinions and Discussion).
+
+Examples:
+- Manually by a human, or by a model with an individual review by the human (e.g. the `myciv` skill): `editors: [wolfspelz]`, no `assessed`.
+- By a model without an individual review, in bulk (e.g. one metric for all civilizations in one go) or entered right after its research: `editors: [wolfspelz]` and `assessed: anthropic-claude-opus-5-5`.
+
+- `<model-and-version>` is the actual model with its version (the model ID, e.g. `claude-opus-5-5`). Historic entries whose exact model is not known use `assessed: anthropic-claude-opus`.
+- When a human reviews a file later, they become the assessor: remove `assessed`, or set it to that human if they are not the one in `editors`.
+- When changing an existing file, keep the `editors` entries that are already there and add the new responsible human if they are not listed.
+
 ## YAML Schemas
 
 ### Metric (`data/metrics/{MetricName}/info.yaml`)
@@ -89,6 +105,7 @@ references:
   - src: https://...
     text: "Reference text"
 editors: [github_username]
+assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -116,6 +133,7 @@ links:
   - link: https://official-site.com
     text: "Official Website"
 editors: [github_username]
+assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -139,6 +157,7 @@ links:
   - src: https://...
     text: "Wiki link"
 editors: [github_username]
+assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -164,6 +183,7 @@ links:
   - src: https://...
     text: "Link text"
 editors: [github_username]
+assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -192,6 +212,7 @@ images:
     legal: "Full license text or URL"
     tags: [main]               # "main" = primary/tile image for lists
 editors: [github_username]
+assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
 readme: |                        # Optional, readme.md file prevails
   Explain HOW the value was derived.
   Include calculations if applicable.

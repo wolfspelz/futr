@@ -13,7 +13,7 @@ references:
     text: "Orion's Arm: Sephirotics (10 to 20 million stars per empire, for comparison)"
   - link: https://orionsarm.com/eg-article/4845fbe091a18
     text: "Orion's Arm: Dyson Swarms"
-editors: [anthropic-claude]
+editors: [wolfspelz]
 readme: |
   Orion's Arm gives neither a wattage nor a count of star systems for the Diamond Network. The value is calculated from assumed numbers, using Carl Sagan's formula K = (log10 P - 6) / 10 with P in watts.
 

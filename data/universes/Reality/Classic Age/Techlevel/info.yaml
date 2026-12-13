@@ -3,7 +3,8 @@ changed: 2026-02-09
 tags: [index]
 value: 3
 confidence: canon
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 readme: |
   TL 3 Metal. Iron working, engineering, road networks.
   Hardest tech: iron smelting at ~1500 C, Roman concrete, aqueducts.

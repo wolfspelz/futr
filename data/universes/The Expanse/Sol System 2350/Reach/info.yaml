@@ -3,7 +3,8 @@ changed: 2026-10-18
 tags: [index]
 value: 9
 confidence: informedGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 references:
   - link: https://expanse.fandom.com/wiki/Scale_of_Technological_Sophistication
     text: Expanse Wiki - Scale of Technological Sophistication (Tier II Interplanetary)

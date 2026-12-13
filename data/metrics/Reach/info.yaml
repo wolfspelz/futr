@@ -1,7 +1,8 @@
 title: Reach
 created: 2026-10-18
 changed: 2026-12-02
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 order: 0.2
 tags: [index]
 type: number

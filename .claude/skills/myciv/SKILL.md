@@ -111,6 +111,7 @@ Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
    - `data/universes/{Universe}/_powers/{Power}/info.yaml` (if new power)
    - `data/universes/{Universe}/{Civilization}/info.yaml` (include `tags: [index, new]`)
    - `data/universes/{Universe}/{Civilization}/{Metric}/info.yaml` (datapoints)
+   - **`editors`** (rules: `.claude/rules/content.md`, section Editors and Assessed): in this skill the user always reviews the values (Steps 4 and 5), so `editors` is the reviewing human, e.g. `editors: [wolfspelz]`, and `assessed` is left out.
 5. **Update `showcaseMetrics` in Universe info.yaml** (REQUIRED):
    - Check which metrics have datapoints across multiple civilizations in this universe
    - Update `showcaseMetrics` list to include all metrics that enable comparisons

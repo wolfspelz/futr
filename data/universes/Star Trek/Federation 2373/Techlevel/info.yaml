@@ -3,7 +3,8 @@ changed: 2026-02-09
 tags: [index]
 value: 10
 confidence: informedGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 readme: |
   TL 10 Matter Mastery. Replicators, transporters, holographic matter (holodecks).
   Hardest tech: transporters, i.e. complete matter disassembly, quantum state transfer,

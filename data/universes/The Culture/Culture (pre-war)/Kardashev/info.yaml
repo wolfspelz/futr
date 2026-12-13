@@ -15,6 +15,6 @@ references:
     text: "WikiSciFi: Type III"
   - link: https://forums.spacebattles.com/threads/1036599/
     text: "SpaceBattles: Type II+"
-editors: [anthropic-claude]
+editors: [wolfspelz]
 readme: |
   Community estimates range from Type II to borderline Type III. The Culture draws most of its energy from the hyperspace Energy Grid rather than from stellar output, making conventional Kardashev classification difficult. With at least six Dyson spheres (each capturing approximately 3.8 x 10^26 W), the floor is firmly Type II. Grid taps provide effectively unlimited additional energy. The wide min/max range reflects the fundamental disagreement over how to classify a civilization whose primary energy source is extradimensional.

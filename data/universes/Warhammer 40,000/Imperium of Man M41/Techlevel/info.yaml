@@ -3,7 +3,8 @@ changed: 2026-02-09
 tags: [index]
 value: 10
 confidence: informedGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 readme: |
   TL 10 Matter Mastery. Teleportarium (matter teleportation for boarding actions).
   Hardest tech: teleportarium, i.e. matter disassembly and reassembly, though unreliable

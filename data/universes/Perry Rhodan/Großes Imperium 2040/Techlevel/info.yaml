@@ -3,7 +3,8 @@ changed: 2026-02-09
 tags: [index]
 value: 10
 confidence: informedGuess
-editors: [anthropic-claude]
+editors: [wolfspelz]
+assessed: anthropic-claude-opus
 references:
   - link: https://www.perrypedia.de/wiki/Transmitter
     text: "Perrypedia - Transmitter"
