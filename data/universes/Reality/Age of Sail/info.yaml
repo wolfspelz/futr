@@ -1,8 +1,38 @@
 title: Age of Sail (1700)
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: 1700
+images:
+  - src: /universes/reality/artwork/merchant-ships-off-texel.jpg
+    text: "Merchant ships off Texel"
+    link: /universes/reality/artwork/merchant-ships-off-texel.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Niederländische Dreimaster gehen um 1700 vor Texel unter teilweise gerefften Segeln vor Anker. Wolkenweiß, dunkelgrüne See und warme Eichenrümpfe trennen die Schiffe. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+    tags: [main]
+  - src: /universes/reality/artwork/court-life-in-the-hall-of-mirrors-at-versailles-around-1700.jpg
+    text: "Court life in the Hall of Mirrors at Versailles around 1700"
+    link: /universes/reality/artwork/court-life-in-the-hall-of-mirrors-at-versailles-around-1700.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Höflinge durchqueren um 1700 den Spiegelsaal Ludwigs XIV. Langer Blick durch die Galerie des Glaces von Versailles, links siebzehn hohe Bogenfenster auf die Gärten, rechts gleich große kleinteilige Spiegelarkaden, vergoldete Kapitelle, bemaltes Tonnengewölbe, Kristalllüster mit unbeleuchteten Kerzen, Parkett, wenige französische Höflinge in Justaucorps, Allongeperücken und Mantua-Kleidern, keine Touristen. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Gold, roter Samt und das Grün der Gärten machen den Prunk des Hofes sichtbar. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/the-taj-mahal-at-dawn-around-1700.jpg
+    text: "The Taj Mahal at dawn around 1700"
+    link: /universes/reality/artwork/the-taj-mahal-at-dawn-around-1700.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Um 1700 spiegelt sich das Taj Mahal im Wasserbecken des Mogulgartens von Agra. Klassische axiale Gartenansicht vom südlichen Zugang, mittige weiße Zwiebelkuppel, symmetrischer hoher Spitzbogen und vier schlanke freistehende Minarette an den Plinthe-Ecken, seitliche rote Sandsteingebäude, frühe Mogulgärten mit Obstbäumen und Zypressen, feiner Flussdunst, keine modernen Geländer. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Rosa Morgenreflexe lassen die weiße Kuppel über dem kühlen Spiegelbild hervortreten. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/a-wind-powered-sawmill-on-the-zaan.jpg
+    text: "A wind-powered sawmill on the Zaan"
+    link: /universes/reality/artwork/a-wind-powered-sawmill-on-the-zaan.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Eine niederländische Sägemühle verarbeitet um 1700 Baumstämme am Kanal. Streiflicht verbindet feuchtes Holz, Wasser und die Segeltücher der Mühle. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
 readme: |
     Quite modern technology, big ships, metal working, mills, early industrial structures.

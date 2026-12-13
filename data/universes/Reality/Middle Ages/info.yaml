@@ -1,9 +1,45 @@
 title: Middle Ages (1000)
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: 1000
+images:
+  - src: /universes/reality/artwork/inside-the-byzantine-hagia-sophia-around-ad-1000.jpg
+    text: "Inside the Byzantine Hagia Sophia around AD 1000"
+    link: /universes/reality/artwork/inside-the-byzantine-hagia-sophia-around-ad-1000.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Um 1000 fällt Tageslicht durch den Fensterkranz der Hagia Sophia in Konstantinopel. Byzantinischer Innenraum um 1000, weite aufwärts gerichtete Ansicht aus dem westlichen Hauptschiff zur Apsis, riesige flache gerippte Goldkuppel mit dichtem Kranz schmaler Rundbogenfenster, Halbkuppeln, zweigeschossige Marmorgalerien, Madonna mit Kind im Apsismosaik, kleine Gläubige. Keine osmanischen Elemente, keine Kalligraphie oder Medaillons. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Der helle Ring am Kuppelfuß lässt das Gewölbe über dem goldenen Mosaik schweben. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/borobudur-s-upper-terraces-in-java-around-ad-1000.jpg
+    text: "Borobudur’s upper terraces in Java around AD 1000"
+    link: /universes/reality/artwork/borobudur-s-upper-terraces-in-java-around-ad-1000.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Um 1000 blicken Besucher von den Rundterrassen des Borobudur über Java. Zentraljava. Weitwinkel von der oberen Terrasse über versetzte Reihen markanter glockenförmiger perforierter Stupas aus grauem Andesit mit rautenförmigen Löchern und kurzen Spitzen, eine sichtbare sitzende Buddhafigur neben einem offenen Stupa im Vordergrund, dichte tropische Wälder, blauer Vulkan am Horizont, Morgen nach Regen, keine moderne Infrastruktur. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Dunkles Vulkangestein zeichnet die gelochten Glockenformen vor dem grünen Tal nach. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/the-waterfront-at-hedeby.jpg
+    text: "The waterfront at Hedeby"
+    link: /universes/reality/artwork/the-waterfront-at-hedeby.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Um 1000 liegen geklinkerte Frachtschiffe an den Holzstegen vor niedrigen Reetdächern. Feuchte Planken spiegeln das kühle Licht des Ostseemorgens. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+  - src: /universes/reality/artwork/the-courtyard-of-the-great-mosque-of-cordoba.jpg
+    text: "The courtyard of the Great Mosque of Córdoba"
+    link: /universes/reality/artwork/the-courtyard-of-the-great-mosque-of-cordoba.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Menschen durchqueren um 1000 den Hof der Großen Moschee von Córdoba mit Blick in die Gebetshalle, ohne späteren Kirchturm. Rot-weiße Doppelbögen und kühler Säulenschatten geben dem Raum Tiefe. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+  - src: /universes/reality/artwork/rice-planting-in-southern-song-china.jpg
+    text: "Rice planting in southern Song China"
+    link: /universes/reality/artwork/rice-planting-in-southern-song-china.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Bauern setzen um 1000 im südlichen Song-China Reispflanzen in geflutete Hangfelder. Das weiche Licht spiegelt sich in jeder Feldstufe anders. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
 readme: |
     High-technology (architecture) is down from the Romans.
     But population is up and metal working is more wide spread. 

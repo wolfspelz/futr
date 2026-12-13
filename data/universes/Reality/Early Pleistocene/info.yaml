@@ -1,11 +1,36 @@
 title: Homo Early Pleistocene (1.2 Mio. before current)
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: -1.2e6
 readme: |
     Homo habilis and/or Homo erectus (you tell me if you want to have it exactly)
 images:
+    - src: https://upload.wikimedia.org/wikipedia/commons/5/50/Neanderthal_Flintworkers_%28Knight%2C_1920%29.jpg
+      text: Le Moustier Neanderthals (Charles R. Knight, 1920)
+      link: https://en.wikipedia.org/wiki/File:Neanderthal_Flintworkers_(Knight,_1920).jpg
+      tags: [main]
     - src: https://raw.githubusercontent.com/wolfspelz/futr/main/data/universes/Reality/Early%20Pleistocene/cavemenfamily.jpg
       text: (Generated image, may be not scientifically correct)
+    - src: /universes/reality/artwork/upright-walkers-on-the-east-african-savanna.jpg
+      text: "Upright walkers on the East African savanna"
+      link: /universes/reality/artwork/upright-walkers-on-the-east-african-savanna.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Überarbeite das Foto „Auf zwei Beinen“, B – Kräftige Reportage, 16:9. Gleiche ostafrikanische Landschaft mit warmer goldener Savanne, Schirmakazie, blauem Vulkan, frischen natürlichen Farben und realem Sonnenlicht. Korrigiere alle drei Erwachsenen anatomisch nach dem wissenschaftlichen Bild von afrikanischem Homo erectus vor 1,2 Mio. Jahren. Vollkommen menschliche, hoch aufgerichtete Haltung, gerader Rücken, Kopf balanciert über der Wirbelsäule, lange Beine und kurze normale menschliche Arme mit Händen auf Höhe der Oberschenkel. Gesichter menschlich, dunkelbraune Haut, vorspringende knöcherne Brauen, niedrige Stirn, ausgeprägte menschliche Nase, flache Mundpartie, kleines Kinn, kurzes krauses schwarzes Kopfhaar. Keine Schimpansenmerkmale. Alle drei gleich groß in unregelmäßiger Gruppe, zwei leicht versetzt, einer weiter vorn, von schräg hinten mit Blick nach rechts, im natürlichen Schritt. Vollständig bekleidet mit einfachen unbehandelten Tierhäuten, Hüften und Beine durch Gras verdeckt. Personen deutlich kleiner im Bild als in der Vorlage, Fokus auf die Weite der Wanderung. Keine Schrift oder Logos, glaubwürdige RAW-Fotografie."
+    - src: /universes/reality/artwork/early-human-footprints-on-an-east-african-lakeshore.jpg
+      text: "Early human footprints on an East African lakeshore"
+      link: /universes/reality/artwork/early-human-footprints-on-an-east-african-lakeshore.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Zwei Spuren menschenähnlicher Fußabdrücke führen vor 1,2 Millionen Jahren am feuchten Seeufer im ostafrikanischen Rift Valley entlang. Menschenleere Landschaft. Morgendunst staffelt Akazien und ferne Vulkanhänge. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen. Keine Personen im Bild außer der ausdrücklich beschriebenen Spur oder Hand."
+    - src: /universes/reality/artwork/an-early-human-examines-a-flaked-stone-by-a-river.jpg
+      text: "An early human examines a flaked stone by a river"
+      link: /universes/reality/artwork/an-early-human-examines-a-flaked-stone-by-a-river.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Ein früher Homo hält einen abgeschlagenen Stein über dem Kiesbett eines ostafrikanischen Flusses vor 1,2 Millionen Jahren. Dunkler Basalt hebt sich von rotem Kies und grünem Schilf ab. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, nahe Beobachtung, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen. Nur Erwachsene, keine sichtbare Nacktheit, Körper durch Perspektive, Gelände oder Vegetation verdeckt, keine modernen Kleider, frühe Homo erectus mit niedriger Stirn, markanten Brauen, dunkler Haut."

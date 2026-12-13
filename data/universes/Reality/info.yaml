@@ -1,6 +1,6 @@
 title: Reality
 created: 2023-09-24
-changed: 2026-11-29
+changed: 2026-12-13
 order: 0
 tags: [featured, new, index]
 images:
@@ -8,11 +8,69 @@ images:
       text: Earth
       link: https://github.com/wolfspelz/futr/blob/main/data/universes/Reality/earth-tile.jpg
       tags: [main]
-    - src: https://upload.wikimedia.org/wikipedia/commons/5/50/Neanderthal_Flintworkers_%28Knight%2C_1920%29.jpg
-      text: Le Moustier Neanderthals (Charles R. Knight, 1920)
-      link: https://en.wikipedia.org/wiki/File:Neanderthal_Flintworkers_(Knight,_1920).jpg
-    - https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Stott_Park_Bobbin_Mill_Steam_Engine.jpg/440px-Stott_Park_Bobbin_Mill_Steam_Engine.jpg
-    - https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Kerncentrale_Doel_in_werking.jpg/520px-Kerncentrale_Doel_in_werking.jpg
+    - src: /universes/reality/artwork/early-human-footprints-on-an-east-african-lakeshore.jpg
+      text: "Early human footprints on an East African lakeshore"
+      link: /universes/reality/artwork/early-human-footprints-on-an-east-african-lakeshore.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Zwei Spuren menschenähnlicher Fußabdrücke führen vor 1,2 Millionen Jahren am feuchten Seeufer im ostafrikanischen Rift Valley entlang. Menschenleere Landschaft. Morgendunst staffelt Akazien und ferne Vulkanhänge. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen. Keine Personen im Bild außer der ausdrücklich beschriebenen Spur oder Hand."
+    - src: /universes/reality/artwork/the-red-pig-of-leang-karampuang-sulawesi.jpg
+      text: "The red pig of Leang Karampuang, Sulawesi"
+      link: /universes/reality/artwork/the-red-pig-of-leang-karampuang-sulawesi.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Ein Wildschwein aus rotem Pigment prägt das Höhlenbild von Leang Karampuang auf Sulawesi. Freie Rekonstruktion einer frühen Felsmalerei um 50.000 v. Chr. in Indonesien. Nahe schräge Ansicht einer unebenen porösen hellen Höhlenwand, genau ein großes ganz einfaches archaisches rotockerfarbenes Sulawesi-Pustelschwein mit kurzen Beinen, borstigem Rücken, im Profil nach links, daneben drei winzige abstrahierte menschenähnliche Pigmentfiguren, unregelmäßiger matter Farbauftrag ohne moderne Konturen. Streifendes Tageslicht am Höhleneingang. Foto des Felsens. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Satter roter Ocker auf hellem Kalkstein macht den Tierumriss auch in der Verkleinerung lesbar. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    - src: /universes/reality/artwork/the-limestone-clad-pyramids-of-giza-around-2000-bce.jpg
+      text: "The limestone-clad pyramids of Giza around 2000 BCE"
+      link: /universes/reality/artwork/the-limestone-clad-pyramids-of-giza-around-2000-bce.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Um 2000 v. Chr. glänzen die Pyramiden von Gizeh noch in ihrer hellen Kalksteinverkleidung. Klassischer weiter Panoramablick vom Südwesten auf das Gizeh-Plateau. Links hinten Cheops, mittig Chephren auf höherem Boden, rechts vorn die kleinere Mykerinos-Pyramide mit unterem Granitsockel. Drei klar getrennte geometrisch präzise Hauptpyramiden mit glatten fast weißen Flanken und scharfen Spitzen. Kleine Nebenpyramiden, winzige ägyptische Reisende in Leinen, keine Kamele, kein modernes Kairo. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Helle Dreiecke stehen scharf zwischen tiefblauem Himmel und ockerfarbenem Wüstenboden. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    - src: /universes/reality/artwork/the-courtyard-of-the-great-mosque-of-cordoba.jpg
+      text: "The courtyard of the Great Mosque of Córdoba"
+      link: /universes/reality/artwork/the-courtyard-of-the-great-mosque-of-cordoba.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Menschen durchqueren um 1000 den Hof der Großen Moschee von Córdoba mit Blick in die Gebetshalle, ohne späteren Kirchturm. Rot-weiße Doppelbögen und kühler Säulenschatten geben dem Raum Tiefe. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+    - src: /universes/reality/artwork/the-taj-mahal-at-dawn-around-1700.jpg
+      text: "The Taj Mahal at dawn around 1700"
+      link: /universes/reality/artwork/the-taj-mahal-at-dawn-around-1700.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Um 1700 spiegelt sich das Taj Mahal im Wasserbecken des Mogulgartens von Agra. Klassische axiale Gartenansicht vom südlichen Zugang, mittige weiße Zwiebelkuppel, symmetrischer hoher Spitzbogen und vier schlanke freistehende Minarette an den Plinthe-Ecken, seitliche rote Sandsteingebäude, frühe Mogulgärten mit Obstbäumen und Zypressen, feiner Flussdunst, keine modernen Geländer. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Rosa Morgenreflexe lassen die weiße Kuppel über dem kühlen Spiegelbild hervortreten. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    - src: /universes/reality/artwork/a-steam-train-leaves-a-british-station.jpg
+      text: "A steam train leaves a British station"
+      link: /universes/reality/artwork/a-steam-train-leaves-a-british-station.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Eine kleine grüne britische Dampflokomotive mit hohem Schornstein und kurzem Zug aus Abteilwagen verlässt um 1850 einen Backsteinbahnhof. Grüner Lack und roter Backstein rahmen den weißen Abdampf. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+    - src: /universes/reality/artwork/boarding-a-douglas-dc-3.jpg
+      text: "Boarding a Douglas DC-3"
+      link: /universes/reality/artwork/boarding-a-douglas-dc-3.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Passagiere besteigen um 1950 auf einem US-Flugfeld eine silberne Douglas DC-3 mit zwei Propellern und Spornrad über die hintere Tür. Blauer Himmel und farbige Reisekleider spiegeln sich im Aluminium. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+    - src: /universes/reality/artwork/columbia-lifts-off-on-sts-1-12-april-1981.jpg
+      text: "Columbia lifts off on STS-1, 12 April 1981"
+      link: /universes/reality/artwork/columbia-lifts-off-on-sts-1-12-april-1981.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Am 12. April 1981 startet die Columbia in Florida zum ersten Space-Shuttle-Flug. STS-1 Start wenige Sekunden nach dem Abheben von LC-39A, Teleaufnahme aus der Ferne, ganzes Shuttle im Querformat, weiße Columbia mit schwarzer Nase, schwarzen Cockpitfenstern und Deltaflügeln von schräg vorn. Wichtig: großer WEISS gestrichener Außentank hinter dem Orbiter, zwei weiße schlanke Feststoffbooster, Startturm unten links, mächtige weiße Rauchwolke unten. Kein oranger Tank. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Die weiße Silhouette und der orangefarbene Abgasstrahl stehen vor dem tiefblauen Himmel. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    - src: /universes/reality/artwork/burj-khalifa-above-the-morning-fog-in-dubai-2023.jpg
+      text: "Burj Khalifa above the morning fog in Dubai, 2023"
+      link: /universes/reality/artwork/burj-khalifa-above-the-morning-fog-in-dubai-2023.jpg
+      author: Heiner Wolf (generated with ChatGPT)
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+      prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. 2023 ragt der Burj Khalifa aus dem Morgennebel über Dubai. Weite Luftaufnahme über Downtown Dubai bei tiefem Strahlungsnebel, goldblaues erstes Licht, der unverwechselbare Burj Khalifa mit spiralförmig zurückspringenden silbernen zylindrischen Flügeln bis zur einzigen nadelfeinen Spitze komplett oberhalb des Nebels sichtbar, deutlich kleinere Türme ringsum, blasser Horizont, realistische Dimensionen. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Die Nebeldecke isoliert die gestufte Silhouette und die lange Spitze des Turms. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
     - https://upload.wikimedia.org/wikipedia/en/e/e6/JointEuropeanTorus_internal.jpg
 links:
     - link: https://tvtropes.org/pmwiki/pmwiki.php/Main/RealLife

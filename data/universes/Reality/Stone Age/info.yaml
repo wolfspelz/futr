@@ -1,8 +1,41 @@
 title: Human Stone Age (50.000 BCE)
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: -50000
+images:
+  - src: /universes/reality/artwork/woolly-mammoths-crossing-the-eurasian-steppe.jpg
+    text: "Woolly mammoths crossing the Eurasian steppe"
+    link: /universes/reality/artwork/woolly-mammoths-crossing-the-eurasian-steppe.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Eine Gruppe Neandertaler beobachtet um 50.000 v. Chr. eine Wollmammutherde in der eurasischen Kältesteppe. Monumentale Seitenansicht eines zottigen rotbraunen Wollmammuts mit kleinen Ohren, hohem Schulterbuckel, zwei langen einwärts geschwungenen Stoßzähnen, Kalb und zwei weitere Tiere dahinter. Rechts unten zwei erwachsene in dicke Felle gehüllte Beobachter von hinten, klein, windige offene verschneite Steppe. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Raureif und Atemwolken zeichnen die geschwungenen Stoßzähne gegen den blassen Morgenhimmel. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    tags: [main]
+  - src: /universes/reality/artwork/the-red-pig-of-leang-karampuang-sulawesi.jpg
+    text: "The red pig of Leang Karampuang, Sulawesi"
+    link: /universes/reality/artwork/the-red-pig-of-leang-karampuang-sulawesi.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Ein Wildschwein aus rotem Pigment prägt das Höhlenbild von Leang Karampuang auf Sulawesi. Freie Rekonstruktion einer frühen Felsmalerei um 50.000 v. Chr. in Indonesien. Nahe schräge Ansicht einer unebenen porösen hellen Höhlenwand, genau ein großes ganz einfaches archaisches rotockerfarbenes Sulawesi-Pustelschwein mit kurzen Beinen, borstigem Rücken, im Profil nach links, daneben drei winzige abstrahierte menschenähnliche Pigmentfiguren, unregelmäßiger matter Farbauftrag ohne moderne Konturen. Streifendes Tageslicht am Höhleneingang. Foto des Felsens. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Satter roter Ocker auf hellem Kalkstein macht den Tierumriss auch in der Verkleinerung lesbar. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/grinding-red-ochre-in-southern-africa.jpg
+    text: "Grinding red ochre in southern Africa"
+    link: /universes/reality/artwork/grinding-red-ochre-in-southern-africa.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Eine Person zerreibt um 50.000 v. Chr. im südlichen Afrika Ocker auf einem flachen Stein. Das rote Pulver kontrastiert mit grauem Stein und dem Grün vor dem Höhleneingang. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, nahe Beobachtung, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen. Alle Personen sind Erwachsene, vollständig in einfachen Tierfellen bekleidet."
+  - src: /universes/reality/artwork/neanderthals-by-a-fire-in-a-rock-shelter.jpg
+    text: "Neanderthals by a fire in a rock shelter"
+    link: /universes/reality/artwork/neanderthals-by-a-fire-in-a-rock-shelter.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Neandertaler wärmen sich um 50.000 v. Chr. in Südwesteuropa an einer kleinen Feuerstelle. Kühles Tageslicht fällt über den Rauch in den warmen Schutzraum. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen. Alle Personen sind Erwachsene, vollständig in einfachen Tierfellen bekleidet."
+  - src: https://upload.wikimedia.org/wikipedia/commons/5/50/Neanderthal_Flintworkers_%28Knight%2C_1920%29.jpg
+    text: Le Moustier Neanderthals (Charles R. Knight, 1920)
+    link: https://en.wikipedia.org/wiki/File:Neanderthal_Flintworkers_(Knight,_1920).jpg
 readme: |
     Modern humans, Cro-Magnon, hunter gatherers. Neanderthals still thriving.

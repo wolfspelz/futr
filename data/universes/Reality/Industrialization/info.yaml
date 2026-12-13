@@ -1,8 +1,45 @@
 title: Industrialization (1850)
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: 1850
+images:
+  - src: /universes/reality/artwork/a-steam-train-leaves-a-british-station.jpg
+    text: "A steam train leaves a British station"
+    link: /universes/reality/artwork/a-steam-train-leaves-a-british-station.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Eine kleine grüne britische Dampflokomotive mit hohem Schornstein und kurzem Zug aus Abteilwagen verlässt um 1850 einen Backsteinbahnhof. Grüner Lack und roter Backstein rahmen den weißen Abdampf. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+    tags: [main]
+  - src: /universes/reality/artwork/the-crystal-palace-at-the-great-exhibition-in-london-1851.jpg
+    text: "The Crystal Palace at the Great Exhibition in London, 1851"
+    link: /universes/reality/artwork/the-crystal-palace-at-the-great-exhibition-in-london-1851.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. 1851 strömen Besucher zur ersten Weltausstellung in den Londoner Hyde Park. Außenansicht des originalen Crystal Palace von Joseph Paxton im Hyde Park 1851. Langer niedriger gestufter Glas-Eisen-Bau, mittig ein einziges hohes querstehendes tonnengewölbtes Mittelschiff mit großer halbkreisförmiger verglaster Stirnwand, filigranes hellblaues regelmäßiges Raster. Blick schräg vom Rasen, Besucher mit Zylindern und Hauben, Pferdekutsche. Keine spätere Sydenham-Fassung. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Reflexe und feiner Dunst machen die Tiefe der gläsernen Ausstellungshalle sichtbar. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/panning-for-gold-on-the-american-river-california-1849.jpg
+    text: "Panning for gold on the American River, California, 1849"
+    link: /universes/reality/artwork/panning-for-gold-on-the-american-river-california-1849.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. 1849 waschen Goldsucher in Kalifornien Flusssand in flachen Pfannen aus. Halbnahe Reportage am American River in den Ausläufern der Sierra Nevada. Ein erwachsener Goldsucher im abgetragenen roten Wollhemd mit Hosenträgern und breitem Filzhut kniet im seichten Fluss, kippt eine breite flache Eisenpfanne mit Kies und wenigen winzigen Goldflittern. Weitere Schürfer, Holzrinne und Stoffzelte am Ufer. Keine riesigen Nuggets. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Die dunkle Waschpfanne hebt sich vom hellen Kies und dem blaugrünen Fluss ab. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/power-looms-in-lancashire.jpg
+    text: "Power looms in Lancashire"
+    link: /universes/reality/artwork/power-looms-in-lancashire.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Arbeiterinnen betreuen um 1850 in Lancashire mechanische Webstühle mit Riemenantrieb von oben. Fensterlicht macht Baumwollfasern und die Tiefe der Maschinenreihen sichtbar. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+  - src: /universes/reality/artwork/coal-transport-on-an-english-canal.jpg
+    text: "Coal transport on an English canal"
+    link: /universes/reality/artwork/coal-transport-on-an-english-canal.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Pferde ziehen um 1850 einen beladenen schmalen Kanalkahn an den rauchenden Fabriken der englischen Midlands vorbei. Die Spiegelung im Kanal verdoppelt die im Rauch verblassende Silhouette. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
 readme: |
     Steam engine, power loom.

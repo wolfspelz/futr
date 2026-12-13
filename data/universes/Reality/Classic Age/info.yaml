@@ -1,9 +1,46 @@
 title: Classic Age around year 1
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: 1
+images:
+  - src: /universes/reality/artwork/merchant-vessels-near-the-lighthouse-of-alexandria.jpg
+    text: "Merchant vessels near the lighthouse of Alexandria"
+    link: /universes/reality/artwork/merchant-vessels-near-the-lighthouse-of-alexandria.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Im Hafen von Alexandria liegen um das Jahr 1 römische Handelsschiffe vor dem dreistufigen Pharos. Helle Segel und dunkle Holzrümpfe zeichnen sich gegen das Mittelmeer ab. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+    tags: [main]
+  - src: /universes/reality/artwork/the-intact-parthenon-in-athens-around-ad-1.jpg
+    text: "The intact Parthenon in Athens around AD 1"
+    link: /universes/reality/artwork/the-intact-parthenon-in-athens-around-ad-1.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Korrektur des Parthenons von Athen um das Jahr 1. Kamera jetzt direkt mittig vor der Ostfront, geradeaus auf den Giebel, klassische exakt frontale und symmetrische Architekturaufnahme der vollständigen Fassade. Wichtigste Korrektur: EXAKT ACHT massive dorische Marmorsäulen in der vordersten Reihe unter dem Dreiecksgiebel. Vier Säulen links und vier rechts der offenen Mittelachse, in der Mitte eine Lücke, keine Säule. Sieben sichtbare gleichmäßige Zwischenräume. In den Lücken dunkle Schatten und die Cella. Weiter zurückgehen, sodass der gesamte Tempel inklusive Stufen, Giebel und Dach mit etwas Luft passt. Keine modernen Häuser mehr, links und rechts ausschließlich attische Hügel mit Olivenbäumen. Erhalte die schöne zurückhaltende blau-rote Bemalung, Giebelfiguren, kleine antike Menschen in Chitons und hellen Marmor. B – Kräftige Reportage, klarer blauer Himmel, sonnige materialgetreue Farben, natürliche farbige Schatten. Einzelnes authentisches 16:9 RAW-Foto, keine Beschriftungen, kein CGI."
+  - src: /universes/reality/artwork/chariot-racing-at-rome-s-circus-maximus-around-ad-1.jpg
+    text: "Chariot racing at Rome’s Circus Maximus around AD 1"
+    link: /universes/reality/artwork/chariot-racing-at-rome-s-circus-maximus-around-ad-1.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. In Rom rasen um das Jahr 1 Viergespanne um die Wendemarke des Circus Maximus. Sportreportage leicht erhöht nah an der Kurve im augusteischen Circus Maximus, langer schmaler offener sandiger Kurs mit niedriger Mittelbarriere, drei konische Wendemarken, einzelner ägyptischer Obelisk weiter hinten, langgestreckte volle hölzerne und steinerne Tribünen. Ein leichtes zweirädriges Renngefährt mit stehendem Wagenlenker in roter Tunika hinter vier nebeneinander galoppierenden Pferden, zweites Gespann weiter hinten. Kein Kolosseum. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Staub im Seitenlicht trennt die Gespanne vom Publikum auf den Rängen. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+  - src: /universes/reality/artwork/market-day-in-pompeii.jpg
+    text: "Market day in Pompeii"
+    link: /universes/reality/artwork/market-day-in-pompeii.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Auf dem Forum von Pompeji bieten Händler um das Jahr 1 Obst und Gemüse an. Bemalter Putz, Stoffdächer und die Auslagen beleben die Säulengänge. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+  - src: /universes/reality/artwork/an-ox-cart-approaches-han-chang-an.jpg
+    text: "An ox cart approaches Han Chang’an"
+    link: /universes/reality/artwork/an-ox-cart-approaches-han-chang-an.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Ein Ochsenkarren nähert sich um das Jahr 1 einem Stadttor der westlichen Han mit Stampflehmmauer und hölzernem Torhaus. Staub macht die Entfernung zwischen Wagen und Tor sichtbar. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
 readme: |
     Many towns and cities in populated parts of the world but still hunter gatherers.
     Basically Han China and the Romans plus many regional Bronze Age powers.

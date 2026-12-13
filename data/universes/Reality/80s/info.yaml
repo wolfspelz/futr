@@ -1,8 +1,45 @@
 title: 1980s
 created: 2023-09-18
-changed: 2023-10-11
+changed: 2026-12-13
 order: 0
 tags: []
 date: 1980
+images:
+  - src: /universes/reality/artwork/columbia-lifts-off-on-sts-1-12-april-1981.jpg
+    text: "Columbia lifts off on STS-1, 12 April 1981"
+    link: /universes/reality/artwork/columbia-lifts-off-on-sts-1-12-april-1981.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. Am 12. April 1981 startet die Columbia in Florida zum ersten Space-Shuttle-Flug. STS-1 Start wenige Sekunden nach dem Abheben von LC-39A, Teleaufnahme aus der Ferne, ganzes Shuttle im Querformat, weiße Columbia mit schwarzer Nase, schwarzen Cockpitfenstern und Deltaflügeln von schräg vorn. Wichtig: großer WEISS gestrichener Außentank hinter dem Orbiter, zwei weiße schlanke Feststoffbooster, Startturm unten links, mächtige weiße Rauchwolke unten. Kein oranger Tank. B – Kräftige Reportage. Klare satte Materialfarben in allen Bildebenen, helle Mitteltöne, differenzierte farbige Schatten. Die weiße Silhouette und der orangefarbene Abgasstrahl stehen vor dem tiefblauen Himmel. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
+    tags: [main]
+  - src: /universes/reality/artwork/an-arcade-in-osaka-1986.jpg
+    text: "An arcade in Osaka, 1986"
+    link: /universes/reality/artwork/an-arcade-in-osaka-1986.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Junge Erwachsene spielen 1986 in Osaka an niedrigen japanischen Tischautomaten mit versenkten Röhrenmonitoren. Bunte Bildschirmflächen und rote Hocker strukturieren die Reihen. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+  - src: /universes/reality/artwork/the-new-louvre-pyramid-in-the-cour-napoleon-paris-spring-1989.jpg
+    text: "The new Louvre Pyramid in the Cour Napoléon, Paris, spring 1989"
+    link: /universes/reality/artwork/the-new-louvre-pyramid-in-the-cour-napoleon-paris-spring-1989.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einziges horizontales 16:9 RAW-Reportagefoto. Im Frühjahr 1989 öffnet die Glaspyramide von Ieoh Ming Pei im Pariser Louvre den Besuchern den Weg ins Museum. A – Natürlich brillant. Die letzten Sonnenstrahlen trennen das feine Metallgitter von den warmen Steinfronten und dem kühlen Becken. Unverwechselbare leicht seitliche Ansicht der gesamten großen transparenten Louvre-Pyramide in der Cour Napoléon von Paris auf Augenhöhe vom westlichen Rand des flachen Wasserbeckens. Im Vordergrund Spiegelung der Spitze, feines regelmäßiges rautenförmiges Netz im klaren Glas der flachen breiten Pyramide, dahinter die prächtige historische Louvre-Fassade mit Mansarddächern und Pavillon Sully. Ein paar kleine Besucher in typischer Kleidung von 1989, keine Smartphones. Natürliches Pariser Abendlicht, lockere Wolken, dezente Gebrauchsspuren, subtile Materialfarben, weiche Schatten. Keine Beschriftung, keine Logos, keine Illustration oder CGI."
+  - src: /universes/reality/artwork/watching-television-in-west-germany-1985.jpg
+    text: "Watching television in West Germany, 1985"
+    link: /universes/reality/artwork/watching-television-in-west-germany-1985.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Eine Familie in Westdeutschland verfolgt 1985 im Wohnzimmer eine Sendung auf einem Röhrenfernseher. Kühler Bildschein mischt sich mit dem warmen Licht der Leselampe. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+  - src: /universes/reality/artwork/the-mir-core-module-above-earth-1986.jpg
+    text: "The Mir core module above Earth, 1986"
+    link: /universes/reality/artwork/the-mir-core-module-above-earth-1986.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Die Raumstation Mir umkreist Ende 1986 als einzelner weißer zylindrischer Basisblock mit zwei seitlichen Solarflügeln die Erde, ohne spätere Module. Das Blau der Erde hebt die helle Isolierung und dunklen Solarzellen hervor. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
 readme: |
     Nuclear power, globalization, mass market industrial products like cars, TVs, washing machines.
