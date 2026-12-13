@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 19
+min: 15
+max: 25
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation (fourteen colony worlds within 50 light-years)"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene (fourteen major colonies)"
+  - link: https://archive.org/details/babylon5minbarif0000bruc
+    text: "The Minbari Federation Fact Book (Mongoose Publishing) - four homeworlds in the Protectorate"
+readme: |
+  One system for each of the 19 worlds: Minbar, the fourteen colonies and the four protectorate homeworlds. The colonies are spread over fifty light-years, so it is assumed that no two of them share a star.
+
+  Min 15 leaves out the protectorates. Max 25 adds systems that hold only outposts or bases.

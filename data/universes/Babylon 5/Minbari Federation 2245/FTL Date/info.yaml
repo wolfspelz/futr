@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1105
+min: 850
+max: 1150
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Minbar_System
+    text: "Babylon 5 Wars Atlas - Minbar System (spaceflight c. 1050, hyperspace travel 1105)"
+  - link: https://www.b5tv.com/threads/whos-been-around-longer.2196/
+    text: "B5TV forum - Who's Been Around Longer?"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene (spaceflight for over a thousand years)"
+readme: |
+  The Minbari reach space around 1050 and travel through hyperspace from 1105. This is the value.
+
+  The Minbari themselves only say they have been a spacefaring people for over a thousand years. Min 850 follows the reading that they have 1,200 to 1,400 years of star travel behind them by the 2260s. Max 1150 is the latest date that still leaves them an interstellar power when the Shadow War begins.

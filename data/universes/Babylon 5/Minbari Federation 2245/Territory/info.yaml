@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 100
+min: 80
+max: 150
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation (fourteen colony worlds within 50 light-years)"
+  - link: https://sites.google.com/view/visitbabylon5/home/customs/green-sector/babylon-5-council/major-alien-races
+    text: "Visit Babylon 5 - Major Alien Races"
+readme: |
+  Diameter in light-years. All fourteen colonies lie within 50 light-years of Minbar. A sphere of that radius has a diameter of 100 light-years.
+
+  Min 80 if the most distant colony is closer than the stated limit. Max 150 if the protectorate worlds lie outside the ring of colonies.

@@ -3,7 +3,7 @@ created: 2026-12-12
 changed: 2026-12-13
 tags: [index, new, featured]
 order: 0
-showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Warships, Techlevel, Domain, Reach]
+showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
 images:
   - src: /universes/babylon-5/artwork/babylon-5-above-epsilon-iii.jpg
     text: "Babylon 5 station in orbit above Epsilon III"
@@ -310,6 +310,21 @@ sources:
   - https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
   - https://users.wfu.edu/burriscj/B5bkg.html
   - https://forums.spacebattles.com/threads/babylon-5-help-statistics.246839/
+  # Minbari Federation
+  - https://babylon5.fandom.com/wiki/Minbari_Federation  # fourteen colony worlds within 50 light-years, protectorates
+  - https://babylon5.fandom.com/wiki/Minbari
+  - https://babylon5.fandom.com/wiki/Minbar
+  - https://babylon5.fandom.com/wiki/Grey_Council  # founded 1260, nine Satai
+  - https://babylon5.fandom.com/wiki/Sharlin_class_warcruiser  # size, crew, technology
+  - https://babylon5.fandom.com/wiki/Minbari_Fleet  # "thousands of craft"
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Minbar_System  # spaceflight c. 1050, hyperspace 1105
+  - https://archive.org/details/babylon5minbarif0000bruc  # Minbari Federation Fact Book: Minbar 2.3 billion, four protectorate homeworlds
+  - https://pdfcoffee.com/babylon-5-rpg-1st-ed-the-minbari-federation-fact-book-pdf-free.html  # excerpt of the Fact Book
+  - https://rpggamer.org/page.php?page=196  # Sharlin: 1,600 m, gravitic drive, weapons
+  - https://sites.google.com/view/visitbabylon5/home/customs/green-sector/babylon-5-council/major-alien-races  # colonies, Kordat IV
+  - https://www.b5tv.com/threads/whos-been-around-longer.2196/  # how long the Minbari have hyperspace travel
+  - https://en.wikipedia.org/wiki/List_of_Babylon_5_characters  # Minbari castes, Dukhat, Valen
+  - https://www.b5tech.org/science/misc/industrial/capacity.htm  # fan estimate of fleet sizes, not used
 readme: |
   In the 23rd century the galaxy around Earth is crowded. Humans share it with the Centauri Republic, the Narn Regime, the Minbari Federation and the dozens of smaller peoples of the League of Non-Aligned Worlds. Behind them stand far older races that rarely show themselves, among them the Vorlons, whose space no expedition returns from.
 

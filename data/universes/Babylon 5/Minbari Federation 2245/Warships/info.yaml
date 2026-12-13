@@ -1,0 +1,23 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 600
+min: 200
+max: 2000
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Minbari_Fleet
+    text: "The Babylon Project - Minbari Fleet (thousands of craft)"
+  - link: https://babylon5.fandom.com/wiki/Sharlin_class_warcruiser
+    text: "The Babylon Project - Sharlin class warcruiser"
+  - link: https://babylon5.fandom.com/wiki/Battle_of_the_Line
+    text: "The Babylon Project - Battle of the Line"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene (only two war cruisers lost in the war)"
+readme: |
+  Capital ships only: war cruisers and the smaller frigates and gunships that sail with them. Fighters and flyers are not counted.
+
+  No count of the fleet exists. It is described as thousands of craft, a number that includes the fighters, and each Sharlin carries dozens of those. The force that later arrives at Earth numbers in the hundreds of capital ships, and it is not the whole fleet, since the colonies stay guarded.
+
+  600 is an order-of-magnitude guess from these two statements. Min 200 if the force at Earth is nearly everything the warrior clans have. Max 2000 if "thousands of craft" is meant to describe ships with crews of their own.

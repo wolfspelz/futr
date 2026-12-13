@@ -1,0 +1,25 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 4.5e9
+min: 4.3e9
+max: 5e9
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://archive.org/details/babylon5minbarif0000bruc
+    text: "The Minbari Federation Fact Book (Mongoose Publishing) - Minbar: 2.3 billion inhabitants"
+  - link: https://babylon5.fandom.com/wiki/Minbar
+    text: "The Babylon Project - Minbar"
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation (fourteen colony worlds)"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene (fourteen major colonies)"
+readme: |
+  Minbar has 2.3 billion inhabitants. The fourteen colony worlds are old and well settled, each larger than any human colony. At about 150 million per colony they add 2.1 billion. Together that is 4.4 billion, rounded to 4.5 billion with outposts and ship crews.
+
+  The peoples of the four protectorate worlds are not counted. No numbers exist for them.
+
+  # Range
+
+  Min 4.3 billion: colonies at about 140 million each. Max 5 billion: colonies at about 190 million each.

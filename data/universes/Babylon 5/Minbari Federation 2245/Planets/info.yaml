@@ -1,0 +1,23 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 19
+min: 15
+max: 25
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation (fourteen colony worlds within 50 light-years)"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene (fourteen major colonies)"
+  - link: https://archive.org/details/babylon5minbarif0000bruc
+    text: "The Minbari Federation Fact Book (Mongoose Publishing) - four homeworlds in the Protectorate"
+  - link: https://sites.google.com/view/visitbabylon5/home/customs/green-sector/babylon-5-council/major-alien-races
+    text: "Visit Babylon 5 - Major Alien Races"
+readme: |
+  Minbar, fourteen colony worlds and the four homeworlds of the protected peoples: 1 + 14 + 4 = 19.
+
+  Kordat IV is one of the colonies. The Norsai are the best known of the protected peoples.
+
+  Min 15 counts only Minbar and its colonies. Max 25 allows for smaller outposts and moons that no list names.

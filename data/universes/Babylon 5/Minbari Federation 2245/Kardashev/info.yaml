@@ -1,0 +1,30 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 0.90
+min: 0.87
+max: 0.93
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation"
+  - link: https://babylon5.fandom.com/wiki/Sharlin_class_warcruiser
+    text: "The Babylon Project - Sharlin class warcruiser"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+readme: |
+  Population for this calculation: 4.5e9. Estimated power: 200,000 W per person, 91 times Earth 2023 (2,200 W per person).
+
+  Total: 4.5e9 x 200,000 W = 9e14 W.
+  Kardashev: log10(9e14) / 10 - 0.6 = 14.95 / 10 - 0.6 = 0.90.
+
+  # Why 200 kW per person
+
+  Minbari technology is centuries ahead of its neighbours. Ships run on gravitic drives and carry their own jump engines, cities are grown and cut from crystal, and fifteen worlds are supplied across fifty light-years. All of this costs far more power per head than a fusion economy that still burns reaction mass. On the other hand the Minbari live plainly. Their society is not built around consumption, and most of them live under an open sky on Minbar.
+
+  # Range
+
+  Min 0.87 corresponds to 100,000 W per person, max 0.93 to 400,000 W per person.
