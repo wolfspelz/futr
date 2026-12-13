@@ -12,6 +12,11 @@
     var newCivs = Model.NewCivilizations;
     var newUniverses = Model.NewUniverses;
     var visibleCivs = Math.Min(newCivs.Count, IndexModel.NewCivilizationsVisible);
+    var newMetrics = Model.NewMetrics;
+    var visibleMetrics = Math.Min(newMetrics.Count, IndexModel.NewMetricsVisible);
+    Func<Metric, string> unitOf = metric => !ValueFormat.IsNumeric(metric) ? "Text"
+        : ValueFormat.IsLadder(metric) ? (ValueFormat.IsPrefixUnit(metric) ? metric.Unit + " " : "") + ValueFormat.RangeText(metric)
+        : metric.Unit;
     var fork = "https://docs.github.com/en/get-started/quickstart/fork-a-repo#propose-changes-to-someone-elses-project";
 }
 
@@ -102,18 +107,35 @@
     <div class="table-foot"><span>@Ui.Plural(newUniverses.Count, "universe") · list shows the @IndexModel.NewUniversesMax newest</span><a href="/Universe">All universes →</a></div>
 </section>
 
+<section class="zone" id="new-metrics">
+    <div class="zone-head">
+        <h2><span class="zone-no">D</span> New Metrics</h2>
+        <span class="label">Newest first</span>
+    </div>
+    <ol class="revlist" id="metriclist">
+        @for (var i = 0; i < newMetrics.Count; i++) {
+            var metric = newMetrics[i];
+            <li class="@(i >= visibleMetrics ? "hidden" : null)"><time class="date" datetime="@Ui.Date(metric.Created)">@Ui.Date(metric.Created)</time><a class="symbol" href="@Ui.MetricUrl(metric.SeoName)" style="--symbol:url(@Symbols.ForMetric(metric))" title="@metric.Title" aria-label="@metric.Title"></a><a class="civ" href="@Ui.MetricUrl(metric.SeoName)">@metric.Title</a><span class="u">@unitOf(metric)</span></li>
+        }
+    </ol>
+    <div class="table-foot">
+        <span>@visibleMetrics of @Ui.Plural(newMetrics.Count, "metric") shown</span>
+        @if (newMetrics.Count > visibleMetrics) {
+            <button class="btn" type="button" data-expand="metriclist" data-more="Show all @newMetrics.Count" data-less="Show fewer">Show all @newMetrics.Count</button>
+        }
+        <a href="/Metric">The metrics →</a>
+    </div>
+</section>
+
 <section class="zone" id="metrics">
     <div class="zone-head">
-        <h2><span class="zone-no">D</span> Metrics</h2>
+        <h2><span class="zone-no">E</span> Metrics</h2>
         <span class="label">@Ui.Plural(Model.Metrics.Count, "measure") · unit on the right</span>
     </div>
     <p class="lead dim-text">This is how we gauge universes, civilizations and powers. Some have many planets or ring worlds, others might be measured by their progress to higher spheres of existence. This is not a competition, though.</p>
     <ul class="legend">
         @foreach (var metric in Model.Metrics) {
-            var unit = !ValueFormat.IsNumeric(metric) ? "Text"
-                : ValueFormat.IsLadder(metric) ? (ValueFormat.IsPrefixUnit(metric) ? metric.Unit + " " : "") + ValueFormat.RangeText(metric)
-                : metric.Unit;
-            <li><a href="@Ui.MetricUrl(metric.SeoName)">@metric.Title</a><span>@unit</span></li>
+            <li><a href="@Ui.MetricUrl(metric.SeoName)">@metric.Title</a><span>@unitOf(metric)</span></li>
         }
     </ul>
     <div class="table-foot"><span>Metric definitions carry type, unit and value range</span><a href="/Metric">The metrics →</a></div>
@@ -121,7 +143,7 @@
 
 <section class="zone" id="wanted">
     <div class="zone-head">
-        <h2><span class="zone-no">E</span> Universes we want</h2>
+        <h2><span class="zone-no">F</span> Universes we want</h2>
         <span class="label">Hatched = already surveyed</span>
     </div>
     <div class="chips">
@@ -141,7 +163,7 @@
 
 <section class="zone" id="contribute">
     <div class="zone-head">
-        <h2><span class="zone-no">F</span> General notes</h2>
+        <h2><span class="zone-no">G</span> General notes</h2>
         <span class="label">Read before contributing</span>
     </div>
     <div class="notes">

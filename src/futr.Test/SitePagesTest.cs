@@ -115,6 +115,8 @@ public class SitePagesTest
         Assert.IsTrue(Count(doc, "//section[@id='universes']//a[contains(@class,'tile')]") >= 1, "featured universe tiles");
         Assert.IsTrue(Count(doc, "//section[@id='universes']//a[contains(@class,'tile') and contains(@href,'Star%20Trek')]") == 1, "Star Trek is featured");
         Assert.IsTrue(Count(doc, "//ol[@id='revlist']/li") > 0, "new civilizations");
+        Assert.IsTrue(Count(doc, "//ol[@id='metriclist']/li") > 10, "new metrics, all of them in the list");
+        Assert.AreEqual(10, Count(doc, "//ol[@id='metriclist']/li[not(contains(@class,'hidden'))]"), "ten new metrics are visible");
         Assert.AreEqual(1, Count(doc, "//script[@id='plot-data']"));
         Assert.IsTrue(Text(doc, "//script[@id='plot-data']").Contains("\"civs\""));
         Assert.AreEqual(1, Count(doc, "//div[contains(@class,'titleblock')]"));

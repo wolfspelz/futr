@@ -7,6 +7,7 @@ namespace futr.Pages
         public const int NewCivilizationsMax = 20;
         public const int NewCivilizationsVisible = 8;
         public const int NewUniversesMax = 10;
+        public const int NewMetricsVisible = 10;
 
         // key in the plot data => metric id
         private static readonly (string Key, string Metric)[] PlotMetrics = {
@@ -24,6 +25,9 @@ namespace futr.Pages
         public List<Metric> Metrics { get; private set; } = new();
         public List<Civilization> NewCivilizations { get; private set; } = new();
         public List<Universe> NewUniverses { get; private set; } = new();
+        /// <summary>All listed metrics, the new ones first: those with the tag "new" by order and date,
+        /// then the others by date. The page shows the first NewMetricsVisible, the rest on demand.</summary>
+        public List<Metric> NewMetrics { get; private set; } = new();
         public int PowerCount { get; private set; }
         public int DatapointCount { get; private set; }
         public string PlotData { get; private set; } = "{}";
@@ -52,6 +56,13 @@ namespace futr.Pages
                 .OrderByDescending(u => u.Created)
                 .ThenBy(u => u.Title)
                 .Take(NewUniversesMax)
+                .ToList();
+
+            NewMetrics = Metrics
+                .OrderByDescending(m => m.Tags.Contains(Ui.NewTag))
+                .ThenBy(m => m.Tags.Contains(Ui.NewTag) ? m.Order : 0.0)
+                .ThenByDescending(m => m.Created)
+                .ThenBy(m => m.Title)
                 .ToList();
 
             PlotData = BuildPlotData();
