@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 0
+min: 0
+max: 3
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Great_Northern_War
+    text: "Wikipedia - Great Northern War"
+  - link: https://en.wikipedia.org/wiki/Nine_Years%27_War
+    text: "Wikipedia - Nine Years' War"
+readme: |
+  The Great Northern War begins in February 1700: Sweden against Denmark-Norway, Saxony and Russia. A war between great powers is under way in the snapshot year.
+
+  The war before it, the Nine Years' War, ended in 1697 (max 3).
+
+  For humanity as a whole the metric counts wars between great powers. Smaller wars are being fought somewhere in almost every year.

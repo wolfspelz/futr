@@ -1,0 +1,13 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Warp drive"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: http://www.ex-astris-scientia.org/schematics/klingon_ships.htm
+    text: "Ex Astris Scientia - Klingon Ships"
+  - link: https://www.trekbbs.com/threads/when-did-different-species-achieve-space-travel-warp.126164/
+    text: "TrekBBS - Species Warp Dates Discussion (Star Trek Star Charts)"
+readme: |
+  Klingon ships have warp drive. The D5 class battle cruiser of the 2150s reaches warp 6. Star Trek Star Charts dates Klingon warp flight to 930 (see First FTL Date).

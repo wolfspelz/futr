@@ -1,6 +1,6 @@
 title: First FTL Date
 created: 2026-01-26
-changed: 2026-12-03
+changed: 2026-12-13
 order: 0
 tags: [index]
 type: number
@@ -22,3 +22,5 @@ symbols:                  # drawings in this folder, see data/metrics/readme.md
 readme: |
   The year when this civilization first achieved faster-than-light travel
   (warp drive, hyperdrive, jump drive, etc.).
+
+  Physical travel through wormholes or gates counts as FTL, also without ship-based FTL drives. Wormholes that only carry signals do not count.

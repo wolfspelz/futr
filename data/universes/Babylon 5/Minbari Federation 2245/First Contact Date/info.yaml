@@ -1,0 +1,21 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1250
+min: 1105
+max: 1260
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Vorlon_Empire
+    text: "The Babylon Project - Vorlon Empire"
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Minbar_System
+    text: "Babylon 5 Wars Atlas - Minbar System"
+readme: |
+  The first known contact of the Minbari with another power is with the Vorlons, in the war against the Shadows. The Babylon 5 Wars Atlas dates that war to 1250 to 1260. This is the value, and 1260 is the max.
+
+  No earlier contact is named anywhere. But the Minbari travel through hyperspace from 1105 and find jump gates built by others, so an earlier meeting is possible (min 1105). The Babylon Project notes that after Valen the Minbari keep to themselves and avoid new first contacts.
+
+  The Vorlons influence the Minbari long before, without showing themselves. That is not counted as contact.

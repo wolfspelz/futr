@@ -1,0 +1,23 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 60
+min: 45
+max: 76
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Chinese_treasure_ship
+    text: "Wikipedia - Chinese treasure ship"
+  - link: https://en.wikipedia.org/wiki/Science_and_technology_of_the_Song_dynasty
+    text: "Wikipedia - Science and technology of the Song dynasty"
+  - link: https://en.wikipedia.org/wiki/Ormen_Lange_(longship)
+    text: "Wikipedia - Ormen Lange (longship)"
+readme: |
+  The largest warships of the Middle Ages are Chinese, at about 60 m.
+
+  The best known are the ships of Zheng He's fleet (1405 to 1433). The traditional figure of more than 120 m for the treasure ships is not accepted today. Modern estimates for the largest ships of the fleet lie between 50 and 76 m, many around 60 to 70 m. The dedicated warships of the fleet are given as about 50 m.
+
+  Around the snapshot year 1000 itself, two Song dragon ships of about 965 are described as more than 60 m long. They are prestige ships for the emperor, not ships of the line.
+
+  Outside China ships are smaller. The Roman quinquereme of a thousand years earlier is similar in size at 45 m, as is the Norse longship Ormen Lange of the year 1000, estimated at nearly 45 m from the saga. The Byzantine dromon has about 32 m. No dimensions survive for the Chola and Fatimid navies.

@@ -1,0 +1,27 @@
+title: First Contact Date
+created: 2026-12-13
+changed: 2026-12-13
+order: 0
+tags: [index]
+type: number
+unit: Year
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "6"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { symbol: "1" }
+    - { from: -1e9, symbol: "2" }
+    - { from: -1e6, symbol: "3" }
+    - { from: -10000, symbol: "4" }
+    - { from: 0, symbol: "5" }
+    - { from: 1000, symbol: "6" }
+    - { from: 2000, symbol: "7" }
+    - { from: 3000, symbol: "8" }
+    - { from: 10000, symbol: "9" }
+    - { from: 1e6, symbol: "10" }
+    - { from: 1e9, symbol: "11" }
+readme: |
+  The year of the first contact with another intelligent species.
+
+  Counted is actual contact, not the discovery of ruins, artefacts or signals. For a union of several species the founding or leading species stands in (the Federation uses the human date).
+
+  Years are given in the calendar of the civilization's date. Civilizations that have met no other species get no datapoint.

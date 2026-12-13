@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 2320
+min: 2250
+max: 2330
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://expanse.fandom.com/wiki/Outer_Planets_Alliance
+    text: "Expanse Wiki - Outer Planets Alliance"
+  - link: https://screenrant.com/expanse-timeline-explained/
+    text: "Screen Rant - The Expanse Timeline Explained"
+readme: |
+  The OPA has no founding act. It grows out of labour unions and activist groups of the Belt into a loose political alliance. The value says that this happens about 30 years before the snapshot, as in the Civilization Age.
+
+  Other chronologies put its beginnings as early as 2250 (min). It becomes a recognized state only after 2350.

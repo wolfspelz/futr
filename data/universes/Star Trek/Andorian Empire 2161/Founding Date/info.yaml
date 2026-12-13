@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1800
+min: 1796
+max: 1899
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://memory-beta.fandom.com/wiki/Andorian_Empire
+    text: "Memory Beta - Andorian Empire"
+readme: |
+  Canon gives no date. In the novels and role-playing games Thalisar the Last unites the Andorian clans in the 19th century and founds the Empire. The value stands for "early 19th century".
+
+  Memory Beta gives "c. 19th century (estimated as 1796)" (min). Max 1899 is the end of that century.
+
+  Star Trek Star Charts dates Andorian warp flight to 1154, centuries before the united Empire.

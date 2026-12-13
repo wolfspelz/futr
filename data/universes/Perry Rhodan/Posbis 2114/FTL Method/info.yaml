@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Silent transition (hyperjump without structural shock)"
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Fragmentraumschiff
+    text: "Perrypedia - Fragmentraumschiff"
+  - link: https://www.perrypedia.de/wiki/Posbis
+    text: "Perrypedia - Posbis"
+readme: |
+  Fragment ships jump like transition ships, but without the structural shock that gives away every other transition. Terrans observe this in 2112 (PR 127, PR 128).
+
+  How it works is only an in-universe theory (Jak Kingsten, PR 148): the ships do not dematerialise, they pass through a curvature of space-time that changes over time, at a very high cost in energy. Hence semiCanon.

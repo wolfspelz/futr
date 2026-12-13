@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 45
+min: 40
+max: 55
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Hellenistic-era_warships
+    text: "Wikipedia - Hellenistic-era warships"
+  - link: https://en.wikipedia.org/wiki/Louchuan
+    text: "Wikipedia - Louchuan"
+readme: |
+  Roman quinquereme, about 45 m long. It is the largest type in regular service after the Battle of Actium. The giant ships of the Hellenistic kings, up to the 130 m Tessarakonteres, are gone by then.
+
+  Han China has the tower ship (louchuan), a floating fortress for river and coastal warfare. It may be as large or larger, but no credible length survives, only legends of ships that carry ten thousand. Large ships of the Indian Ocean are described from the 2nd century on with more than 50 m, as merchant ships.

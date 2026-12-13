@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: -38000
+min: -38000
+max: -28000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Posbis
+    text: "Perrypedia - Posbis"
+  - link: https://www.perrypedia.de/wiki/Laurins
+    text: "Perrypedia - Laurins"
+readme: |
+  The Posbis are in contact with other species from the day they are made: they are built by the Robotiker von Mechanica for the Laurins. First contact is their creation, around 38,000 BCE.
+
+  The date has the same contradiction as the Civilization Age: the report of the Zentralplasma leads to about 38,000 BCE, the Laurin account to about 28,000 BCE (max).
+
+  First contact with the Terrans is on 2 May 2112.

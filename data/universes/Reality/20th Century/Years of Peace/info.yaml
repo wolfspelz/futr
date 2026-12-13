@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 5
+min: 0
+max: 5
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Long_Peace
+    text: "Wikipedia - Long Peace"
+  - link: https://en.wikipedia.org/wiki/Korean_War
+    text: "Wikipedia - Korean War"
+readme: |
+  1950 - 1945 = 5 years since the end of the Second World War.
+
+  Min 0: the Korean War begins in June 1950, and China enters it in October. If it counts as a war between great powers, the peace ends in the snapshot year.
+
+  For humanity as a whole the metric counts wars between great powers. Smaller wars are being fought somewhere in almost every year.

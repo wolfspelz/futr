@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 342
+min: 332
+max: 342
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)
+    text: "Wikipedia - USS Enterprise (CVN-65)"
+  - link: https://en.wikipedia.org/wiki/Kiev-class_aircraft_carrier
+    text: "Wikipedia - Kiev-class aircraft carrier"
+readme: |
+  USS Enterprise (CVN-65), commissioned 1961, the longest warship ever built at 342 m.
+
+  The 342 m are her length after a refit. As built she has 332 m (min). Which of the two applies in 1980 is not settled. The Nimitz class has 333 m.
+
+  The largest ships of the Soviet Navy in 1980 are the Kiev class carriers at 273 m.

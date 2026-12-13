@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 29798
+min: 29712
+max: 29798
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/M30
+    text: "Lexicanum - M30"
+  - link: https://wh40k.lexicanum.com/wiki/Great_Crusade
+    text: "Lexicanum - Great Crusade"
+  - link: https://wh40k.lexicanum.com/wiki/Treaty_of_Olympus
+    text: "Lexicanum - Treaty of Olympus"
+readme: |
+  The value is the start of the Great Crusade around 798.M30, which is the year 29798. With it the Emperor's realm reaches beyond the Solar System and becomes the Imperium.
+
+  No single founding act is named. Two earlier dates can be read as the founding as well: 712.M30, when the Emperor declares the Unification Wars on Terra over (min), and 739.M30, when the Treaty of Olympus (Treaty of Mars) joins the Mechanicum of Mars to the Imperium.

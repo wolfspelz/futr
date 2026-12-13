@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 2085
+min: 2075
+max: 2087
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/21st_Century
+    text: "The Babylon Project - 21st Century"
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+  - link: https://de.wikipedia.org/wiki/Babylon-5-Universum
+    text: "Wikipedia (de) - Babylon-5-Universum"
+readme: |
+  Nine nations found the Earth Alliance after the Third World War. 2085 is the date used here, and the Civilization Age of 160 years is based on it.
+
+  Other accounts give a first treaty in 2075 that is extended in 2085 (min), or about 2087 (max).

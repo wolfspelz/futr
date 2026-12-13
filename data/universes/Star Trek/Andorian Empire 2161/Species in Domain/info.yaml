@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 2
+min: 1
+max: 2
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Andorian
+    text: "Wikipedia - Andorian"
+readme: |
+  Andorians and Aenar. The Aenar are a blind, telepathic subspecies that lives in the far north of Andoria.
+
+  Min 1 if a subspecies does not count. No subject alien species is known.

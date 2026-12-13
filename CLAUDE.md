@@ -6,6 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 FUTR (Fictional Universe Taxonomy Research) collects and analyzes statistical data about civilizations from fictional universes (Star Trek, Orion's Arm, etc.) and real-world history. Website: https://www.futr.space/
 
+## Perspective
+
+- This project is neither Western-centric nor Sol-centric.
+- Reality data covers all of humanity. When researching a value (largest ship, largest city, first invention), check all regions of the world (China, India, the Islamic world, Africa, the Americas and others), not only Europe and North America. Do not write "not checked" for a region, check it.
+- Fictional universes are treated on their own terms. Earth, humans and human history are not the default or the yardstick. Alien and machine civilizations get the same care as human ones.
+
 ## Commits
 
 - Do NOT add "Co-Authored-By: Claude" to commit messages

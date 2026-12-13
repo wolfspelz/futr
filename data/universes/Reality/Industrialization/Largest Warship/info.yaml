@@ -1,0 +1,21 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 69
+min: 64
+max: 76
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/HMS_Terrible_(1845)
+    text: "Wikipedia - HMS Terrible (1845)"
+  - link: https://en.wikipedia.org/wiki/Ottoman_ship_Mahmudiye
+    text: "Wikipedia - Ottoman ship Mahmudiye"
+  - link: https://tr.wikipedia.org/wiki/Mahmudiye_(kalyon)
+    text: "Wikipedia (tr) - Mahmudiye (kalyon)"
+readme: |
+  HMS Terrible, a British steam paddle frigate of 1845, 68.9 m overall.
+
+  The Ottoman three-decker Mahmudiye of 1829 may be larger. She is called the largest warship in the world for years. Her length is recorded as 201 kadem, which sources convert to 65.4 m or to 76.2 m (max). The lower figure is the more plausible one for a wooden sailing ship of the line.
+
+  Min 64 is the size of the other large ships of the line of the time, such as the French Valmy and the USS Pennsylvania.

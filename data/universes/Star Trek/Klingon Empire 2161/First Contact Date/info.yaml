@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1372
+min: 930
+max: 1372
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: http://www.chakoteya.net/DS9/481.htm
+    text: "Star Trek: Deep Space Nine - The Sword of Kahless (transcript)"
+  - link: https://www.trekbbs.com/threads/when-did-different-species-achieve-space-travel-warp.126164/
+    text: "TrekBBS - Species Warp Dates Discussion (Star Trek Star Charts)"
+readme: |
+  In 2372 Worf says: "The Hur'q invaded our homeworld over one thousand years ago." 2372 - 1000 = 1372. The Hur'q invasion is the first known contact of the Klingons with another species.
+
+  "Over" means the invasion may be earlier. Min 930 is the date of Klingon warp flight in Star Trek Star Charts: from then on Klingons could have met others themselves.

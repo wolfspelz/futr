@@ -1,0 +1,13 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Warp drive"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://www.ex-astris-scientia.org/schematics/alphabeta_ships1.htm
+    text: "Ex Astris Scientia - Alpha and Beta Quadrant Ships"
+  - link: https://www.trekbbs.com/threads/when-did-different-species-achieve-space-travel-warp.126164/
+    text: "TrekBBS - Species Warp Dates Discussion (Star Trek Star Charts)"
+readme: |
+  Andorian ships such as the Kumari class battle cruisers have warp drive. Star Trek Star Charts dates Andorian warp flight to 1154 (see First FTL Date).

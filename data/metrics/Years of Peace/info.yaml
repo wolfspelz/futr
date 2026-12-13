@@ -1,0 +1,24 @@
+title: Years of Peace
+created: 2026-12-13
+changed: 2026-12-13
+order: 0
+tags: [index]
+type: number
+unit: Years
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "3"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 0, symbol: "0" }      # at war
+    - { from: 1, symbol: "1" }
+    - { from: 10, symbol: "2" }
+    - { from: 100, symbol: "3" }
+    - { from: 1000, symbol: "4" }
+    - { from: 10000, symbol: "5" }
+readme: |
+  How long a civilization has been at peace at the snapshot date, in years.
+
+  Usually this is the time since the end of its last major war. A civilization at war in the snapshot year has 0.
+
+  The metric measures the duration of peaceful times, not only the time after a war. A civilization that has never fought a major war counts its peace from its founding: Mars in The Expanse has 137 years, its whole existence.
+
+  Minor incidents, police actions and insurgencies below the level of a war do not end the peace. Where that line is drawn is stated in the datapoint.

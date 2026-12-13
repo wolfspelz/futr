@@ -1,0 +1,29 @@
+title: Largest Warship
+created: 2026-12-13
+changed: 2026-12-13
+order: 0
+tags: [index]
+type: number
+unit: Meters
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "4"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 0, symbol: "1" }
+    - { from: 100, symbol: "2" }
+    - { from: 300, symbol: "3" }
+    - { from: 1000, symbol: "4" }
+    - { from: 3000, symbol: "5" }
+    - { from: 10000, symbol: "6" }
+    - { from: 1e5, symbol: "7" }
+readme: |
+  The length of the largest warship class in service at the snapshot date, in meters.
+
+  Length is the longest dimension of the hull: the diameter of a sphere, the edge of a cube. Stations, civilian ships and ships introduced after the snapshot date do not count.
+
+  # Comparing universes
+
+  Lengths compare well inside a universe, less well between universes.
+
+  Inside a universe ships mostly follow the same shapes and concepts: the hammerhead spindles of the Honorverse, the wedge of the Star Destroyers in Star Wars (the spherical Death Star is the counter-example), the spheres, cubes and trapezoids of Perry Rhodan. There a longer ship is a bigger ship.
+
+  Between universes the same number can stand for very different volumes and tonnages. Some universes build slender ships with one significant dimension, others build voluminous ones with two or three. A 300 m Perry Rhodan sphere has 30 to 50 times the tonnage of a 300 m aircraft carrier of reality or of a 300 m Honorverse hammerhead.

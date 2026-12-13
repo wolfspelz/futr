@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 265
+min: 130
+max: 400
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://orionsarm.com/eg-topic/45cfcf367a09f
+    text: "Encyclopaedia Galactica - Diamond Network"
+  - link: https://www.orionsarm.com/eg-topic/45b2b10d8b211
+    text: "Encyclopaedia Galactica - Interplanetary Age Timeline"
+readme: |
+  The Encyclopaedia gives no year, only: "Founded: Middle interplanetary age", as AIs that reject or avoid humans leave the Solar System step by step.
+
+  The Interplanetary Age lasts from 130 to 400 AT (min and max). The value is its middle.
+
+  There is no founding act. The Network has no formal empires or polities. It grows out of the Diamond Belt, the first region these AIs settle.

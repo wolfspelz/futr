@@ -1,0 +1,23 @@
+title: FTL Method
+created: 2026-12-13
+changed: 2026-12-13
+order: 0
+tags: [index]
+type: text
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "warp"         # stands for the metric as such, e.g. on its tile
+  words:                  # first pattern found in the text (regular expression, any case): symbol file
+    - { match: 'sail', symbol: sail }
+    - { match: 'jump gate|stargate|wormhole', symbol: gate }
+    - { match: 'transition|hyperjump', symbol: transition }
+    - { match: 'warp', symbol: warp }
+    - { match: 'hyper|jump|fold', symbol: hyperspace }
+    - { symbol: other }
+readme: |
+  The method of faster-than-light travel a civilization uses at the snapshot date, as a short phrase.
+
+  Examples: "Warp drive", "Transition drive", "Hyperspace via jump gates".
+
+  Only for civilizations that travel faster than light. A civilization without FTL gets no datapoint (not the value "None").
+
+  Physical travel through wormholes or gates counts as FTL, also where no ship has an FTL drive of its own: the trip takes less time than light would need. Wormholes that only carry signals do not count. They are FTL communication, not FTL travel.

@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 27
+min: 27
+max: 300
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium
+    text: "Perrypedia - Großes Imperium"
+readme: |
+  Arkonides plus 26 subject peoples that Perrypedia names: Andooz, Dron, Elloanty, Froghs, Gefirnen, Gijahthrakos, Hasproner, Ishkhorer, Laurelianer, Longhoner, Manoler, Miir, Mispaner, Mooff, Morannii, Motuner, Naats, Orbeki, Scü, Swoon, Taa, Therborer, Topsider, Trebolaner, Unither and Volater.
+
+  The value is a minimum. Perrypedia says the list is far from complete, and no source gives a total. With 50,000 inhabited worlds the real number is likely in the hundreds (max 300, an estimate).
+
+  Peoples descended from Arkonides, such as Springer, Aras and Zaliter, are not counted separately.

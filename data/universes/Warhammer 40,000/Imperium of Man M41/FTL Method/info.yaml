@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Warp travel (warp drive, Gellar field, Navigators steering by the Astronomican)"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://frontlinegaming.org/2018/12/18/tomes-of-the-librarius-40k-technology-warp-travel/
+    text: "Frontline Gaming - 40k Technology: Warp Travel"
+  - link: https://en.wikipedia.org/wiki/Warhammer_40,000
+    text: "Wikipedia - Warhammer 40,000"
+  - link: https://wh40k.lexicanum.com/wiki/Warp-travel
+    text: "Lexicanum - Warp travel"
+readme: |
+  Imperial ships drop into the Warp with their warp drive. A Gellar field protects the ship from the Warp and what lives in it. A Navigator steers by the Astronomican, the psychic beacon on Terra.
+
+  Ships without a Navigator can only make short, calculated jumps.

@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 500
+min: 475.5
+max: 500
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://expanse.fandom.com/wiki/Xerxes-class_battleship
+    text: "Expanse Wiki - Xerxes-class battleship"
+  - link: https://expanse.fandom.com/wiki/Donnager-class_(Books)
+    text: "Expanse Wiki - Donnager-class (Books)"
+readme: |
+  The largest warship of humanity is the Xerxes class battleship of the UN Navy at 500 m. The Martian Donnager class follows closely with 475.5 m (min). Both figures come from the licensed role-playing game.

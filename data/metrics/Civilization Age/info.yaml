@@ -1,6 +1,6 @@
 title: Civilization Age
 created: 2026-02-05
-changed: 2026-11-29
+changed: 2026-12-13
 order: 0
 tags: [index]
 type: number
@@ -18,3 +18,5 @@ symbols:                  # drawings in this folder, see data/metrics/readme.md
 readme: |
   The age of a civilization in years since its founding or emergence as a distinct entity.
   For civilizations with negative founding dates (BCE), the age is calculated from that date to the snapshot year.
+
+  The age may be vague ("thousands of years") and may start before the formal founding of the power, with the first settlement or the emergence of a people. The concrete year of a founding act belongs to the metric Founding Date.

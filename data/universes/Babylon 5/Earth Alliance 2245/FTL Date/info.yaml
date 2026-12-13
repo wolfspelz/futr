@@ -1,5 +1,5 @@
 created: 2026-12-12
-changed: 2026-12-12
+changed: 2026-12-13
 value: 2161
 min: 2156
 max: 2164
@@ -11,8 +11,8 @@ references:
     text: "The Babylon Project - Earth Alliance"
   - link: https://babylon5.fandom.com/wiki/Jumpgate
     text: "The Babylon Project - Jumpgate"
-  - link: https://www.lysator.liu.se/lurk/www.midwinter.com/lurk/universe/timeline.html
-    text: "The Lurker's Guide - Timeline"
+  - link: https://babylon5.fandom.com/wiki/22nd_Century
+    text: "The Babylon Project - 22nd Century"
   - link: https://de.wikipedia.org/wiki/Babylon-5-Universum
     text: "Wikipedia (de) - Babylon-5-Universum"
 readme: |

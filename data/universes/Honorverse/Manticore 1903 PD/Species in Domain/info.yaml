@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 3
+min: 2
+max: 3
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://hell.pl/szymon/Baen/At%20All%20Costs/More%20Than%20Honor/0671878573___4.htm
+    text: "David Weber - The Universe of Honor Harrington (More Than Honor)"
+  - link: https://en.wikipedia.org/wiki/Honorverse
+    text: "Wikipedia - Honorverse"
+readme: |
+  Humans, treecats and Medusans.
+
+  The treecats are native to Sphinx, one of the three home planets of the Star Kingdom. The Medusans live on Medusa in the Basilisk system, which Manticore has annexed. Manticore claims no sovereignty over the planet itself and treats it as a protectorate. Min 2 if the Medusans are not counted for that reason.

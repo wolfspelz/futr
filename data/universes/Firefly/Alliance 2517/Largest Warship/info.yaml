@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 366
+min: 366
+max: 762
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://firefly.fandom.com/wiki/Tohoku_Class
+    text: "Firefly Wiki - Tohoku Class"
+  - link: https://en.wikipedia.org/wiki/Alliance_(Firefly)
+    text: "Wikipedia - Alliance (Firefly)"
+readme: |
+  Tohoku class cruiser, such as the IAV Dortmunder in the episode "Bushwhacked". The Firefly Wiki gives 366 m length, 305 m width and 762 m height.
+
+  The ship is built like a group of towers, so its longest dimension is the height (max 762). No official figure from the production is known. The licensed role-playing game only gives a mass.

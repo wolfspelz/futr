@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Jump gates and jump engines (hyperspace), licensed from the Centauri. Own jump engines only on the largest ships."
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Jumpgate
+    text: "The Babylon Project - Jumpgate"
+  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
+    text: "The Babylon Project - Earth Alliance"
+readme: |
+  There is no faster-than-light flight in normal space. Ships enter hyperspace through jump gates. Only the largest ships carry jump engines of their own.
+
+  Gates and engines are Centauri technology, built under licence. The Alliance has had access to the Centauri gate network since 2161.

@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 155
+min: 155
+max: 214
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: http://www.ex-astris-scientia.org/schematics/klingon_ships.htm
+    text: "Ex Astris Scientia - Klingon Ships"
+readme: |
+  D5 class battle cruiser, 155 m according to the Official Starships Collection.
+
+  Max 214: the battle cruiser in the Enterprise episode "Unexpected" (2151) looks like the later K't'inga class, which has 214 m. It should be an older, unnamed class, and no length is given for it.

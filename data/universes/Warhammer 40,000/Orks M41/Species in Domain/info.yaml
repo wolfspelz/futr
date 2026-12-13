@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 3
+min: 2
+max: 5
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Space_Ork
+    text: "Lexicanum - Orks"
+readme: |
+  Orks, Gretchin and Snotlings, the three orkoid races that live together wherever Orks are.
+
+  Min 2 if Snotlings are too simple to count as intelligent. Max 5 allows for slaves of other species, who are kept in places but are not a lasting part of Ork society. Squigs are animals.

@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 2213
+min: 2180
+max: 2225
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://expanse.fandom.com/wiki/Martian_Congressional_Republic
+    text: "Expanse Wiki - Martian Congressional Republic"
+  - link: https://screenrant.com/expanse-timeline-explained/
+    text: "Screen Rant - The Expanse Timeline Explained"
+  - link: https://www.syfy.com/the-expanse/season-1/blogs/the-world-of-the-expanse
+    text: "Syfy - The World of The Expanse"
+readme: |
+  The Martian Congressional Republic becomes independent around 2213. Mars gives Earth access to the Epstein drive and receives its sovereignty in return.
+
+  Books and series name no year. 2213 comes from fan chronologies and is the date the Civilization Age of 137 years is based on. The Expanse Wiki only says late 22nd to early 23rd century (min 2180, max 2225).

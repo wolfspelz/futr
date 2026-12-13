@@ -1,0 +1,13 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/The_Expanse_(novel_series)
+    text: "Wikipedia - The Expanse (novel series)"
+  - link: https://www.syfy.com/the-expanse/season-1/blogs/the-world-of-the-expanse
+    text: "Syfy - The World of The Expanse"
+readme: |
+  Only humans. Belters and Martians have adapted to their worlds, but they are humans, not species of their own.

@@ -1,0 +1,21 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1750
+min: 1750
+max: 1812
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://hell.pl/szymon/Baen/At%20All%20Costs/More%20Than%20Honor/0671878573___4.htm
+    text: "David Weber - The Universe of Honor Harrington (More Than Honor)"
+  - link: https://honorverse.fandom.com/wiki/People%27s_Republic_of_Haven
+    text: "Honorverse Wiki - Republic of Haven"
+  - link: https://www.techno-science.net/fr/definitions/histoire-de-la-republique-de-havre
+    text: "Techno-Science - Histoire de la République de Havre"
+readme: |
+  The value is the founding of the People's Republic, the state of the snapshot. Weber writes that by 1750 PD the Republic is "no longer 'The Republic of Haven,' but now 'The People's Republic of Haven'", after the Constitutional Convention of 1750 has rewritten its order.
+
+  1750 is a "by" date. The convention itself is not dated exactly, and one chronology puts the rewriting of the constitution as late as 1812 PD (max).
+
+  The colony is much older: the first shuttle lands on Haven in 1309 PD.

@@ -1,0 +1,23 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 5
+min: 3
+max: 6
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Neanderthal_extinction
+    text: "Wikipedia - Neanderthal extinction"
+  - link: https://en.wikipedia.org/wiki/Denisovan
+    text: "Wikipedia - Denisovan"
+  - link: https://en.wikipedia.org/wiki/Homo_floresiensis
+    text: "Wikipedia - Homo floresiensis"
+  - link: https://en.wikipedia.org/wiki/Homo_luzonensis
+    text: "Wikipedia - Homo luzonensis"
+readme: |
+  Around 50,000 BCE several human species share the Earth.
+
+  Certain are three (min): Homo sapiens, the Neanderthals, who die out about 40,000 years ago, and the Denisovans. Probable are two more: Homo floresiensis on Flores, whose youngest tools are about 50,000 years old, and Homo luzonensis on Luzon, whose youngest remains are about 49,000 years old.
+
+  Max 6 adds an archaic African lineage that is known only from DNA.

@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 869
+min: 869
+max: 972
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Kahless
+    text: "Wikipedia - Kahless"
+  - link: http://www.chakoteya.net/DS9/481.htm
+    text: "Star Trek: Deep Space Nine - The Sword of Kahless (transcript)"
+  - link: https://en.wikipedia.org/wiki/Timeline_of_Star_Trek
+    text: "Wikipedia - Timeline of Star Trek"
+readme: |
+  Kahless the Unforgettable unites the Klingons and founds the Empire. In 2369 this is said to be some 1,500 years ago: 2369 - 1500 = 869.
+
+  In 2372 the Sword of Kahless is called fourteen hundred years old, which leads to about 972 (max).

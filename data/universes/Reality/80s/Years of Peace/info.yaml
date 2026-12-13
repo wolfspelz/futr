@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 35
+min: 27
+max: 35
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Long_Peace
+    text: "Wikipedia - Long Peace"
+  - link: https://en.wikipedia.org/wiki/Korean_War
+    text: "Wikipedia - Korean War"
+readme: |
+  1980 - 1945 = 35 years since the end of the Second World War. This is the "Long Peace" of the Cold War.
+
+  Min 27 counts from the armistice in Korea in 1953, the last time great powers fought each other directly.
+
+  For humanity as a whole the metric counts wars between great powers. Smaller wars are being fought somewhere in almost every year.

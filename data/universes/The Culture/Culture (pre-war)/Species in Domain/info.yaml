@@ -1,0 +1,18 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 10
+min: 8
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://theculture.adactio.com/
+    text: "Iain M. Banks - A Few Notes on the Culture"
+  - link: https://en.wikipedia.org/wiki/The_Culture
+    text: "Wikipedia - The Culture"
+readme: |
+  Eight founding species, plus drones and Minds.
+
+  Banks writes that seven or eight humanoid species founded the Culture. Drones and Minds are machine intelligences with full standing in it, and they are counted as two kinds because a Mind is of a different order than a drone.
+
+  The value is a lower bound. Over its history other species and individuals have joined the Culture, and nobody has counted them. Min 8 counts seven founders and the machines as one.

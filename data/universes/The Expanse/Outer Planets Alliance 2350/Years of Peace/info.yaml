@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 0
+min: 0
+max: 11
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://screenrant.com/expanse-timeline-explained/
+    text: "Screen Rant - The Expanse Timeline Explained"
+  - link: https://en.wikipedia.org/wiki/The_Expanse_(novel_series)
+    text: "Wikipedia - The Expanse (novel series)"
+readme: |
+  The OPA is in a lasting conflict with Earth and Mars: an insurgency with attacks and reprisals, such as Anderson Station around 2339. Many on the inner planets see it as a terrorist network.
+
+  It is not a declared war. Max 11 counts from Anderson Station, if only large single events end the peace.

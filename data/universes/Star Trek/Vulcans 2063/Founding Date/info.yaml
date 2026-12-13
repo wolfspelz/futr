@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 354
+min: 300
+max: 400
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: http://www.chakoteya.net/Enterprise/83.htm
+    text: "Star Trek: Enterprise - The Forge (transcript)"
+  - link: https://en.wikipedia.org/wiki/Timeline_of_Star_Trek
+    text: "Wikipedia - Timeline of Star Trek"
+readme: |
+  There is no founding date for the Vulcan state or its High Command. The nearest thing to a founding is Surak's reform, which ends the wars of the Time of Awakening and gives Vulcan the order it still has.
+
+  In 2154 Surak's time is said to be eighteen hundred years ago: 2154 - 1800 = 354. Other sources only say 4th century (min 300, max 400).

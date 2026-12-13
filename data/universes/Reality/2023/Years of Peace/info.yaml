@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 78
+min: 70
+max: 78
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Long_Peace
+    text: "Wikipedia - Long Peace"
+  - link: https://en.wikipedia.org/wiki/Korean_War
+    text: "Wikipedia - Korean War"
+readme: |
+  2023 - 1945 = 78 years since the end of the Second World War.
+
+  Min 70 counts from the armistice in Korea in 1953, the last time great powers fought each other directly. The war in Ukraine is a major war, but not one between great powers.
+
+  For humanity as a whole the metric counts wars between great powers. Smaller wars are being fought somewhere in almost every year.

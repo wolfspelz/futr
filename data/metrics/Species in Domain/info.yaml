@@ -1,0 +1,23 @@
+title: Species in Domain
+created: 2026-12-13
+changed: 2026-12-13
+order: 0
+tags: [index]
+type: number
+unit: Species
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "4"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 1, symbol: "1" }
+    - { from: 2, symbol: "2" }
+    - { from: 3, symbol: "3" }
+    - { from: 5, symbol: "4" }
+    - { from: 10, symbol: "5" }
+    - { from: 30, symbol: "6" }
+    - { from: 100, symbol: "7" }
+readme: |
+  The number of intelligent species that live inside the domain of a civilization as members or subjects, at the snapshot date.
+
+  The civilization's own species counts, so the lowest value is 1. Allies, trading partners and species under observation outside the domain do not count. Machine intelligences count where the universe treats them as peoples of their own.
+
+  Many universes give no total. The value is then a count of the species the sources name, with min and max for the uncertainty.

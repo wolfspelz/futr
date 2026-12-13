@@ -1,0 +1,25 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: -850
+min: -5000
+max: 320
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: http://www.chakoteya.net/Enterprise/07.htm
+    text: "Star Trek: Enterprise - The Andorian Incident (transcript)"
+  - link: http://www.chakoteya.net/Enterprise/83.htm
+    text: "Star Trek: Enterprise - The Forge (transcript)"
+  - link: https://www.trekbbs.com/threads/when-did-different-species-achieve-space-travel-warp.126164/
+    text: "TrekBBS - Species Warp Dates Discussion (Star Trek Star Charts)"
+readme: |
+  There is no date for the first Vulcan spaceflight. The value is the latest date that fits the oldest clue, and the margin is wide on purpose.
+
+  In 2151 T'Pol says the monastery at P'Jem is almost three thousand years old. P'Jem lies in another star system, so Vulcans travel between stars by about 850 BCE. This is the value.
+
+  Max 320: Star Trek Star Charts dates Vulcan warp flight to the year 320, and the Romulans leave Vulcan by ship in the Time of Awakening in the 4th century. Spaceflight cannot be later than that.
+
+  Min -5000 is not sourced. It only says that Vulcan civilization is old and that the first flight may lie thousands of years before P'Jem.
+
+  One line contradicts all of this: Soval says in 2154 that it took Vulcans almost fifteen hundred years after the Awakening "to rebuild our world and travel to the stars". That reads as a second beginning after the wars, not as the first flight.

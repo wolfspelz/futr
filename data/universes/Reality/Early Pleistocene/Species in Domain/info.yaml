@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1
+min: 1
+max: 4
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Homo_erectus
+    text: "Wikipedia - Homo erectus"
+  - link: https://en.wikipedia.org/wiki/Homo_antecessor
+    text: "Wikipedia - Homo antecessor"
+  - link: https://en.wikipedia.org/wiki/Paranthropus
+    text: "Wikipedia - Paranthropus"
+readme: |
+  Counted are the species of the genus Homo, the users of tools and fire. 1.2 million years ago Homo erectus is the only certain one.
+
+  Max 4 adds Homo antecessor, who appears right at this time, and the two species of Paranthropus that may still live then.

@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 8000
+min: 4500
+max: 10000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Kill_Krooza
+    text: "Lexicanum - Kill Kroozer"
+  - link: https://wh40k.lexicanum.com/wiki/Space_Ork
+    text: "Lexicanum - Orks"
+readme: |
+  Ork battleship, about 8 km. Ork ships are built one by one, so classes are loose. Fan sources give battleships 7.5 to 10 km.
+
+  The only figure Lexicanum gives is for the smaller Kill Kroozer: 4.5 km long, 1.1 km abeam (min).
+
+  Space hulks and roks are not counted. Hulks are wrecks fused together by the Warp and can be the size of a moon. Roks are hollowed-out asteroids. Neither is a built ship.

@@ -1,0 +1,21 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 26000
+min: 8000
+max: 30000
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Macragge%27s_Honour
+    text: "Lexicanum - Macragge's Honour"
+  - link: https://wh40k.lexicanum.com/wiki/Gloriana_Class_Battleship
+    text: "Lexicanum - Gloriana Class Battleship"
+  - link: https://www.warhammer-community.com/2021/12/23/the-imperial-fists-prepare-for-war-in-this-incredible-recreation-of-the-phalanx
+    text: "Warhammer Community - The Phalanx"
+readme: |
+  Gloriana class battleship. The Macragge's Honour of the Ultramarines is 26 km long. The design has fallen out of use by M41, but a few ships still serve as flagships, among them the Invincible Reason of the Dark Angels.
+
+  Ship sizes in Warhammer 40,000 differ between sources. Another Gloriana is described as 15 km long. The largest battleships of the regular Imperial Navy (Emperor class, Retribution class) have 8 to 12 km (min 8000).
+
+  The Phalanx of the Imperial Fists is larger still. Lexicanum ranks the Gloriana class as the largest Imperial warships after the Phalanx. Games Workshop calls the Phalanx the largest starship of the Imperium. It is a mobile fortress the size of a small moon, and no length is given for it. Max 30000 leaves room for it.

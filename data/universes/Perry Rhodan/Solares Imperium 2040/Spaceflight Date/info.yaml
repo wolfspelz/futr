@@ -1,0 +1,16 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1961
+max: 1971
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/1971
+    text: "Perrypedia - 1971"
+  - link: https://en.wikipedia.org/wiki/Vostok_1
+    text: "Wikipedia - Vostok 1"
+readme: |
+  The series gives no date for the first crewed flight. The first human in space is Yuri Gagarin, who orbits the Earth in Vostok 1 on 12 April 1961. The series does not contradict this.
+
+  It does show crewed spaceflight before 1971: the crewed space station FREEDOM I exists, and Rhodan has flown around the Moon before. The STARDUST launches on 19 June 1971 and makes the first crewed Moon landing a day later. That is the latest possible date (max).

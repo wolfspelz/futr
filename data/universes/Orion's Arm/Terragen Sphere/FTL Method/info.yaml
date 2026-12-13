@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Traversable wormholes (Wormhole Nexus), sublight ships between the gates"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://www.orionsarm.com/eg-article/4caf0ce9584d0
+    text: "Encyclopaedia Galactica - Terragen Sphere"
+  - link: https://orionsarm.com/eg-article/486e75a54a1ae
+    text: "Encyclopaedia Galactica - Technology Timeline"
+readme: |
+  No ship in this universe flies faster than light. The Terragen Sphere is held together by the Wormhole Nexus: a network of traversable wormholes through which ships pass from one star system to another without crossing the space between.
+
+  The wormholes themselves have to be carried to their place at sublight speed, and ships fly at sublight speed between the gates. The network also includes wormholes inherited from alien builders.
+
+  The first macroscale traversable wormhole dates from 2622 AT. Transit-class wormholes exist at Vega from 2268 AT.
+
+  Physical travel through wormholes counts as FTL here. Small wormholes that only carry signals do not.

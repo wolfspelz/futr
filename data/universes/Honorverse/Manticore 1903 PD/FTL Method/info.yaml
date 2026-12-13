@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Hyper drive with Warshawski sails, plus wormhole junction transit"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://hell.pl/szymon/Baen/At%20All%20Costs/More%20Than%20Honor/0671878573___4.htm
+    text: "David Weber - The Universe of Honor Harrington (More Than Honor)"
+  - link: https://en.wikipedia.org/wiki/Honorverse
+    text: "Wikipedia - Honorverse"
+readme: |
+  Ships translate into hyperspace with the hyper drive and ride the grav waves there with Warshawski sails. The impeller drive is the sublight drive.
+
+  The first hyper drive was tested in 725 PD, the Warshawski sail followed in 1273 PD. Wormhole junctions connect distant systems without travel time: the first wormhole was detected in 1447 PD, the Manticore Wormhole Junction in 1585 PD.
+
+  Manticore controls the junction and lives from its transit fees.

@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 13
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Dilgar_War
+    text: "The Babylon Project - Dilgar War"
+  - link: https://babylon5.fandom.com/wiki/Earth-Minbari_War
+    text: "The Babylon Project - Earth-Minbari War"
+readme: |
+  2245 - 2232 = 13 years.
+
+  The last war is the Dilgar War (2230 to 2232), which ends with the Battle of Balos. No war or larger armed conflict of the Alliance is known between then and the summer of 2245.
+
+  The value describes the time before the first contact with the Minbari in July 2245, which starts the Earth-Minbari War.

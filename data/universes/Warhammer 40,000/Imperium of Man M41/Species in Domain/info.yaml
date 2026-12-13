@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1
+min: 1
+max: 16
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Abhuman
+    text: "Lexicanum - Abhumans"
+  - link: https://en.wikipedia.org/wiki/Warhammer_40,000
+    text: "Wikipedia - Warhammer 40,000"
+readme: |
+  Only humans. The Imperium is the realm of mankind, and contact with aliens is a crime.
+
+  Abhumans such as Ogryns, Ratlings and Squats count as strains of Homo sapiens. The Imperium recognizes 73 stable abhuman strains. 46 are listed as extinct and 12 more have probably died out. If the remaining 15 are counted separately, the number is 16 (max).
+
+  Aliens who are tolerated here and there, such as Jokaero or Kroot mercenaries, are individuals and hired help, not subject peoples.

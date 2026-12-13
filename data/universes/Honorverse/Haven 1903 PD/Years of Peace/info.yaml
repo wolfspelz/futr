@@ -1,0 +1,21 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 3
+min: 0
+max: 20
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://hell.pl/szymon/Baen/At%20All%20Costs/More%20Than%20Honor/0671878573___4.htm
+    text: "David Weber - The Universe of Honor Harrington (More Than Honor)"
+  - link: https://honorverse.fandom.com/wiki/People%27s_Republic_of_Haven
+    text: "Honorverse Wiki - Republic of Haven"
+readme: |
+  1903 - 1900 = 3 years.
+
+  From 1846 PD Haven conquers its neighbours one after another. Weber writes that between 1846 and 1900 PD it annexes them, and that in 1900 PD it has to look for fresh fields to conquer. The end of this phase is taken as the end of the last war.
+
+  Min 0 if the conquests count as one campaign that is still running. Max 20 counts from the last named conquest, Trevor's Star, in 1883 PD.
+
+  The war with Manticore begins in 1905 PD.

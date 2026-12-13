@@ -25,6 +25,13 @@ info.yaml:
 
 # Symbols
 
+Every metric has symbols. A new metric gets its drawings and its `symbols` section when it is created, not later.
+
+- Number metrics: one drawing per level (5 to 11 levels), plus `levels` with the value each drawing starts at. Date metrics use the time axis of First FTL Date with the same 11 thresholds and their own pictogram on top.
+- Text metrics: one drawing per kind of value, plus `words` with the patterns, and a last entry without `match` for the rest.
+- Style: `viewBox="0 0 56 56"`, `fill="none" stroke="currentColor" stroke-width="1.4"`, round caps and joins, a `<title>` that names metric and level. Filled areas use `fill="currentColor"` with `fill-opacity` 0.25 or 0.5. No fixed colors, so the drawings follow the theme.
+- After adding or changing drawings, look at them on the metric page.
+
 The drawings in a metric folder are shown for the values of the metric (on civilization pages, in tables, on the metric tiles).
 The `symbols` section of info.yaml says which drawing stands for which value. Symbol names are file names without `.svg`.
 

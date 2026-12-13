@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 300
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://theculture.fandom.com/wiki/Contact_Unit
+    text: "The Culture Wiki - Contact Unit"
+  - link: https://theculture.fandom.com/wiki/Idiran-Culture_War
+    text: "The Culture Wiki - Idiran-Culture War"
+readme: |
+  General Contact Unit. The many classes of GCU generally range up to 300 m in length.
+
+  In 1326 the Culture has no warship class in service. It has built no purpose-built warship for five centuries, apart from a prototype in 1289. The armed ships it has are the Contact Units, which also carry the first fighting when the war begins. This matches the Warships datapoint, which counts them.
+
+  The classes built for the war are not counted: the Killer class Rapid Offensive Unit (200 m) and the Murderer class (about 350 m). General Systems Vehicles are far larger and can fight, but they are not warships.

@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 56.5
+min: 51
+max: 60
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/French_ship_Royal_Louis_(1692)
+    text: "Wikipedia - French ship Royal Louis (1692)"
+  - link: https://en.wikipedia.org/wiki/List_of_ships_of_the_line_of_the_Ottoman_Empire
+    text: "Wikipedia - List of ships of the line of the Ottoman Empire"
+  - link: https://en.wikipedia.org/wiki/Panokseon
+    text: "Wikipedia - Panokseon"
+readme: |
+  Royal Louis, a French first-rate of 120 guns, launched 1692. Her length is given as 174 French feet: 174 x 0.3248 m = 56.5 m.
+
+  Other navies of 1700 have nothing longer on record. The Ottoman fleet builds three-deckers of up to 130 guns around 1700, which must be of similar size, but no hull lengths are known. Korean panokseon reach about 37 m, the largest measured Japanese atakebune 36 m, and the great Javanese jong are no longer built.

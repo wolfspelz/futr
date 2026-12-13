@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 3
+min: 2
+max: 3
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Matten-Willys
+    text: "Perrypedia - Matten-Willys"
+  - link: https://www.perrypedia.de/wiki/Posbis
+    text: "Perrypedia - Posbis"
+readme: |
+  Posbis, the Zentralplasma and the Matten-Willys.
+
+  The Posbis are robots with a share of living plasma. The Zentralplasma on the Hundertsonnenwelt is an offshoot of a collective being from Andromeda. The Matten-Willys are an intelligent species that has served the plasma for thousands of years.
+
+  Min 2 if Posbis and Zentralplasma count as one.

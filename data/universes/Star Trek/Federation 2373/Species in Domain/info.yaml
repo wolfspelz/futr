@@ -1,0 +1,17 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 150
+min: 50
+max: 300
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: http://www.chakoteya.net/movies/movie8.html
+    text: "Star Trek: First Contact - transcript"
+  - link: https://en.wikipedia.org/wiki/United_Federation_of_Planets
+    text: "Wikipedia - United Federation of Planets"
+readme: |
+  Canon gives no number of species, only of worlds. Picard says in 2373 that the Federation is made up of over one hundred and fifty planets, spread across eight thousand light years.
+
+  The value assumes about one native species per member world. It is lower if many members are colonies of the same species (min 50), and higher if the species of affiliated and protected worlds are counted (max 300).

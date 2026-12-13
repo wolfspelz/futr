@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: "Warp travel (crude warp engines on kroozers and roks, drifting space hulks, sometimes guided by Weirdboyz)"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Ork_Fleet
+    text: "Lexicanum - Ork Fleet"
+  - link: https://wh40k.lexicanum.com/wiki/Space_Hulk
+    text: "Lexicanum - Space Hulk"
+readme: |
+  Ork ships enter the Warp with volatile and dangerous warp engines of their own make. Often they travel with no destination in mind and trust that Gork and Mork send them where there is a good fight. Sometimes Weirdboyz guide a fleet through the Warp, with very mixed results.
+
+  Whole warbands also ride space hulks, which drift in and out of the Warp at random.

@@ -1,0 +1,29 @@
+title: First Spaceflight Date
+created: 2026-12-13
+changed: 2026-12-13
+order: 0
+tags: [index]
+type: number
+unit: Year
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "6"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { symbol: "1" }
+    - { from: -1e9, symbol: "2" }
+    - { from: -1e6, symbol: "3" }
+    - { from: -10000, symbol: "4" }
+    - { from: 0, symbol: "5" }
+    - { from: 1000, symbol: "6" }
+    - { from: 2000, symbol: "7" }
+    - { from: 3000, symbol: "8" }
+    - { from: 10000, symbol: "9" }
+    - { from: 1e6, symbol: "10" }
+    - { from: 1e9, symbol: "11" }
+readme: |
+  The year in which an intelligent being of this civilization first flew in space.
+
+  Counted is the first crewed flight, not the first probe or satellite. For reality this is 1961 (Yuri Gagarin), not 1957 (Sputnik).
+
+  The flight may predate the power itself: it is the first spaceflight of the people or of their direct predecessors. Human civilizations whose history matches reality up to the 20th century use 1961, unless the universe says otherwise.
+
+  Years are given in the calendar of the civilization's date. Civilizations that never had a first flight of their own (built or settled as spacefarers) get no datapoint.

@@ -93,6 +93,8 @@ readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
 
+**Symbols are required.** Every metric has symbol drawings (SVG files in the metric folder) and a `symbols` section in its info.yaml. When creating a new metric, create its symbols in the same step. Format and style: `data/metrics/readme.md`, section Symbols.
+
 ### Universe (`data/universes/{UniverseName}/info.yaml`)
 ```yaml
 title: Star Trek

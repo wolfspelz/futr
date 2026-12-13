@@ -1,0 +1,13 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1961
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Age_of_Terra
+    text: "Lexicanum - Age of Terra"
+  - link: https://en.wikipedia.org/wiki/Vostok_1
+    text: "Wikipedia - Vostok 1"
+readme: |
+  Not from Warhammer sources. The lore gives no date. It only says that mankind develops space travel and colonises most of the Solar System in the Age of Terra (M1 to M15), "though no records remain with details". This agrees with real history. The first human in space is Yuri Gagarin, who orbits the Earth in Vostok 1 on 12 April 1961.

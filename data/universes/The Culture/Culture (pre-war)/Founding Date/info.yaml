@@ -1,0 +1,21 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: -7600
+min: -8000
+max: -6900
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://theculture.fandom.com/wiki/Timeline
+    text: "The Culture Wiki - Timeline"
+  - link: https://theculture.adactio.com/
+    text: "Iain M. Banks - A Few Notes on the Culture"
+  - link: https://en.wikipedia.org/wiki/Culture_series
+    text: "Wikipedia - Culture series"
+readme: |
+  Banks writes that seven or eight humanoid species "established a loose federation approximately nine thousand years ago". There is no exact date.
+
+  Counted from the time of the Idiran war (1327), nine thousand years lead to about 7600 BCE. The timeline of the Culture Wiki says the same: formed in the 76th century BCE. The Civilization Age of 9,000 years is based on this reading.
+
+  Min and max reflect the vague "approximately" and the open question from when the nine thousand years are counted: from the war, or from the time the notes were written.

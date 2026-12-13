@@ -1,0 +1,15 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 0
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Druuf
+    text: "Perrypedia - Druuf"
+  - link: https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium
+    text: "Perrypedia - Großes Imperium"
+readme: |
+  The Great Empire is under attack in 2040. Since about 2030 the populations of whole planets disappear where the universe of the Druuf overlaps with ours. In 2040 the Robotregent cannot cope any more, asks Rhodan for help and puts most of his war fleet at Rhodan's disposal.
+
+  The value 0 treats this as a war in progress. The open fleet battles only begin in 2043.

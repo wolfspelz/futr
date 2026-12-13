@@ -1,0 +1,13 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1961
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Firefly_(TV_series)
+    text: "Wikipedia - Firefly (TV series)"
+  - link: https://en.wikipedia.org/wiki/Vostok_1
+    text: "Wikipedia - Vostok 1"
+readme: |
+  Not from Firefly sources. The people of the Verse come from Earth-That-Was, and nothing in the series contradicts real history up to the 20th century. The first human in space is Yuri Gagarin, who orbits the Earth in Vostok 1 on 12 April 1961.

@@ -1,0 +1,13 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 2000
+min: 2000
+max: 3000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Fragmentraumschiff
+    text: "Perrypedia - Fragmentraumschiff"
+readme: |
+  Fragment ships are irregular cubes. Perrypedia gives edge lengths of mostly 2,000 to 3,000 m, without saying for which time. The value is the lower figure, the max the upper.

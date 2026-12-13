@@ -1,0 +1,19 @@
+created: 2026-12-13
+changed: 2026-12-13
+value: 1
+min: 1
+max: 7
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Timeline_of_Star_Trek
+    text: "Wikipedia - Timeline of Star Trek"
+  - link: http://www.chakoteya.net/Enterprise/41.htm
+    text: "Star Trek: Enterprise - Cease Fire (transcript)"
+readme: |
+  2161 - 2160 = 1 year.
+
+  The Earth-Romulan War ends in 2160. Andoria is an ally of Earth in it. This is implied on screen and told in the novels.
+
+  Max 7 if that war is not counted. Then the last fighting is the Vulcan attack on Andoria in 2154.
