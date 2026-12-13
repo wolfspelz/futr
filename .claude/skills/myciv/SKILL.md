@@ -160,6 +160,17 @@ When looking for civilizations to add, these lists are good starting points:
 7. **Scholarly analysis** - Academic papers on fictional universes
 8. **Fan calculations** - Well-reasoned community estimates
 
+## Blocked Websites: Use the Browser
+For research use the browser whenever websites block access for command line tools or API access.
+
+- Signs of a block: HTTP 403 or 429, a captcha or "checking your browser" page, an empty or stub page, or a fetch tool that refuses the site (common with Fandom wikis, TV Tropes and Cloudflare-protected sites).
+- Do not give up on the source, do not fall back to memory, and do not swap in a weaker source only because the fetch failed. Open the page in the browser and read it there.
+- Use the browser for reading only. The reference URL of a datapoint stays the original page URL.
+- Do not intrude or hack into systems. Use only what is publicly available. The measure for publicly available is a user with a browser who clicks away ads and cookie banners. No bypassing: do only what a decent user would do.
+  - Allowed: opening the page, dismissing ads and cookie banners, scrolling, following links, using the site's own search, solving captchas as a normal user with a browser would solve one.
+  - Not allowed: logging in or creating accounts, getting around paywalls or login walls, bypassing captchas by technical means instead of solving them, guessing hidden URLs or parameters, using undocumented APIs, spoofing identity, or anything else that works around an access control.
+  - If the information is not reachable this way, it is not publicly available. Say so, and look for another public source.
+
 ## TV Tropes Reference Pages by Metric
 
 When researching a civilization, check these TV Tropes pages for cross-universe comparisons and community-sourced data. Start with the universe page, then check metric-specific pages.
