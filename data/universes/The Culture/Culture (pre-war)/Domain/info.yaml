@@ -4,7 +4,6 @@ tags: [index]
 value: 13
 confidence: informedGuess
 editors: [wolfspelz]
-assessed: anthropic-claude-opus
 references:
   - link: https://theculture.fandom.com/wiki/The_Culture
     text: "The Culture Wiki"

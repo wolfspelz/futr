@@ -4,7 +4,6 @@ tags: [index]
 value: 10
 confidence: informedGuess
 editors: [wolfspelz]
-assessed: anthropic-claude-opus
 references:
   - link: https://www.perrypedia.de/wiki/Posbis
     text: "Perrypedia - Posbis"
