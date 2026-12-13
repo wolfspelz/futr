@@ -1,8 +1,80 @@
 title: Earth Alliance
 created: 2026-12-12
-changed: 2026-12-12
+changed: 2026-12-13
 tags: [index]
 order: 0
+images:
+  - src: /universes/babylon-5/artwork/earth-alliance-seal.jpg
+    text: "Seal of the Earth Alliance - free interpretation"
+    link: /universes/babylon-5/artwork/earth-alliance-seal.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Frontal fotografiertes quadratisches Metallrelief: rundes Siegel der Earth Alliance, silberne Schwinge vor goldener Fackel und blauem Globusgitter, grüner Lorbeerkranz auf orangefarbenem Grund, dunkelblauer Ring mit silbernen Sternen und Schriftzug SEAL OF THE EARTH ALLIANCE, transparenter Hintergrund."
+    tags: [main]
+  - src: /universes/babylon-5/artwork/eas-prometheus.jpg
+    text: "EAS Prometheus before the Minbari encounter, 2245"
+    link: /universes/babylon-5/artwork/eas-prometheus.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "EAS Prometheus, grauer Hyperion-Kreuzer mit blaugrünen Markierungen, schräge Seitenansicht vor einem Planeten, 2245, 16:9."
+  - src: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
+    text: "EAS Prometheus above Earth, 2245"
+    link: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Hyperion-Kreuzer EAS Prometheus vor der Erde, seitliche Sonnenbeleuchtung, graue Metallplatten, blaue Markierungen, Friedenszeit 2245, 16:9."
+  - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+    text: "Starfury fighters in Earth orbit"
+    link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Starfury-Formation vor blauem Erdhorizont, X-förmige Triebwerksarme, natürliche Sonnenreflexe, graue Metalloberflächen und rote Akzente, 16:9."
+  - src: /universes/babylon-5/artwork/earthdome-after-rainfall.jpg
+    text: "Earthdome overlooking Lake Geneva after rainfall"
+    link: /universes/babylon-5/artwork/earthdome-after-rainfall.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. Earthdome Geneva, 2245, architectural photograph across a landscaped public terrace high above Lake Geneva and its distant jet d'eau with misty Alps beyond. Vast low ribbed shallow silvery glass dome on tiered monumental circular white stone government complex, detailed dark ribbon windows and sweeping curved wings, tiny civil servants. Morning light after rain. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
+  - src: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
+    text: "Domed colonial city on Mars, 2245"
+    link: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Weite Marskolonie nach Feld B07 der Infografik, druckdichte Glasdomes mit Pflanzen, hohe Türme, rote Felsen, Rover, warmes seitliches Sonnenlicht, ohne künstliche institutionelle Beschriftung, maximale native Auflösung, 16:9."
+  - src: /universes/babylon-5/artwork/proxima-iii-valley-colony.jpg
+    text: "Proxima III settlement in a green valley with waterfalls"
+    link: /universes/babylon-5/artwork/proxima-iii-valley-colony.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Proxima III nach Feld B09 der Infografik: weite Seelandschaft, üppige Vegetation, Wasserfälle an Felswänden, kompakte Kolonie mit Glaskuppeln, blauer Himmel und große Himmelskörper, natürliches Tageslicht, keine institutionellen Schriftzüge, maximale native Auflösung, 16:9."
+  - src: /universes/babylon-5/artwork/orbital-shipyard.jpg
+    text: "Orbital shipyard with yellow cranes above Earth, 2245"
+    link: /universes/babylon-5/artwork/orbital-shipyard.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Orbitale Großraumwerft; Gelbe Kräne, grauer Rumpf, Erde; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
+  - src: /universes/babylon-5/artwork/ganymede-mining.jpg
+    text: "Mining installation on Ganymede beneath Jupiter, 2245"
+    link: /universes/babylon-5/artwork/ganymede-mining.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Rohstoffförderung auf Ganymed; Eislandschaft, Bohranlagen und Jupiter; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
+  - src: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
+    text: "Psi Corps telepaths on civil duty in a citizen centre, 2245"
+    link: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ziviler Einsatz des Psi Corps; Schwarz gekleidete Telepathen im Bürgerzentrum; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
 links:
   - link: https://babylon5.fandom.com/wiki/Earth_Alliance
     text: "The Babylon Project - Earth Alliance"

@@ -5,6 +5,64 @@ order: 0
 date: 2245
 power: Earth Alliance
 tags: [index, new, featured]
+images:
+  - src: /universes/babylon-5/artwork/eas-prometheus.jpg
+    text: "EAS Prometheus before the Minbari encounter, 2245"
+    link: /universes/babylon-5/artwork/eas-prometheus.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "EAS Prometheus, grauer Hyperion-Kreuzer mit blaugrünen Markierungen, schräge Seitenansicht vor einem Planeten, 2245, 16:9."
+    tags: [main]
+  - src: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
+    text: "EAS Prometheus above Earth, 2245"
+    link: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Hyperion-Kreuzer EAS Prometheus vor der Erde, seitliche Sonnenbeleuchtung, graue Metallplatten, blaue Markierungen, Friedenszeit 2245, 16:9."
+  - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+    text: "Starfury fighters in Earth orbit"
+    link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Starfury-Formation vor blauem Erdhorizont, X-förmige Triebwerksarme, natürliche Sonnenreflexe, graue Metalloberflächen und rote Akzente, 16:9."
+  - src: /universes/babylon-5/artwork/earthforce-cruiser-bridge.jpg
+    text: "EarthForce crew at the tactical consoles of a cruiser, 2245"
+    link: /universes/babylon-5/artwork/earthforce-cruiser-bridge.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Arbeit an Bord eines EarthForce-Kreuzers; Grüne Anzeigen und uniformierte Besatzung; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
+  - src: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
+    text: "Domed colonial city on Mars, 2245"
+    link: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Weite Marskolonie nach Feld B07 der Infografik, druckdichte Glasdomes mit Pflanzen, hohe Türme, rote Felsen, Rover, warmes seitliches Sonnenlicht, ohne künstliche institutionelle Beschriftung, maximale native Auflösung, 16:9."
+  - src: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
+    text: "Psi Corps telepaths on civil duty in a citizen centre, 2245"
+    link: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ziviler Einsatz des Psi Corps; Schwarz gekleidete Telepathen im Bürgerzentrum; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
+  - src: /universes/babylon-5/artwork/orbital-shipyard.jpg
+    text: "Orbital shipyard with yellow cranes above Earth, 2245"
+    link: /universes/babylon-5/artwork/orbital-shipyard.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Orbitale Großraumwerft; Gelbe Kräne, grauer Rumpf, Erde; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
+  - src: /universes/babylon-5/artwork/ganymede-mining.jpg
+    text: "Mining installation on Ganymede beneath Jupiter, 2245"
+    link: /universes/babylon-5/artwork/ganymede-mining.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Rohstoffförderung auf Ganymed; Eislandschaft, Bohranlagen und Jupiter; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
 links:
   - link: https://babylon5.fandom.com/wiki/Earth_Alliance
     text: "The Babylon Project - Earth Alliance"
