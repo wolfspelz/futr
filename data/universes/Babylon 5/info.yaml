@@ -34,13 +34,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "EAS Prometheus, grauer Hyperion-Kreuzer mit blaugrünen Markierungen, schräge Seitenansicht vor einem Planeten, 2245, 16:9."
-  - src: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
-    text: "EAS Prometheus above Earth, 2245"
-    link: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Hyperion-Kreuzer EAS Prometheus vor der Erde, seitliche Sonnenbeleuchtung, graue Metallplatten, blaue Markierungen, Friedenszeit 2245, 16:9."
   - src: /universes/babylon-5/artwork/hyperion-cruiser.jpg
     text: "Hyperion-class heavy cruiser of EarthForce"
     link: /universes/babylon-5/artwork/hyperion-cruiser.jpg
