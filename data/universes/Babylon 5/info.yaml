@@ -20,13 +20,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Recreate this supplied Babylon 5 jumpgate reference as a high-resolution authentic photorealistic RAW spaceflight photograph, single 16:9 horizontal image. Keep the exact oblique camera angle, perspective, proportions, silhouette and composition of image(10).webp. Precisely FOUR independent slender silver-blue open truss pylons with repeated thin swept projecting blue fins and tiny warm rectangular lamps, in the same positions as reference at left, top, right and bottom. NO connecting ring, no spacecraft, no planets, no lettering. The huge blue luminous vortex dominates the middle as a broad oblique elliptical funnel of countless soft flowing striations of cyan and blue light spiraling inward to an almost black narrow oval throat OFFSET LOWER RIGHT at 67% width and 65% height as in the original. No white center. Black space dotted with fine stars, faint cobalt haze upper right. B – Kräftige Reportage: strong natural separation of ice blue luminous flow, dark navy shadows with preserved metal details, warm ivory practical lights, realistic blue reflections on worn metallic struts. Physically credible photographic exposure, fine material detail, no artificial sharpening, no CGI aesthetic or illustration. Retain the original gate's unmistakable design while resolving blurry details as real materials."
-  - src: /universes/babylon-5/artwork/earthdome-over-lake-geneva.jpg
-    text: "Earthdome on the shore of Lake Geneva against the Alps, 2245"
-    link: /universes/babylon-5/artwork/earthdome-over-lake-geneva.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Fotorealistisches 16:9-Panorama der ausgewählten Earthdome-Ansicht aus v02 in größtmöglicher nativer Auflösung, klare Sonne, blaues Wasser, schneebedeckte Alpen, natürliche Reflexionen."
   - src: /universes/babylon-5/artwork/eas-prometheus.jpg
     text: "EAS Prometheus before the Minbari encounter, 2245"
     link: /universes/babylon-5/artwork/eas-prometheus.jpg
@@ -34,13 +27,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "EAS Prometheus, grauer Hyperion-Kreuzer mit blaugrünen Markierungen, schräge Seitenansicht vor einem Planeten, 2245, 16:9."
-  - src: /universes/babylon-5/artwork/hyperion-cruiser.jpg
-    text: "Hyperion-class heavy cruiser of EarthForce"
-    link: /universes/babylon-5/artwork/hyperion-cruiser.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Schwerer Hyperion-Kreuzer der EarthForce im Weltraum, industrieller grauer Rumpf, blaue Triebwerke, Seitenansicht, 2245, 16:9."
   - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
     text: "Starfury fighters in Earth orbit"
     link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
@@ -48,6 +34,27 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Starfury-Formation vor blauem Erdhorizont, X-förmige Triebwerksarme, natürliche Sonnenreflexe, graue Metalloberflächen und rote Akzente, 16:9."
+  - src: /universes/babylon-5/artwork/dukhat-announces-that-the-council-will-travel-to-z-ha-dum-in-person.jpg
+    text: "Dukhat announces that the Council will travel to Z’ha’dum in person."
+    link: /universes/babylon-5/artwork/dukhat-announces-that-the-council-will-travel-to-z-ha-dum-in-person.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "One horizontal 16:9 edge-to-edge photorealistic documentary image. Babylon 5, Minbari Federation, year 2245 before the Earth-Minbari War. Wide elevated reverse angle across the same dark circular Grey Council chamber. Dukhat, leader of the Minbari as portrayed by Reiner Schöne in Babylon 5 In the Beginning, a tall lean commanding mature bald Minbari with a long angular face, high cheekbones and a broad ridged ivory bone crest sweeping back, wearing formal layered dark charcoal robes with textured bronze-gold trim. Dukhat steps into a circular pool of pale warm light, extending one hand as he announces the journey to Z'ha'dum. Seen full length from the far side of the council, several grey hooded Satai standing still in an arc in separate vertical columns of overhead light, two partial backs frame the view. Frame only a sector of the council. Blue-black surrounding void, rich midnight indigo shadows, copper gleam on a worn circular floor, grey folds. No chairs or podium. B – Kräftige Reportage. Rich distinct broad warm and cool color areas, clear luminous midtones and deep colored shadows, realistic saturation. Authentic minimally processed high resolution RAW photography, real optics, physically coherent lighting, tactile surfaces, restrained imperfections, lifelike skin where visible. No CGI look, illustration, artificial HDR, emblems, flags, logos, text, watermarks, borders or collage. Keep subjects safely within a wide crop. Use the reference for the chamber only, show a different person Dukhat, clean shaven. Lenonn is outside this new composition."
+  - src: /universes/babylon-5/artwork/the-valen-tha-sets-out-for-z-ha-dum-with-two-escort-ships.jpg
+    text: "The Valen’Tha sets out for Z’ha’dum with two escort ships."
+    link: /universes/babylon-5/artwork/the-valen-tha-sets-out-for-z-ha-dum-with-two-escort-ships.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "One horizontal 16:9 edge-to-edge photorealistic documentary image. Babylon 5, Minbari Federation, year 2245 before the Earth-Minbari War. The Valen'Tha, the Grey Council's massive Sharlin class Minbari war cruiser in Babylon 5, leaving on the secret expedition toward Z'ha'dum. Wide cinematic but physically realistic broadside photograph from space. Complete ship against black, exquisite ribbed organic cobalt and cyan tiger-striped metallic skin, tall vertical fan profile like an ocean sunfish, high curved dorsal blade, tapering ventral scythes, cluster of long thin forward feelers pointing right, minute amber window slits convey 1600m scale. Exactly two much smaller distant blue escort ships silhouetted trailing at far left, well separated. At far right edge a newly opening orange-gold swirling hyperspace jump point, its light grazing the broad blue hull. No gate pylons, planets, combat, beams, labels or trails. B – Kräftige Reportage. Rich distinct broad warm and cool color areas, clear luminous midtones and deep colored shadows, realistic saturation. Authentic minimally processed high resolution RAW photography, real optics, physically coherent lighting, tactile surfaces, restrained imperfections, lifelike skin where visible. No CGI look, illustration, artificial HDR, emblems, flags, logos, text, watermarks, borders or collage. Keep subjects safely within a wide crop. Match only the large striped cruiser design of the reference. New scene without the gate and planet."
+  - src: /universes/babylon-5/artwork/earthdome-over-lake-geneva.jpg
+    text: "Earthdome on the shore of Lake Geneva against the Alps, 2245"
+    link: /universes/babylon-5/artwork/earthdome-over-lake-geneva.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Fotorealistisches 16:9-Panorama der ausgewählten Earthdome-Ansicht aus v02 in größtmöglicher nativer Auflösung, klare Sonne, blaues Wasser, schneebedeckte Alpen, natürliche Reflexionen."
   - src: /universes/babylon-5/artwork/freighters-docked-above-earth.jpg
     text: "Two freighters docked above Earth"
     link: /universes/babylon-5/artwork/freighters-docked-above-earth.jpg
@@ -62,6 +69,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. Station Io transfer hub in Jupiter system. Complete compact human orbital outpost with two coaxial ribbed spinning cylindrical habitat drums and slim axial docking scaffolds, one small transfer shuttle approaching. Below, curved Io mottled sulfur yellow white and black volcanic plains without atmosphere, Jupiter partially visible far beyond limb. Weak raking sunlight. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
+  - src: /universes/babylon-5/artwork/a-supply-ship-approaches-a-civilian-orbital-station-above-minbar.jpg
+    text: "A supply ship approaches a civilian orbital station above Minbar."
+    link: /universes/babylon-5/artwork/a-supply-ship-approaches-a-civilian-orbital-station-above-minbar.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Single edge-to-edge ultra photorealistic horizontal 16:9 widescreen documentary photograph, Babylon 5 Minbari Federation in 2245 before first contact, peaceful. Orbital telephoto documentary photograph above the sunlit icy blue and white limb of Minbar. One complete stationary Minbari civilian orbital docking facility left of center, a dark silver fluted spindle with three long upswept prongs of blue nacre around an open docking cradle, countless irregular recessed service apertures, pinprick navigation lights. Exactly one much smaller separate cobalt blue ribbed streamlined finned supply freighter approaching from right with clear gap. Clear directional sunlight and soft planet bounce reveal surface texture, black vacuum, no trails, no nebula, no lettering. A – Natürlich brillant. Preserve subtle ambient light gradients, fresh natural local colors, material detail in shadows and highlights. Authentic minimally developed RAW photography, real optics, physically plausible exposure and scale, imperfections and wear. No CGI look, illustration, fantasy glow, HDR, captions, logos, flags, watermarks or borders. Keep subjects safe for 16:9 crop."
   - src: /universes/babylon-5/artwork/mars-dome-settlement.jpg
     text: "Enclosed passages connect the domes of the Martian settlement"
     link: /universes/babylon-5/artwork/mars-dome-settlement.jpg
@@ -69,118 +83,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. Mars Dome human colony exterior, sweeping oblique aerial survey from a ridge. Enormous shallow transparent triangulated pressure dome sheltering a miniature dense modular industrial city, two smaller domes, sealed transit tubes and tracks through rust-red regolith, pale salmon dust sky, sharp white sun on silver ribs and pale panels, no vegetation outside. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
-  - src: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
-    text: "Domed colonial city on Mars, 2245"
-    link: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Weite Marskolonie nach Feld B07 der Infografik, druckdichte Glasdomes mit Pflanzen, hohe Türme, rote Felsen, Rover, warmes seitliches Sonnenlicht, ohne künstliche institutionelle Beschriftung, maximale native Auflösung, 16:9."
-  - src: /universes/babylon-5/artwork/proxima-iii-valley-colony.jpg
-    text: "Proxima III settlement in a green valley with waterfalls"
-    link: /universes/babylon-5/artwork/proxima-iii-valley-colony.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Proxima III nach Feld B09 der Infografik: weite Seelandschaft, üppige Vegetation, Wasserfälle an Felswänden, kompakte Kolonie mit Glaskuppeln, blauer Himmel und große Himmelskörper, natürliches Tageslicht, keine institutionellen Schriftzüge, maximale native Auflösung, 16:9."
-  - src: /universes/babylon-5/artwork/earth-coastal-city-morning-commute.jpg
-    text: "Morning commute in an Earth coastal city"
-    link: /universes/babylon-5/artwork/earth-coastal-city-morning-commute.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. A – Natürlich brillant: delicate tonal transitions, fresh natural local colors, subtle reflected light. Wide elevated morning view over a densely inhabited coastal Earth megacity, layers of older neighborhoods, trees, elevated commuter trains, hundreds of individually varied modern towers fading into mist and one small utilitarian civilian shuttle in flight. No readable text. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height."
-  - src: /universes/babylon-5/artwork/earth-waterfront-metropolis.jpg
-    text: "Waterfront metropolis on Earth with towers, river and blue banners, 2245"
-    link: /universes/babylon-5/artwork/earth-waterfront-metropolis.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Metropole der Erde; Hochhäuser, Fluss und blaue Banner; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/jericho-3-docks.jpg
-    text: "Two transports at the Jericho 3 outpost"
-    link: /universes/babylon-5/artwork/jericho-3-docks.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. Jericho 3 frontier Earthforce logistics base, expansive orbital docks over a barren ochre planet at edge of inhabited space, view diagonally along immense open lattice docking arms with white modules, red cranes, yellow gantries, two moored grey boxy military transports and a single small supply tug. Black vacuum, hard sunlight. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins. Then edited with: B – Kräftige Reportage, 16:9 RAW. Keep the two docked transports, tug and ochre planet and industrial trusses exactly. Remove all dangling hooks, ropes and cables, replace cranes with rigid red and yellow articulated robotic docking arms attached to steel structures in zero gravity. Strong metal colors in sunlight, no lettering."
-  - src: /universes/babylon-5/artwork/freighter-construction-in-earth-orbit.jpg
-    text: "A freighter takes shape in Earth orbit"
-    link: /universes/babylon-5/artwork/freighter-construction-in-earth-orbit.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. B – Kräftige Reportage: strong natural color separation throughout frame, luminous midtones and textured shadows, warm and cool contrasting materials. Orbital shipyard seen from a tug, unfinished long civilian container freighter skeleton held between open steel trusses, yellow work platforms, two tiny tethered EVA workers, blue Earth below, direct hard sunlight black space. No lettering. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height."
-  - src: /universes/babylon-5/artwork/interstellar-passenger-terminal.jpg
-    text: "Interstellar passenger terminal with travellers and departures board, 2245"
-    link: /universes/babylon-5/artwork/interstellar-passenger-terminal.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Interstellarer Passagierterminal; Glashalle mit Reisenden und Abflugtafel; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/orbital-shipyard.jpg
-    text: "Orbital shipyard with yellow cranes above Earth, 2245"
-    link: /universes/babylon-5/artwork/orbital-shipyard.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Orbitale Großraumwerft; Gelbe Kräne, grauer Rumpf, Erde; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/jumpgate-with-approaching-freighter.jpg
-    text: "Interstellar jumpgate with an approaching freighter"
-    link: /universes/babylon-5/artwork/jumpgate-with-approaching-freighter.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Vier industrielle Sprungtorpylone, leuchtender blauer Hyperraumwirbel, anfliegender Frachter, gerichtete Lichtreflexe auf Metall, Weltraumreportage, 16:9."
-  - src: /universes/babylon-5/artwork/fusion-power-plant.jpg
-    text: "Fusion power plant with copper pipes and yellow railings, 2245"
-    link: /universes/babylon-5/artwork/fusion-power-plant.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Fusionskraftwerk; Reaktorbauten, Kupferrohre und gelbe Geländer; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/mars-terraforming.jpg
-    text: "Terraforming complex on Mars with pressure domes, 2245"
-    link: /universes/babylon-5/artwork/mars-terraforming.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Terraforming auf dem Mars; Rote Landschaft, Druckkuppeln, Industrieanlagen; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/proxima-iii-crop-inspection.jpg
-    text: "Crop inspection on Proxima III"
-    link: /universes/babylon-5/artwork/proxima-iii-crop-inspection.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. A – Natürlich brillant: delicate tonal transitions, fresh natural local colors, subtle reflected light. Proxima III agricultural valley seen from a hillside, greenhouse rows, irrigated patchwork fields, reservoirs, two small agronomists checking leaf crops, compact frontier town far away, moist air and soft low sunlight. No text. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height. Then edited with: Edit only the two workers’ clothes in this photograph. Remove both globe patches, all badges and labels, replace with matching plain worn workwear fabric. Preserve everything else exactly, A – Natürlich brillant, 16:9."
-  - src: /universes/babylon-5/artwork/commuters-beneath-martian-dome.jpg
-    text: "Commuters beneath a Martian dome"
-    link: /universes/babylon-5/artwork/commuters-beneath-martian-dome.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. A – Natürlich brillant: delicate tonal transitions, fresh natural local colors, subtle reflected light. Inside a vast Mars settlement pressure dome, neighborhood street plaza between midrise modular homes, commuters and planted trees, through huge ribbed glazing see barren rust red hills. Soft dusty sunlight. No readable signs. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height."
-  - src: /universes/babylon-5/artwork/proxima-iii-colony-plaza.jpg
-    text: "Colony plaza on Proxima III with market stalls, 2245"
-    link: /universes/babylon-5/artwork/proxima-iii-colony-plaza.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Kolonialer Alltag auf Proxima III; Belebter Platz mit orangefarbenen Markisen; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/ganymede-mining.jpg
-    text: "Mining installation on Ganymede beneath Jupiter, 2245"
-    link: /universes/babylon-5/artwork/ganymede-mining.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Rohstoffförderung auf Ganymed; Eislandschaft, Bohranlagen und Jupiter; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/orion-vii-family-supper.jpg
-    text: "Three generations share supper on Orion VII"
-    link: /universes/babylon-5/artwork/orion-vii-family-supper.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. A – Natürlich brillant: delicate tonal transitions, fresh natural local colors, subtle reflected light. Orion VII family supper, intimate candid medium wide view of three generations passing a bread basket in a modest lived-in prefabricated colonial apartment, visible growing settlement and hills through window, soft evening light, personal keepsakes, no text. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height. Then edited with: A – Natürlich brillant. Preserve this exact 16:9 intimate family photo with gentle evening light. Remove all patches and stripes from the adults' clothes, especially globe on left sleeve, replace with matching plain fabric. No badges."
   - src: /universes/babylon-5/artwork/centauri-trade-negotiations.jpg
     text: "Human and Centauri representatives negotiating trade, 2245"
     link: /universes/babylon-5/artwork/centauri-trade-negotiations.jpg
@@ -188,41 +90,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Handel mit den Centauri; Verhandlung mit Centauri in violettem Gewand; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/earthforce-cruiser-bridge.jpg
-    text: "EarthForce crew at the tactical consoles of a cruiser, 2245"
-    link: /universes/babylon-5/artwork/earthforce-cruiser-bridge.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Arbeit an Bord eines EarthForce-Kreuzers; Grüne Anzeigen und uniformierte Besatzung; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/commercial-telepath-in-geneva.jpg
-    text: "A commercial telepath attends negotiations in Geneva"
-    link: /universes/babylon-5/artwork/commercial-telepath-in-geneva.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. A – Natürlich brillant: delicate tonal transitions, fresh natural local colors, subtle reflected light. Commercial contract negotiation in a Geneva conference room, black suited female Psi Corps commercial telepath in black gloves quietly observing two businesspeople across a table, small gold Greek Ψ lapel pin only, restrained expressions, soft daylight. No other text. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height."
-  - src: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
-    text: "Psi Corps telepaths on civil duty in a citizen centre, 2245"
-    link: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Ziviler Einsatz des Psi Corps; Schwarz gekleidete Telepathen im Bürgerzentrum; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
-  - src: /universes/babylon-5/artwork/minbari-federation-emblem.jpg
-    text: "Minbari Federation emblem - free interpretation"
-    link: /universes/babylon-5/artwork/minbari-federation-emblem.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Vorlage möglichst exakt in ein frontal fotografiertes Metallrelief übertragen, cyanfarbenes Dreieck, dunkelblauer Kreis, geschwungene Glyphe, schmale goldene Kanten, quadratisch, transparent."
-  - src: /universes/babylon-5/artwork/centauri-republic-emblem.jpg
-    text: "Centauri Republic emblem - free interpretation"
-    link: /universes/babylon-5/artwork/centauri-republic-emblem.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Ein einziges symmetrisches Centauri-Fächerwappen nach Nutzerreferenz, tiefes Violett bis feuriges Orangerot, goldene Metallkanten, zwei kleine obere Punkte, zentrale Kugel und seitliche Spiralen, frontal, quadratisch, transparent, ohne Titel oder weitere Wappen."
   - src: /universes/babylon-5/artwork/hyperion-cruiser-in-earth-orbit.jpg
     text: "A Hyperion-class heavy cruiser in Earth orbit"
     link: /universes/babylon-5/artwork/hyperion-cruiser-in-earth-orbit.jpg
@@ -230,34 +97,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. One canonical Babylon 5 Earthforce Hyperion class heavy cruiser entire ship in forward three quarter profile bow left above blue Earth. Faithfully match original TV model silhouette: long thin industrial central tubular spine rust-red bands, bulky tiered forward block with long narrow projecting twin prongs under bow, distinctive raised bridge tower on thin neck, large aft engine block with three main drives. Grey armored plating, scale one kilometer, no rotating section. No other ships. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
-  - src: /universes/babylon-5/artwork/nova-dreadnought-with-service-tug.jpg
-    text: "A service tug alongside a Nova-class dreadnought"
-    link: /universes/babylon-5/artwork/nova-dreadnought-with-service-tug.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. One Babylon 5 Earthforce Nova class dreadnought, canonical TV model, whole vessel from aft port quarter looking along hull against pitch black space, four massive blue white glowing circular drive nozzles in a square cluster on stern at right, great long rectangular ribbed dark iron spine, broad angular slab bow at left, repeated enormous twin turrets along flanks, NO rotating section. Tiny ochre service tug alongside. Directional sunlight with cool reflected fill. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
-  - src: /universes/babylon-5/artwork/starfury-above-earth-limb.jpg
-    text: "A Starfury above Earth's sunlit limb"
-    link: /universes/babylon-5/artwork/starfury-above-earth-limb.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. Single classic Babylon 5 SA-23 Starfury space fighter in low Earth orbit, close front three quarter portrait, faithful series silhouette. Squat angular one-person faceted windowed central cockpit pod with helmeted pilot visible upright, four short broad diagonal wings in an X each ending in a chunky cylindrical fore-aft engine pod with flat vanes, four pods total. No airplane nose or tail. Grey chipped metal softly reflecting blue light over curved dawn limb of Earth. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
-  - src: /universes/babylon-5/artwork/eas-prometheus-before-the-expedition.jpg
-    text: "EAS Prometheus before the expedition, June 2245"
-    link: /universes/babylon-5/artwork/eas-prometheus-before-the-expedition.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. EAS Prometheus, 2245 Hyperion-class. Use the reference cruiser as precise design guide. New quiet distant side profile from slightly below with bow pointing RIGHT, match its structure and colors, entire ship in right two thirds. Deep empty black space with very sparse faint stars, no planet, soft grazing sunlight, one small hull stencil 31567-HHD only, no additional vessels. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins. Then edited with: A – Natürlich brillant, 16:9 RAW. Keep exact photograph and cruiser, erase malformed number on forward hull completely, seamless plain grey worn panels. Zero letters or numbers anywhere. Preserve subtle grazing light."
-  - src: /universes/babylon-5/artwork/earthforce-base-shift-change.jpg
-    text: "Shift change at an Earthforce base"
-    link: /universes/babylon-5/artwork/earthforce-base-shift-change.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. B – Kräftige Reportage: strong natural color separation throughout frame, luminous midtones and textured shadows, warm and cool contrasting materials. Peacetime Earthforce planetary base wide open hangar, small group of off-duty personnel walking away in deep navy high collar uniforms with dark brown leather shoulder panels, civilians moving supplies, orange tow tractor, two angular orbital transports in sunlight beyond blue grey hangar, yellow lanes, no flags or lettering. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height."
   - src: /universes/babylon-5/artwork/narn-regime-emblem-enamel.jpg
     text: "Narn Regime emblem in metal and enamel"
     link: /universes/babylon-5/artwork/narn-regime-emblem-enamel.jpg
@@ -265,6 +104,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Make a strictly photorealistic macro studio photograph of a real crafted metal and vitreous enamel relief insignia matching the supplied graphic exactly. Narn Regime. Precisely five separate inlaid pieces with open transparent gaps. Black polished steel central downward tapered spike with notched V top and silver central ridge, two olive-black to gold serrated wings with seven teeth each and long curved tips and two separate deep oxblood red enamel rounded lobes beneath. No lettering. Trace reference precisely, same proportions, colors and silhouette. Center entire emblem flat frontal on a SQUARE 1:1 transparent PNG canvas with 6 percent clear margin on longest axis. No extra border, backing, background, external shadows, title or mounting hardware. Softbox highlights, hairline scratches, natural material texture and subtle wear, realistic shallow relief, all sharp. No illustration or CGI."
+  - src: /universes/babylon-5/artwork/centauri-republic-emblem.jpg
+    text: "Centauri Republic emblem - free interpretation"
+    link: /universes/babylon-5/artwork/centauri-republic-emblem.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Ein einziges symmetrisches Centauri-Fächerwappen nach Nutzerreferenz, tiefes Violett bis feuriges Orangerot, goldene Metallkanten, zwei kleine obere Punkte, zentrale Kugel und seitliche Spiralen, frontal, quadratisch, transparent, ohne Titel oder weitere Wappen."
 links:
   - link: https://babylon5.fandom.com/wiki/Main_Page
     text: "The Babylon Project (Babylon 5 Wiki)"
