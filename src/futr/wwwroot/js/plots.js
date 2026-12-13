@@ -31,7 +31,7 @@
       x: 'pop', y: 'k', size: 'pl' },
     { id: 'k-tl',     tab: 'Energy vs Tech', title: 'Energy against technology', sub: 'Kardashev × Techlevel · size = Population', note: 'High tech on little energy is possible: a Matrioshka brain running on fusion is still TL 7.',
       x: 'k', y: 'tl', size: 'pop' },
-    { id: 'reach',    tab: 'Reach',    title: 'Where they rule against where they are', sub: 'Domain × Reach · size = Population', note: 'Above the line a civilization is present beyond what it governs.',
+    { id: 'reach',    tab: 'Reach',    title: 'What they rule against where they can get', sub: 'Domain × Reach · size = Population', note: 'Above the line a civilization is present beyond what it governs.',
       x: 'dom', y: 'reach', size: 'pop', diag: true },
     { id: 'planets',  tab: 'Planets',  title: 'People per world',           sub: 'Planets × Population · size = Techlevel', note: 'Above the guide line worlds are crowded, below it they are thinly settled.',
       x: 'pl', y: 'pop', size: 'tl' },
