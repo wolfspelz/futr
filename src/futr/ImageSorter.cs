@@ -174,7 +174,7 @@ public class ImageSorter
     private static ImageYaml.Block ArtworkBlock(string src)
     {
         var name = Path.GetFileNameWithoutExtension(src).Replace('-', ' ').Replace('_', ' ');
-        var text = (name.Length > 0 ? char.ToUpperInvariant(name[0]) + name[1..] : src) + " - illustration";
+        var text = name.Length > 0 ? char.ToUpperInvariant(name[0]) + name[1..] : src;
         var lines = new List<string> {
             "  - src: " + src,
             "    text: " + ImageYaml.Quote(text),

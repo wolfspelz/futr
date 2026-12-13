@@ -95,7 +95,18 @@
         .isort-civs { margin-left: 22px; padding: 10px 0 0 12px; border-left: 1px solid var(--line); }
         .isort-civs > .isort-area:last-child { margin-bottom: 0; }
         .isort-label { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin: 4px 0 6px; }
-        .isort-unused { border: 1px dashed var(--ink-dim); margin-top: 16px; }
+        .isort-cols { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: 12px; align-items: start; }
+        .isort-side { position: sticky; top: 64px; height: calc(100vh - 74px); display: flex; flex-direction: column; }
+        .isort-side .isort-area { margin-bottom: 0; flex: 1; min-height: 0; display: flex; flex-direction: column; }
+        .isort-side .isort-area.collapsed { flex: 0 0 auto; }
+        .isort-side .isort-toggle { flex-direction: column; align-items: flex-start; gap: 2px; }
+        .isort-side .isort-kind { min-width: 0; }
+        .isort-side .isort-title { font-size: 0.72rem; line-height: 1.2; }
+        .isort-side .isort-unused .isort-grid { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; flex-direction: column; flex-wrap: nowrap; align-items: center; padding: 10px 4px; }
+        .isort-side .isort-unused .isort-grid > .isort-tile { flex: 0 0 auto; }
+        .isort-side .isort-unused .isort-grid:empty::after { padding: 8px; text-align: center; }
+        @@media (max-width: 700px) { .isort-cols { grid-template-columns: 1fr; } .isort-side { position: static; height: auto; } .isort-side .isort-unused .isort-grid { flex-direction: row; flex-wrap: wrap; } }
+        .isort-unused { border: 1px dashed var(--ink-dim); }
         .isort-unused .isort-kind { color: var(--ink-dim); }
         .isort-unused .isort-title { font-weight: 400; color: var(--ink-dim); }
         .isort-unused .isort-grid { min-height: 70px; }
@@ -154,6 +165,11 @@
         </div>
         <div class="isort-result" id="isort-result" hidden></div>
 
+        <div class="isort-cols">
+        <aside class="isort-side">
+            @{ RenderArea(Model.Unused!, false); }
+        </aside>
+        <div class="isort-content">
         @{ RenderArea(areas[ImageSorter.UniverseKey], false); }
 
         @foreach (var power in powers) {
@@ -178,8 +194,8 @@
                 }
             </div>
         }
-
-        @{ RenderArea(Model.Unused!, false); }
+        </div>
+        </div>
     </div>
 
 }
