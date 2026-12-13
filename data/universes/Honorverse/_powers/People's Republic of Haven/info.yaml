@@ -5,20 +5,20 @@ order: 10
 tags: [index]
 images:
   - src: /universes/honorverse/artwork/haven-octagon.jpg
-    text: "Haven Octagon - illustration"
+    text: "Haven Octagon"
     link: /universes/honorverse/artwork/haven-octagon.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
   - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
-    text: "Hammerhead warships in a broadside duel - illustration"
+    text: "Hammerhead warships in a broadside duel"
     link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /universes/honorverse/artwork/haven-modern.jpg
-    text: "Haven Modern - illustration"
+    text: "Haven Modern"
     link: /universes/honorverse/artwork/haven-modern.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

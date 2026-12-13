@@ -72,9 +72,9 @@ images:
       legal: "https://creativecommons.org/licenses/by-sa/4.0/"
       prompt: "Ein einzelnes randfüllendes Foto im Querformat 16:9. 2023 ragt der Burj Khalifa aus dem Morgennebel über Dubai. Weite Luftaufnahme über Downtown Dubai bei tiefem Strahlungsnebel, goldblaues erstes Licht, der unverwechselbare Burj Khalifa mit spiralförmig zurückspringenden silbernen zylindrischen Flügeln bis zur einzigen nadelfeinen Spitze komplett oberhalb des Nebels sichtbar, deutlich kleinere Türme ringsum, blasser Horizont, realistische Dimensionen. A – Natürlich brillant. Lichtstimmung bewahren, fein abgestufte Schatten, frische natürliche Eigenfarben und atmosphärische Tiefe. Die Nebeldecke isoliert die gestufte Silhouette und die lange Spitze des Turms. Hochgradig fotorealistische RAW-Fotografie mit plausibler Perspektive, realen Oberflächen und natürlichen Unregelmäßigkeiten. Keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur bei Bedarf zeittypische funktionale Kennzeichnungen."
     - src: /universes/reality/artwork/humanity-kardashev-ratings.jpg
-      text: "Humanity kardashev ratings - illustration"
+      text: "Humanity's Kardashev ratings from the assumed beginnings to now (table)"
       link: /universes/reality/artwork/humanity-kardashev-ratings.jpg
-      author: Heiner Wolf (generated with ChatGPT)
+      author: Heiner Wolf
       license: CC BY-SA 4.0
       legal: "https://creativecommons.org/licenses/by-sa/4.0/"
 links:

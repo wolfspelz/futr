@@ -2,7 +2,7 @@
 # Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.
 images:
   - src: /universes/honorverse/artwork/hammerhead-shot.jpg
-    text: "Hammerhead warship firing a beam - illustration"
+    text: "Hammerhead warship firing a beam"
     link: /universes/honorverse/artwork/hammerhead-shot.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
