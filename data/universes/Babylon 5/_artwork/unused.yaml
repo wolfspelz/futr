@@ -1,6 +1,20 @@
 # Unused images of the universe Babylon 5: in no info.yaml of the universe, its powers or civilizations.
 # Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.
 images:
+  - src: /universes/babylon-5/artwork/a-centauri-service-ship-checks-a-navigation-beacon-in-hyperspace.jpg
+    text: "A Centauri service ship checks a navigation beacon in hyperspace."
+    link: /universes/babylon-5/artwork/a-centauri-service-ship-checks-a-navigation-beacon-in-hyperspace.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Babylon 5 Centauri Republic, 2245. One full bleed horizontal 16:9 photograph. A – Natürlich brillant. Preserve subtle ambient light, gently lifted shadow detail and nuanced fresh material colors. An authentic low-light documentary photo through the side window of a Centauri service ship in the distinctive Babylon 5 HYPERSPACE, filled entirely with softly layered dark crimson turbulent light, shadowy maroon gradients, dim pink filaments, NO stars, planets, blue sky or literal clouds of smoke. A single small weathered navigation beacon, spindle-shaped with a crown of sensor fins and one white locator lamp hangs outside on the right, washed in diffuse red environmental light. At left the dark partial profile of an adult male Centauri technician with bald frontal crown, distinctive short transverse Londo hair fan from ear to ear and high collar, blue-green instrument light on textured skin and window frame. His focused gaze leads toward beacon. No screen overlays. Culture-specific advanced gravimetric civilization. Elegant curved old Centauri technology with aubergine vitreous metal, restrained champagne gold seams, real worn material transitions. Photographic realism of a real mission camera RAW exposure, physically accurate shadows, convincing optical scale and restrained contrast. No Earth industry transposed into space. No cranes, vehicles on wheels or tracks, roads, trucks, conveyors, dangling loads, hooks, cables, scaffolding or excavators. No terrestrial smoke or weather in vacuum. No legible text, logos, flags, graphic overlays, no CGI or illustration look."
+  - src: /universes/babylon-5/artwork/an-early-centauri-explorer-approaches-an-ancient-jumpgate-c-1290.jpg
+    text: "An early Centauri explorer approaches an ancient jumpgate, c. 1290."
+    link: /universes/babylon-5/artwork/an-early-centauri-explorer-approaches-an-ancient-jumpgate-c-1290.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Babylon 5 universe. Single horizontal 16:9 edge-to-edge photograph. Authentically photorealistic documentary RAW with physically credible light and shadows, natural optical depth, slight irregularities and fine textures. No illustration, artificial grading, excessive HDR, CGI aesthetic, lettering, titles, logos, flags or watermark. A – Natürlich brillant. Preserve subtle ambient light, gently open shadows, fresh material colors, smooth tonal transitions. Historical reconstruction around AD 1290. Discovery at the outer edge of the Centauri home system. Deep space probe photograph looking obliquely along the length of one ancient Babylon 5 jumpgate, made of exactly FOUR separate unconnected long parallel weathered metallic pylons in a square formation framing a huge empty dark passage, each pylon has a thicker angular base and a long tapered industrial lattice shaft. No ring, no connecting structures, no glow, no active vortex. One tiny early Centauri exploration craft with a pressure hull and copper sensor arms approaching the open center. Cool grazing light from a distant star just off frame catches the worn edges. Sparse faint stars and black vacuum."
   - src: /universes/babylon-5/artwork/centauri-republic-emblem-enamel.jpg
     text: "Centauri Republic emblem in metal and enamel"
     link: /universes/babylon-5/artwork/centauri-republic-emblem-enamel.jpg

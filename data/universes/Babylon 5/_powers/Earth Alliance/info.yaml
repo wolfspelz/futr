@@ -1,9 +1,17 @@
 title: Earth Alliance
 created: 2026-12-12
-changed: 2026-12-13
+changed: 2026-12-15
 tags: [index]
 order: 0
 images:
+  - src: /universes/babylon-5/artwork/station-io.jpg
+    text: "A shuttle approaches Station Io with Jupiter beyond"
+    link: /universes/babylon-5/artwork/station-io.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. Station Io transfer hub in Jupiter system. Complete compact human orbital outpost with two coaxial ribbed spinning cylindrical habitat drums and slim axial docking scaffolds, one small transfer shuttle approaching. Below, curved Io mottled sulfur yellow white and black volcanic plains without atmosphere, Jupiter partially visible far beyond limb. Weak raking sunlight. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
+    tags: [main]
   - src: /universes/babylon-5/artwork/earth-alliance-seal.jpg
     text: "Seal of the Earth Alliance - free interpretation"
     link: /universes/babylon-5/artwork/earth-alliance-seal.jpg
@@ -11,7 +19,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Frontal fotografiertes quadratisches Metallrelief: rundes Siegel der Earth Alliance, silberne Schwinge vor goldener Fackel und blauem Globusgitter, grüner Lorbeerkranz auf orangefarbenem Grund, dunkelblauer Ring mit silbernen Sternen und Schriftzug SEAL OF THE EARTH ALLIANCE, transparenter Hintergrund."
-    tags: [main]
   - src: /universes/babylon-5/artwork/eas-prometheus.jpg
     text: "EAS Prometheus before the Minbari encounter, 2245"
     link: /universes/babylon-5/artwork/eas-prometheus.jpg
@@ -40,6 +47,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Arbeit an Bord eines EarthForce-Kreuzers; Grüne Anzeigen und uniformierte Besatzung; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
+  - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+    text: "Starfury fighters in Earth orbit"
+    link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Starfury-Formation vor blauem Erdhorizont, X-förmige Triebwerksarme, natürliche Sonnenreflexe, graue Metalloberflächen und rote Akzente, 16:9."
   - src: /universes/babylon-5/artwork/eas-prometheus-before-the-expedition.jpg
     text: "EAS Prometheus before the expedition, June 2245"
     link: /universes/babylon-5/artwork/eas-prometheus-before-the-expedition.jpg
@@ -54,13 +68,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. One Babylon 5 Earthforce Nova class dreadnought, canonical TV model, whole vessel from aft port quarter looking along hull against pitch black space, four massive blue white glowing circular drive nozzles in a square cluster on stern at right, great long rectangular ribbed dark iron spine, broad angular slab bow at left, repeated enormous twin turrets along flanks, NO rotating section. Tiny ochre service tug alongside. Directional sunlight with cool reflected fill. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
-  - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
-    text: "Starfury fighters in Earth orbit"
-    link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
+  - src: /universes/babylon-5/artwork/freighters-docked-above-earth.jpg
+    text: "Two freighters docked above Earth"
+    link: /universes/babylon-5/artwork/freighters-docked-above-earth.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Starfury-Formation vor blauem Erdhorizont, X-förmige Triebwerksarme, natürliche Sonnenreflexe, graue Metalloberflächen und rote Akzente, 16:9."
+    prompt: "Single 16:9 widescreen authentic RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245, prewar practical lived-in industrial 23rd century. B – Kräftige Reportage: strong natural color separation throughout frame, luminous midtones and textured shadows, warm and cool contrasting materials. Complete orbital trading station above blue Earth, long axial docking hub with a single spinning habitat wheel at its far end, two differently colored modular cargo ships moored at fixed arms, one tiny approaching shuttle. Direct sun black vacuum, no lettering. Physically accurate optics, scale, realistic wear and skin, no CGI look, no HDR, no overlays or branding. Keep subjects within central 80% height. Then edited with: B – Kräftige Reportage. Rephotograph same station from further away in wide establishing shot, full left end of hull and right wheel within frame with 12% empty margin both sides. Retain two colorful docked freighters and one approaching small shuttle above Earth, saturated blue ocean, sunlit white metal, black vacuum. 16:9 RAW photo, no logos or text."
   - src: /universes/babylon-5/artwork/jumpgate-with-approaching-freighter.jpg
     text: "Interstellar jumpgate with an approaching freighter"
     link: /universes/babylon-5/artwork/jumpgate-with-approaching-freighter.jpg

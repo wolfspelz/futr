@@ -1,6 +1,6 @@
 title: Earth Alliance 2245
 created: 2026-12-12
-changed: 2026-12-13
+changed: 2026-12-15
 order: 0
 date: 2245
 power: Earth Alliance
@@ -70,6 +70,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. Single classic Babylon 5 SA-23 Starfury space fighter in low Earth orbit, close front three quarter portrait, faithful series silhouette. Squat angular one-person faceted windowed central cockpit pod with helmeted pilot visible upright, four short broad diagonal wings in an X each ending in a chunky cylindrical fore-aft engine pod with flat vanes, four pods total. No airplane nose or tail. Grey chipped metal softly reflecting blue light over curved dawn limb of Earth. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
+  - src: /universes/babylon-5/artwork/hyperion-cruiser-in-earth-orbit.jpg
+    text: "A Hyperion-class heavy cruiser in Earth orbit"
+    link: /universes/babylon-5/artwork/hyperion-cruiser-in-earth-orbit.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. One canonical Babylon 5 Earthforce Hyperion class heavy cruiser entire ship in forward three quarter profile bow left above blue Earth. Faithfully match original TV model silhouette: long thin industrial central tubular spine rust-red bands, bulky tiered forward block with long narrow projecting twin prongs under bow, distinctive raised bridge tower on thin neck, large aft engine block with three main drives. Grey armored plating, scale one kilometer, no rotating section. No other ships. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
 links:
   - link: https://babylon5.fandom.com/wiki/Earth_Alliance
     text: "The Babylon Project - Earth Alliance"
