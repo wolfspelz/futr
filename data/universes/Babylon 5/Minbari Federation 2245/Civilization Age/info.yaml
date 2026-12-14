@@ -1,19 +1,24 @@
 created: 2026-12-13
-changed: 2026-12-13
-value: 985
-min: 985
-max: 995
-confidence: calculated
+changed: 2026-12-14
+value: 7250
+min: 3000
+max: 8000
+confidence: semiCanon
 tags: [index]
 order: 0
 references:
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Minbar_System
+    text: "Babylon 5 Wars Atlas - Minbar System (civilization established around 5,000 BC)"
+  - link: https://babylon5.fandom.com/wiki/Minbari_Federation
+    text: "The Babylon Project - Minbari Federation (clan and caste traditions going back thousands of years)"
   - link: https://babylon5.fandom.com/wiki/Grey_Council
     text: "The Babylon Project - Grey Council (founded by Valen in 1260)"
-  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
-    text: "The Wertzone - Babylon 5: Setting the Scene (founded c. 1250)"
+editors: [wolfspelz]
 readme: |
-  2245 - 1260 = 985 years.
+  2245 + 5000 = 7245 years, rounded to 7250.
 
-  The age counts from Valen's Federation, that is from the founding of the Grey Council at the end of the Shadow War in 1260. Max 995 if the founding is dated to Valen's arrival in 1250.
+  The age counts from the beginning of Minbari civilization, not from the founding of the Federation. The Babylon 5 Wars Atlas says civilization on Minbar is established around 5000 BC. This is the only account with a date.
 
-  Minbari civilization as such is far older. It has cities and castes thousands of years earlier.
+  Min 3000 is a cautious reading of the clan and caste traditions that go back "thousands of years". Max 8000 allows for the "around" in the date.
+
+  The Federation itself is 985 years old in 2245. It goes back to the Grey Council that Valen founds in 1260, see Founding Date.

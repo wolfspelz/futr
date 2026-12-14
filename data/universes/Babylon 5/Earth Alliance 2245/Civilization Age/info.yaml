@@ -1,19 +1,26 @@
 created: 2026-12-12
-changed: 2026-12-12
-value: 160
-min: 158
-max: 170
+changed: 2026-12-14
+value: 5500
+min: 5000
+max: 7500
 confidence: calculated
 tags: [index]
 order: 0
 references:
+  - link: https://en.wikipedia.org/wiki/History_of_writing
+    text: "Wikipedia - History of writing (Sumer and Egypt, around 3300 BC)"
+  - link: https://en.wikipedia.org/wiki/Cradle_of_civilization
+    text: "Wikipedia - Cradle of civilization (Mesopotamia, Egypt, Indus, China, Caral, Mesoamerica)"
+  - link: https://en.wikipedia.org/wiki/Eridu
+    text: "Wikipedia - Eridu (founded around 5400 BC)"
   - link: https://babylon5.fandom.com/wiki/21st_Century
     text: "The Babylon Project - 21st Century (founding of the Earth Alliance)"
-  - link: https://babylon5.fandom.com/wiki/Earth_Alliance
-    text: "The Babylon Project - Earth Alliance"
-  - link: https://de.wikipedia.org/wiki/Babylon-5-Universum
-    text: "Wikipedia (de) - Babylon-5-Universum"
+editors: [wolfspelz]
 readme: |
-  2245 - 2085 = 160 years.
+  2245 + 3300 = 5545 years, rounded to 5500.
 
-  The Alliance is founded after the Third World War. 2085 is the date used here. Other accounts give 2075 for a first treaty, extended in 2085 (max 170), or about 2087 (min 158).
+  The age counts from the first written records of a human society, not from the founding of the Alliance. Writing appears around 3300 BC in Sumer and in Egypt.
+
+  Min 5000 counts from about 2700 BC, when continuous written history exists in Mesopotamia and Egypt and the first cities stand on the Indus and at Caral in Peru. Max 7500 counts from the first towns of Mesopotamia such as Eridu, around 5400 BC.
+
+  The Alliance itself is 160 years old in 2245. It is founded in 2085 after the Third World War, see Founding Date.
