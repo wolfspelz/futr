@@ -1,6 +1,6 @@
 title: Star Kingdom of Manticore
 created: 2026-02-04
-changed: 2026-12-11
+changed: 2026-12-15
 order: 0
 tags: [index]
 images:
@@ -11,13 +11,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     tags: [main]
-  - src: /universes/honorverse/artwork/manticore-1903-sphinx-treecat-branch.jpg
-    text: "A six-limbed treecat on a branch on Sphinx"
-    link: /universes/honorverse/artwork/manticore-1903-sphinx-treecat-branch.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Wildlife photo side profile broadside of ONE Sphinx treecat on a thick branch, long slender cream and grey tabby body, bushy prehensile tail, bright green eyes, SIX limbs (front pair nimble truehands grasping separate twigs, middle pair handfeet on a lower branch, rear pair walking feet on log), three pairs attached at different places along torso; all six visible with natural anatomy, dappled canopy, intimate naturalist field photograph. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
   - src: /universes/honorverse/artwork/manticore-1912-hms-minotaur.jpg
     text: "1912 PD. A light attack craft departs a side bay of HMS Minotaur, the prototype LAC carrier"
     link: /universes/honorverse/artwork/manticore-1912-hms-minotaur.jpg
@@ -25,33 +18,61 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Honorverse HMS Minotaur first dedicated LAC carrier in 1912, colossal broad cigar/spindle-shaped naval hull with rounded hammerheads, flanks lined with stacked rows of rectangular enclosed docking cells, one compact wingless spindle-shaped light attack craft emerging sideways. No flight deck. Oblique view down her long flank and tiny floodlights, physically convincing space photography. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /universes/honorverse/artwork/manticore-1903-astro-control.jpg
-    text: "Civilian Astro Control personnel monitor transit clearances"
-    link: /universes/honorverse/artwork/manticore-1903-astro-control.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-astro-control-night-watch.jpg
+    text: "An Astro Control officer selects a freighter in the shared traffic plot during the night watch"
+    link: /universes/honorverse/artwork/manticore-1903-astro-control-night-watch.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Civil space traffic control watch floor on a dark shift, acoustic ceiling, seated controllers facing restrained practical luminous track displays with widely spaced route points and very little text, observational wide architecture photo. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+    prompt: "Single standalone wide 16:9 edge-to-edge RAW documentary photograph, Honorverse, Star Kingdom of Manticore 1903 PD, affluent advanced human gravitic civilization, understated British naval traditions. Real optical depth, honest skin texture and anatomy, physically plausible material wear, shadows and reflections. No wheeled or tracked vehicles anywhere even far edges, no cranes or hooks, no decorative institutional names, logos, flags, watermark, captions, montage or render aesthetic. A – Natürlich brillant. Preserve subtle ambient light gradients, fresh natural local colors, gently luminous midtones. Inside a pressurized Manticoran civilian Astro Control station, artificial gravity, quiet night shift. Wide off-axis photograph over shoulder of a civilian woman in midnight blue high-collared tunic with subtle bronze piping, an older colleague on far side. They work INSIDE a shared floor-to-ceiling spatial traffic plot, over an open recessed well encircled by narrow standing ledges. Tiny luminous detailed spindle-shaped freighter models in distinct three-dimensional queues curve towards a common invisible transit point; a controller pinches a single amber trajectory between fingertips to move its projected transit slot out of the crossing blue stream. Clear depth and sightlines, sparse light tracks at different heights, no material portal. No desks, monitor banks, headsets, conventional computer terminals or office furniture. Dim warm practical lighting on faces, blue-grey shadow detail, almost black outer space. Only sparse functional timing ticks."
+  - src: /universes/honorverse/artwork/manticore-1903-sphinx-treecat-branch.jpg
+    text: "A six-limbed treecat on a branch on Sphinx"
+    link: /universes/honorverse/artwork/manticore-1903-sphinx-treecat-branch.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Wildlife photo side profile broadside of ONE Sphinx treecat on a thick branch, long slender cream and grey tabby body, bushy prehensile tail, bright green eyes, SIX limbs (front pair nimble truehands grasping separate twigs, middle pair handfeet on a lower branch, rear pair walking feet on log), three pairs attached at different places along torso; all six visible with natural anatomy, dappled canopy, intimate naturalist field photograph. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
   - src: /proxy/upload.wikimedia.org/wikipedia/commons/d/d5/The_Honor_Harrington_Universe.PNG
     text: Original Honorverse map showing Haven and surrounding star nations
     link: https://commons.wikimedia.org/wiki/File:The_Honor_Harrington_Universe.PNG
     author: "Michał Świerczek"
     license: CC BY-SA 3.0
     legal: "https://creativecommons.org/licenses/by-sa/3.0/"
-  - src: /universes/honorverse/artwork/manticore-1903-gravbus.jpg
-    text: "Commuters board a gravbus on a wet morning on Manticore"
-    link: /universes/honorverse/artwork/manticore-1903-gravbus.jpg
+  - src: /universes/honorverse/artwork/manticore-1903-blackbird-evacuation.jpg
+    text: "A naval medic escorts a freed prisoner on a grav litter through a pressurized passage on Blackbird"
+    link: /universes/honorverse/artwork/manticore-1903-blackbird-evacuation.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Street reportage, one wheel-less passenger gravbus hovering 40cm above wet pavement with separate shadow, people boarding from level platform; dignified lived-in contemporary masonry mixed with advanced civic architecture, cool early morning. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
-  - src: /universes/honorverse/artwork/manticore-1903-blackbird.jpg
-    text: "Manticoran and Grayson personnel escort freed prisoners through Blackbird base"
-    link: /universes/honorverse/artwork/manticore-1903-blackbird.jpg
+    prompt: "Single standalone wide 16:9 edge-to-edge RAW documentary photograph, Honorverse, Star Kingdom of Manticore 1903 PD, affluent advanced human gravitic civilization, understated British naval traditions. Real optical depth, honest skin texture and anatomy, physically plausible material wear, shadows and reflections. No wheeled or tracked vehicles anywhere even far edges, no cranes or hooks, no decorative institutional names, logos, flags, watermark, captions, montage or render aesthetic. A – Natürlich brillant. Preserve subtle ambient light gradients, fresh natural local colors, gently luminous midtones. 1903 PD liberation of prisoners on Blackbird, an airless moon. Medium-wide human reportage in damaged but PRESSURIZED lunar base passage with artificial gravity, dark rock outside thick small sealed windows. A tired adult rescued prisoner in plain coveralls is carried horizontally inside an open transparent medical cocoon on an actively hovering thin contoured grav litter, completely clear of deck with obvious gap and cast shadow, no legs. A black-uniformed Manticoran naval medic walking beside it reassures the patient with one hand. More evacuees and another free-floating stretcher move through a segmented pressure lock coupled to a rescue craft. Pale filtered daylight, muted medical teal, worn surfaces, warm human skin, no injuries, no weapons, no smoke, no exposed opening to space. Only directional evacuation arrows."
+  - src: /universes/honorverse/artwork/manticore-1903-apple-harvest.jpg
+    text: "On Sphinx, a grower checks one apple while a grav sled picks the fruit and transfers it to a refrigerated pod"
+    link: /universes/honorverse/artwork/manticore-1903-apple-harvest.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Documentary reconstruction of liberation of prisoners on moon Blackbird, distant oblique wide shot along enclosed scarred base embarkation passage with pressure windows revealing airless lunar terrain and black sky, rescued adults helped to safety by uniformed navy rescue crew, quiet, no weapons or injuries. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+    prompt: "Single standalone wide 16:9 edge-to-edge RAW documentary photograph, Honorverse, Star Kingdom of Manticore 1903 PD, affluent advanced human gravitic civilization, understated British naval traditions. Real optical depth, honest skin texture and anatomy, physically plausible material wear, shadows and reflections. No wheeled or tracked vehicles anywhere even far edges, no cranes or hooks, no decorative institutional names, logos, flags, watermark, captions, montage or render aesthetic. A – Natürlich brillant. Preserve subtle ambient light gradients, fresh natural local colors, gently luminous midtones. In a cool hillside apple orchard on high-gravity Sphinx beside towering ancient forest, a floating harvest sled is itself the picking and sorting machine. Medium-wide close enough to see the action. Its slender compliant branching manipulators with soft petal-like cups reach directly into a laden branch to pluck individual ripe apples. One apple still held, one deposited in fitted cushioned cells of a detachable blue shallow tray. The tray glides across a visible gap to a smaller autonomous refrigerated grav pod. A woman agronomist in modern tailored teal weatherwear inspects one apple by hand, further harvesters work along the contour without ground tracks. Distinct daylight and grass shadows underneath floating machinery. Soft slant morning light, deep forest greens, red apples, no rustic crates, barns, carts or monuments. No lettering needed."
+  - src: /universes/honorverse/artwork/manticore-1903-textile-exchange.jpg
+    text: "Two women compare the drape of textiles held in hovering test frames at the Landing exchange"
+    link: /universes/honorverse/artwork/manticore-1903-textile-exchange.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Single standalone wide 16:9 edge-to-edge RAW documentary photograph, Honorverse, Star Kingdom of Manticore 1903 PD, affluent advanced human gravitic civilization, understated British naval traditions. Real optical depth, honest skin texture and anatomy, physically plausible material wear, shadows and reflections. No wheeled or tracked vehicles anywhere even far edges, no cranes or hooks, no decorative institutional names, logos, flags, watermark, captions, montage or render aesthetic. B – Kräftige Reportage. Rich clearly separated warm and cool surfaces across the entire frame, natural bright midtones, detailed shadows, no HDR. Candid medium-wide editorial photograph in a prosperous interstellar textile exchange in Landing overlooking antigrav traffic. Two distinct adult women, one older dark-skinned merchant in a tailored indigo jacket with brass trim and a younger buyer in rust-coloured suit, compare physical smart cloth samples in midair. Two unsupported floating open thin perimeter frames with articulated microclamps each tension an actual square textile, one copper-red fabric stretched smooth for inspection, the neighboring deep blue fabric released to drape in soft folds. One woman tests the drape between two fingertips, other watches. Visible air gaps below frames. Robotic sealed sample capsules emerge directly from a tall wall of fitted sample cells and float toward clients beyond. Bright natural window light, bold colour in architecture, materials and clothes. No tabletop, paper, tablets, office furniture, signs or lettering."
+  - src: /universes/honorverse/artwork/manticore-1903-cargo-terminal.jpg
+    text: "A grav sled delivers a cargo module to bay 482 as a dispatcher tracks the next load"
+    link: /universes/honorverse/artwork/manticore-1903-cargo-terminal.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "B – Kräftige Reportage, 16:9 RAW photo. Keep this exact vivid multilevel antigrav container port, blue load in berth 482, sky, cargo craft, sunlight and all architecture. Replace ONLY the leftmost 20 percent old-fashioned Victorian office foreground. Remove absolutely all desks, paper, writing instruments, binoculars, lamps, cups. Instead a single standing civilian dispatcher seen from the back in a fitted midnight teal technical uniform with fine gold piping stands at tinted curved observation glass, directing a physical small levitating maintenance drone with a hand gesture. The glass itself projects a subtle transparent amber docking alignment guide directly around a distant container. No furniture, no anachronisms. Keep traffic wheel-free and airborne, no cranes or logos. Natural rich warm and cool materials, detailed shadows."
+  - src: /universes/honorverse/artwork/manticore-1903-gravbus-boarding.jpg
+    text: "Passengers board route 14 above Landing while autonomous luggage capsules enter the lower compartment"
+    link: /universes/honorverse/artwork/manticore-1903-gravbus-boarding.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "A – Natürlich brillant. Photographic 16:9 retouch of this same suspended gravbus 14, same framing, morning reflections, city, palace, dock and elevation. Replace ALL passengers inside and out with a diverse crowd of far-future ordinary adult commuters, candid realistic people in streamlined asymmetric high performance layered smart fabrics in jade, slate blue, terracotta and cream, some close fitting wearable wrist terminals. Bare heads, contemporary short hair and natural curls. No vintage or period clothing, no hats, no uniforms, no leather suitcases. At the open boarding door show one passenger stepping across, hands free. Compact sleek autonomous luggage capsules levitate in line into the lower luggage compartment, no wheels. Remove Victorian lanterns, replace brass with brushed titanium. Maintain lovely natural silvery dawn light and finely textured skin, understated real photography. No logos or cranes."
 links:
   - link: https://honorverse.fandom.com/wiki/Star_Kingdom_of_Manticore
     text: Honorverse Wiki - Star Kingdom of Manticore
