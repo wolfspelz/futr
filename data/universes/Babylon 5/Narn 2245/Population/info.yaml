@@ -1,0 +1,24 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 2.1e9
+min: 2.1e9
+max: 3e9
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Narn_Homeworld
+    text: "The Babylon Project - Narn Homeworld (2 billion, from the Narn Regime Fact Book)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Quadrant_14_System
+    text: "Babylon 5 Wars Atlas - Quadrant 14 System (250,000 inhabitants)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System
+    text: "Babylon 5 Wars Atlas - Homeworld System (Narn)"
+editors: [wolfspelz]
+readme: |
+  The homeworld has 2 billion inhabitants, 95 percent of them in cities. The colonies are young and small. Quadrant 14, one of the major ones, has 250,000 people. All sixteen together are put at about 100 million, which gives 2.1 billion.
+
+  The four subject peoples are not counted. No numbers exist for them.
+
+  # Range
+
+  Min 2.1 billion: the value itself. Max 3 billion allows for a larger homeworld population, since other accounts only say "billions".

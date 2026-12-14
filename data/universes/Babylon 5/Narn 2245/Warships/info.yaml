@@ -1,0 +1,22 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 200
+min: 100
+max: 500
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Narn_Armed_Forces
+    text: "The Babylon Project - Narn Armed Forces (four to six fleets)"
+  - link: https://www.oocities.org/b5bloodyskies/Narn.html
+    text: "Bloody Skies - Narn Regime (a fleet nearly one hundred strong)"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+editors: [wolfspelz]
+readme: |
+  Capital ships only: dreadnoughts, cruisers, destroyers and frigates. Fighters are not counted.
+
+  No count exists. The Regime keeps four fleets at readiness, each made of several battle groups of three to ten ships. An early description speaks of a fleet nearly one hundred strong. In capability the fleet is rated equal to Earth's, in size it is smaller.
+
+  200 is an order-of-magnitude guess between these statements. Min 100 follows the early count. Max 500 would match the Earth Alliance.

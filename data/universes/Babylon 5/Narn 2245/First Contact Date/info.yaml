@@ -1,0 +1,20 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 1260
+min: 1250
+max: 2109
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+  - link: https://babylon5.fandom.com/wiki/Narn
+    text: "The Babylon Project - Narn"
+editors: [wolfspelz]
+readme: |
+  Around 1260 the Shadows use a southern continent of Narn as a base. The Narn sabotage them and finally drive them off the planet. This is the first known contact with another species.
+
+  Min 1250 if the Shadows arrive at the start of their war. Max 2109 is the landing of the Centauri, the first contact with one of the younger races.
+
+  The Vorlons visit Narn long before and leave the legend of G'Lan behind. They do not show themselves, and that is not counted as contact.

@@ -1,0 +1,22 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 40
+min: 25
+max: 80
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Kotok_System
+    text: "Babylon 5 Wars Atlas - Kotok System (82 Eridani, Home Sector)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System
+    text: "Babylon 5 Wars Atlas - Homeworld System (Narn)"
+editors: [wolfspelz]
+readme: |
+  Diameter in light-years. No account gives a size for Narn space.
+
+  Narn lies about 20 light-years from Earth. The colony Kotok is at 82 Eridani and belongs to the home sector, and Dra'Shu borders the Earth outpost at Epsilon Indi. Seventeen systems in a compact block around the homeworld fit into a sphere of about 40 light-years.
+
+  Min 25 if only the home sector is counted. Max 80 if the western and northern sectors reach as far as the Earth Alliance does.

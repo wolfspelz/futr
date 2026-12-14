@@ -1,0 +1,30 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 17
+min: 7
+max: 17
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System
+    text: "Babylon 5 Wars Atlas - Homeworld System (Narn)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Promith_System
+    text: "Babylon 5 Wars Atlas - Promith System"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Bor%27Goth_System
+    text: "Babylon 5 Wars Atlas - Bor'Goth System"
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+editors: [wolfspelz]
+readme: |
+  The Babylon 5 Wars Atlas lists the systems under Narn rule in 2245: the homeworld system, Binan, Kotok, Promith, Ardun, Sorith, Carridun, Quadrant 7, Bor'Goth, Quadrant 14, Quadrant 24, Sigma 957, Dra'Shu, Tachunq, Maroth, Quadrant 37 and T'llin. That is 17.
+
+  One world is counted per system. Hilak VII is not counted, it falls to the Dilgar in 2228. Ragesh III is Centauri until 2258.
+
+  The Atlas dates the acquisitions to 2210 to 2231, because it lets the occupation end in 2209. With the end in 2231 the same worlds are taken within fourteen years.
+
+  # Range
+
+  Min 7: the homeworld and "half a dozen or so major colonies". Max 17: the Atlas count.

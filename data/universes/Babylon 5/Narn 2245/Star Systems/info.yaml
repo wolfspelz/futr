@@ -1,0 +1,24 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 17
+min: 7
+max: 17
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System
+    text: "Babylon 5 Wars Atlas - Homeworld System (Narn)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Dra%27Shu_System
+    text: "Babylon 5 Wars Atlas - Dra'Shu System"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Sigma_957_System
+    text: "Babylon 5 Wars Atlas - Sigma 957 System"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+editors: [wolfspelz]
+readme: |
+  The Babylon 5 Wars Atlas lists the systems under Narn rule in 2245: the homeworld system, Binan, Kotok, Promith, Ardun, Sorith, Carridun, Quadrant 7, Bor'Goth, Quadrant 14, Quadrant 24, Sigma 957, Dra'Shu, Tachunq, Maroth, Quadrant 37 and T'llin. That is 17.
+
+  # Range
+
+  Min 7: the homeworld and "half a dozen or so major colonies", one system each. Max 17: the Atlas count.

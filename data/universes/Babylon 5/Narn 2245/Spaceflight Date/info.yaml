@@ -1,0 +1,18 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 1260
+min: 1000
+max: 1260
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+  - link: https://babylon5.fandom.com/wiki/Narn
+    text: "The Babylon Project - Narn"
+editors: [wolfspelz]
+readme: |
+  Around 1260 the Narn are farmers, but they have small spacecraft. Narn pilots follow the ships of the Shadows and find their homeworld. Spaceflight therefore exists by 1260 at the latest. This is the value and the max.
+
+  When the first Narn ship flies is not recorded. Min 1000 is a guess.

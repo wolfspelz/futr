@@ -1,0 +1,20 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 2100
+min: 1260
+max: 2110
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+  - link: https://babylon5.fandom.com/wiki/Ragesh_III
+    text: "The Babylon Project - Ragesh III"
+  - link: https://legalsmeagol.blogspot.com/2008/01/narn-history-and-comparisons-with-other_09.html
+    text: "Narn history and comparisons with other races (timeline)"
+editors: [wolfspelz]
+readme: |
+  Ragesh III is a Narn colony before the Centauri invasion of 2109, and the Minbari recognize it as such. The Narn therefore travel between the stars shortly before 2109. The value 2100 stands for that.
+
+  The Centauri claim that they are the ones who take the Narn to the stars (max 2110). The explorer vessels of G'Quan's time are described as interstellar-capable, which would put the date as early as 1260 (min).

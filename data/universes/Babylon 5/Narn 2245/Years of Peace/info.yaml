@@ -1,0 +1,20 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 3
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.frostjedi.com/vex/html/narn.html
+    text: "Encyclopedia Xenobiologica - Narn (Tuchanq, 2242)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Tachunq_System
+    text: "Babylon 5 Wars Atlas - Tachunq System (Narn rule from 2226)"
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+editors: [wolfspelz]
+readme: |
+  2245 - 2242 = 3 years.
+
+  The last war before the snapshot is the conquest of the Tuchanq. Their capital Lothaliar is destroyed in September 2242. The Babylon 5 Wars Atlas dates the conquest earlier, to 2226.
+
+  Other candidates lie further back: the liberation from the Centauri in 2231 and the failed landing on the Gaim homeworld N'chak'fah in 2236 or the early 2240s. The weapons sales to Earth in 2245 are trade, not war.

@@ -1,0 +1,27 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 2231
+min: 2209
+max: 2231
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Kha%27Ri
+    text: "The Babylon Project - Kha'Ri"
+  - link: https://babylon5.fandom.com/wiki/First_Centauri_occupation_of_Narn
+    text: "The Babylon Project - First Centauri occupation of Narn (ends 2231)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System
+    text: "Babylon 5 Wars Atlas - Homeworld System (Centauri departure 2209)"
+  - link: https://www.frostjedi.com/vex/html/narn.html
+    text: "Encyclopedia Xenobiologica - Narn (Centauri withdraw 2228)"
+editors: [wolfspelz]
+readme: |
+  The Centauri leave Narn in 2231, and the Kha'Ri is established again as the government of a free Narn. The Narn Regime of 2245 goes back to this act.
+
+  The year is disputed. Three dates are in use:
+  - 2231: the last Centauri garrison leaves. This is the value.
+  - 2228: the Narn storm a Centauri government installation and the withdrawal begins.
+  - 2209: the date of the Babylon 5 Wars Atlas, which lets the Narn expand from 2210 on. This is the min.
+
+  Narn civilization as such is far older, see Civilization Age.

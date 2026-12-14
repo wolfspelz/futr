@@ -1,0 +1,20 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 512
+min: 450
+max: 1400
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Bin%27Tak_class_dreadnought
+    text: "The Babylon Project - Bin'Tak class dreadnought (512 m, active as of 2245)"
+  - link: https://babylon5.fandom.com/wiki/G%27Quan_class_heavy_cruiser
+    text: "The Babylon Project - G'Quan class heavy cruiser (450 m)"
+  - link: https://www.b5tech.org/narn/narnships/narncapships/gquan.html
+    text: "B5 Tech Manual - G'Quan class (1,400 m)"
+editors: [wolfspelz]
+readme: |
+  Bin'Tak class dreadnought, 512 m long, the largest ship of the Narn fleet. It enters service in 2245.
+
+  No figure is given on screen. The 512 m come from the tabletop game Babylon 5 Wars, which gives 450 m for the G'Quan heavy cruiser. Min 450 applies if the Bin'Tak is not yet in service at the snapshot. Max 1400 is the length some technical manuals give the G'Quan.

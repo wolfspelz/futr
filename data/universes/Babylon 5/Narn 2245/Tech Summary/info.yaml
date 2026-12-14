@@ -1,0 +1,16 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: "Fusion-powered, jump-capable fleet built on reverse-engineered Centauri technology. Heavy lasers, pulse cannons, energy mines. No artificial gravity, no telepaths."
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
+    text: "The Wertzone - The Ships of Babylon 5: Military Vessels"
+  - link: https://worldsofjms.com/b5/governments/narn.htm
+    text: "Worlds of JMS - The Narn Regime"
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+editors: [wolfspelz]
+readme: |
+  Summary of Narn technology in 2245, as described for the fleet and for the equipment the Centauri leave behind.

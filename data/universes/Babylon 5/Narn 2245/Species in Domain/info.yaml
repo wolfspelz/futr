@@ -1,0 +1,26 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 5
+min: 1
+max: 6
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Sorith_System
+    text: "Babylon 5 Wars Atlas - Sorith System"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/T%27llin_System
+    text: "Babylon 5 Wars Atlas - T'llin System"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Tachunq_System
+    text: "Babylon 5 Wars Atlas - Tachunq System"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Maroth_System
+    text: "Babylon 5 Wars Atlas - Maroth System"
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+editors: [wolfspelz]
+readme: |
+  Narn plus four subject peoples.
+
+  The Babylon 5 Wars Atlas lists four homeworlds of other species under Narn rule in 2245: Sorith (Sorithians), T'llin, Tachunq (Tuchanq) and Maroth. All four are former Centauri subjects and gain their independence only after 2262.
+
+  Min 1 if none of these conquests counts. Max 6 allows for a people on one of the other colony worlds that no list names. The Corillani are free again since 2232 and are not counted.

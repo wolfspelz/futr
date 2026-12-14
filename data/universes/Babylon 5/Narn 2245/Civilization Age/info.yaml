@@ -1,0 +1,22 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 1500
+min: 985
+max: 5000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Narn
+    text: "The Babylon Project - Narn"
+  - link: https://babylon5.fandom.com/wiki/Narn_Regime
+    text: "The Babylon Project - Narn Regime"
+editors: [wolfspelz]
+readme: |
+  The age counts from the first datable record of a Narn society, not from the founding of the Regime.
+
+  The prophet G'Ston lives about 1,500 years before the Third Age, so around 760. He is the earliest figure of Narn history with a date, and his writings are kept and copied ever since.
+
+  Min 985 counts from G'Quan, who writes around 1260. Max 5000 is a guess for the time back to G'Lan, the oldest prophet, who lives before recorded history.
+
+  The Narn Regime itself is 14 years old in 2245, see Founding Date.
