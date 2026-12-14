@@ -1,0 +1,20 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 1270
+min: 1260
+max: 1300
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Centauri_Prime_System
+    text: "Babylon 5 Wars Atlas - Centauri Prime System"
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon5.fandom.com/wiki/Centauri
+    text: "The Babylon Project - Centauri"
+editors: [wolfspelz]
+readme: |
+  The Centauri are not a spacefaring people during the Shadow War, which ends in 1260. They emerge into space shortly afterwards, and their first early spaceships explore the home system within the same century.
+
+  1270 stands for "shortly after 1260". Min 1260, max 1300.

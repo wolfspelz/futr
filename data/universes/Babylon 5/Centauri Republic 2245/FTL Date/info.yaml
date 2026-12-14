@@ -1,0 +1,20 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 1290
+min: 1262
+max: 1438
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon5.fandom.com/wiki/Centauri
+    text: "The Babylon Project - Centauri"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Immolan_System
+    text: "Babylon 5 Wars Atlas - Immolan System"
+editors: [wolfspelz]
+readme: |
+  In the 13th century the first Centauri spaceships find an ancient jump gate at the outer edge of their system. Once the codes are unlocked, the Centauri explore hyperspace and copy the technology.
+
+  1290 places this late in the century, after the first spaceflights around 1270. Min 1262 if the gate is found almost at once. Max 1438: in that year Immolan V is colonized, which is the first dated settlement in another system.

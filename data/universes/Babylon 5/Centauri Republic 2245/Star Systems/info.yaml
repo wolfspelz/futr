@@ -1,0 +1,18 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 12
+min: 12
+max: 26
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Centauri_Prime_System
+    text: "Babylon 5 Wars Atlas - Centauri Prime System"
+editors: [wolfspelz]
+readme: |
+  One star system for each of the twelve major worlds. Centauri Beta I may share the home system with Centauri Prime, which would make it eleven, but the smaller outposts more than make up for that.
+
+  Max 26: the Babylon 5 Wars Atlas gives the Republic 26 systems in 2257 and lists 25 of them as held continuously through 2245. Most of these are outposts and listening posts without a major world.

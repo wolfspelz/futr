@@ -1,0 +1,32 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 0.96
+min: 0.86
+max: 0.97
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon5.fandom.com/wiki/Centauri_Prime
+    text: "The Babylon Project - Centauri Prime"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+editors: [wolfspelz]
+readme: |
+  Population for this calculation: 40e9. Estimated power: 100,000 W per person, 45 times Earth 2023 (2,200 W per person).
+
+  Total: 40e9 x 100,000 W = 4.0e15 W.
+  Kardashev: log10(4.0e15) / 10 - 0.6 = 15.60 / 10 - 0.6 = 0.96.
+
+  # Why 100 kW per person
+
+  Centauri ships fly on gravimetric engines and carry jump engines, and the nobility lives lavishly. But most of the forty billion are commoners on old agricultural and industrial worlds, and the Republic has built little that is new for a century.
+
+  # Range
+
+  Min 0.86: 5.9e9 people at 75,000 W each give 4.4e14 W.
+  Max 0.97: 42e9 people at 120,000 W each give 5.0e15 W.

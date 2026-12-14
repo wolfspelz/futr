@@ -1,0 +1,28 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 40e9
+min: 5.9e9
+max: 42e9
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon5.fandom.com/wiki/Centauri_Prime
+    text: "The Babylon Project - Centauri Prime"
+  - link: https://lists.fsl.cs.sunysb.edu/pipermail/b5jms/1996-December/001496.html
+    text: "JMS on the three billion of Centauri Prime (1996)"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Centauri_Prime_System
+    text: "Babylon 5 Wars Atlas - Centauri Prime System"
+editors: [wolfspelz]
+readme: |
+  The Centauri number over forty billion, and only a minority of them live on the homeworld. Centauri Prime itself has three billion inhabitants around 2261, some sources say 3.4 billion. The figure is used for 2245 as well, since the Republic fights no war on its own soil in between.
+
+  The low number for the homeworld is explained by the age of the colonies: many Centauri have lived off-world for centuries, and the birth rate of a people in decline is low.
+
+  # Range
+
+  Min 5.9 billion: 3.4 billion on Centauri Prime plus 2.5 billion in the colonies, if the forty billion are an exaggeration.
+
+  Max 42 billion: the homeworld plus eleven old and populous colonies.

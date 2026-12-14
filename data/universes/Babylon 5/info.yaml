@@ -1,6 +1,6 @@
 title: Babylon 5
 created: 2026-12-12
-changed: 2026-12-13
+changed: 2026-12-14
 tags: [index, new, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
@@ -97,20 +97,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. B – Kräftige Reportage: distinct rich natural warm and cool color fields, luminous midtones and textured shadows. One canonical Babylon 5 Earthforce Hyperion class heavy cruiser entire ship in forward three quarter profile bow left above blue Earth. Faithfully match original TV model silhouette: long thin industrial central tubular spine rust-red bands, bulky tiered forward block with long narrow projecting twin prongs under bow, distinctive raised bridge tower on thin neck, large aft engine block with three main drives. Grey armored plating, scale one kilometer, no rotating section. No other ships. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
-  - src: /universes/babylon-5/artwork/narn-regime-emblem-enamel.jpg
-    text: "Narn Regime emblem in metal and enamel"
-    link: /universes/babylon-5/artwork/narn-regime-emblem-enamel.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Make a strictly photorealistic macro studio photograph of a real crafted metal and vitreous enamel relief insignia matching the supplied graphic exactly. Narn Regime. Precisely five separate inlaid pieces with open transparent gaps. Black polished steel central downward tapered spike with notched V top and silver central ridge, two olive-black to gold serrated wings with seven teeth each and long curved tips and two separate deep oxblood red enamel rounded lobes beneath. No lettering. Trace reference precisely, same proportions, colors and silhouette. Center entire emblem flat frontal on a SQUARE 1:1 transparent PNG canvas with 6 percent clear margin on longest axis. No extra border, backing, background, external shadows, title or mounting hardware. Softbox highlights, hairline scratches, natural material texture and subtle wear, realistic shallow relief, all sharp. No illustration or CGI."
-  - src: /universes/babylon-5/artwork/centauri-republic-emblem.jpg
-    text: "Centauri Republic emblem - free interpretation"
-    link: /universes/babylon-5/artwork/centauri-republic-emblem.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Ein einziges symmetrisches Centauri-Fächerwappen nach Nutzerreferenz, tiefes Violett bis feuriges Orangerot, goldene Metallkanten, zwei kleine obere Punkte, zentrale Kugel und seitliche Spiralen, frontal, quadratisch, transparent, ohne Titel oder weitere Wappen."
 links:
   - link: https://babylon5.fandom.com/wiki/Main_Page
     text: "The Babylon Project (Babylon 5 Wiki)"
@@ -163,7 +149,50 @@ sources:
   - https://sites.google.com/view/visitbabylon5/home/customs/green-sector/babylon-5-council/major-alien-races  # colonies, Kordat IV
   - https://www.b5tv.com/threads/whos-been-around-longer.2196/  # how long the Minbari have hyperspace travel
   - https://en.wikipedia.org/wiki/List_of_Babylon_5_characters  # Minbari castes, Dukhat, Valen
-  - https://www.b5tech.org/science/misc/industrial/capacity.htm  # fan estimate of fleet sizes, not used
+  - https://www.b5tech.org/science/misc/industrial/capacity.htm  # fan estimate of fleet sizes; Earth fleet "rivaling the Centauri Republic's" by 2230
+  # Centauri Republic
+  - https://babylon5.fandom.com/wiki/Centauri_Republic  # government, over forty billion Centauri, founding 1258, first Empire 262, Narn lost 2231, a dozen worlds
+  - https://babylon5.fandom.com/wiki/Centauri  # interstellar travel in the 13th century, society, houses
+  - https://babylon5.fandom.com/wiki/Centauri_Prime  # 3 billion on the homeworld, 75 light-years from Babylon 5
+  - https://babylon5.fandom.com/wiki/Xon  # extinct 1258, first emperor "Subduer of the Xon"
+  - https://babylon5.fandom.com/wiki/First_Centauri_Occupation_of_Narn  # 2109 to 2231
+  - https://babylon5.fandom.com/wiki/Primus_class_battlecruiser  # 1586 m, in service since the 2150s, gravimetric drive
+  - https://babylon5.fandom.com/wiki/Golian  # conquered people, protectorate
+  - https://babylon5.fandom.com/wiki/Category:Centauri_Republic_colonies
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Centauri_Prime_System  # star Zeta Tucanae, into space shortly after 1260, 26 systems in 2257, civil war 2048 to 2050
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Immolan_System  # colonized 1438
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System  # Narn homeworld held 2113 to 2209 (differs from the TV date 2231)
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Tolonius_System  # shipyards
+  - https://lists.fsl.cs.sunysb.edu/pipermail/b5jms/1996-December/001496.html  # JMS on the three billion: small world, many live on colonies
+  - https://worldsofjms.com/b5/governments/centauri.htm  # Centaurum, technology second only to the Minbari
+  - https://kitsunesden.xyz/SF-Conversions/Rifts-B5-Race/Centauri.htm  # RPG-derived history, differing dates, "twelve worlds and a thousand monuments"
+  - https://web.mit.edu/starflt/Temp/timeline.pdf  # fan timeline, differing dates
+  - https://forum.mongoosepublishing.com/threads/size-of-babylon-miniatures.21013/  # ship lengths, Octurion
+  - https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html  # Centauri navy, Primus, Vorchan
+  # Narn Regime
+  - https://babylon5.fandom.com/wiki/Narn_Regime  # history, colonies, occupation ends 2231, weapons sales to Earth 2245
+  - https://babylon5.fandom.com/wiki/Narn_Homeworld  # 2 billion inhabitants (Narn Regime Fact Book), red giant, fleet composition
+  - https://babylon5.fandom.com/wiki/Narn  # prophets G'Lan, G'Ston (c. 760), G'Quan (c. 1260)
+  - https://babylon5.fandom.com/wiki/Kha%27Ri  # eight circles
+  - https://babylon5.fandom.com/wiki/Narn_Armed_Forces  # fleets and battle groups
+  - https://babylon5.fandom.com/wiki/G%27Quan_class_heavy_cruiser  # 450 m (Babylon 5 Wars), active at least since 2245
+  - https://babylon5.fandom.com/wiki/Bin%27Tak_class_dreadnought  # 512 m, largest Narn warship, service from 2245
+  - https://babylon5.fandom.com/wiki/Narn_heavy_cruiser  # T'Loth, first jump-capable Narn design
+  - https://babylon5.fandom.com/wiki/First_Centauri_occupation_of_Narn  # 2109 to 2231
+  - https://babylon5.fandom.com/wiki/Ragesh_III  # Narn colony before 2109
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System  # Narn home system, occupation 2113 to 2209, jump routes
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Promith_System  # one page per Narn system: Binan, Kotok, Ardun, Sorith, Carridun, Quadrant 7, Bor'Goth, Quadrant 14, Quadrant 24, Sigma 957, Dra'Shu, Tachunq, Maroth, Quadrant 37, T'llin
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Corillan_System  # Narn rule 2220 to 2232
+  - https://worldsofjms.com/b5/governments/narn.htm  # Kha'Ri circles, colonies, technology from Centauri leftovers
+  - https://www.b5tech.org/narn/narnships/narncapships/gquan.html  # G'Quan 1,400 m (fan manual)
+  - https://www.oocities.org/b5bloodyskies/Narn.html  # fan timeline, fleet "nearly one hundred strong", Gaim invasion 2236
+  - https://www.frostjedi.com/vex/html/narn.html  # withdrawal 2228, Tuchanq 2242, six planets taken after liberation
+  - https://legalsmeagol.blogspot.com/2008/01/narn-history-and-comparisons-with-other_09.html  # fan timeline, dates partly conjecture
+  - https://sadgeezer.com/babylon-5-cultures-narn/  # fan review, unsourced fleet and population figures, not used
+  # Civilization Age (Minbari, Earth)
+  - https://babylon-5-wars-atlas.fandom.com/wiki/Minbar_System  # civilization established around 5,000 BC
+  - https://en.wikipedia.org/wiki/History_of_writing  # first writing around 3300 BC
+  - https://en.wikipedia.org/wiki/Cradle_of_civilization
 readme: |
   In the 23rd century the galaxy around Earth is crowded. Humans share it with the Centauri Republic, the Narn Regime, the Minbari Federation and the dozens of smaller peoples of the League of Non-Aligned Worlds. Behind them stand far older races that rarely show themselves, among them the Vorlons, whose space no expedition returns from.
 

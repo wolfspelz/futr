@@ -1,6 +1,6 @@
 title: First Contact Date
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-14
 order: 0
 tags: [index]
 type: number
@@ -20,7 +20,9 @@ symbols:                  # drawings in this folder, see data/metrics/readme.md
     - { from: 1e6, symbol: "10" }
     - { from: 1e9, symbol: "11" }
 readme: |
-  The year of the first contact with another intelligent species.
+  The year of the first contact with an intelligent species from another world.
+
+  First contact means off-world contact. A second intelligent species on the same world does not set the date. Such a meeting can shape a civilization, as with the Centauri and the Xon in Babylon 5 or the Ryall and the swift eaters in the Antares series. It can also be insignificant or so gradual that no date exists, as with humans and dolphins, great apes or octopuses. Where it matters, it is told in the readme of the datapoint.
 
   Counted is actual contact, not the discovery of ruins, artefacts or signals. For a union of several species the founding or leading species stands in (the Federation uses the human date).
 

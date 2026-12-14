@@ -1,0 +1,22 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 80
+min: 50
+max: 150
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Prime
+    text: "The Babylon Project - Centauri Prime"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Centauri_Prime_System
+    text: "Babylon 5 Wars Atlas - Centauri Prime System"
+  - link: https://thewertzone.blogspot.com/2017/06/babylon-5-rewatch-setting-scene-major.html
+    text: "The Wertzone - Babylon 5: Setting the Scene"
+editors: [wolfspelz]
+readme: |
+  Diameter in light-years. No source gives the extent of Centauri space in 2245. The value is a guess for a compact realm of twelve major worlds and a ring of outposts.
+
+  Centauri Prime lies 75 light-years from the Epsilon Eridani system. Narn space, Drazi space and the Earth Alliance all border the Republic, which leaves little room.
+
+  Min 50 for a tight cluster around the homeworld. Max 150 if the border outposts are far out.

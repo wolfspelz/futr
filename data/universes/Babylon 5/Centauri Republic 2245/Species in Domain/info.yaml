@@ -1,0 +1,22 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 2
+min: 2
+max: 4
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon5.fandom.com/wiki/Golian
+    text: "The Babylon Project - Golian"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Centauri_Prime_System
+    text: "Babylon 5 Wars Atlas - Centauri Prime System"
+editors: [wolfspelz]
+readme: |
+  Centauri and Golians. The Golians of Golus III are conquered by the Republic and live under it as a protectorate.
+
+  The Narn are free since 2231 and no longer count. The Xon are extinct.
+
+  Max 4 if one or two more subject peoples remain on worlds that are not named.

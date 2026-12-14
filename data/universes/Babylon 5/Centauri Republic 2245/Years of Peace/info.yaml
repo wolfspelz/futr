@@ -1,0 +1,22 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 14
+min: 14
+max: 36
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/First_Centauri_Occupation_of_Narn
+    text: "The Babylon Project - First Centauri occupation of Narn"
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://babylon-5-wars-atlas.fandom.com/wiki/Homeworld_System
+    text: "Babylon 5 Wars Atlas - Homeworld System (Narn)"
+editors: [wolfspelz]
+readme: |
+  2245 - 2231 = 14 years.
+
+  The last war is the long fight against the Narn resistance. It ends in 2231, when the Centauri leave the Narn homeworld. The Republic stays out of the Dilgar War, apart from a secret arms deal, and it refuses to join the Earth-Minbari War.
+
+  Max 36: the Babylon 5 Wars Atlas dates the withdrawal from the Narn homeworld to 2209.

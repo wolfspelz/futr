@@ -1,0 +1,25 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 500
+min: 500
+max: 1500
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Centauri_Republic
+    text: "The Babylon Project - Centauri Republic"
+  - link: https://www.b5tech.org/science/misc/industrial/capacity.htm
+    text: "B5Tech - Industrial capacity (fan analysis)"
+  - link: https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
+    text: "The Wertzone - The Ships of Babylon 5: Military Vessels"
+editors: [wolfspelz]
+readme: |
+  Capital ships only: battlecruisers, cruisers and their escorts. Fighters are not counted.
+
+  No count of the fleet exists. Two statements frame it:
+
+  - The Centauri fleet is second only to the Minbari, both in number and capabilities. The Minbari are estimated at 600 ships.
+  - Between 2200 and 2230 the Earth Alliance builds a fleet rivalling the Centauri one, according to a fan analysis. The Earth Alliance is estimated at 500 ships in 2245.
+
+  500 fits both: below the Minbari, level with Earth. It is also the min. Max 1500 if the Republic keeps far more of its old fleet in service than the comparison with Earth suggests.

@@ -1,0 +1,18 @@
+created: 2026-12-14
+changed: 2026-12-14
+value: 1586
+min: 1586
+max: 1750
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Primus_class_battlecruiser
+    text: "The Babylon Project - Primus class battlecruiser"
+  - link: https://forum.mongoosepublishing.com/threads/size-of-babylon-miniatures.21013/
+    text: "Mongoose forum - ship sizes including the Octurion"
+editors: [wolfspelz]
+readme: |
+  The Primus battlecruiser is 1,586 m long. It is in service since the 2150s and is the most powerful ship of the Centauri fleet.
+
+  Max 1,750 m is the Octurion battleship. It appears only in game material, and its length is given differently from source to source.
