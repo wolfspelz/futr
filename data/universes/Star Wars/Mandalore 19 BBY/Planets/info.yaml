@@ -1,0 +1,28 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 5
+min: 3
+max: 14
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Kalevala
+    text: "Wookieepedia - Kalevala, about 425,000 inhabitants"
+  - link: https://starwars.fandom.com/wiki/Concordia
+    text: "Wookieepedia - Concordia, 412,000 inhabitants"
+  - link: https://starwars.fandom.com/wiki/Krownest
+    text: "Wookieepedia - Krownest"
+  - link: https://starwars.fandom.com/wiki/Mandalore_sector
+    text: "Wookieepedia - Mandalore sector"
+editors: [wolfspelz]
+readme: |
+  Inhabited Mandalorian worlds: Mandalore, Kalevala, the moon Concordia, Krownest (Clan Wren) and Concord Dawn.
+
+  # Range
+
+  Min 3: Mandalore, Kalevala and Concordia, the worlds of the Mandalore system.
+
+  Max 14: one world in each named system of the Mandalore sector.

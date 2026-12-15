@@ -1,0 +1,26 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 20
+min: 5
+max: 60
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Kom%27rk-class_fighter/transport
+    text: "Wookieepedia - Kom'rk-class fighter/transport"
+  - link: https://starwars.fandom.com/wiki/Siege_of_Mandalore
+    text: "Wookieepedia - Siege of Mandalore"
+  - link: https://starwars.fandom.com/wiki/Bo-Katan_Kryze
+    text: "Wookieepedia - Bo-Katan Kryze"
+editors: [wolfspelz]
+readme: |
+  Counted are armed ships, not only capital ships, but no fighters. Mandalore has no capital ships in 19 BBY. Its armed ships are Kom'rk-class fighter/transports, the Gauntlets: armed combat transports with hyperdrive, shields, four laser cannons and room for 24 troops. They are not a capital-ship fleet, so the value does not compare with the Galactic Empire's Star Destroyers.
+
+  In the Siege of Mandalore the Mandalore resistance and Clan Kryze fly Gauntlets down to Sundari, and Maul's side has at least one more. The three Venator-class Star Destroyers there belong to the Republic. The Fang fighters of the Mandalorian Protectors are fighters and are not counted.
+
+  # Range
+
+  Min 5: the Gauntlets seen in the Siege.
+
+  Max 60: Gauntlets held by all clans.

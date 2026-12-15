@@ -1,0 +1,32 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 5e6
+min: 4.8e6
+max: 1e7
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Kalevala
+    text: "Wookieepedia - Kalevala, about 425,000 inhabitants"
+  - link: https://starwars.fandom.com/wiki/Concordia
+    text: "Wookieepedia - Concordia, 412,000 inhabitants"
+  - link: https://starwars.fandom.com/wiki/Krownest
+    text: "Wookieepedia - Krownest"
+  - link: https://starwars.fandom.com/wiki/Mandalore/Legends
+    text: "Wookieepedia - Mandalore (Legends), 4 million inhabitants"
+editors: [wolfspelz]
+readme: |
+  # Calculation
+
+  Mandalore 4e6 + Kalevala 0.43e6 + Concordia 0.41e6 + other clan worlds such as Krownest and Concord Dawn = about 4.9e6, rounded to 5e6.
+
+  Mandalore holds 4 million people before the Great Purge, 81 percent of them human. The Legends continuity gives the same 4 million.
+
+  # Range
+
+  Min 4.8e6: Mandalore, Kalevala and Concordia only.
+
+  Max 1e7: more Mandalorians on the other worlds of the sector and in clans scattered across the galaxy.

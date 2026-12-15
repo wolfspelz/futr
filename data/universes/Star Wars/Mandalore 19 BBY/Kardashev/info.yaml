@@ -1,0 +1,29 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.54
+min: 0.48
+max: 0.60
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Sundari
+    text: "Wookieepedia - Sundari"
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+editors: [wolfspelz]
+readme: |
+  Population for this calculation: 5e6 (see the Population datapoint). Estimated power: 50,000 W per person, 23 times Earth 2023 (2,200 W per person).
+
+  Total: 5e6 x 50,000 W = 2.5e11 W.
+  Kardashev: log10(2.5e11) / 10 - 0.6 = 11.40 / 10 - 0.6 = 0.54.
+
+  The value lies below Earth 2023 only because Mandalore has a thousand times fewer people. Per person it uses far more: domed cities on a dead world, shipyards, armour forges and starships for a warrior culture.
+
+  # Range
+
+  Min 0.48: 4.8e6 people x 15,000 W = 7.2e10 W.
+
+  Max 0.60: 1e7 people x 100,000 W = 1e12 W.

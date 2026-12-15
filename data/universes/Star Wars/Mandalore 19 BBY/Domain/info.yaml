@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 10
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Mandalore_sector
+    text: "Wookieepedia - Mandalore sector"
+  - link: https://starwars.fandom.com/wiki/Krownest
+    text: "Wookieepedia - Krownest"
+editors: [wolfspelz]
+readme: |
+  Domain 10, Multi-System: a home system plus a few worlds nearby.
+
+  Mandalore rules its home system with Kalevala and Concordia. The clans live on more worlds in the Mandalore sector, such as Krownest and Concord Dawn. Long ago the Mandalorians hold sway over two thousand star systems, but in 19 BBY that is history.

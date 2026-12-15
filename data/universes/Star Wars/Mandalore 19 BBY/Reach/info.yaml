@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 13
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalorian
+    text: "Wookieepedia - Mandalorian"
+  - link: https://starwars.fandom.com/wiki/Bo-Katan_Kryze
+    text: "Wookieepedia - Bo-Katan Kryze"
+editors: [wolfspelz]
+readme: |
+  Reach 13, Galactic Power.
+
+  Mandalorian warriors work as mercenaries and bounty hunters across the Outer Rim and beyond. Death Watch and Maul's Shadow Collective take the fight to Hutt Space and the Black Sun. Mandalore's quarrels draw in the Republic, the Separatists and the Jedi.

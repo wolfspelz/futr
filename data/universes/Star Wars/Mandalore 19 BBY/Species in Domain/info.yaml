@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 5
+min: 2
+max: 10
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Mandalorian
+    text: "Wookieepedia - Mandalorian"
+editors: [wolfspelz]
+readme: |
+  Mandalore's people are 81 percent human. The planet also has native Alamites. Mandalorian clans take in members of any species, so more live among them.
+
+  The value is 5.
+
+  # Range
+
+  Min 2: humans and Alamites.
+
+  Max 10: other species adopted into the clans.

@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1
+min: 1
+max: 14
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Mandalore_sector
+    text: "Wookieepedia - Mandalore sector"
+  - link: https://starwars.fandom.com/wiki/Krownest
+    text: "Wookieepedia - Krownest"
+editors: [wolfspelz]
+readme: |
+  The government in Sundari holds the Mandalore system. The clans live on worlds in other systems of the Mandalore sector, but they are not ruled from Sundari.
+
+  # Range
+
+  Min 1: the Mandalore system.
+
+  Max 14: the named systems of the Mandalore sector, among them Concord Dawn, Ordo, Gargon and Krownest.

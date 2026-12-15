@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Mandalore, Mandalore system"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Sundari
+    text: "Wookieepedia - Sundari"
+  - link: https://starwars.fandom.com/wiki/Mandalore_sector
+    text: "Wookieepedia - Mandalore sector"
+editors: [wolfspelz]
+readme: |
+  The capital is Sundari, a domed city on the desert world Mandalore. The former capital is Keldabe. Mandalore lies in the Outer Rim, in the Mandalore sector, grid square O-7.

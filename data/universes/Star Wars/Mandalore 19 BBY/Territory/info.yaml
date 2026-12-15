@@ -1,0 +1,22 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1000
+min: 100
+max: 5000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore_sector
+    text: "Wookieepedia - Mandalore sector"
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+editors: [wolfspelz]
+readme: |
+  Mandalorian space is the Mandalore sector, which lies inside grid square O-7 of the galactic map. One grid square is 5,000 light-years, and the sector is a small part of it. That gives an extent of about 1,000 light-years.
+
+  # Range
+
+  Min 100: the Mandalore system and its near neighbours.
+
+  Max 5,000: the whole grid square.

@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 9
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandalore
+    text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
+  - link: https://starwars.fandom.com/wiki/Kom%27rk-class_fighter/transport
+    text: "Wookieepedia - Kom'rk-class fighter/transport"
+  - link: https://starwars.fandom.com/wiki/Beskar
+    text: "Wookieepedia - Beskar"
+editors: [wolfspelz]
+readme: |
+  TL 9, FTL. Mandalore builds its own starships with hyperdrive, such as the Kom'rk-class, and uses deflector shields, blasters, repulsorlifts and droids like the rest of the galaxy. Its own specialities are beskar armour and jetpacks.

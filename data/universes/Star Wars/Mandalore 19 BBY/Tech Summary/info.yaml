@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Beskar armour, jetpacks and domed cities"
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Beskar
+    text: "Wookieepedia - Beskar"
+  - link: https://starwars.fandom.com/wiki/Sundari
+    text: "Wookieepedia - Sundari"
+  - link: https://starwars.fandom.com/wiki/Kom%27rk-class_fighter/transport
+    text: "Wookieepedia - Kom'rk-class fighter/transport"
+editors: [wolfspelz]
+readme: |
+  Mandalorian armour forged from beskar stops blaster bolts and even lightsabers. Warriors fly with jetpacks and fight with wrist weapons. Since an old war left Mandalore's surface a desert, its people live in domed cities such as Sundari.
