@@ -303,6 +303,11 @@ For any civilization, try to find data on:
 6. Age of civilization
 7. Key dates (founding, major events)
 
+## Counting Warships
+- Count armed ships, not only capital ships. Small factions with gunboats, corvettes or armed transports otherwise get a 0, which defeats expectations.
+- Do not count fighters (single-seat or small-crew starfighters without their own role as a ship).
+- Say in the datapoint readme what was counted (e.g. "armed transports, no capital ships") so the number is not read as a capital-ship fleet.
+
 ## Shell Pitfalls
 - **Never use brace expansion inside double quotes.** `mkdir -p "path/{A,B,C}"` creates a single literal directory named `{A,B,C}`. Use separate `mkdir -p` calls or unquoted brace expansion instead.
 
