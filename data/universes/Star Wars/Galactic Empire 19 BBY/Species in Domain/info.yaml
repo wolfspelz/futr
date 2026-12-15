@@ -1,0 +1,26 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 3e6
+min: 1e6
+max: 2e7
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Human
+    text: "Wookieepedia - Human"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+editors: [wolfspelz]
+readme: |
+  The galaxy is home to "millions" of sentient species. No count exists for the Empire itself. Its territory covers most of the settled galaxy, so most of these species live inside it: 3 million is taken as the value.
+
+  Humans are the most numerous single species and dominate office and the forces, but all other species together outnumber them.
+
+  # Range
+
+  Min 1 million: the lowest reading of "millions".
+
+  Max 20 million: the highest count in circulation for the galaxy.

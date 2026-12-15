@@ -1,0 +1,22 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 100000
+min: 70000
+max: 120000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  The galaxy is 100,000 to 120,000 light-years across. Imperial territory reaches from the Core to the Outer Rim on most sides, but leaves out the Unknown Regions in the west and the fringe of Wild Space. That gives an extent of about 100,000 light-years.
+
+  # Range
+
+  Min 70,000: only the regions firmly under Imperial control in 19 BBY, without most of the Outer Rim.
+
+  Max 120,000: the full diameter of the galaxy.

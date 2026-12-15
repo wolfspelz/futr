@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: -19
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+  - link: https://starwars.fandom.com/wiki/Clone_Wars
+    text: "Wookieepedia - Clone Wars"
+editors: [wolfspelz]
+readme: |
+  The Empire is founded in 19 BBY with the Proclamation of the New Order. Supreme Chancellor Palpatine announces before the Senate that the Republic is reorganized into the Galactic Empire and that he is its Emperor.
+
+  Years are counted from the Battle of Yavin, so 19 BBY is -19.

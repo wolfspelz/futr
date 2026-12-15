@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Hyperdrive along hyperspace lanes"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive
+    text: "Wookieepedia - Hyperdrive"
+  - link: https://starwars.fandom.com/wiki/Hyperspace
+    text: "Wookieepedia - Hyperspace"
+editors: [wolfspelz]
+readme: |
+  Ships carry their own hyperdrive and jump into hyperspace, where distances are far shorter than in realspace. They follow charted lanes, because the mass of stars and planets reaches into hyperspace and destroys a ship that runs into it. A navigation computer or an astromech droid calculates each jump.

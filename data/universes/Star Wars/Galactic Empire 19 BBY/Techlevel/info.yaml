@@ -1,0 +1,18 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 9
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive
+    text: "Wookieepedia - Hyperdrive"
+  - link: https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer
+    text: "Wookieepedia - Imperial I-class Star Destroyer"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+editors: [wolfspelz]
+readme: |
+  TL 9, FTL. The hardest technology of the Empire is the hyperdrive, together with deflector shields, turbolasers and blasters, artificial gravity, repulsorlifts and tractor beams. Droids think and speak, and whole armies are grown as clones.
+
+  There is no matter conversion on demand: no replicators and no transporters. Goods are mined, built and shipped. That keeps the Empire below TL 10.

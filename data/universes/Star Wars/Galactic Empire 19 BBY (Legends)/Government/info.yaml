@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Absolute monarchy under a Galactic Emperor, with an Imperial Senate"
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Emperor rules for life and holds all real power, advised by the Imperial Ruling Council. The Empire is openly humanocentric.
+
+  In 19 BBY the Senate still sits as the Imperial Senate. It is dissolved in 0 BBY, and the Moffs and regional governors take over the sectors.

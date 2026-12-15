@@ -1,0 +1,18 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 8000
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Mandator-class_Star_Dreadnaught
+    text: "Wookieepedia - Mandator-class Star Dreadnaught (Legends)"
+  - link: https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer/Legends
+    text: "Wookieepedia - Imperial I-class Star Destroyer (Legends)"
+  - link: https://starwars.fandom.com/wiki/Venator-class_Star_Destroyer/Legends
+    text: "Wookieepedia - Venator-class Star Destroyer (Legends)"
+editors: [wolfspelz]
+readme: |
+  The largest warship class in service in 19 BBY is the Mandator-class Star Dreadnaught, 8,000 m long. It is built by Kuat Drive Yards from about 42 BBY and serves with Kuat's own forces, with sector fleets and with the Republic.
+
+  The Star Destroyers that make up most of the fleet are much smaller: the Imperator and Tector classes at 1,600 m and the Venator at 1,137 m.

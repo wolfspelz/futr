@@ -1,0 +1,22 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 1e7
+min: 5e6
+max: 2e7
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Empire officially recognizes five million intelligent species. Since only about a quarter of the galaxy is properly surveyed, the true number is reckoned to be as high as twenty million.
+
+  The value takes the middle of that span, 10 million.
+
+  # Range
+
+  Min 5 million: the species the Empire recognizes.
+
+  Max 20 million: the estimated total for the galaxy.

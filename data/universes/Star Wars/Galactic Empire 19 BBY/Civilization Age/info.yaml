@@ -1,0 +1,24 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 25000
+min: 20000
+max: 25100
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/Timeline_of_galactic_history
+    text: "Wookieepedia - Timeline of galactic history"
+editors: [wolfspelz]
+readme: |
+  The Empire is the reorganized Galactic Republic and counts its age from the Republic's beginning. The Republic is formed around 25,025 BBY by the Core Founders, twenty-two worlds of the Core.
+
+  25,025 - 19 = 25,006 years, rounded to 25,000. The Jedi speak of guarding the Republic "for over a thousand generations", which fits.
+
+  # Range
+
+  Min 20,000: the founding is also given as a span from about 25,000 to about 20,000 BBY.
+
+  Max 25,100: a founding slightly before 25,025 BBY.

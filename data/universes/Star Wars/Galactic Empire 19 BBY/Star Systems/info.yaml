@@ -1,0 +1,24 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 5e8
+min: 1e6
+max: 9e8
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+editors: [wolfspelz]
+readme: |
+  This counts the star systems inside the Empire's territory. The galaxy has about one billion inhabited star systems. The Empire's territory covers the Core and the rims but not the Unknown Regions, Wild Space or Hutt Space, so about half of them are taken to lie inside it: 5e8.
+
+  Most of these systems are barely settled and have no say in the Empire. The worlds that count politically are far fewer, see the Planets datapoint.
+
+  # Range
+
+  Min 1e6: only systems under direct Imperial administration.
+
+  Max 9e8: nearly all inhabited systems of the galaxy.

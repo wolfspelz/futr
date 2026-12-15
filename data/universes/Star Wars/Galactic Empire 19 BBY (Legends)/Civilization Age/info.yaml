@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 25000
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Empire is the reorganized Galactic Republic and counts its age from the Republic's founding. The Republic is born in 25,053 BBY with the ratification of the Galactic Constitution.
+
+  25,053 - 19 = 25,034 years, rounded to 25,000.

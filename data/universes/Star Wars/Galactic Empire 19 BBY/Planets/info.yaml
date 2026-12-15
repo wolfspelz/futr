@@ -1,0 +1,28 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 300000
+min: 200000
+max: 600000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+editors: [wolfspelz]
+readme: |
+  No exact number of Imperial worlds is recorded. Novels and reference books stick to broad phrases like "hundreds of thousands" of worlds, next to "countless worlds" and "thousands of senators". The value takes this phrase at its lower middle: 300,000 inhabited worlds under Imperial rule.
+
+  The Empire of 19 BBY consists of the worlds of the Republic and of the thousands of systems that return from the Separatist Confederacy.
+
+  # Range
+
+  Min 200,000: the lowest reading of "hundreds of thousands".
+
+  Max 600,000: a generous reading of the same phrase.
+
+  The galaxy as a whole has about one billion inhabited star systems. Most of them are barely settled, see the Star Systems datapoint.

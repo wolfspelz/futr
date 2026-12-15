@@ -1,0 +1,18 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Hyperdrive, deflector shields, turbolasers, sentient droids, mass cloning"
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+  - link: https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer/Legends
+    text: "Wookieepedia - Imperial I-class Star Destroyer (Legends)"
+  - link: https://starwars.fandom.com/wiki/Clone_Wars/Legends
+    text: "Wookieepedia - Clone Wars (Legends)"
+editors: [wolfspelz]
+readme: |
+  The technologies that mark the Empire in 19 BBY: ships cross the galaxy by hyperdrive, warships carry deflector shields and turbolasers, droids do much of the work, and the army is grown in the cloning tanks of Kamino.
+
+  The technology is very old and changes slowly. The hyperdrive has been in general use for about 25,000 years.

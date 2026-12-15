@@ -1,0 +1,36 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 50000
+min: 10000
+max: 500000
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Republic_Navy
+    text: "Wookieepedia - Republic Navy"
+  - link: https://starwars.fandom.com/wiki/Imperial_Navy
+    text: "Wookieepedia - Imperial Navy"
+  - link: https://starwars.fandom.com/wiki/Star_Destroyer
+    text: "Wookieepedia - Star Destroyer"
+  - link: https://starwars.fandom.com/wiki/Venator-class_Star_Destroyer
+    text: "Wookieepedia - Venator-class Star Destroyer"
+editors: [wolfspelz]
+readme: |
+  No source counts the fleet of 19 BBY. The Imperial Navy of that year is the Republic Navy of the Clone Wars under a new name.
+
+  # Calculation
+
+  The Republic Navy has twenty central fleets, each attached to a Sector Army. A fleet is assumed to have about 300 Star Destroyers and about 2,200 smaller warships (cruisers, frigates, corvettes):
+
+  20 x 2,500 = 50,000 warships.
+
+  The size of a fleet is an assumption. It is guided by later descriptions of Imperial fleets with "hundreds of Star Destroyers and thousands of smaller ships", and by the Separatist attack on Coruscant with more than 1,000 ships in one battle.
+
+  # Range
+
+  Min 10,000: fleets of about 500 warships.
+
+  Max 500,000: fleets ten times as large, or many task forces and planetary defence fleets outside the twenty central fleets.
+
+  The later Empire builds far more: "thousands and thousands of Star Destroyers".

@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Coruscant, Core Worlds"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+  - link: https://starwars.fandom.com/wiki/Coruscant
+    text: "Wookieepedia - Coruscant"
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+editors: [wolfspelz]
+readme: |
+  The capital is Imperial City on Coruscant, the former Galactic City, in the Core Worlds. From there Imperial territory runs outward through the Colonies, the Inner Rim, the Expansion Region and the Mid Rim into the Outer Rim Territories.

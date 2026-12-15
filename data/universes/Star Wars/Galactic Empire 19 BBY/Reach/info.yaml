@@ -1,0 +1,18 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 15
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Hyperspace
+    text: "Wookieepedia - Hyperspace"
+editors: [wolfspelz]
+readme: |
+  Reach 15, Galactic: the whole galaxy or most of it.
+
+  Imperial ships, traders and the HoloNet reach every charted region along the hyperspace lanes, including worlds the Empire does not govern, such as Hutt Space and the far Outer Rim. Kamino, where the clone army is grown, lies beyond the Outer Rim.

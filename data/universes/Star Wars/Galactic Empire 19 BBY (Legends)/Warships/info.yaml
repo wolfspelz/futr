@@ -1,0 +1,30 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 60000
+min: 20000
+max: 300000
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Republic_Navy/Legends
+    text: "Wookieepedia - Republic Navy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Imperial_Navy/Legends
+    text: "Wookieepedia - Imperial Navy (Legends)"
+editors: [wolfspelz]
+readme: |
+  No count is given for 19 BBY. The Imperial Navy of that year is the Republic Navy of the Clone Wars under a new name.
+
+  # Calculation
+
+  During the Clone Wars the Republic Navy consists of hundreds of fleets. A fleet has 3 to 6 battle groups with 100 to 300 warships plus support units, and an armada for a whole theatre of war has 1,000 to 5,000 warships. Taking 300 fleets of 200 warships:
+
+  300 x 200 = 60,000 warships.
+
+  # Range
+
+  Min 20,000: 200 fleets of 100 warships.
+
+  Max 300,000: 1,000 fleets of 300 warships.
+
+  The fleet keeps growing under the Empire. By the Battle of Yavin it has 25,000 Imperial-class Star Destroyers and millions of smaller warships and support vessels.

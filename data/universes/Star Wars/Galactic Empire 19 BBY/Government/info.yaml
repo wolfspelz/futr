@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Absolute monarchy under a Galactic Emperor, with an Imperial Senate"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+  - link: https://starwars.fandom.com/wiki/Imperial_Senate
+    text: "Wookieepedia - Imperial Senate"
+editors: [wolfspelz]
+readme: |
+  The Emperor rules alone and for life. A Ruling Council under the Grand Vizier runs the government for him.
+
+  In 19 BBY the Senate of the Republic still exists as the Imperial Senate. It debates and votes, but it cannot overrule the Emperor. He dissolves it in 1 BBY.

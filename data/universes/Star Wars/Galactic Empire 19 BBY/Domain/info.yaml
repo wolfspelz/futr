@@ -1,0 +1,18 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 14
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire
+    text: "Wookieepedia - Galactic Empire"
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Imperial_Senate
+    text: "Wookieepedia - Imperial Senate"
+editors: [wolfspelz]
+readme: |
+  Domain 14, Galactic Sector: millions of systems, a substantial fraction of a galaxy.
+
+  The Empire governs through the Imperial Senate and its sector governors. Its law applies on hundreds of thousands of worlds from the Core to the Outer Rim, spread over a territory that holds hundreds of millions of star systems. It does not rule the whole galaxy: the Unknown Regions, Wild Space and Hutt Space lie outside, and in the Outer Rim its authority in 19 BBY is still thin.

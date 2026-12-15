@@ -1,0 +1,30 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 69e6
+min: 1.5e6
+max: 500e6
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://geekosity.blogspot.com/2009/08/endnotes-for-star-wars-essential-atlas.html
+    text: "Daniel Wallace's Geekosity - Endnotes for The Essential Atlas (part 1 of 5)"
+editors: [wolfspelz]
+readme: |
+  The count is 69 million settled worlds: worlds populous enough to merit Imperial representation, or held by the Empire as colonies, protectorates and puppet states.
+
+  # Source
+
+  The Essential Atlas gives the Empire about 1.5 million member and conquered worlds (1.75 million full member worlds in another passage) and 69 million colonies, protectorates and puppet states. The authors derive these counts from the West End Games roleplaying rules (over a million member worlds, nearly 50 million systems for the Republic at its peak) and from Shatterpoint (1.2 million Republic and about 0.12 million Separatist member worlds just before the Clone Wars), adding a share for Imperial reconquest and colonization.
+
+  The figures describe the Empire at its height and are applied to 19 BBY unchanged.
+
+  # Range
+
+  Min 1.5 million: only the member and conquered worlds with a significant population.
+
+  Max 500 million: all worlds that are visited or minimally settled, about half of the galaxy's one billion settled systems.

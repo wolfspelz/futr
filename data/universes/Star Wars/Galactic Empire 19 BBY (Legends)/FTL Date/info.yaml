@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: -25053
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+editors: [wolfspelz]
+readme: |
+  Around 25,053 BBY engineers of Corellia and Duro work around the Force-attuned parts of Rakatan technology and build the first hyperdrive of their own. Within twenty years it is stable enough for general use, and Corellia sells it to neighbouring systems. The Galactic Republic is founded in the same years.
+
+  Earlier, the Rakata already cross the galaxy with Force-powered engines, and the humans of the Core reach other stars with sleeper ships and hyperspace cannons. These are not the peoples' own hyperdrives and are not counted.

@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 15
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+editors: [wolfspelz]
+readme: |
+  Reach 15, Galactic: the whole galaxy or most of it.
+
+  Imperial ships, traders and the HoloNet reach every charted region along the hyperspace lanes, including worlds the Empire does not govern, such as Hutt Space and the far Outer Rim.

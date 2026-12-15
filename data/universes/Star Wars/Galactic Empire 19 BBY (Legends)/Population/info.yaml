@@ -1,0 +1,30 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 3.0e14
+min: 1.0e14
+max: 4.6e14
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+editors: [wolfspelz]
+readme: |
+  The value is calculated from the number of worlds, see the Planets datapoint.
+
+  # Calculation
+
+  1.5 million member and conquered worlds with a significant population, at 200 million each, plus 7 city-covered Core Worlds at 500 billion each:
+
+  1.5e6 x 200e6 + 7 x 500e9 = 3.0e14 + 3.5e12 = 3.035e14, rounded to 3.0e14.
+
+  The other 68 million settled worlds are small. At 100,000 each they add 6.8e12, about 2 percent, and are left out.
+
+  # Range
+
+  Min 1.0e14: 1.0e6 x 100e6 + 4 x 500e9 = 1.02e14.
+
+  Max 4.6e14: 1.5e6 x 300e6 + 7 x 1000e9 = 4.57e14.

@@ -1,0 +1,91 @@
+title: Star Wars
+created: 2026-12-15
+changed: 2026-12-15
+tags: [index, new, featured]
+order: 0
+showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
+links:
+  - link: https://starwars.fandom.com/wiki/Main_Page
+    text: "Wookieepedia (Star Wars Wiki)"
+  - link: https://www.starwars.com/databank
+    text: "StarWars.com - Databank"
+  - link: https://www.starwars.com/star-wars-galaxy-map
+    text: "StarWars.com - Galaxy Map"
+  - link: https://en.wikipedia.org/wiki/Universe_of_Star_Wars
+    text: "Wikipedia - Universe of Star Wars"
+editors: [wolfspelz]
+sources:
+  # Continuity: civilizations without a suffix follow the current canon. Civilizations with "(Legends)" in the name follow the Legends continuity (Expanded Universe before 2014). The two are not mixed.
+  # Wookieepedia, canon articles (read in the browser, the site blocks command line access)
+  - https://starwars.fandom.com/wiki/Galactic_Empire  # government, founding 19 BBY, Senate until 1 BBY, no size figures
+  - https://starwars.fandom.com/wiki/The_galaxy  # 120,000 ly, 400 billion stars, 180 billion systems, 3.2 billion habitable, about 1 billion inhabited, millions of species
+  - https://starwars.fandom.com/wiki/Galactic_Republic  # formed c. 25,000 BBY, modern Republic 1032 BBY, thousands of senators
+  - https://starwars.fandom.com/wiki/Timeline_of_galactic_history  # hyperdrive, Devaronians c. 30,000 BBY, Republic formed by 22 Core Founders
+  - https://starwars.fandom.com/wiki/Hyperdrive  # generation and sleeper ships, purrgil, independent inventions
+  - https://starwars.fandom.com/wiki/Hyperspace
+  - https://starwars.fandom.com/wiki/Coruscant  # 2,981,780,000,000 inhabitants in 132 BBY
+  - https://starwars.fandom.com/wiki/Sector  # a little over 1,000 sectors
+  - https://starwars.fandom.com/wiki/Clone_Wars  # outcome, 200,000 clones ready and a million more, 1,500 neutral systems
+  - https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems  # thousands of systems secede, reintegrated 19 BBY
+  - https://starwars.fandom.com/wiki/Republic_Navy  # twenty central fleets, each attached to a Sector Army
+  - https://starwars.fandom.com/wiki/Imperial_Navy  # formed from the Republic Navy in 19 BBY
+  - https://starwars.fandom.com/wiki/Star_Destroyer  # "thousands and thousands of Star Destroyers" in the later Empire
+  - https://starwars.fandom.com/wiki/Venator-class_Star_Destroyer  # 1,137 to 1,155 m, introduced 22 BBY
+  - https://starwars.fandom.com/wiki/Tector-class_Star_Destroyer  # 1,600 m, introduced 22 BBY
+  - https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer  # 1,600 m, successor of the Venator
+  - https://starwars.fandom.com/wiki/Secutor-class_Star_Destroyer  # 2,200 m, later Imperial carrier
+  - https://starwars.fandom.com/wiki/Mandator-class_Star_Dreadnought  # 8,000 m, c. 42 BBY, operator in 19 BBY not verified
+  - https://starwars.fandom.com/wiki/Praetor_Mark_II-class_battlecruiser  # 4,800 m, about 19 BBY, not verified
+  - https://starwars.fandom.com/wiki/Grand_Army_of_the_Republic  # founded 22 BBY, Imperial Army from 19 BBY
+  - https://starwars.fandom.com/wiki/Clone_trooper
+  - https://starwars.fandom.com/wiki/Human  # most numerous species, a plurality and not a majority
+  - https://starwars.fandom.com/wiki/Imperial_Senate
+  - https://starwars.fandom.com/wiki/Galactic_Senate
+  # Wookieepedia, Legends articles (read in the browser, the site blocks command line access)
+  - https://starwars.fandom.com/wiki/Galactic_Empire/Legends  # 19 BBY Declaration of a New Order, Senate until 0 BBY, 1.5 million member and conquered worlds, 69 million colonies, protectorates and puppet states (The Essential Atlas)
+  - https://starwars.fandom.com/wiki/The_galaxy/Legends  # 120,000 ly, 400 billion stars, 180 billion systems, 3.2 billion habitable, 1 billion settled, 5 to 20 million species, 69 million represented systems, 1.75 million member worlds
+  - https://starwars.fandom.com/wiki/Galactic_Republic/Legends  # founded 25,053 BBY, a little less than 1.3 million planets in 21 BBY (Shatterpoint)
+  - https://starwars.fandom.com/wiki/Hyperdrive/Legends  # Rakata, sleeper ships, hyperspace cannons, Corellian and Duros hyperdrive c. 25,053 BBY
+  - https://starwars.fandom.com/wiki/Republic_Navy/Legends  # hundreds of fleets, fleet of 100 to 300 warships, armada of 1,000 to 5,000 (The Clone Wars Campaign Guide)
+  - https://starwars.fandom.com/wiki/Imperial_Navy/Legends  # 25,000 Imperial-class Star Destroyers by 0 BBY, sector group of 2,600 ships (Imperial Handbook)
+  - https://starwars.fandom.com/wiki/Grand_Army_of_the_Republic/Legends  # 3,000,000 clones as the initial order
+  - https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer/Legends  # 1,600 m, introduced 22 BBY, production expanded near 19 BBY
+  - https://starwars.fandom.com/wiki/Venator-class_Star_Destroyer/Legends  # 1,137 m, reactor peak 3.6e24 W (Incredible Cross-Sections)
+  - https://starwars.fandom.com/wiki/Mandator-class_Star_Dreadnaught  # 8,000 m, c. 42 BBY, Kuat, sector forces, Galactic Republic (The Essential Guide to Warfare)
+  - https://starwars.fandom.com/wiki/Procurator-class_Star_Battlecruiser  # 2,500 m, c. 219 BBY
+  # Authors' endnotes
+  - https://geekosity.blogspot.com/2009/08/endnotes-for-star-wars-essential-atlas.html  # how the Essential Atlas derives its world and system counts from the WEG Roleplaying Game 2nd Edition and Shatterpoint; its 100 quadrillion population is taken over from WEG, not derived (not used)
+  # Official
+  - https://www.starwars.com/databank/galactic-empire
+  - https://www.starwars.com/databank/imperial-star-destroyer
+  - https://www.starwars.com/star-wars-galaxy-map
+  # Wikipedia
+  - https://en.wikipedia.org/wiki/Universe_of_Star_Wars
+  - https://en.wikipedia.org/wiki/Galactic_Empire_(Star_Wars)
+  # Scale discussions (background reading, mostly Legends based)
+  - https://www.theforce.net/swtc/astro.html
+  - https://www.theforce.net/swtc/galaxy.html
+  - https://generalstaff.org/FIC/SW/SW_Scales.htm
+  - https://forums.spacebattles.com/threads/population-of-the-galactic-empire-star-wars.359825/
+readme: |
+  The galaxy is old, and its peoples have travelled it for tens of thousands of years. It holds more than 400 billion stars across some 120,000 light-years. About a billion star systems are inhabited, by millions of sentient species. Humans are the most numerous of them, though all the others together outnumber humans.
+
+  # Hyperspace
+
+  Travel between the stars runs through hyperspace. A hyperdrive carries a ship across the galaxy in days, but only along charted lanes, because the mass of every star and planet reaches into hyperspace and destroys a ship that runs into it. Whoever holds the great routes holds trade and war.
+
+  # Regions
+
+  The Core Worlds around Coruscant are the oldest and richest. Beyond them lie the Colonies, the Inner Rim, the Expansion Region, the Mid Rim and finally the Outer Rim Territories, where the central government is far away and Hutt clans, crime syndicates and corporations rule in practice. The Unknown Regions in the galactic west are barely charted.
+
+  # The Force
+
+  An energy field called the Force binds all living things, and some beings can feel and use it. The Jedi serve the Republic as keepers of the peace for more than a thousand generations. The Sith seek power, and for a thousand years everyone believes them extinct.
+
+  # Droids
+
+  Droids work as labourers, pilots, translators and soldiers, and they are owned as property.
+
+  # Canon and Legends
+
+  Star Wars has two continuities. Canon is what Lucasfilm publishes since its purchase by Disney, from 2014 on. Legends is the older Expanded Universe of novels, comics, games and sourcebooks, which was set aside in 2014. The films of Episodes I to VI belong to both. Here both share one universe and are told apart by civilization: those with "(Legends)" in the name follow Legends, all others follow canon. Their data is not mixed.

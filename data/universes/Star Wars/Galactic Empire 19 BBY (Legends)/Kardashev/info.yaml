@@ -1,0 +1,31 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 1.32
+min: 1.25
+max: 1.37
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer/Legends
+    text: "Wookieepedia - Imperial I-class Star Destroyer (Legends)"
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+editors: [wolfspelz]
+readme: |
+  Population for this calculation: 3.035e14 (see the Population datapoint). Estimated power: 50,000 W per person, 23 times Earth 2023 (2,200 W per person).
+
+  Total: 3.035e14 x 50,000 W = 1.52e19 W.
+  Kardashev: log10(1.52e19) / 10 - 0.6 = 19.18 / 10 - 0.6 = 1.32.
+
+  # Why 50 kW per person
+
+  Most people live on ordinary worlds with farms, towns and light industry. A few city planets like Coruscant, the shipyards and a navy of kilometre-long Star Destroyers use far more. Power is cheap, and repulsorlifts, hyperdrives and deflector shields are everyday technology. Averaged over all worlds this gives a few dozen times the consumption of Earth 2023.
+
+  # Range
+
+  Min 1.25: 1.02e14 people x 30,000 W = 3.06e18 W.
+
+  Max 1.37: 4.57e14 people x 100,000 W = 4.57e19 W.

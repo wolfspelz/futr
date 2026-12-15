@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 0
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Clone_Wars/Legends
+    text: "Wookieepedia - Clone Wars (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Clone Wars end in 19 BBY, the snapshot year. The Separatist droid armies are shut down, but holdouts fight on and the Empire is moving into former Separatist worlds. A civilization at war in the snapshot year has 0.
