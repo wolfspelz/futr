@@ -1,0 +1,18 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 11
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt_Space
+    text: "Wookieepedia - Hutt Space"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space/Legends
+    text: "Wookieepedia - Hutt Space (Legends)"
+  - link: https://starwars.fandom.com/wiki/Hutt_Clan
+    text: "Wookieepedia - Hutt Clan"
+editors: [wolfspelz]
+readme: |
+  Domain 11, Interstellar Dominion: hundreds of systems, a region of a few thousand light-years.
+
+  The Hutt clans govern a few hundred to a thousand inhabited worlds in their own region. Clients such as Toydaria and Hutt holdings outside, such as Tatooine, are counted as part of it.

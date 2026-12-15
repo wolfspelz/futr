@@ -1,0 +1,38 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 2.1e11
+min: 1.2e11
+max: 3.9e11
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Nal_Hutta/Legends
+    text: "Wookieepedia - Nal Hutta (Legends), 7 billion inhabitants"
+  - link: https://starwars.fandom.com/wiki/Nar_Shaddaa/Legends
+    text: "Wookieepedia - Nar Shaddaa (Legends), 85 billion inhabitants"
+  - link: https://starwars.fandom.com/wiki/Toydaria
+    text: "Wookieepedia - Toydaria, 11 million inhabitants"
+  - link: https://starwars.fandom.com/wiki/Ylesia/Legends
+    text: "Wookieepedia - Ylesia (Legends), 190 million inhabitants"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space/Legends
+    text: "Wookieepedia - Hutt Space (Legends)"
+editors: [wolfspelz]
+readme: |
+  Current canon gives no population for Hutt Space or its capital worlds. The world populations below are from the Legends continuity, except Toydaria, which is the same in both.
+
+  # Calculation
+
+  600 inhabited worlds at 200 million each, plus the two great population centres:
+
+  600 x 200e6 + Nal Hutta 7e9 + Nar Shaddaa 85e9 = 1.2e11 + 9.2e10 = 2.12e11, rounded to 2.1e11.
+
+  The 200 million per world fits the known examples: Ylesia has 190 million, Toydaria 11 million.
+
+  Nar Shaddaa alone, a moon covered by a single city, holds about 40 percent of the total.
+
+  # Range
+
+  Min 1.2e11: 300 x 100e6 + 9.2e10 = 1.22e11.
+
+  Max 3.9e11: 1,000 x 300e6 + 9.2e10 = 3.92e11.

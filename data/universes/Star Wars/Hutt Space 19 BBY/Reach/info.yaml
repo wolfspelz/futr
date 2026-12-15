@@ -1,0 +1,16 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 14
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt_Clan
+    text: "Wookieepedia - Hutt Clan"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space
+    text: "Wookieepedia - Hutt Space"
+editors: [wolfspelz]
+readme: |
+  Reach 14, Galactic Sector: a substantial fraction of the galaxy.
+
+  The Hutt clans control whole hyperspace routes in the Outer Rim and run smuggling, spice, slave and bounty businesses far outside Hutt Space, from Tatooine to the Coruscant underworld. The chaos of the Clone Wars lets them push their business into the far reaches of the galaxy.

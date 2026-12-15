@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: -15000
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt_Space/Legends
+    text: "Wookieepedia - Hutt Space (Legends)"
+  - link: https://starwars.fandom.com/wiki/Nal_Hutta/Legends
+    text: "Wookieepedia - Nal Hutta (Legends), 7 billion inhabitants"
+editors: [wolfspelz]
+readme: |
+  Current canon gives no founding date. In the Legends continuity, Budhila Hestilic Amura founds the Hutt Ruling Council around 15,000 BBY, when the Hutts move their capital to Nal Hutta. That is the founding of Hutt Space as a realm of clans under a council.

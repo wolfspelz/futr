@@ -1,0 +1,12 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Galactic standard technology, bought rather than built"
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt_Clan
+    text: "Wookieepedia - Hutt Clan"
+editors: [wolfspelz]
+readme: |
+  The Hutts fly bought starships, such as Scyk interceptors, Gozanti transports and Starhopper fighters, and hire mercenaries and bounty hunters instead of building their own industry. Their own strength is trade, not invention.

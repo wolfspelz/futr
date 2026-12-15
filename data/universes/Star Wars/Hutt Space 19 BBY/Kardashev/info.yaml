@@ -1,0 +1,31 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 0.98
+min: 0.91
+max: 1.03
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Nar_Shaddaa/Legends
+    text: "Wookieepedia - Nar Shaddaa (Legends), 85 billion inhabitants"
+  - link: https://starwars.fandom.com/wiki/Hutt_Clan
+    text: "Wookieepedia - Hutt Clan"
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+editors: [wolfspelz]
+readme: |
+  Population for this calculation: 2.1e11 (see the Population datapoint). Estimated power: 30,000 W per person, 14 times Earth 2023 (2,200 W per person).
+
+  Total: 2.1e11 x 30,000 W = 6.3e15 W.
+  Kardashev: log10(6.3e15) / 10 - 0.6 = 15.80 / 10 - 0.6 = 0.98.
+
+  # Why 30 kW per person
+
+  Nar Shaddaa is a city moon with heavy traffic, and Nal Hutta is strip-mined and industrialized. Most other Hutt worlds are poor, run on slave labour and buy their ships and machines from outside. That puts the average below the 50 kW assumed for the Galactic Empire.
+
+  # Range
+
+  Min 0.91: 1.22e11 people x 10,000 W = 1.22e15 W.
+
+  Max 1.03: 3.92e11 people x 50,000 W = 1.96e16 W.

@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Nal Hutta, Y'Toub system"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Nal_Hutta
+    text: "Wookieepedia - Nal Hutta"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space
+    text: "Wookieepedia - Hutt Space"
+editors: [wolfspelz]
+readme: |
+  The capital is Nal Hutta in the Y'Toub system, with its city moon Nar Shaddaa. Hutt Space lies on the border between the Mid Rim and the Outer Rim, east of the Core Worlds.

@@ -1,0 +1,24 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 25000
+min: 15000
+max: 25200
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt
+    text: "Wookieepedia - Hutt"
+  - link: https://starwars.fandom.com/wiki/Hutt_Empire/Legends
+    text: "Wookieepedia - Hutt Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space/Legends
+    text: "Wookieepedia - Hutt Space (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Hutts are an ancient people. Their own empire, older than the Galactic Republic, rises sometime after 25,200 BBY and fights the warlord Xim around 25,100 BBY. Counting from there to 19 BBY gives about 25,000 years.
+
+  # Range
+
+  Min 15,000: counting only from the founding of the Ruling Council on Nal Hutta.
+
+  Max 25,200: the earliest date of the Hutt Empire.

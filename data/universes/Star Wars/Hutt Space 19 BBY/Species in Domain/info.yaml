@@ -1,0 +1,30 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 20
+min: 10
+max: 100
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt
+    text: "Wookieepedia - Hutt"
+  - link: https://starwars.fandom.com/wiki/Toydaria
+    text: "Wookieepedia - Toydaria, 11 million inhabitants"
+  - link: https://starwars.fandom.com/wiki/Hutt_Empire/Legends
+    text: "Wookieepedia - Hutt Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Nal_Hutta/Legends
+    text: "Wookieepedia - Nal Hutta (Legends), 7 billion inhabitants"
+  - link: https://starwars.fandom.com/wiki/Ylesia/Legends
+    text: "Wookieepedia - Ylesia (Legends), 190 million inhabitants"
+editors: [wolfspelz]
+readme: |
+  Species named as living in Hutt Space: Hutts, Toydarians, Nikto, Klatooinians and Vodrans (bound to the Hutts by treaty), Evocii, t'landa Til, Vippit, humans, Rodians and Twi'leks. Many more live there as traders, labourers and slaves.
+
+  The value is 20.
+
+  # Range
+
+  Min 10: the species named above.
+
+  Max 100: in their imperial past the Hutts enslave hundreds of species, and many of their descendants still live in Hutt Space.

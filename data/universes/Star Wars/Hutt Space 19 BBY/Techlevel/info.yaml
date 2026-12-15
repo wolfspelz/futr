@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: 9
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt_Clan
+    text: "Wookieepedia - Hutt Clan"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space
+    text: "Wookieepedia - Hutt Space"
+editors: [wolfspelz]
+readme: |
+  TL 9, FTL. Hutt Space uses the common technology of the galaxy: hyperdrive, deflector shields, blasters, repulsorlifts and droids. The Hutts buy most of it from outside makers instead of building it, but they use it as well as anyone.

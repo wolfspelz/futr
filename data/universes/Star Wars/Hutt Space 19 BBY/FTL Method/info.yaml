@@ -1,0 +1,14 @@
+created: 2026-12-15
+changed: 2026-12-15
+value: "Hyperdrive along hyperspace lanes"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hutt_Clan
+    text: "Wookieepedia - Hutt Clan"
+  - link: https://starwars.fandom.com/wiki/Hutt_Space
+    text: "Wookieepedia - Hutt Space"
+editors: [wolfspelz]
+readme: |
+  Hutt ships use the hyperdrive like the rest of the galaxy. The clans control whole hyperspace routes in the Outer Rim and use them for their trade, legal and illegal.
