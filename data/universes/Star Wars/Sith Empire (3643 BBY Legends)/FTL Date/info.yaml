@@ -1,0 +1,22 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: -6900
+min: -27500
+max: -6900
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Sith_Empire/Legends
+    text: "Wookieepedia - Sith Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Korriban/Legends
+    text: "Wookieepedia - Korriban (Legends)"
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+editors: [wolfspelz]
+readme: |
+  In 6900 BBY Dark Jedi who are banished from the Republic land on Korriban and make themselves rulers of the Sith species. They bring the hyperdrive of the Republic with them. From then on the Sith Empire builds its own starships.
+
+  # Range
+
+  Min 27,500 BBY: long before, the Sith species leave Korriban for Ziost and other worlds in captured Rakatan vessels. This is borrowed technology that they cannot build themselves.

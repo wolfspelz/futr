@@ -1,0 +1,36 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 230
+min: 120
+max: 1300
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Sun_Razer
+    text: "Wookieepedia - Sun Razer"
+  - link: https://starwars.fandom.com/wiki/Vaiken_Spacedock
+    text: "Wookieepedia - Vaiken Spacedock"
+  - link: https://starwars.fandom.com/wiki/Emperor%27s_Fortress
+    text: "Wookieepedia - Emperor's Fortress"
+editors: [wolfspelz]
+readme: |
+  The Sun Razer in the Vesla system, a massive space station around the system's sun. It takes matter and energy from the star and feeds weapons factories, which turn out two to three superweapons a year, among them the Gauntlet and the Silencer. It is built after the Treaty of Coruscant and destroyed in 3643 BBY.
+
+  # Compact size
+
+  A ring around a star is an edge-like structure. It is counted with its compact size, the diameter of a solid sphere with the same built volume. The sources give no dimensions, so radius and cross-section are estimates.
+
+  Ring radius 1,000,000 km, just outside a star like a yellow dwarf: circumference 6.3 million km. Cross-section 1 x 1 km.
+
+  V = 6.3e6 x 1 = 6.3e6 cubic kilometers, d = (6 x V / pi)^(1/3) = 230 km.
+
+  # Range
+
+  Min 120 km: a ring of 150,000 km radius around a small red dwarf, cross-section 1 x 1 km.
+
+  Max 1,300 km: radius 2,000,000 km, cross-section 10 x 10 km.
+
+  # Not counted
+
+  Vaiken Spacedock, the staging base of the Imperial fleet, and the Emperor's Fortress, a cloaked station above Dromund Kaas, are not counted because their dimensions are missing in the sources.

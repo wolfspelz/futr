@@ -1,0 +1,22 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1337
+min: 1337
+max: 3257
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire/Legends
+    text: "Wookieepedia - Sith Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  Counted from the refounding on Dromund Kaas in 4980 BBY to 3643 BBY:
+
+  4,980 - 3,643 = 1,337 years.
+
+  # Range
+
+  Max 3,257: counted from the founding of the older Sith Empire in 6900 BBY.

@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Absolute monarchy under an immortal Sith Emperor, with a Dark Council of twelve Sith Lords"
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+  - link: https://starwars.fandom.com/wiki/Dark_Council
+    text: "Wookieepedia - Dark Council"
+  - link: https://starwars.fandom.com/wiki/Tenebrae
+    text: "Wookieepedia - Tenebrae"
+editors: [wolfspelz]
+readme: |
+  The Sith Emperor is head of state, head of government and commander-in-chief. He has ruled since the founding in 4980 BBY and keeps himself alive with the dark side of the Force. The sources call the state a magocracy, a rule of sorcerers.
+
+  The Emperor withdraws from daily affairs. The Dark Council governs for him: twelve Dark Lords of the Sith, each at the head of one Sphere of Influence, such as defense, intelligence or law. Seats are won by killing or outplaying the holder.

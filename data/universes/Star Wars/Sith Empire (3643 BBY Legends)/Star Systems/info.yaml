@@ -1,0 +1,28 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 2e8
+min: 1e4
+max: 5e8
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  Scaled from the Galactic Empire of 19 BBY (Legends), which reaches about 500 million of the galaxy's one billion inhabited star systems. The factor 0.4 is explained in the Planets datapoint.
+
+  5e8 x 0.4 = 2e8.
+
+  # Range
+
+  Min 1e4: the Sith Empire is said to rule "thousands of star systems", which describes it before the war.
+
+  Max 5e8: half of all inhabited systems.

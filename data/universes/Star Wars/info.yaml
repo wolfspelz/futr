@@ -105,6 +105,25 @@ sources:
   - https://starwars.fandom.com/wiki/Ruusan_Reformation  # 1000 BBY, restructuring of the Republic
   - https://starwars.fandom.com/wiki/Galactic_Senate/Legends
   - https://starwars.fandom.com/wiki/Coruscant/Legends
+  # Sith Empire, 3643 BBY (Legends, read in the browser)
+  - https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)  # founded 4980 BBY, magocratic empire, half the galaxy, slavery
+  - https://starwars.fandom.com/wiki/Sith_Empire/Legends  # old empire 6900 to 5000 BBY, capital Ziost, at least 120 worlds
+  - https://starwars.fandom.com/wiki/Dromund_Kaas/Legends  # Sith Worlds, Stygian Caldera, rediscovered 4980 BBY
+  - https://starwars.fandom.com/wiki/Kaas_City
+  - https://starwars.fandom.com/wiki/Dark_Council  # twelve members, Spheres of Influence
+  - https://starwars.fandom.com/wiki/Imperial_Military_(Sith_Empire)
+  - https://starwars.fandom.com/wiki/Imperial_Navy_(Sith_Empire)  # ship classes
+  - https://starwars.fandom.com/wiki/Terminus-class_destroyer  # crew 520, 73 in one invasion fleet
+  - https://starwars.fandom.com/wiki/Vaiken_Spacedock  # staging area of the Imperial fleet, no size
+  - https://starwars.fandom.com/wiki/Emperor%27s_Fortress  # cloaked station, no size
+  - https://starwars.fandom.com/wiki/Sun_Razer  # ring station around the star of the Vesla system, destroyed 3643 BBY, no size
+  - https://starwars.fandom.com/wiki/Tenebrae  # the Sith Emperor, born 5113 BBY
+  - https://starwars.fandom.com/wiki/Korriban/Legends
+  - https://starwars.fandom.com/wiki/Chiss_Ascendancy/Legends  # only true ally of the Sith Empire
+  - https://starwars.fandom.com/wiki/Great_Hyperspace_War/Legends  # 5000 BBY
+  - https://starwars.fandom.com/wiki/Kuat  # canon: ring with less than 300,000 square kilometers of inhabitable area
+  - https://starwars.fandom.com/wiki/Kuat_Drive_Yards_Orbital_Array  # Legends: fifteen connected stations as a ring
+  - https://starwars.fandom.com/wiki/Kuat/Legends  # diameter 10,000 km
   # Official
   - https://www.starwars.com/databank/galactic-empire
   - https://www.starwars.com/databank/imperial-star-destroyer

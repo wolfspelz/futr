@@ -1,0 +1,32 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 30e6
+min: 15e6
+max: 45e6
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+editors: [wolfspelz]
+readme: |
+  No count of worlds is recorded for the Sith Empire. The value is scaled down from the Galactic Empire of 19 BBY (Legends), which holds 69 million settled worlds: member worlds, colonies, protectorates and puppet states. The same kind of world is counted here.
+
+  # Calculation
+
+  After the Treaty of Coruscant the Sith Empire holds "half the galaxy"; another passage speaks of "almost two thirds of the known galaxy". The known galaxy is smaller than in 19 BBY, because large parts of the Outer Rim are not yet settled. Both together give a factor of 0.4:
+
+  69 million x 0.4 = about 30 million worlds.
+
+  # Range
+
+  Min 15 million: factor 0.2, half of a known galaxy that is half as settled as in 19 BBY.
+
+  Max 45 million: factor 0.67, two thirds of a galaxy that is settled as densely as in 19 BBY.

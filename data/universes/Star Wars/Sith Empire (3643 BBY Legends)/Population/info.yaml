@@ -1,0 +1,30 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 7.5e13
+min: 2.0e13
+max: 2.0e14
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+editors: [wolfspelz]
+readme: |
+  No population is recorded for the Sith Empire. The value is scaled from the Galactic Empire of 19 BBY (Legends).
+
+  # Calculation
+
+  The Sith Empire holds about 0.4 of the worlds, see the Planets datapoint. Most of them lie in the thinly settled Outer Rim, while the crowded Core Worlds stay with the Republic. So the share of the population is taken lower, at 0.25:
+
+  3.0e14 x 0.25 = 7.5e13.
+
+  A large part of these people are slaves and subjects without citizenship.
+
+  # Range
+
+  Min 2.0e13, max 2.0e14.

@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 9
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Harrower-class_dreadnought
+    text: "Wookieepedia - Harrower-class dreadnought"
+  - link: https://starwars.fandom.com/wiki/Sun_Razer
+    text: "Wookieepedia - Sun Razer"
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+editors: [wolfspelz]
+readme: |
+  Technology is on the same level as in the Republic: hyperdrive, artificial gravity, deflector shields, energy weapons and droids. The Empire adds a few things of its own, such as the star-draining Sun Razer, built after older alien designs, and the alchemy of the Sith.

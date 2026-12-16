@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: -4980
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+  - link: https://starwars.fandom.com/wiki/Dromund_Kaas/Legends
+    text: "Wookieepedia - Dromund Kaas (Legends)"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire/Legends
+    text: "Wookieepedia - Sith Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Sith Empire of this era is founded in 4980 BBY on Dromund Kaas. After the defeat in the Great Hyperspace War of 5000 BBY the survivors wander for twenty years through unknown space, until they find the forgotten colony world again. There their leader proclaims himself Emperor.
+
+  This is a refounding. The older Sith Empire of Korriban and Ziost is established in 6900 BBY and breaks apart in 5000 BBY.

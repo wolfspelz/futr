@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 15
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+  - link: https://starwars.fandom.com/wiki/Tenebrae
+    text: "Wookieepedia - Tenebrae"
+  - link: https://starwars.fandom.com/wiki/Chiss_Ascendancy/Legends
+    text: "Wookieepedia - Chiss Ascendancy (Legends)"
+editors: [wolfspelz]
+readme: |
+  Imperial ships cross the whole galaxy. The Empire grows for a thousand years in the Unknown Regions, is allied with the Chiss there, and its Emperor finds the lost world of Zakuul in Wild Space. It does not travel to other galaxies.

@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 800
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Harrower-class_dreadnought
+    text: "Wookieepedia - Harrower-class dreadnought"
+  - link: https://starwars.fandom.com/wiki/Imperial_Navy_(Sith_Empire)
+    text: "Wookieepedia - Imperial Navy (Sith Empire)"
+editors: [wolfspelz]
+readme: |
+  The Harrower-class dreadnought is the backbone of the Imperial Navy. It is almost 800 meters long, 433 meters wide and 151 meters high, wedge-shaped like all Sith warships since 4980 BBY. It has a crew of 2,400 and carries 7,300 troops and about a hundred starfighters and bombers.
+
+  Superweapon ships such as the Doombringer with its Silencer laser are built on the Harrower frame and are no larger.

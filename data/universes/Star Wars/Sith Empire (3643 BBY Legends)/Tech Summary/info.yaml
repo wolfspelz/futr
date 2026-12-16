@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Hyperdrive, deflector shields, turbolasers, Sith alchemy, star-draining Sun Razer"
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Harrower-class_dreadnought
+    text: "Wookieepedia - Harrower-class dreadnought"
+  - link: https://starwars.fandom.com/wiki/Sun_Razer
+    text: "Wookieepedia - Sun Razer"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+editors: [wolfspelz]
+readme: |
+  The first three follow the equipment of the Harrower-class dreadnought. Sith alchemy changes living beings with the dark side of the Force. The Sun Razer is a ring station that takes matter and energy from a star.

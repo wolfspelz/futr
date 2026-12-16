@@ -1,0 +1,34 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 25000
+min: 5000
+max: 100000
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Imperial_Navy_(Sith_Empire)
+    text: "Wookieepedia - Imperial Navy (Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Imperial_Military_(Sith_Empire)
+    text: "Wookieepedia - Imperial Military (Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Harrower-class_dreadnought
+    text: "Wookieepedia - Harrower-class dreadnought"
+  - link: https://starwars.fandom.com/wiki/Terminus-class_destroyer
+    text: "Wookieepedia - Terminus-class destroyer"
+  - link: https://starwars.fandom.com/wiki/Great_Galactic_War
+    text: "Wookieepedia - Great Galactic War"
+editors: [wolfspelz]
+readme: |
+  No fleet strength is recorded for the Sith Empire. The value is set a quarter above the 20,000 warships of the Republic of the same year. The Empire has won the war, has armed for centuries and uses the peace to rebuild its forces.
+
+  # What is counted
+
+  Counted are armed ships from destroyer size upward: Harrower-class dreadnoughts and Terminus-class destroyers. Transports, carriers, scouts, gunships and starfighters are not counted.
+
+  # Clues
+
+  A Sith fleet of "over 30 warships" takes Korriban in 3681 BBY. One later invasion fleet has 73 Terminus-class destroyers. The navy is built over several centuries before the war. A single Harrower costs ten years' output of a major mining colony.
+
+  # Range
+
+  Min 5,000, max 100,000.

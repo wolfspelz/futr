@@ -1,8 +1,8 @@
 created: 2026-12-16
 changed: 2026-12-16
 value: 20e6
-min: 0.5e6
-max: 100e6
+min: 10e6
+max: 35e6
 confidence: calculatedGuess
 tags: [index]
 order: 0
@@ -17,7 +17,7 @@ references:
     text: "Wookieepedia - The galaxy (Legends)"
 editors: [wolfspelz]
 readme: |
-  No count of worlds is recorded for the Republic of this era. The value is scaled down from the Empire of 19 BBY (Legends), which holds 69 million settled worlds: member worlds, colonies, protectorates and puppet states.
+  No count of worlds is recorded for the Republic of this era. The value is scaled down from the Empire of 19 BBY (Legends), which holds 69 million settled worlds: member worlds, colonies, protectorates and puppet states. The same kind of world is counted here.
 
   # Calculation
 
@@ -27,6 +27,6 @@ readme: |
 
   # Range
 
-  Min 0.5 million: only full member worlds with a seat or a share in a Senate delegation, a third of the 1.5 million of the later Empire.
+  Min 10 million: factor 0.15, a third of a known galaxy that is half as settled as in 19 BBY.
 
-  Max 100 million: the Republic keeps half of a galaxy that is already settled as densely as in 19 BBY.
+  Max 35 million: factor 0.5, half of a galaxy that is settled as densely as in 19 BBY.

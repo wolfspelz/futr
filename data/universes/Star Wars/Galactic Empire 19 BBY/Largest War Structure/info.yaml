@@ -1,16 +1,42 @@
 created: 2026-12-16
 changed: 2026-12-16
-value: 1.231
-confidence: informedGuess
+value: 80
+min: 55
+max: 140
+confidence: calculatedGuess
 tags: [index]
 order: 0
 references:
+  - link: https://starwars.fandom.com/wiki/Kuat
+    text: "Wookieepedia - Kuat"
+  - link: https://starwars.fandom.com/wiki/Kuat_Drive_Yards
+    text: "Wookieepedia - Kuat Drive Yards"
   - link: https://starwars.fandom.com/wiki/Golan_I_Space_Defense_Platform
     text: "Wookieepedia - Golan I Space Defense Platform"
   - link: https://starwars.archivum.wiki/article/golan_space_defense_platform
     text: "Star Wars Archivum - Golan Space Defense Platform"
 editors: [wolfspelz]
 readme: |
-  Golan I Space Defense Platform. Built by the Republic during the Clone Wars and kept in service by the Imperial Navy after the war. Canon gives no length. 1,231 m is the size given for the Golan platforms in the older roleplaying material, used here as estimate.
+  The shipyards of Kuat Drive Yards, a single man-made ring around the equator of the planet Kuat. It builds the Venator-class Star Destroyers and other warships of the Clone Wars and then the Imperial fleet.
 
-  Not counted: the first Death Star is only a frame under construction in 19 BBY. The Fondor and Kuat shipyards are not dated to 19 BBY or are orbital rings.
+  # Compact size
+
+  A ring is an edge-like structure. It is counted with its compact size, the diameter of a solid sphere with the same built volume.
+
+  The ring has an inhabitable area of a little less than 300,000 square kilometers. Its thickness is not recorded and is estimated at 1 km.
+
+  V = 300,000 x 1 = 300,000 cubic kilometers, d = (6 x V / pi)^(1/3) = 83 km, rounded to 80 km.
+
+  # Range
+
+  Min 55 km: thickness 0.3 km. Max 140 km: thickness 5 km.
+
+  # Why it counts
+
+  The ring also holds apartments, hotels, shops and a spaceport, and its own weapons are too weak to destroy capital ships. But its main purpose and most of its mass are drydocks, factories and machine shops that build warships. Production of war material counts in this metric, so the ring counts.
+
+  # Other structures
+
+  The Golan I Space Defense Platform is built by the Republic during the Clone Wars and kept in service by the Imperial Navy. Canon gives no length; the older roleplaying material gives 1,231 m.
+
+  Not counted: the first Death Star is only a frame under construction in 19 BBY. The Fondor shipyards are not dated to 19 BBY.

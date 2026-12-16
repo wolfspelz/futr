@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 4e6
+min: 1e6
+max: 1e7
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Sith_Empire_(Post%E2%80%93Great_Hyperspace_War)
+    text: "Wookieepedia - Sith Empire (Post-Great Hyperspace War)"
+editors: [wolfspelz]
+readme: |
+  The galaxy is home to between 5 and 20 million sentient species; the Galactic Empire of 19 BBY (Legends) is entered with 10 million. The Sith Empire holds about 0.4 of that space, see the Planets datapoint.
+
+  10 million x 0.4 = 4 million.
+
+  Only humans and Sith purebloods are full citizens. Other species are subjects or slaves, most of them Twi'leks, Duros and Zabraks.
+
+  # Range
+
+  Min 1 million, max 10 million.

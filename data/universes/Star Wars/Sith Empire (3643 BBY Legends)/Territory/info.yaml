@@ -1,0 +1,28 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 80000
+min: 50000
+max: 110000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Great_Galactic_War
+    text: "Wookieepedia - Great Galactic War"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Dromund_Kaas/Legends
+    text: "Wookieepedia - Dromund Kaas (Legends)"
+editors: [wolfspelz]
+readme: |
+  The galaxy is 120,000 light-years across. The Sith Empire starts from the Sith Worlds in the Outer Rim and conquers the Rim in a wide arc: the Tingel Arm, the Aparo sector, and outlying systems on all sides of the Republic.
+
+  The value is the largest extent of this arc: about 80,000 light-years.
+
+  # Range
+
+  Min 50,000: only the eastern and northern Outer Rim around the Sith Worlds.
+
+  Max 110,000: Sith worlds on both sides of the Core are counted in.

@@ -1,0 +1,12 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Hyperdrive along hyperspace lanes"
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+editors: [wolfspelz]
+readme: |
+  Ships travel through hyperspace along charted lanes, as in the Republic. The Sith hold their own routes through the Stygian Caldera, such as the Kamat Krote.

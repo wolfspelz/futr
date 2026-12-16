@@ -1,18 +1,38 @@
 created: 2026-12-16
 changed: 2026-12-16
-value: 50
-min: 25
-max: 300
-confidence: informedGuess
+value: 80
+min: 40
+max: 290
+confidence: wildGuess
 tags: [index]
 order: 0
 references:
+  - link: https://wh40k.lexicanum.com/wiki/Ring_of_Iron
+    text: "Lexicanum - Ring of Iron"
   - link: https://wh40k.lexicanum.com/wiki/Phalanx
     text: "Lexicanum - Phalanx"
   - link: https://wh40k.lexicanum.com/wiki/Ramilies
     text: "Lexicanum - Ramilies"
 editors: [wolfspelz]
 readme: |
-  The Phalanx, the fortress-monastery starship of the Imperial Fists. Unique, so a war structure, not a warship class. It is "the size of a small moon" and easily eclipses the Penitence Arks of the Ecclesiarchy, which are dozens of miles long. Estimate 50 km, range 25 to 300 km.
+  The Ring of Iron, the chain of orbital construction yards that surrounds Mars. Warships and other large constructs are forged in its factories, and many ships of Battlefleet Solar are based in its docks. It is called the largest known man-made structure in the galaxy.
+
+  # Compact size
+
+  A ring is an edge-like structure. It is counted with its compact size, the diameter of a solid sphere with the same built volume. The sources give no dimensions, so radius and cross-section are estimates.
+
+  Ring radius 5,000 km (Mars has 3,390 km), circumference 31,400 km. Cross-section 3 x 3 km.
+
+  V = 31,400 x 9 = 283,000 cubic kilometers, d = (6 x V / pi)^(1/3) = 80 km.
+
+  # Range
+
+  Min 40 km: same radius, cross-section 1 x 1 km.
+
+  Max 290 km: radius 20,000 km, cross-section 10 x 10 km.
+
+  # Other structures
+
+  The Phalanx, the fortress-monastery starship of the Imperial Fists, is unique and so a war structure, not a warship class. It is "the size of a small moon" and easily eclipses the Penitence Arks of the Ecclesiarchy, which are dozens of miles long. Estimate 50 km, range 25 to 300 km.
 
   The Ramilies-class star forts are about 30 km.

@@ -1,14 +1,38 @@
 created: 2026-12-16
 changed: 2026-12-16
-value: 2
-min: 1
-max: 3
-confidence: informedGuess
+value: 80
+min: 55
+max: 140
+confidence: calculatedGuess
 tags: [index]
 order: 0
 references:
+  - link: https://starwars.fandom.com/wiki/Kuat_Drive_Yards_Orbital_Array
+    text: "Wookieepedia - Kuat Drive Yards Orbital Array"
+  - link: https://starwars.fandom.com/wiki/Kuat/Legends
+    text: "Wookieepedia - Kuat (Legends)"
   - link: https://starwars.archivum.wiki/article/anaxes_citadel
     text: "Star Wars Archivum - Anaxes Citadel"
 editors: [wolfspelz]
 readme: |
-  Anaxes Citadel, the war college and sector fortress of the Republic Navy, in Imperial use until the Battle of Yavin. It is described as about one third the size of the Imperial Palace (3 km). Estimate 2 km, range 1 to 3 km.
+  The Kuat Drive Yards Orbital Array, a group of fifteen connected space stations that encircles the planet Kuat as one immense ring. Three of the modules are the shipyards that build the Star Destroyers of the Republic and the Empire.
+
+  # Compact size
+
+  A ring is an edge-like structure. It is counted with its compact size, the diameter of a solid sphere with the same built volume.
+
+  Kuat has a diameter of 10,000 km. A ring at a radius of 6,000 km is 37,700 km long. Its cross-section is not recorded and is estimated at 8 x 1 km.
+
+  V = 37,700 x 8 = 300,000 cubic kilometers, d = (6 x V / pi)^(1/3) = 83 km, rounded to 80 km.
+
+  # Range
+
+  Min 55 km: cross-section 8 x 0.3 km. Max 140 km: cross-section 8 x 5 km.
+
+  # Why it counts
+
+  The ring also holds apartments, hotels, shops and a spaceport, and its own weapons are too weak to destroy capital ships. But its main purpose and most of its mass are drydocks, factories and machine shops that build warships. Production of war material counts in this metric, so the ring counts.
+
+  # Other structures
+
+  Anaxes Citadel, the war college and sector fortress of the Republic Navy, is in Imperial use until the Battle of Yavin. It is described as about one third the size of the Imperial Palace (3 km), so about 2 km.

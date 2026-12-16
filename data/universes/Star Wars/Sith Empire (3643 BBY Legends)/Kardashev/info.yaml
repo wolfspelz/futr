@@ -1,0 +1,34 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.26
+min: 1.20
+max: 1.30
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Sun_Razer
+    text: "Wookieepedia - Sun Razer"
+editors: [wolfspelz]
+readme: |
+  Calculated from the population and an energy use of 50 kW per person, the figure used for all Star Wars civilizations here.
+
+  # Calculation
+
+  7.5e13 people x 50,000 W = 3.75e18 W
+
+  K = log10(3.75e18) / 10 - 0.6 = 18.57 / 10 - 0.6 = 1.26
+
+  # Not included
+
+  The Sun Razer in the Vesla system drains a whole star and is said to yield enough energy to power a civilization. Only one is built, six more are planned, and it feeds weapons factories only. It is left out of the calculation.
+
+  # Range
+
+  Min 1.20: 2.0e13 people, 1.0e18 W.
+
+  Max 1.30: 2.0e14 people, 1.0e19 W.

@@ -19,7 +19,7 @@ editors: [wolfspelz]
 readme: |
   The longest dimension of the largest military structure that is not a regular warship class, in kilometers, at the snapshot date.
 
-  Length is the longest dimension: the diameter of a sphere, the length of a station or a fortress.
+  Length is the longest dimension: the diameter of a sphere, the length of a station or a fortress. Rings and other edge-like structures are measured by their compact equivalent, see below.
 
   # What counts
 
@@ -31,11 +31,24 @@ readme: |
 
   Science fiction likes to create drama with one especially large object ("that's no moon"). Such objects would distort Largest Warship, so they are counted here. The Death Star of Star Wars is the example: it is no warship class. There is only one at a time, and when it is destroyed, a larger one replaces it.
 
+  # Edge-like structures
+
+  Some structures are slim lines or bands, the edge of something: an orbital ring around a planet, a ring station around a star. Their extent is huge by definition, so their longest dimension says little. They count, but with their compact size: the diameter of a solid sphere with the same built volume.
+
+  V = length x cross-section, d = (6 x V / pi)^(1/3)
+
+  The length of a ring is its circumference. If the cross-section is not known, it is estimated, and the datapoint says so. The cube root is forgiving: a cross-section ten times larger changes the diameter by a factor of about 2.2.
+
+  Examples:
+
+  - The Ring of Iron around Mars in Warhammer 40,000, a chain of orbital construction yards and docks of Battlefleet Solar. About 31,000 km long with an estimated cross-section of 3 x 3 km: 283,000 cubic kilometers, compact size about 80 km.
+  - The Kuat Drive Yards in Star Wars, a shipyard ring around the planet Kuat with less than 300,000 square kilometers of inhabitable area. With an estimated thickness of 1 km: 300,000 cubic kilometers, compact size about 80 km.
+  - The Sun Razer of the Sith Empire in Star Wars, a ring station around a star that feeds weapons factories. About 6.3 million km long with an estimated cross-section of 1 x 1 km: 6.3 million cubic kilometers, compact size about 230 km.
+
   # What does not count
 
-  Lower-dimensional structures do not count, even if they are huge. They have a large extent by definition, but they are slim lines, bands or surfaces, the edges of something, not compact objects:
+  Structures without a built volume of their own do not count, even if they are huge:
 
-  - Orbital rings, even if they are military shipyards like the Ring of Iron around Mars in Warhammer 40,000 or the Kuat Drive Yards in Star Wars.
   - Walls, border fortifications and fortified lines, from the walls of Uruk to the Great Wall of China.
   - Fortified planet surfaces. Arkon III, the war world of Perry Rhodan, is covered with shipyards, but only its surface is built, not the planet.
   - Swarms and exclusion zones. How solid a structure has to be leaves some leeway, but a cloud of drones is no object.
