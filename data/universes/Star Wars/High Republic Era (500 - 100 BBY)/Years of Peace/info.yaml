@@ -1,0 +1,28 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 128
+min: 100
+max: 128
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Nihil_conflict
+    text: "Wookieepedia - Nihil conflict"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+editors: [wolfspelz]
+readme: |
+  The last war of the Republic before 100 BBY is the Nihil conflict. It ends in 228 BBY with the Nihil surrender at the Battle of Eriadu.
+
+  228 - 100 = 128 years.
+
+  After that the galaxy stays free of full-scale war for centuries. Jedi and Republic peacekeepers still deal with small conflicts, pirates and local wars between worlds, but none of them is a war of the Republic.
+
+  # Range
+
+  Min 100: if the scattered Nihil holdouts and the first secession disputes of the following decades are counted as a continuation of the war.
+
+  Max 128: the full time since Eriadu.

@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Hyperdrive, deflector shields, sentient droids, hyperspace beacons and relay stations"
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+  - link: https://starwars.fandom.com/wiki/Starlight_Beacon
+    text: "Wookieepedia - Starlight Beacon"
+  - link: https://starwars.fandom.com/wiki/Hyperdrive
+    text: "Wookieepedia - Hyperdrive"
+editors: [wolfspelz]
+readme: |
+  The technology is that of the later Republic and Empire: hyperdrive, shields and thinking droids. What marks this era is the work on the routes themselves. Pathfinders and prospectors chart new hyperspace lanes, and stations like Starlight Beacon send a guiding signal and boost communications in the Outer Rim tenfold.

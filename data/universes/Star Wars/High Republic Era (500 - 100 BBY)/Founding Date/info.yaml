@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: -1032
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/Timeline_of_galactic_history
+    text: "Wookieepedia - Timeline of galactic history"
+editors: [wolfspelz]
+readme: |
+  The Republic of this era is the modern Republic. It is founded in 1032 BBY, when the Sith Empire falls and the shattered Old Republic is reorganized with a new Senate and without a military. Tarsus Valorum is its first Supreme Chancellor.
+
+  The state on Coruscant is much older. The first Republic is formed around 25,025 BBY by the Core Founders, twenty-two worlds of the Core. The Civilization Age datapoint counts from that first founding.

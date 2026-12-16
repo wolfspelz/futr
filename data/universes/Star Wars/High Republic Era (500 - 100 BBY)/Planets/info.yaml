@@ -1,0 +1,32 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 150000
+min: 50000
+max: 300000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+  - link: https://starwars.fandom.com/wiki/Occlusion_Zone
+    text: "Wookieepedia - Occlusion Zone"
+  - link: https://starwars.fandom.com/wiki/Sector
+    text: "Wookieepedia - Sector"
+editors: [wolfspelz]
+readme: |
+  No count of member worlds is recorded for the Republic of this era. The value is an estimate set against the later Empire, which rules "hundreds of thousands" of worlds, taken there as 300,000.
+
+  The Republic of 100 BBY is smaller than that. Its growth into the Outer Rim is unfinished, the fast expansion of the last decades before the Clone Wars has not begun, and some worlds stay outside after the Nihil conflict. Half the Imperial figure is taken: 150,000 worlds.
+
+  # Cross-check
+
+  At its height the Occlusion Zone of the Nihil holds about sixteen sectors, and that is "nearly ten percent of Republic space". The Republic then has some 150 to 200 sectors. The galaxy of Imperial times has a little over 1,000.
+
+  # Range
+
+  Min 50,000: a Republic that is firm only from the Core to the Mid Rim.
+
+  Max 300,000: as many worlds as the Empire of 19 BBY.

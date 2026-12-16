@@ -70,6 +70,22 @@ sources:
   - https://starwars.fandom.com/wiki/Nar_Shaddaa/Legends  # 85 billion
   - https://starwars.fandom.com/wiki/Toydaria  # 11 million, grid R-11
   - https://starwars.fandom.com/wiki/Ylesia/Legends  # 190 million
+  # High Republic Era, 500 to 100 BBY (canon, read in the browser)
+  - https://starwars.fandom.com/wiki/High_Republic_Era  # c. 500 to 100 BBY, Pathfinders, Great Works, fading by 132 BBY
+  - https://starwars.fandom.com/wiki/Republic_Defense_Coalition  # no standing military, treaty fleet lent by member worlds, Emissary and Pacifier classes
+  - https://starwars.fandom.com/wiki/Emissary-class_Republic_Cruiser  # heavy cruiser, 28 Longbeams and 53 Vectors, no length
+  - https://starwars.fandom.com/wiki/Third_Horizon  # armor plates and missile batteries added in the Nihil conflict
+  - https://starwars.fandom.com/wiki/Longbeam  # corvette, crew 3, built at the Republic shipyards on Hosnian Prime
+  - https://starwars.fandom.com/wiki/Pacifier-class_sector_patrol_cruiser  # crew 100, owned by member worlds, five at the Battle of Kur
+  - https://starwars.fandom.com/wiki/Nihil_conflict  # 232 to 228 BBY, ends at Eriadu
+  - https://starwars.fandom.com/wiki/Occlusion_Zone  # about sixteen sectors, nearly ten percent of Republic space
+  - https://starwars.fandom.com/wiki/Starlight_Beacon  # built 232 BBY, destroyed 230 BBY, military hub among other roles, no size
+  - https://starwars.fandom.com/wiki/Republic_shipyards  # Hosnian Prime, no size
+  - https://starwars.fandom.com/wiki/Great_Hyperspace_Disaster
+  - https://starwars.fandom.com/wiki/Judicial_Forces  # peacekeepers of the later Republic
+  - https://starwars.fandom.com/wiki/132_BBY  # The Acolyte, Chancellor Veeth Drellik
+  - https://starwars.fandom.com/wiki/100_BBY
+  - https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic
   # Official
   - https://www.starwars.com/databank/galactic-empire
   - https://www.starwars.com/databank/imperial-star-destroyer

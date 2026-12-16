@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Hyperdrive along hyperspace lanes"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive
+    text: "Wookieepedia - Hyperdrive"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+editors: [wolfspelz]
+readme: |
+  Ships travel through hyperspace with a hyperdrive, along charted lanes. In this era many lanes of the Outer Rim are still unknown, and finding them is a business of its own: the Great Hyperspace Rush around 383 BBY makes the San Tekka and Graf families rich.
+
+  The Great Hyperspace Disaster of 232 BBY shows the risk. A freighter breaks apart in hyperspace and its fragments leave it at near lightspeed in inhabited systems.

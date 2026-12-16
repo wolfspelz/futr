@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.8
+min: 0.5
+max: 1.2
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Emissary-class_Republic_Cruiser
+    text: "Wookieepedia - Emissary-class Republic Cruiser"
+  - link: https://starwars.fandom.com/wiki/Starlight_Beacon
+    text: "Wookieepedia - Starlight Beacon"
+  - link: https://starwars.fandom.com/wiki/Republic_shipyards
+    text: "Wookieepedia - Republic shipyards"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure of known size exists in 100 BBY, so this is the Largest Warship, the Emissary-class Republic Cruiser with an estimated 800 m. See the Largest Warship datapoint for the estimate and its range.
+
+  Two structures come close but are not counted, because the sources give no dimensions for them:
+
+  Starlight Beacon, the great station on the Galactic Frontier, is a hub of the Republic Defense Coalition and can be run as a military station. It is also a hospital, market, observatory and Jedi temple, and the Nihil destroy it in 230 BBY.
+
+  The Republic shipyards on Hosnian Prime build the Longbeams for the Coalition.

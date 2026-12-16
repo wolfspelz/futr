@@ -1,0 +1,28 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 2.5e8
+min: 5e7
+max: 5e8
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+editors: [wolfspelz]
+readme: |
+  This counts the star systems inside the Republic's territory. The galaxy has about one billion inhabited star systems. The Empire of 19 BBY is taken to hold half of them, 5e8.
+
+  The Republic of 100 BBY holds the Core, the Colonies, the Inner Rim and the Mid Rim, but only parts of the Outer Rim. Large stretches of the Galactic Frontier are still dark zones. Half the Imperial figure is taken: 2.5e8.
+
+  Most of these systems are barely settled and send no senator. The worlds that count politically are far fewer, see the Planets datapoint.
+
+  # Range
+
+  Min 5e7: only the regions from the Core to the Mid Rim.
+
+  Max 5e8: as many as the Empire of 19 BBY.

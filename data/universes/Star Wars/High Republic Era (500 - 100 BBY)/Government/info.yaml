@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Democratic federal republic with a Galactic Senate and a Supreme Chancellor"
+confidence: canon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/Galactic_Senate
+    text: "Wookieepedia - Galactic Senate"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+editors: [wolfspelz]
+readme: |
+  The Republic is a democratic union whose member worlds share sovereignty with the central government. Thousands of senators represent their worlds in the Galactic Senate on Coruscant, under the Galactic Constitution. The Senate elects the Supreme Chancellor from its own ranks.
+
+  The office changes with its holders. Around 382 BBY two Co-Chancellors share it, one in the Senate and one travelling the Outer Rim. In 232 BBY Lina Soh governs, and in 132 BBY Veeth Drellik. The Jedi Order is not part of the government but works closely with it.

@@ -1,0 +1,26 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1e6
+min: 3e5
+max: 1e7
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+editors: [wolfspelz]
+readme: |
+  The galaxy is home to "millions" of sentient species. No count exists for the Republic. The Empire of 19 BBY is taken to hold 3 million of them. The Republic of 100 BBY covers less of the galaxy, and its Outer Rim is still being explored, so 1 million is taken.
+
+  New species are met all the time on the frontier worlds. A society of creature enthusiasts forms in this era just to catalogue what the explorers find.
+
+  # Range
+
+  Min 300,000: only species of the long-settled regions.
+
+  Max 10 million: most species of the galaxy.

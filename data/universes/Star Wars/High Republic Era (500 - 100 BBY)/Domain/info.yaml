@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 14
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+  - link: https://starwars.fandom.com/wiki/Galactic_Senate
+    text: "Wookieepedia - Galactic Senate"
+editors: [wolfspelz]
+readme: |
+  Domain 14, Galactic Sector: millions of systems, a substantial fraction of a galaxy.
+
+  The Senate on Coruscant makes law for well over a hundred thousand member worlds from the Core to the Outer Rim, spread over a territory with hundreds of millions of star systems. The Republic does not rule the whole galaxy. Hutt Space, the Unknown Regions and much of the Galactic Frontier lie outside it.

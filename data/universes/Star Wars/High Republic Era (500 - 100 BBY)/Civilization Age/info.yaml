@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 24900
+min: 19900
+max: 25000
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic
+    text: "Wookieepedia - Galactic Republic"
+  - link: https://starwars.fandom.com/wiki/Timeline_of_galactic_history
+    text: "Wookieepedia - Timeline of galactic history"
+editors: [wolfspelz]
+readme: |
+  The age is counted from the first founding of the Republic around 25,025 BBY by the Core Founders, not from the refounding of 1032 BBY, because the state on Coruscant continues through both.
+
+  25,025 - 100 = 24,925 years, rounded to 24,900.
+
+  # Range
+
+  Min 19,900: a founding as late as 20,000 BBY.
+
+  Max 25,000: a founding slightly before 25,025 BBY.

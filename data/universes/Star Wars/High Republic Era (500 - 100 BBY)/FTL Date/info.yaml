@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: -25025
+min: -30000
+max: -25025
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive
+    text: "Wookieepedia - Hyperdrive"
+  - link: https://starwars.fandom.com/wiki/Timeline_of_galactic_history
+    text: "Wookieepedia - Timeline of galactic history"
+editors: [wolfspelz]
+readme: |
+  No year is recorded for the first hyperdrive. An ancient species works out how to enter hyperspace by studying the purrgil, space-living creatures that do it naturally. Several peoples then develop the drive on their own, among them the Corellians and the Duros.
+
+  The Republic is formed around 25,025 BBY by Core Worlds that already trade with each other across the stars. Its peoples therefore have the hyperdrive by 25,025 BBY at the latest. This year is the value.
+
+  # Range
+
+  Min -30,000: Devaronian explorers already travel the galaxy with their own hyperdrive around 30,000 BBY.
+
+  Max -25,025: the founding of the Republic.

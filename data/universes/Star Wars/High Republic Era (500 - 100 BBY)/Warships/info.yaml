@@ -1,0 +1,40 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 5000
+min: 500
+max: 50000
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Republic_Defense_Coalition
+    text: "Wookieepedia - Republic Defense Coalition"
+  - link: https://starwars.fandom.com/wiki/Emissary-class_Republic_Cruiser
+    text: "Wookieepedia - Emissary-class Republic Cruiser"
+  - link: https://starwars.fandom.com/wiki/Pacifier-class_sector_patrol_cruiser
+    text: "Wookieepedia - Pacifier-class sector patrol cruiser"
+  - link: https://starwars.fandom.com/wiki/Longbeam
+    text: "Wookieepedia - Longbeam-class corvette"
+  - link: https://starwars.fandom.com/wiki/Nihil_conflict
+    text: "Wookieepedia - Nihil conflict"
+editors: [wolfspelz]
+readme: |
+  The Republic has no standing military, and no source counts its ships. The number includes the fleets of the member worlds that serve the Republic only in a crisis.
+
+  # What is counted
+
+  The Republic Defense Coalition keeps a small peacekeeping fleet of its own, built around Emissary-class heavy cruisers. About 100 cruisers are assumed.
+
+  In a serious threat the Coalition calls on its treaties with member worlds such as Alderaan, Chandrila and Corellia. They send ships with their own crews, and get them back when the emergency is over. About 1,000 worlds are assumed to keep a real defence fleet, with about 5 cruisers each:
+
+  100 + 1,000 x 5 = 5,100, rounded to 5,000.
+
+  Most of these ships belong to the member worlds, not to the Republic. In peacetime the Republic commands only the first hundred.
+
+  Counted are patrol cruisers and larger, the Pacifier and Emissary classes and their like. Not counted are the Longbeams, small multi-purpose craft with a crew of three, and the Vector fighters of the Jedi.
+
+  # Range
+
+  Min 500: only the Coalition's own ships and the fleets of a few rich Core Worlds.
+
+  Max 50,000: as many as the wartime navy of 19 BBY, if every member world's patrol ships are called up.

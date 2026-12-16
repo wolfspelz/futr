@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 800
+min: 500
+max: 1200
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Emissary-class_Republic_Cruiser
+    text: "Wookieepedia - Emissary-class Republic Cruiser"
+  - link: https://starwars.fandom.com/wiki/Third_Horizon
+    text: "Wookieepedia - Third Horizon"
+  - link: https://starwars.fandom.com/wiki/Republic_Defense_Coalition
+    text: "Wookieepedia - Republic Defense Coalition"
+editors: [wolfspelz]
+readme: |
+  The largest warship of the Republic is the Emissary-class Republic Cruiser, a heavy cruiser of the Republic Defense Coalition. The Third Horizon of Admiral Kronara is one of them. Built in peacetime, the class looks more like a monument than a warship, with spires and crenellations along the hull. It carries laser batteries, and during the Nihil conflict armor plates and missile batteries are added.
+
+  No length is recorded. The ship carries 28 Longbeam cruisers and 53 Jedi Vectors and has several docking bays, so it is large. 800 m is the middle of the usual span for heavy cruisers.
+
+  # Range
+
+  Min 500 and max 1,200: the span of heavy cruisers of other eras.

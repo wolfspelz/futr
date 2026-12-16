@@ -1,0 +1,26 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 90000
+min: 60000
+max: 110000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy
+    text: "Wookieepedia - The galaxy"
+  - link: https://starwars.fandom.com/wiki/Outer_Rim_Territories
+    text: "Wookieepedia - Outer Rim Territories"
+  - link: https://starwars.fandom.com/wiki/Occlusion_Zone
+    text: "Wookieepedia - Occlusion Zone"
+  - link: https://starwars.fandom.com/wiki/High_Republic_Era
+    text: "Wookieepedia - High Republic Era"
+editors: [wolfspelz]
+readme: |
+  The galaxy is about 120,000 light-years across. Republic space reaches the Outer Rim in several directions: Eriadu, Ryloth, Utapau and Naboo all lie inside it during the Nihil conflict. It does not fill the Rim. The dark zones of the Galactic Frontier are only being opened, and the Unknown Regions and Hutt Space lie outside. That gives an extent of about 90,000 light-years.
+
+  # Range
+
+  Min 60,000: only the regions the Republic firmly holds, from the Core to the Mid Rim.
+
+  Max 110,000: the Republic's farthest outposts on all sides.
