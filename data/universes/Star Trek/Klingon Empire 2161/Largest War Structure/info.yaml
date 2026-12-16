@@ -1,0 +1,14 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.155
+min: 0.155
+max: 0.214
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: http://www.ex-astris-scientia.org/schematics/klingon_ships.htm
+    text: "Ex Astris Scientia - Klingon Ships"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship, the D5-class battle cruiser.

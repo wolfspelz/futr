@@ -1,0 +1,14 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 50
+min: 20
+max: 100
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://1d6chan.miraheze.org/wiki/Space_Hulk
+    text: "1d6chan - Space Hulk"
+editors: [wolfspelz]
+readme: |
+  Ork-held space hulks, such as those of Ghazghkull's fleet at Armageddon. Space hulks are agglomerations of wrecks and asteroids, typically 20 to 70 km and more. No named Ork hulk of M41 has a size. Estimate 50 km, range 20 to 100 km.

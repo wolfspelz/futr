@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.502
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Nova_class_dreadnought
+    text: "The Babylon Project - Nova class dreadnought"
+  - link: https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
+    text: "The Wertzone - The Ships of Babylon 5: Military Vessels"
+  - link: https://babylon5.fandom.com/wiki/Earthforce
+    text: "The Babylon Project - Earthforce"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship, 1,502 m.

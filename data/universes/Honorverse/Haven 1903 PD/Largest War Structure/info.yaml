@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 48
+min: 48
+max: 84
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://honorverse.fandom.com/wiki/HMSS_Hephaestus
+    text: "Honorverse Wiki - HMSS Hephaestus"
+  - link: https://honorverse.fandom.com/wiki/Republic_of_Haven
+    text: "Honorverse Wiki - Republic of Haven"
+editors: [wolfspelz]
+readme: |
+  The Bolthole, the secret shipyard of the Republic of Haven. No size is given. Estimate: the Manticoran Hephaestus station (40 km in 1903 PD, 70 km in 1905 PD) plus 20%, so 48 km, range 48 to 84 km.

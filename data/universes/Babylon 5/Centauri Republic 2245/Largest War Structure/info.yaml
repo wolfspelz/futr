@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.586
+min: 1.586
+max: 1.75
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Primus_class_battlecruiser
+    text: "The Babylon Project - Primus class battlecruiser"
+  - link: https://forum.mongoosepublishing.com/threads/size-of-babylon-miniatures.21013/
+    text: "Mongoose forum - ship sizes including the Octurion"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship, 1,586 m.

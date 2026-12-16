@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.366
+min: 0.366
+max: 0.762
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://firefly.fandom.com/wiki/Tohoku_Class
+    text: "Firefly Wiki - Tohoku Class"
+  - link: https://en.wikipedia.org/wiki/Alliance_(Firefly)
+    text: "Wikipedia - Alliance (Firefly)"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship, the Tohoku-class cruiser.

@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.3
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://theculture.fandom.com/wiki/Contact_Unit
+    text: "The Culture Wiki - Contact Unit"
+  - link: https://theculture.fandom.com/wiki/Idiran-Culture_War
+    text: "The Culture Wiki - Idiran-Culture War"
+editors: [wolfspelz]
+readme: |
+  Fallback: the Largest Warship, the General Contact Unit of about 300 m. The GCU is used as the warship class because it definitely is one.
+
+  General Systems Vehicles also have fighting capability and were used as warships in the early phases of the Idiran War. But they are not comparable with real dedicated warships, which the Culture has not built for a long time. GSVs compare more to the Nauvoo of The Expanse (which, ironically, is treated as a warship elsewhere, as opposed to the GSVs). The Ends of Invention, a GSV, is about 40 km. There are edge cases and sometimes hard decisions.

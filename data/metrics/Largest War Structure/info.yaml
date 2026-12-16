@@ -1,0 +1,53 @@
+title: Largest War Structure
+created: 2026-12-16
+changed: 2026-12-16
+order: 0
+tags: [index]
+type: number
+unit: km
+symbols:                  # drawings in this folder, see data/metrics/readme.md
+  typical: "4"            # stands for the metric as such, e.g. on its tile
+  levels:                 # from this value on (up to the next): symbol file without .svg
+    - { from: 0, symbol: "1" }
+    - { from: 1, symbol: "2" }
+    - { from: 10, symbol: "3" }
+    - { from: 100, symbol: "4" }
+    - { from: 1000, symbol: "5" }
+    - { from: 1e4, symbol: "6" }
+    - { from: 1e5, symbol: "7" }
+editors: [wolfspelz]
+readme: |
+  The longest dimension of the largest military structure that is not a regular warship class, in kilometers, at the snapshot date.
+
+  Length is the longest dimension: the diameter of a sphere, the length of a station or a fortress.
+
+  # What counts
+
+  A rather compact, solid 3D object built for war: battle stations, star forts and orbital fortresses, military shipyards and orbital factories of the navy, superweapons, battle moons, and on the ground fortresses, castles and military buildings.
+
+  A war purpose alone is not enough. A significant share of the mass must be dedicated to warlike action: weapons, armor, shields, fortification, or the production of war material. So forts, fortresses and military shipyards count.
+
+  Administration and resource gathering do not count. A headquarters, ministry or command center serves war, but does not fight and does not produce war material. The Pentagon in Washington is the example: it does not count. Neither do mines and refineries, even if they supply the navy.
+
+  Science fiction likes to create drama with one especially large object ("that's no moon"). Such objects would distort Largest Warship, so they are counted here. The Death Star of Star Wars is the example: it is no warship class. There is only one at a time, and when it is destroyed, a larger one replaces it.
+
+  # What does not count
+
+  Lower-dimensional structures do not count, even if they are huge. They have a large extent by definition, but they are slim lines, bands or surfaces, the edges of something, not compact objects:
+
+  - Orbital rings, even if they are military shipyards like the Ring of Iron around Mars in Warhammer 40,000 or the Kuat Drive Yards in Star Wars.
+  - Walls, border fortifications and fortified lines, from the walls of Uruk to the Great Wall of China.
+  - Fortified planet surfaces. Arkon III, the war world of Perry Rhodan, is covered with shipyards, but only its surface is built, not the planet.
+  - Swarms and exclusion zones. How solid a structure has to be leaves some leeway, but a cloud of drones is no object.
+
+  # Fallback
+
+  If a civilization has no war structure, its Largest Warship is taken, so that the metric is not empty. The datapoint says so.
+
+  A ship class stays a warship, even if only one ship of it is built, as long as more could be built as ordinary warships. Such ships are counted in Largest Warship, not here.
+
+  # Under construction
+
+  A structure that is still under construction at the snapshot date does not count. The exception is a structure that already fights while it is being built.
+
+  The second Death Star in Return of the Jedi is the example. Its frame is still open, and the Rebels attack it believing it defenceless. Then the Emperor shows Luke otherwise: "Now witness the firepower of this fully armed and operational battle station!" Its superlaser destroys Rebel capital ships, to the surprise of everyone but him. The first Death Star in 19 BBY, a frame over Geonosis, does not count.

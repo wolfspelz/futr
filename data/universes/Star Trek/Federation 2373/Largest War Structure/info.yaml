@@ -1,0 +1,14 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 5.795
+min: 4.8
+max: 5.795
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://memory-alpha.fandom.com/wiki/Spacedock_type
+    text: "Memory Alpha - Spacedock type"
+editors: [wolfspelz]
+readme: |
+  Earth Spacedock (Spacedock type) in Earth orbit, Starfleet's main base. According to production art it is 5,795 m high and 3,810 m in diameter. The Star Trek III text commentary says "over 3 miles", about 4.8 km.

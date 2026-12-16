@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 500
+min: 300
+max: 2000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://orionsarm.com/eg-article/4682fc3f72fe8
+    text: "Encyclopedia Galactica - Juggernaut"
+  - link: https://orionsarm.com/eg-article/4b3bde6666f25
+    text: "Encyclopedia Galactica - Keter"
+editors: [wolfspelz]
+readme: |
+  Keterist battle-moons, described as "more ISO than capital ship" and larger than the 280 km Juggernaut. No size is given. "Moon" suggests at least the smallest round moons, like Mimas with about 400 km. Estimate 500 km, range 300 to 2,000 km.

@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 50
+min: 25
+max: 300
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://wh40k.lexicanum.com/wiki/Phalanx
+    text: "Lexicanum - Phalanx"
+  - link: https://wh40k.lexicanum.com/wiki/Ramilies
+    text: "Lexicanum - Ramilies"
+editors: [wolfspelz]
+readme: |
+  The Phalanx, the fortress-monastery starship of the Imperial Fists. Unique, so a war structure, not a warship class. It is "the size of a small moon" and easily eclipses the Penitence Arks of the Ecclesiarchy, which are dozens of miles long. Estimate 50 km, range 25 to 300 km.
+
+  The Ramilies-class star forts are about 30 km.

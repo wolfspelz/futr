@@ -1,6 +1,6 @@
 title: Largest Warship
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-16
 order: 0
 tags: [index]
 type: number
@@ -19,6 +19,17 @@ readme: |
   The length of the largest warship class in service at the snapshot date, in meters.
 
   Length is the longest dimension of the hull: the diameter of a sphere, the edge of a cube. Stations, civilian ships and ships introduced after the snapshot date do not count.
+
+  # Class, not prodigy
+
+  The metric means the largest ship class: a type of warship that the navy builds, or could build, more than once. Sometimes a class has only one ship, and it still counts:
+
+  - HMS Dreadnought of 1906 is a class of her own, and dozens of ships follow her design.
+  - The French Navy of today has one aircraft carrier, the Charles de Gaulle. France could build more, and plans a successor.
+  - USS Enterprise (CVN-65) is the only ship of her class. More were planned, but cancelled for their cost.
+  - Russia has one carrier, the Admiral Kuznetsov. Her sister ship was sold to China and serves there as the Liaoning.
+
+  Unique objects that no navy builds as a class do not count: battle stations, star forts, superweapons, war planets, and ships like the Death Star of Star Wars, of which there is only one at a time. They distort the comparison, so they go to the metric Largest War Structure.
 
   # Comparing universes
 

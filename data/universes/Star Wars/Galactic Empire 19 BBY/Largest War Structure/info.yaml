@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.231
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Golan_I_Space_Defense_Platform
+    text: "Wookieepedia - Golan I Space Defense Platform"
+  - link: https://starwars.archivum.wiki/article/golan_space_defense_platform
+    text: "Star Wars Archivum - Golan Space Defense Platform"
+editors: [wolfspelz]
+readme: |
+  Golan I Space Defense Platform. Built by the Republic during the Clone Wars and kept in service by the Imperial Navy after the war. Canon gives no length. 1,231 m is the size given for the Golan platforms in the older roleplaying material, used here as estimate.
+
+  Not counted: the first Death Star is only a frame under construction in 19 BBY. The Fondor and Kuat shipyards are not dated to 19 BBY or are orbital rings.

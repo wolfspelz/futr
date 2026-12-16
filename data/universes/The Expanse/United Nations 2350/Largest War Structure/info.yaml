@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.5
+min: 0.376
+max: 0.5
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://expanse.fandom.com/wiki/Xerxes-class_battleship
+    text: "Expanse Wiki - Xerxes-class battleship"
+  - link: https://expanse.fandom.com/wiki/Truman-class_dreadnought_(TV)
+    text: "Expanse Wiki - Truman-class dreadnought (TV)"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship.
+
+  The Nauvoo is still under construction as a civilian generation ship in 2350 and does not count.

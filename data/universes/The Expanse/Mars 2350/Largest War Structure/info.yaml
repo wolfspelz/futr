@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.4755
+min: 0.4755
+max: 0.5
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://expanse.fandom.com/wiki/Donnager-class_(Books)
+    text: "Expanse Wiki - Donnager-class (Books)"
+  - link: https://expanse.fandom.com/wiki/Donnager-class_(TV)
+    text: "Expanse Wiki - Donnager-class (TV)"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship.
+
+  The Nauvoo is still under construction as a civilian generation ship in 2350 and does not count.

@@ -1,0 +1,14 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.6
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://babylon5.fandom.com/wiki/Sharlin_class_warcruiser
+    text: "The Babylon Project - Sharlin class warcruiser"
+  - link: https://thewertzone.blogspot.com/2017/11/the-ships-of-babylon-5-military-vessels.html
+    text: "The Wertzone - The Ships of Babylon 5: Military Vessels"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship, 1,600 m.

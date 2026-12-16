@@ -1,0 +1,14 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 2
+min: 1
+max: 3
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.archivum.wiki/article/anaxes_citadel
+    text: "Star Wars Archivum - Anaxes Citadel"
+editors: [wolfspelz]
+readme: |
+  Anaxes Citadel, the war college and sector fortress of the Republic Navy, in Imperial use until the Battle of Yavin. It is described as about one third the size of the Imperial Palace (3 km). Estimate 2 km, range 1 to 3 km.

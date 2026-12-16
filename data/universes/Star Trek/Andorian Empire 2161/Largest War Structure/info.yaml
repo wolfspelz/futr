@@ -1,0 +1,12 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.36
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://www.ex-astris-scientia.org/schematics/alphabeta_ships1.htm
+    text: "Ex Astris Scientia - Alpha and Beta Quadrant Ships"
+editors: [wolfspelz]
+readme: |
+  Fallback: no war structure is known, so this is the Largest Warship, the Kumari-class escort.

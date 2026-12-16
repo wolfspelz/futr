@@ -171,6 +171,7 @@ For research use the browser whenever websites block access for command line too
 
 - Signs of a block: HTTP 403 or 429, a captcha or "checking your browser" page, an empty or stub page, or a fetch tool that refuses the site (common with Fandom wikis, TV Tropes and Cloudflare-protected sites).
 - Do not give up on the source, do not fall back to memory, and do not swap in a weaker source only because the fetch failed. Open the page in the browser and read it there.
+- Research subagents follow the same rule. Tell each one in its brief: use the browser when a site blocks. A subagent without browser tools does not settle for mirrors, snippets or memory: it returns the blocked URLs and the open questions to the main agent, which reads those pages in the browser.
 - Use the browser for reading only. The reference URL of a datapoint stays the original page URL.
 - Do not intrude or hack into systems. Use only what is publicly available. The measure for publicly available is a user with a browser who clicks away ads and cookie banners. No bypassing: do only what a decent user would do.
   - Allowed: opening the page, dismissing ads and cookie banners, scrolling, following links, using the site's own search, solving captchas as a normal user with a browser would solve one.
@@ -304,9 +305,20 @@ For any civilization, try to find data on:
 7. Key dates (founding, major events)
 
 ## Counting Warships
-- Count armed ships, not only capital ships. Small factions with gunboats, corvettes or armed transports otherwise get a 0, which defeats expectations.
-- Do not count fighters (single-seat or small-crew starfighters without their own role as a ship).
-- Say in the datapoint readme what was counted (e.g. "armed transports, no capital ships") so the number is not read as a capital-ship fleet.
+The larger the navy, the larger the smallest ship that counts. Small factions would otherwise get a 0 if they have no capital ships, while large navies would be inflated by thousands of patrol boats and armed transports.
+
+The scale is the military and industrial weight of the power, not its number of star systems. A single-system Dyson civilization with millions of battleships is a capital-ship power, a galaxy-spanning trade league with a few gunboats is not. Judge by the size of the battle fleet, with Kardashev and population as hints.
+
+| Scale of the navy | Smallest ship counted | Example |
+|---|---|---|
+| Small faction, few or no real warships | armed transports, gunboats, corvettes | Mandalore 19 BBY: Kom'rk-class armed transports |
+| Local navy, some dozens of warships | frigates and larger, no transports | The Expanse: Mars 2350 (frigates count) |
+| Large navy, hundreds of warships of the wall | light cruisers and larger, no destroyers, frigates or cutters | Honorverse: Manticore 1903 PD |
+| Huge navy, thousands of capital ships or more | capital ships only | Galactic Empire 19 BBY: Star Destroyers |
+
+- Never count fighters (single-seat or small-crew starfighters without their own role as a ship).
+- Say in the datapoint readme which ship classes were counted and where the cut-off lies (e.g. "armed transports, no capital ships" or "light cruisers and larger"), so the number is read correctly.
+- Largest Warship is not affected: it is always the largest class in service.
 
 ## Shell Pitfalls
 - **Never use brace expansion inside double quotes.** `mkdir -p "path/{A,B,C}"` creates a single literal directory named `{A,B,C}`. Use separate `mkdir -p` calls or unquoted brace expansion instead.
