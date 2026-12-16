@@ -1,0 +1,18 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Democratic federal republic with a Galactic Senate and a Supreme Chancellor"
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Senate/Legends
+    text: "Wookieepedia - Galactic Senate (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Constitution/Legends
+    text: "Wookieepedia - Galactic Constitution (Legends)"
+editors: [wolfspelz]
+readme: |
+  The Republic is a federal democracy under the Galactic Constitution. The Galactic Senate makes the laws and elects the Supreme Chancellor, who is head of state and of government. Member worlds keep their own governments.
+
+  The Constitution holds 36 wartime provisions that give the Chancellor more power. Leontyne Saresh enacts all of them within days of her election during the Galactic War.

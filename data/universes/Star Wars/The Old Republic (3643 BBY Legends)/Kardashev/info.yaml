@@ -1,0 +1,28 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.27
+min: 1.22
+max: 1.30
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://en.wikipedia.org/wiki/Kardashev_scale
+    text: "Wikipedia - Kardashev scale"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  Calculated from the population and an energy use of 50 kW per person, the figure used for all Star Wars civilizations here.
+
+  # Calculation
+
+  9.0e13 people x 50,000 W = 4.5e18 W
+
+  K = log10(4.5e18) / 10 - 0.6 = 18.65 / 10 - 0.6 = 1.27
+
+  # Range
+
+  Min 1.22: 3.0e13 people, 1.5e18 W.
+
+  Max 1.30: 2.0e14 people, 1.0e19 W.

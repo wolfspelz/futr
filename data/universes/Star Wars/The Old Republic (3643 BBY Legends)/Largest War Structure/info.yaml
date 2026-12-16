@@ -1,0 +1,26 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 0.8
+min: 0.6
+max: 1.0
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Valor-class_cruiser
+    text: "Wookieepedia - Valor-class cruiser"
+  - link: https://starwars.fandom.com/wiki/Harrower-class_dreadnought
+    text: "Wookieepedia - Harrower-class dreadnought"
+  - link: https://starwars.fandom.com/wiki/Carrick_Station
+    text: "Wookieepedia - Carrick Station"
+editors: [wolfspelz]
+readme: |
+  No war structure with known dimensions is recorded for the Republic of this era. Following the rule of this metric, the largest warship is taken instead: the Valor-class cruiser with about 800 meters, see the Largest Warship datapoint.
+
+  # Not counted
+
+  Carrick Station is the main staging area of the Republic fleet. It is armed with turbolasers and concussion missiles and has shields. It is not counted because its dimensions are missing in the sources.
+
+  # Range
+
+  Min 0.6, max 1.0 kilometers.

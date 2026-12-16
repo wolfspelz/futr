@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 800
+min: 600
+max: 1000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Valor-class_cruiser
+    text: "Wookieepedia - Valor-class cruiser"
+  - link: https://starwars.fandom.com/wiki/Harrower-class_dreadnought
+    text: "Wookieepedia - Harrower-class dreadnought"
+  - link: https://starwars.fandom.com/wiki/Thranta-class_corvette
+    text: "Wookieepedia - Thranta-class corvette"
+editors: [wolfspelz]
+readme: |
+  The Valor-class cruiser is the heaviest warship of the Republic Navy in the Great Galactic War and the Cold War. It has a crew of 1,900 and carries 5,000 troops, 110 starfighters and 40 bombers.
+
+  No length is published. The class is said to match the Harrower-class dreadnought of the Sith Empire in size and firepower, and that ship is almost 800 meters long.
+
+  # Range
+
+  Min 600, max 1,000 meters.

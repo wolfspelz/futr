@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 10
+min: 0
+max: 10
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Treaty_of_Coruscant
+    text: "Wookieepedia - Treaty of Coruscant"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Great_Galactic_War
+    text: "Wookieepedia - Great Galactic War"
+editors: [wolfspelz]
+readme: |
+  The Great Galactic War ends with the Treaty of Coruscant in 3653 BBY. From there to 3643 BBY are 10 years.
+
+  # Range
+
+  Min 0: the peace is a cold war. Republic and Sith fight through proxies and in border skirmishes, on Balmorra, Alderaan and Ord Mantell among others.
+
+  The treaty breaks in 3641 BBY and the Galactic War begins.

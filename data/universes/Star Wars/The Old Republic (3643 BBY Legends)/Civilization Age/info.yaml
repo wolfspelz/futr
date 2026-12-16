@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 21410
+confidence: calculated
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Constitution/Legends
+    text: "Wookieepedia - Galactic Constitution (Legends)"
+editors: [wolfspelz]
+readme: |
+  Counted from the founding of the Republic in 25,053 BBY to 3643 BBY:
+
+  25,053 - 3,643 = 21,410 years.

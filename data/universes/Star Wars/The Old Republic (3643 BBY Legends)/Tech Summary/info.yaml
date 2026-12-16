@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: "Hyperdrive, deflector shields, turbolasers, sentient droids, hypermatter reactors"
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Thranta-class_corvette
+    text: "Wookieepedia - Thranta-class corvette"
+  - link: https://starwars.fandom.com/wiki/Valor-class_cruiser
+    text: "Wookieepedia - Valor-class cruiser"
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+editors: [wolfspelz]
+readme: |
+  The list follows the equipment of Republic warships of the era. The Thranta-class corvette has a hypermatter annihilator as its power plant, redundant deflector shields, turbolasers and ion cannons.

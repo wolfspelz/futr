@@ -1,0 +1,22 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 3e6
+min: 1e6
+max: 1e7
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+editors: [wolfspelz]
+readme: |
+  The galaxy is home to between 5 and 20 million sentient species; the Empire of 19 BBY (Legends) is entered with 10 million. The Republic of this era holds about a third of that space, see the Planets datapoint.
+
+  10 million x 0.3 = 3 million.
+
+  # Range
+
+  Min 1 million, max 10 million.

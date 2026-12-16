@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 9
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+  - link: https://starwars.fandom.com/wiki/Thranta-class_corvette
+    text: "Wookieepedia - Thranta-class corvette"
+  - link: https://starwars.fandom.com/wiki/Valor-class_cruiser
+    text: "Wookieepedia - Valor-class cruiser"
+editors: [wolfspelz]
+readme: |
+  Technology is on the same level as in the time of the Empire, 3,600 years later: hyperdrive, artificial gravity, deflector shields, energy weapons and sentient droids. Star Wars technology changes very little over the millennia.

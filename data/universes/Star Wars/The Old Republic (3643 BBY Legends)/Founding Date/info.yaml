@@ -1,0 +1,24 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: -25053
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Constitution/Legends
+    text: "Wookieepedia - Galactic Constitution (Legends)"
+  - link: https://starwars.fandom.com/wiki/Pius_Dea_Era
+    text: "Wookieepedia - Pius Dea Era"
+  - link: https://starwars.fandom.com/wiki/Ruusan_Reformation
+    text: "Wookieepedia - Ruusan Reformation"
+editors: [wolfspelz]
+readme: |
+  The Republic is born with the ratification of the Galactic Constitution in 25,053 BBY, during the Unification Wars.
+
+  # No refounding
+
+  In the 21,400 years up to this era the Republic is not founded anew. It goes through a theocratic millennium under the Pius Dea chancellors (11,987 to 10,966 BBY), several reform periods and the loss of half the galaxy in 3653 BBY. The Senate, the office of the Supreme Chancellor and the Constitution continue through all of them. The Constitution is believed to be the same document throughout, with drastic revisions at times.
+
+  The first restructuring that could count as a new republic is the Ruusan Reformation of 1000 BBY, long after this era.

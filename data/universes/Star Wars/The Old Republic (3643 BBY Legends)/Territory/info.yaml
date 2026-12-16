@@ -1,0 +1,26 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 70000
+min: 40000
+max: 100000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Treaty_of_Coruscant
+    text: "Wookieepedia - Treaty of Coruscant"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+editors: [wolfspelz]
+readme: |
+  The galaxy is 120,000 light-years across. After the Treaty of Coruscant the Republic holds the Core Worlds, the Colonies, the Inner Rim and parts of the Mid Rim and Outer Rim. Many outlying systems are given up to the Sith Empire, among them long-time allies like the Bothans.
+
+  The value is the diameter of the space that is still under Republic law: about 70,000 light-years.
+
+  # Range
+
+  Min 40,000: only the Core, the Colonies and the Inner Rim.
+
+  Max 100,000: Republic worlds along the great trade routes out to the Rim are counted in.

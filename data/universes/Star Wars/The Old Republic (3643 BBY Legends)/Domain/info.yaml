@@ -1,0 +1,14 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 14
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+editors: [wolfspelz]
+readme: |
+  The Republic governs a large part of one galaxy, about a third to a half of its known worlds. That is the same level as the later Empire, although the Empire holds more of it.

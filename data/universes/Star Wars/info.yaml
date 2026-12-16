@@ -86,6 +86,25 @@ sources:
   - https://starwars.fandom.com/wiki/132_BBY  # The Acolyte, Chancellor Veeth Drellik
   - https://starwars.fandom.com/wiki/100_BBY
   - https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic
+  # The Old Republic, 3681 to 3621 BBY (Legends, read in the browser)
+  - https://starwars.fandom.com/wiki/Star_Wars:_The_Old_Republic  # game timeline 3643 to 3621 BBY
+  - https://starwars.fandom.com/wiki/Old_Republic_era  # 25,053 to 1000 BBY
+  - https://starwars.fandom.com/wiki/Great_Galactic_War  # 3681 to 3653 BBY, half the galaxy under Sith dominion
+  - https://starwars.fandom.com/wiki/Treaty_of_Coruscant  # 3653 BBY, dissolved 3641 BBY
+  - https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)  # 3653 to 3641 BBY, Sith annex almost two thirds of the known galaxy
+  - https://starwars.fandom.com/wiki/Galactic_War  # 3641 to 3636 BBY, ends with the Eternal Empire conquest
+  - https://starwars.fandom.com/wiki/Sacking_of_Coruscant  # 3653 BBY
+  - https://starwars.fandom.com/wiki/Reconstituted_Sith_Empire  # founded 4980 BBY, Dromund Kaas
+  - https://starwars.fandom.com/wiki/Valor-class_cruiser  # heaviest Republic warship, crew 1,900, no length, matches the Harrower in size
+  - https://starwars.fandom.com/wiki/Harrower-class_dreadnought  # almost 800 m
+  - https://starwars.fandom.com/wiki/Thranta-class_corvette  # crew 300, hypermatter annihilator
+  - https://starwars.fandom.com/wiki/Hammerhead-class_cruiser  # 315 m
+  - https://starwars.fandom.com/wiki/Carrick_Station  # staging area of the Republic fleet, armed, no size
+  - https://starwars.fandom.com/wiki/Galactic_Constitution/Legends  # written 25,053 BBY, same constitution throughout
+  - https://starwars.fandom.com/wiki/Pius_Dea_Era  # 11,987 to 10,966 BBY
+  - https://starwars.fandom.com/wiki/Ruusan_Reformation  # 1000 BBY, restructuring of the Republic
+  - https://starwars.fandom.com/wiki/Galactic_Senate/Legends
+  - https://starwars.fandom.com/wiki/Coruscant/Legends
   # Official
   - https://www.starwars.com/databank/galactic-empire
   - https://www.starwars.com/databank/imperial-star-destroyer

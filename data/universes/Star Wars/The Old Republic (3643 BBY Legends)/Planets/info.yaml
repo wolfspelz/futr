@@ -1,0 +1,32 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 20e6
+min: 0.5e6
+max: 100e6
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Great_Galactic_War
+    text: "Wookieepedia - Great Galactic War"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+editors: [wolfspelz]
+readme: |
+  No count of worlds is recorded for the Republic of this era. The value is scaled down from the Empire of 19 BBY (Legends), which holds 69 million settled worlds: member worlds, colonies, protectorates and puppet states.
+
+  # Calculation
+
+  The Treaty of Coruscant of 3653 BBY leaves the Sith Empire with "half the galaxy"; another passage speaks of "almost two thirds of the known galaxy". The Republic keeps between a third and a half. The known galaxy is also smaller than in 19 BBY, because large parts of the Outer Rim are not yet settled. Both together give a factor of 0.3:
+
+  69 million x 0.3 = about 20 million worlds.
+
+  # Range
+
+  Min 0.5 million: only full member worlds with a seat or a share in a Senate delegation, a third of the 1.5 million of the later Empire.
+
+  Max 100 million: the Republic keeps half of a galaxy that is already settled as densely as in 19 BBY.

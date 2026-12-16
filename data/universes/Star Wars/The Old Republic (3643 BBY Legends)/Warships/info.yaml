@@ -1,0 +1,34 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 20000
+min: 5000
+max: 100000
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Republic_Navy/Legends
+    text: "Wookieepedia - Republic Navy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Valor-class_cruiser
+    text: "Wookieepedia - Valor-class cruiser"
+  - link: https://starwars.fandom.com/wiki/Thranta-class_corvette
+    text: "Wookieepedia - Thranta-class corvette"
+  - link: https://starwars.fandom.com/wiki/Hammerhead-class_cruiser
+    text: "Wookieepedia - Hammerhead-class cruiser"
+  - link: https://starwars.fandom.com/wiki/Great_Galactic_War
+    text: "Wookieepedia - Great Galactic War"
+editors: [wolfspelz]
+readme: |
+  No fleet strength is recorded for the Republic of this era. The value is a third of the 60,000 warships of the Empire of 19 BBY (Legends), in line with the share of the galaxy the Republic still holds.
+
+  # What is counted
+
+  Counted are armed ships from corvette size upward: Valor-class cruisers, Thranta-class corvettes and Hammerhead-class cruisers. The fleets of the member worlds are included, because they fight under Republic command in war. Starfighters and bombers are not counted.
+
+  # Clues
+
+  The sources speak of fleets of dozens of ships. A Sith fleet of "over 30 warships" takes Korriban in 3681 BBY, and in 3668 BBY Republic warships disappear "by the dozens". The war is fought on many fronts at once across the whole galaxy.
+
+  # Range
+
+  Min 5,000, max 100,000.

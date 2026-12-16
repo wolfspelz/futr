@@ -1,0 +1,16 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: -25053
+confidence: semiCanon
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Hyperdrive/Legends
+    text: "Wookieepedia - Hyperdrive (Legends)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Republic/Legends
+    text: "Wookieepedia - Galactic Republic (Legends)"
+editors: [wolfspelz]
+readme: |
+  Around 25,053 BBY the peoples of Corellia and Duro build their own hyperdrive. They work around the Force-attuned parts of the older Rakata technology. The Republic is founded on this invention.
+
+  Before that the Core Worlds use sleeper ships and hyperspace cannons, which throw a ship into hyperspace from a fixed place.

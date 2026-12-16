@@ -1,0 +1,30 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 9.0e13
+min: 3.0e13
+max: 2.0e14
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Coruscant/Legends
+    text: "Wookieepedia - Coruscant (Legends)"
+editors: [wolfspelz]
+readme: |
+  No population is recorded for the Republic of this era. The value is scaled from the Empire of 19 BBY (Legends) with the same factor as the worlds, see the Planets datapoint.
+
+  # Calculation
+
+  3.0e14 x 0.3 = 9.0e13.
+
+  The Core Worlds with their city planets stay with the Republic, so the share of the population is probably higher than the share of the worlds. The range allows for that.
+
+  # Range
+
+  Min 3.0e13: a tenth of the Imperial population.
+
+  Max 2.0e14: two thirds of the Imperial population, if most people live in the Core and the Colonies.

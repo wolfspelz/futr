@@ -1,0 +1,26 @@
+created: 2026-12-16
+changed: 2026-12-16
+value: 1.5e8
+min: 3e5
+max: 4e8
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
+    text: "Wookieepedia - The galaxy (Legends)"
+  - link: https://starwars.fandom.com/wiki/Cold_War_(Galactic_Republic%E2%80%93Sith_Empire)
+    text: "Wookieepedia - Cold War (Galactic Republic and Sith Empire)"
+  - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
+    text: "Wookieepedia - Galactic Empire (Legends)"
+editors: [wolfspelz]
+readme: |
+  Scaled from the Empire of 19 BBY (Legends), which reaches about 500 million of the galaxy's one billion inhabited star systems. The factor 0.3 is explained in the Planets datapoint.
+
+  5e8 x 0.3 = 1.5e8.
+
+  # Range
+
+  Min 3e5: only the systems of full member worlds.
+
+  Max 4e8: nearly half of all inhabited systems.
