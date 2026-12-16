@@ -1,10 +1,26 @@
 title: Star Wars
 created: 2026-12-15
-changed: 2026-12-16
+changed: 2026-12-17
 tags: [index, new, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
 calendar: { before: BBY, after: ABY, zero: true }      # Before/After the Battle of Yavin, 0 BBY = 0 ABY
+images:
+  - src: /universes/star-wars/artwork/the-millennium-falcon-in-front-of-a-swirling-nebula.jpg
+    text: "The Millennium Falcon in front of a swirling nebula."
+    link: /universes/star-wars/artwork/the-millennium-falcon-in-front-of-a-swirling-nebula.jpg
+    author: Heiner Wolf (generated with Gemini)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Cinematic sci-fi widescreen shot (16:9) of a weathered YT-1300 Corellian light freighter speeding toward the bottom-left foreground through deep space, angled toward the camera to show its front mandibles, glowing forward headlights, top radar dish, and side cockpit. Glowing blue engine exhaust trails stream behind the ship toward the upper right. The background is an expansive, vibrant star nebula filled with swirling cosmic gas clouds, bright star clusters, and electric blue space lightning in hues of magenta, deep blue, gold, and violet, with zero asteroids. Dramatic rim lighting from the nebula reflects off the ship's detailed metallic hull, photorealistic CGI film still, ultra-detailed, epic space opera aesthetic."
+    tags: [main]
+  - src: /universes/star-wars/artwork/the-millennium-falcon-accelerates-past-a-swirling-nebula.jpg
+    text: "The Millennium Falcon accelerates past a swirling nebula."
+    link: /universes/star-wars/artwork/the-millennium-falcon-accelerates-past-a-swirling-nebula.jpg
+    author: Heiner Wolf (generated with Gemini)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Cinematic sci-fi widescreen shot (16:9) of a weathered YT-1300 Corellian light freighter speeding toward the bottom-left foreground through deep space, angled toward the camera to show its front mandibles, glowing forward headlights, top radar dish, and side cockpit. Glowing blue engine exhaust trails stream behind the ship toward the upper right. The background is an expansive, vibrant star nebula filled with swirling cosmic gas clouds, bright star clusters, and electric blue space lightning in hues of magenta, deep blue, gold, and violet, with zero asteroids. Dramatic rim lighting from the nebula reflects off the ship's detailed metallic hull, photorealistic CGI film still, ultra-detailed, epic space opera aesthetic."
 links:
   - link: https://starwars.fandom.com/wiki/Main_Page
     text: "Wookieepedia (Star Wars Wiki)"
