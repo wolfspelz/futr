@@ -1,0 +1,9 @@
+# Unused images of the universe Warhammer 40,000: in no info.yaml of the universe, its powers or civilizations.
+# Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.
+images:
+  - src: /proxy/static.wikia.nocookie.net/warhammer40k/images/3/37/Mars_Red_Planet2.jpg
+    text: "Mars, forge world of the Adeptus Mechanicus, with the Ring of Iron orbital shipyards"
+    link: https://warhammer40k.fandom.com/wiki/Ring_of_Iron
+    author: Games Workshop
+    license: Copyrighted
+    legal: "Copyrighted artwork by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page."
