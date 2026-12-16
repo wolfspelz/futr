@@ -14,7 +14,7 @@ public record LinkListModel(string Heading, IEnumerable<(string Text, string Lin
 public record TilesModel(IEnumerable<Universe> Universes, string Id = "tiles", bool Toolbar = true);
 
 /// <summary>One datapoint card on the civilization page.</summary>
-public record DatapointModel(Datapoint Datapoint, Metric? Metric, int Number);
+public record DatapointModel(Datapoint Datapoint, Metric? Metric, int Number, YearCalendar? Calendar = null);
 
 /// <summary>Table of civilizations with one column per metric.</summary>
 public class CivTableModel

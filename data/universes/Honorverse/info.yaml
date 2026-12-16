@@ -1,6 +1,6 @@
 title: Honorverse
 created: 2026-02-04
-changed: 2026-12-15
+changed: 2026-12-16
 order: 0
 tags: [featured, index, new]
 images:
@@ -72,6 +72,7 @@ links:
   - link: https://en.wikipedia.org/wiki/Honorverse
     text: Wikipedia - Honorverse
 showcaseMetrics: [Population, Planets, Star Systems, Kardashev, Warships, Techlevel, Domain, Reach]
+calendar: { after: PD }                                 # Post Diaspora, 1 PD = 2103 CE; earlier years read "−141 PD"
 sources:
   # Primary wiki
   - https://honorverse.fandom.com/wiki/Republic_of_Haven  # population, territory, government, economy

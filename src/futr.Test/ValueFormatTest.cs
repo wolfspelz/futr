@@ -98,6 +98,41 @@ public class ValueFormatTest
 
     [TestMethod]
     [TestCategory("futr.Format")]
+    public void Years_are_named_in_the_calendar_of_the_universe()
+    {
+        var sp = ValueFormat.NoBreakSpace;
+        var starWars = new YearCalendar { Before = "BBY", After = "ABY" };
+        var reality = new YearCalendar { Before = "BCE", Zero = false };
+        var honorverse = new YearCalendar { After = "PD" };
+        var year = Metric("Founding Date", unit: "Year");
+
+        Assert.AreEqual("19" + sp + "BBY", ValueFormat.DateText("-19", starWars));
+        Assert.AreEqual("0" + sp + "ABY", ValueFormat.DateText("0", starWars));
+        Assert.AreEqual("4" + sp + "ABY", ValueFormat.DateText("4", starWars));
+        Assert.AreEqual("9991" + sp + "BBY", ValueFormat.Display("-9991", year, starWars));
+        Assert.AreEqual("2000" + sp + "BCE", ValueFormat.DateText("-2000", reality));
+        Assert.AreEqual("1.2 million" + sp + "BCE", ValueFormat.DateText("-1.2e6", reality));
+        Assert.AreEqual("1850", ValueFormat.DateText("1850", reality), "no label after 0");
+        Assert.AreEqual("1903" + sp + "PD", ValueFormat.DateText("1903", honorverse));
+        Assert.AreEqual(ValueFormat.Minus + "141" + sp + "PD", ValueFormat.Display("-141", year, honorverse), "no label before 0");
+        Assert.AreEqual(ValueFormat.Minus + "19", ValueFormat.DateText("-19", new YearCalendar()), "no calendar");
+        Assert.AreEqual("25" + ValueFormat.ThinSpace + "000", ValueFormat.Display("25000", Metric("Civilization Age", unit: "Years"), starWars), "durations are not dates");
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Format")]
+    public void Calendar_is_read_from_the_universe()
+    {
+        var universe = new Universe("Test");
+        universe.fromYaml("title: Test\ncalendar: { before: BBY, after: ABY, zero: false }   # comment\n");
+        Assert.AreEqual("BBY", universe.Calendar.Before);
+        Assert.AreEqual("ABY", universe.Calendar.After);
+        Assert.IsFalse(universe.Calendar.Zero);
+        Assert.AreEqual("", new Universe("Plain").Calendar.Before);
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Format")]
     public void Position_is_logarithmic_for_wide_ranges()
     {
         Assert.AreEqual(50, ValueFormat.Position(15, 10, 20));

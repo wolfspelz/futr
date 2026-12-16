@@ -35,7 +35,7 @@
         var tolerance = ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max);
         <div class="part-value">
             <div class="callout" title="@ValueFormat.Hover(dp.Value, metric)">
-                @ValueFormat.Display(dp.Value, metric)
+                @ValueFormat.Display(dp.Value, metric, Model.Calendar)
                 @if (unit != "") {<span class="u">@unit</span>}
                 @if (tolerance != "") {<span class="tol">@tolerance</span>}
             </div>
@@ -43,18 +43,18 @@
                 var pos = ValueFormat.Position(value, min, max).ToString(CultureInfo.InvariantCulture);
                 var labelPos = Math.Clamp(ValueFormat.Position(value, min, max), 14, 86).ToString(CultureInfo.InvariantCulture);
                 <div class="range" aria-label="Range @dp.Min to @dp.Max, value @dp.Value">
-                    <span class="lbl l" title="@ValueFormat.Hover(dp.Min, metric)">MIN @ValueFormat.Display(dp.Min, metric)</span><span class="lbl r" title="@ValueFormat.Hover(dp.Max, metric)">MAX @ValueFormat.Display(dp.Max, metric)</span>
+                    <span class="lbl l" title="@ValueFormat.Hover(dp.Min, metric)">MIN @ValueFormat.Display(dp.Min, metric, Model.Calendar)</span><span class="lbl r" title="@ValueFormat.Hover(dp.Max, metric)">MAX @ValueFormat.Display(dp.Max, metric, Model.Calendar)</span>
                     <span class="ext l"></span><span class="ext r"></span>
-                    <div class="bar"><span class="tick" style="left:@(pos)%"></span><span class="lbl v" style="left:@(labelPos)%"><b>@ValueFormat.Display(dp.Value, metric)</b></span></div>
+                    <div class="bar"><span class="tick" style="left:@(pos)%"></span><span class="lbl v" style="left:@(labelPos)%"><b>@ValueFormat.Display(dp.Value, metric, Model.Calendar)</b></span></div>
                 </div>
             }
         </div>
         @if (!(hasMin && hasMax && max > min)) {
             <div class="single">
                 @if (hasMin) {
-                    <span title="@ValueFormat.Hover(dp.Min, metric)">Min @ValueFormat.Display(dp.Min, metric)</span>
+                    <span title="@ValueFormat.Hover(dp.Min, metric)">Min @ValueFormat.Display(dp.Min, metric, Model.Calendar)</span>
                 } else if (hasMax) {
-                    <span title="@ValueFormat.Hover(dp.Max, metric)">Max @ValueFormat.Display(dp.Max, metric)</span>
+                    <span title="@ValueFormat.Hover(dp.Max, metric)">Max @ValueFormat.Display(dp.Max, metric, Model.Calendar)</span>
                 } else {
                     <span>No range given</span>
                 }

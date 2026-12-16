@@ -180,7 +180,7 @@
                                 @if (numeric) {
                                     foreach (var (label, raw) in new[] { ("Value", dp.Value), ("Min", dp.Min), ("Max", dp.Max) }) {
                                         if (ValueFormat.TryParse(raw, out var number)) {
-                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(raw, metric)">@ValueFormat.Display(raw, metric)</td>
+                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(raw, metric)">@ValueFormat.Display(raw, metric, civ.Universe.Calendar)</td>
                                         } else {
                                             <td class="na" data-label="@label">@(string.IsNullOrEmpty(raw) ? "—" : raw)</td>
                                         }

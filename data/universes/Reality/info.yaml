@@ -1,6 +1,6 @@
 title: Reality
 created: 2023-09-24
-changed: 2026-12-13
+changed: 2026-12-16
 order: 0
 tags: [featured, new, index]
 images:
@@ -84,3 +84,4 @@ links:
       text: Human (Wikipedia)
 editors: [wolfspelz]
 showcaseMetrics: [Population, Kardashev, Techlevel, Domain, Reach, Planets, Species in Domain]
+calendar: { before: BCE, zero: false }                 # years after 0 stay plain

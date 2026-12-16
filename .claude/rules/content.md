@@ -120,6 +120,7 @@ changed: 2026-02-04
 tags: [index, featured]
 order: -1000                   # Negative = sort earlier
 showcaseMetrics: [Population, Planets, Kardashev]  # Metrics shown in tables
+calendar: { before: BBY, after: ABY, zero: true }  # Optional, see Calendar below
 icons: [https://...]
 images:
   - src: https://...           # Direct image URL
@@ -137,6 +138,16 @@ assessed: github_username      # Optional, who assessed the correctness (human n
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
+
+#### Calendar
+
+Dates (the civilization `date` and datapoints of metrics with `unit: Year`, e.g. Founding Date, FTL Date) are always stored as signed numbers in the universe's own year count: 19 BBY is `-19`, 2000 BCE is `-2000`, 1903 PD is `1903`. The optional `calendar` of the universe only names them on the site:
+
+- `before`: label of years below 0 (`BBY`, `BCE`): `-19` reads "19 BBY". Without it, years below 0 keep a minus and get the `after` label: `-141` reads "−141 PD".
+- `after`: label of year 0 and later (`ABY`, `PD`, `AT`). Leave it out to show plain numbers (Reality: "1850").
+- `zero`: whether a year 0 exists (BBY/ABY: `true`, BCE/CE: `false`). Default `true`. Informational, for durations across year 0.
+
+Only one calendar per universe, no calendar per civilization. Universes without a calendar show plain numbers. Calendars are not converted into each other, and different year lengths are ignored.
 
 ### Power (`data/universes/{Universe}/_powers/{PowerName}/info.yaml`)
 ```yaml

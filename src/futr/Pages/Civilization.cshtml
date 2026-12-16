@@ -74,7 +74,7 @@
                     <li><span class="no">Power</span><a href="@Ui.PowerUrl(civ.Power)">@civ.Power.Title</a></li>
                 }
                 @if (civ.Date != "") {
-                    <li><span class="no">Date</span><span title="@civ.Date">@ValueFormat.DateText(civ.Date)</span></li>
+                    <li><span class="no">Date</span><span title="@civ.Date">@ValueFormat.DateText(civ.Date, civ.Universe.Calendar)</span></li>
                 }
             </ul>
 
@@ -101,7 +101,7 @@
                     var numeric = ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(dp.Value, out _);
                     var tolerance = numeric ? ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max) : "";
                     var symbol = Symbols.ForValue(Model.App.Data, dp.Metric, dp.Value);
-                    <a class="row" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@ValueFormat.Hover(dp.Value, metric)">@ValueFormat.Display(dp.Value, metric) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
+                    <a class="row" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@ValueFormat.Hover(dp.Value, metric)">@ValueFormat.Display(dp.Value, metric, civ.Universe.Calendar) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
                 }
             </div>
         </section>
@@ -114,7 +114,7 @@
             </div>
             <div class="partlist">
                 @foreach (var dp in datapoints) {
-                    @await Html.PartialAsync("_Datapoint", new DatapointModel(dp, Model.App.Data.GetMetric(dp.Metric), no++))
+                    @await Html.PartialAsync("_Datapoint", new DatapointModel(dp, Model.App.Data.GetMetric(dp.Metric), no++, civ.Universe.Calendar))
                 }
             </div>
             <div class="table-foot"><span>@datapoints.Count of @metricCount metrics measured for this civilization</span><a href="@Ui.DataUrl(civ)">Propose a missing datapoint →</a></div>

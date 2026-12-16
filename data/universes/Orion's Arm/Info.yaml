@@ -1,5 +1,5 @@
 created: 2023-10-06
-changed: 2026-12-11
+changed: 2026-12-16
 tags: [featured, new, index]
 order: 0
 links:
@@ -85,3 +85,4 @@ images:
       legal: © Orion's Arm Universe Project
 editors: [wolfspelz]
 showcaseMetrics: [Population, Techlevel]
+calendar: { after: AT }                                 # After Tranquility, 1 AT = 1969 CE; earlier years read "−8 AT"

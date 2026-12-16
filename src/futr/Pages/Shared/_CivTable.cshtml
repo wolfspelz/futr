@@ -59,7 +59,7 @@
                             }
                         }
                         @if (civ.Year != long.MinValue) {
-                            <td data-label="Date" data-v="@civ.Year" title="@civ.Date">@ValueFormat.DateText(civ.Date)</td>
+                            <td data-label="Date" data-v="@civ.Year" title="@civ.Date">@ValueFormat.DateText(civ.Date, civ.Universe.Calendar)</td>
                         } else {
                             <td data-label="Date">@civ.Date</td>
                         }
@@ -68,7 +68,7 @@
                             if (datapoint == null || datapoint.Value == "") {
                                 <td class="na @(ValueFormat.IsNumeric(metric) ? null : "l")" data-label="@id">—</td>
                             } else if (ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(datapoint.Value, out var number)) {
-                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(datapoint.Value, metric)">@ValueFormat.Display(datapoint.Value, metric)</td>
+                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(datapoint.Value, metric)">@ValueFormat.Display(datapoint.Value, metric, civ.Universe.Calendar)</td>
                             } else {
                                 <td class="l txt" data-label="@id" title="@datapoint.Value">@datapoint.Value</td>
                             }

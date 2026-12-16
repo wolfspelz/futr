@@ -1,9 +1,10 @@
 title: Star Wars
 created: 2026-12-15
-changed: 2026-12-15
+changed: 2026-12-16
 tags: [index, new, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
+calendar: { before: BBY, after: ABY, zero: true }      # Before/After the Battle of Yavin, 0 BBY = 0 ABY
 links:
   - link: https://starwars.fandom.com/wiki/Main_Page
     text: "Wookieepedia (Star Wars Wiki)"

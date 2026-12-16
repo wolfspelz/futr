@@ -10,6 +10,7 @@ public static class ValueFormat
 {
     public const string ThinSpace = " ";
     public const string Minus = "−";
+    public const string NoBreakSpace = " ";
     private const string Superscripts = "⁰¹²³⁴⁵⁶⁷⁸⁹";
     private static readonly string[] Names = { "", "", "million", "billion", "trillion" };
 
@@ -79,15 +80,16 @@ public static class ValueFormat
         return sign + (digits == "1" ? "" : digits + " × ") + "10" + Superscript(exp);
     }
 
-    /// <summary>Readable value of a datapoint for a given metric. Text metrics and unparseable values come back unchanged.</summary>
-    public static string Display(string? raw, Metric? metric)
+    /// <summary>Readable value of a datapoint for a given metric. Text metrics and unparseable values come back unchanged.
+    /// Years (metrics with unit Year) are named in the calendar of the universe: "9991 BBY".</summary>
+    public static string Display(string? raw, Metric? metric, YearCalendar? calendar = null)
     {
         raw = (raw ?? "").Trim();
         if (!IsNumeric(metric) || !TryParse(raw, out var value)) {
             return raw;
         }
         if (IsYear(metric)) {
-            return (value < 0 ? Minus : "") + Math.Abs(value).ToString("0.###", CultureInfo.InvariantCulture);
+            return YearText(value, calendar);
         }
         var text = Readable(value);
         return IsPrefixUnit(metric) ? metric!.Unit + " " + text : text;
@@ -112,15 +114,30 @@ public static class ValueFormat
         return pattern.Replace("{name}", name).Replace("{value}", Display(raw, metric));
     }
 
-    /// <summary>Date of a civilization. Plain years stay as they are, "-1.2e6" becomes "−1.2 million", text like "1903 PD" is untouched.</summary>
-    public static string DateText(string? date)
+    /// <summary>Date of a civilization in the calendar of its universe. Plain years stay as they are, "-1.2e6" becomes "−1.2 million",
+    /// "-19" becomes "19 BBY" with a calendar that names years before 0 "BBY", text like "1903 PD" is untouched.</summary>
+    public static string DateText(string? date, YearCalendar? calendar = null)
     {
         date = (date ?? "").Trim();
         if (!TryParse(date, out var year) || date.Any(char.IsWhiteSpace)) {
             return date;
         }
+        return YearText(year, calendar);
+    }
+
+    /// <summary>A year in a calendar: "19 BBY", "5 ABY", "2000 BCE", "1903 PD". A calendar without a label for years before 0
+    /// writes them with a minus and the label of the later years: "−141 PD". Deep time reads "1.2 million BCE".</summary>
+    public static string YearText(double year, YearCalendar? calendar = null)
+    {
         var abs = Math.Abs(year);
-        return abs >= 1e5 ? Readable(year) : (year < 0 ? Minus : "") + abs.ToString("0.###", CultureInfo.InvariantCulture);
+        var number = abs >= 1e5 ? Readable(abs) : abs.ToString("0.###", CultureInfo.InvariantCulture);
+        var before = calendar?.Before ?? "";
+        var after = calendar?.After ?? "";
+        if (year < 0 && before != "") {
+            return number + NoBreakSpace + before;
+        }
+        var text = (year < 0 ? Minus : "") + number;
+        return after == "" ? text : text + NoBreakSpace + after;
     }
 
     /// <summary>Tolerance from min and max in the scale of the value: "+0.3 / −0.4". Empty if there is nothing to say.</summary>
