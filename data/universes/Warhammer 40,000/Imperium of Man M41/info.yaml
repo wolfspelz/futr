@@ -1,6 +1,6 @@
 title: Imperium of Man M41
 created: 2026-02-04
-changed: 2026-12-06
+changed: 2026-12-17
 order: 0
 date: 41000
 power: Imperium of Man
@@ -21,6 +21,13 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
+  - src: /universes/warhammer-40-000/artwork/mars-ecumenopolis-ring-of-iron.jpg
+    text: "Mars ecumenopolis, forge world with the Ring of Iron - illustration"
+    link: /universes/warhammer-40-000/artwork/mars-ecumenopolis-ring-of-iron.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Bearbeite die angehängte Mars-Illustration direkt. Bewahre das Querformat von etwa 4:3, die Perspektive, den rotgoldenen, fein gezeichneten, düsteren industriellen Science-Fiction-Stil und die Beleuchtung von links. Zoome heraus, bis der Durchmesser der Marskugel zwei Drittel der Bildhöhe beträgt. Oben und unten bleibt jeweils ein Sechstel des Bildes frei. Zeige den gesamten Ring in seiner bisherigen schrägen Umlaufbahn mit der vorderen Kante unten im Bild. Mach seine metallenen Träger etwas schlanker und halbiere zusätzlich zur Verkleinerung des Gesamtmotivs die Höhe aller senkrechten Türme, Masten und Spitzen am Ring. Erhalte die filigranen Streben und Dockanlagen. Baue die vorhandenen radialen Stadtzentren auf der Marsoberfläche zu einer zusammenhängenden Ökumenopolis aus. Dichte, maßstäblich winzige Stadtviertel, monumentale kreisförmige Industriezentren und verzweigte Verkehrsachsen folgen der Planetenkrümmung. Lass rostorange Marslandschaft dazwischen sichtbar. Auf der dunklen rechten Halbkugel zeichnen feine bernsteinfarbene Lichter einzelne Stadtviertel und Verbindungen nach. Erhalte die tiefen Schatten, das dezente Koordinatengitter und die roten grafischen Elemente der Vorlage am Rand. Ergänze im erweiterten schwarzen Weltraum hinter dem Planeten einige verstreute, feine Sterne unterschiedlicher Helligkeit. Keine Schrift oder neuen Symbole, keine zusätzlichen Himmelskörper oder Schiffe."
   - src: /universes/warhammer-40-000/artwork/iom-high-society.jpg
     text: "Hive city upper levels, high society"
     link: /universes/warhammer-40-000/artwork/iom-high-society.jpg
@@ -49,9 +56,9 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /universes/warhammer-40-000/artwork/iom-tank-factory.jpg
-    text: "Forge world tank factory"
-    link: /universes/warhammer-40-000/artwork/iom-tank-factory.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-harvesters-golden-fields.jpg
+    text: "Harvesters in the golden fields of an agri world"
+    link: /universes/warhammer-40-000/artwork/iom-harvesters-golden-fields.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -70,9 +77,9 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
-  - src: /universes/warhammer-40-000/artwork/iom-harvesters-golden-fields.jpg
-    text: "Harvesters in the golden fields of an agri world"
-    link: /universes/warhammer-40-000/artwork/iom-harvesters-golden-fields.jpg
+  - src: /universes/warhammer-40-000/artwork/iom-tank-factory.jpg
+    text: "Forge world tank factory"
+    link: /universes/warhammer-40-000/artwork/iom-tank-factory.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
