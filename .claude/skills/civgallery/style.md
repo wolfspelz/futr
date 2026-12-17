@@ -49,11 +49,11 @@ Die Beispiele sind Prüffragen. Wähle die sichtbare Lösung passend zur jeweili
 | Politik, Religion, Kunst und Freizeit | Wie wirken sich Zugang, Übersetzung, Teilnahme über Distanz oder die Erhaltung alter Werke auf das Geschehen aus? |
 | Industrie, Bergbau und Raumfahrt | Woran erkennt man, wie ein Werkstück bewegt, stabilisiert, bearbeitet und gekühlt wird? |
 
-## Bildstil · Varianten A und B
+## Bildstil · Varianten A, B und C
 
 ### Gemeinsame fotografische Grundlage
 
-Gestalte beide Stile wie professionell entwickelte, fotorealistische RAW-Aufnahmen. Stimme Weißabgleich, Schatten und Reflexionen auf die tatsächlichen Lichtquellen ab. Bewahre natürliche Hauttöne, feine Oberflächenstrukturen, plausible Tiefenschärfe und Zeichnung in hellen Flächen. Vermeide pauschale Entsättigung, einen durchgehenden Braun- oder Gelbstich, übersteuerte Farben und künstliche HDR-Effekte. Beachte für beide Stile die belegten Farben, die Atmosphäre des Ortes und alle Vorgaben zu Tageszeit, Wetter und Epoche.
+Gestalte alle drei Stile wie professionell entwickelte, fotorealistische RAW-Aufnahmen. Stimme Weißabgleich, Schatten und Reflexionen auf die tatsächlichen Lichtquellen ab. Bewahre natürliche Hauttöne, feine Oberflächenstrukturen, plausible Tiefenschärfe und Zeichnung in hellen Flächen. Vermeide pauschale Entsättigung, einen durchgehenden Braun- oder Gelbstich, übersteuerte Farben und künstliche HDR-Effekte. Beachte für alle Stile die belegten Farben, die Atmosphäre des Ortes und alle Vorgaben zu Tageszeit, Wetter und Epoche.
 
 ### Variante A – Natürlich brillant
 
@@ -65,9 +65,23 @@ Wähle A, wenn die Wirkung des Bildes von feinen Lichtunterschieden, einer beson
 
 Wähle B, wenn deutliche Farbkontraste den Ort, die Tätigkeit oder die kulturelle Identität auf den ersten Blick verständlich machen. Gestalte die gesamte Szene mit satten, klar unterscheidbaren Farben, hellen Mitteltönen und tiefen Schatten mit erkennbaren Farbnuancen. Nutze bei freier Wahl Licht und Wetter, die diese Wirkung unterstützen. Verteile warme und kühle Farbtöne über große Flächen in Vordergrund, Mittelgrund und Hintergrund. Ergänze funktionale oder kulturell begründete Akzente, etwa an Arbeitskleidung, Anlagen oder Wegweisern. Auch in Innenräumen und bei bedecktem Himmel kann B durch die Materialfarben wirken.
 
+### Variante C – Gebraucht
+
+Wähle C, wenn die Szene davon lebt, dass ihre Welt seit Langem in Betrieb ist: Arbeitsplätze, Werften, Häfen, Frachtdecks, alte Stationen, Kolonien, dicht bewohnte Viertel, Fahrzeuge und Schiffe im Dienst. Alles wirkt benutzt und nicht mehr neu. Es ist nicht kaputt und nicht verwahrlost, aber auch nicht neu und nicht glänzend.
+
+- **Abnutzung durch Gebrauch:** abgeriebene Stellen dort, wo Hände, Füße, Werkzeug und Lasten hinkommen: Griffe, Kanten, Trittflächen, Schleusenrahmen, Bedienflächen. Lack ist stellenweise durchgescheuert, Böden haben Laufspuren.
+- **Schmutz mit Maß:** Dreck, der nicht beseitigt wurde, liegt in Ecken, Fugen und am Fuß von Wänden, auch wo Roboter reinigen, weil der Besen nicht ganz in die Ecken kommt. Unter Geräten und Anlagen liegt etwas Schmutz und Abfall, hier und da ein vergessenes Teil. Die freien Flächen sind benutzt, aber nicht verdreckt. Übertreibe es nicht: Das Bild darf nicht insgesamt schmutzig wirken.
+- **Patina:** Stahlplatten und andere Flächen zeigen stellenweise Patina, Anlauffarben, Wasserränder oder verblasste Farbe.
+- **Reparaturen und Nachrüstungen:** gelegentlich ein Flicken, eine aufgeschweißte Stahlplatte über einer alten Stelle, ein Ersatzteil in etwas anderem Farbton. Hier und da ein nachträglich angebautes Teil, das vorher nicht da war, oder eine Leitung, die außen verlegt wurde.
+- **Kleine Fehler:** eine Verkleidung sitzt nicht ganz bündig, eine Leuchte ist ausgefallen, eine Beschriftung ist abgegriffen. Alles funktioniert und wird benutzt.
+
+Die Fotografie ist die von A: matte Oberflächen, matte Böden ohne Spiegelung, kein Glanz, keine Leuchtkanten, wenige erkennbare Lichtquellen, natürliche Farben. Für Holodisplays und Energiefelder gilt dasselbe wie bei A. Die Abnutzung zeigt, dass die Technik gebraucht wird. Sie macht die Technik nicht älter: Techlevel, Formensprache und Modernität bleiben die der Welt. Neu wirkende Einzelteile dürfen vorkommen, wo sie gerade ersetzt wurden.
+
+**Die Abnutzung liegt auf moderner Technik.** C zeigt keine alte Technik und keine heutige Industrie. Kein Rost als Flächenfarbe: Rost erscheint höchstens als kleine Spur an einer Kante oder Naht, sonst zeigen sich Alter und Gebrauch durch Abrieb, matte Stellen, Schlieren, Anlauffarben und verblasste Beschichtung. Keine Gittermasten, Fachwerkgerüste, Antennenwälder, Rohrbündel, Schläuche, Kabeltrommeln, Leitern oder Geländer heutiger Bauart. Nachgerüstete Teile und außen verlegte Leitungen haben die Formensprache der Welt: geschlossene, glatte Baugruppen und flache Leitungskanäle. Roboter und Geräte bleiben moderne Maschinen mit abgenutztem Gehäuse und werden nicht zu Blechrobotern.
+
 ### Dasselbe Motiv, unterschiedliche Bildaussagen
 
-Die Spalten zeigen mögliche Entscheidungen für unterschiedliche Situationen. Wähle je Motiv die zur Aufgabe passende Ausführung.
+Die Spalten zeigen mögliche Entscheidungen für unterschiedliche Situationen. Wähle je Motiv die zur Aufgabe passende Ausführung. Für C gibt es keine eigene Spalte: C nimmt die Lichtstimmung von A und zeigt denselben Ort nach Jahren im Betrieb.
 
 | Motiv | A – Natürlich brillant | B – Kräftige Reportage |
 | --- | --- | --- |
