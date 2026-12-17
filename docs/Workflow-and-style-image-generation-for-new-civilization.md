@@ -1,4 +1,23 @@
-# FUTR-Bildworkflow · v6.3
+# FUTR-Bildworkflow · v6.4
+
+## Leitbild · Science-Fiction, grandiose Bilder, Wiedererkennung
+
+**FUTR ist ein Science-Fiction-Projekt. Dieses Leitbild gilt für jedes Motiv, jede Variante und jede Überarbeitung und hat Vorrang vor allen folgenden Abschnitten.**
+
+1. **Die Welt des Universums und die eingestellte Zeit bestimmen das Bild.** Jedes Bild zeigt die Zivilisation so, wie sie in ihrem Universum und in ihrem Jahr aussieht. In den meisten Fällen ist das eine futuristische, fantastische Welt. **Falsch ist das 20. oder 21. Jahrhundert der Erde mit Alien-Figuren:** heutige Straßen, Büros, Küchen, Fabriken, Fahrzeuge oder Kleidung, in die fremde Wesen oder ein Raumschiff gesetzt wurden. Architektur, Technik, Verkehr, Kleidung, Landschaft und Himmel gehören zur dargestellten Welt. Liegt die eingestellte Zeit in der Vergangenheit oder vor der Raumfahrt, gilt dasselbe: Das Bild zeigt genau diese Epoche dieser Kultur und keine irdische Gegenwart.
+2. **Grandiose Bilder.** Die Bilder sollen staunen lassen: gewaltige Maßstäbe, weite Räume, fremde Himmel, Megastrukturen, Flotten, Städte und Landschaften, die es auf der Erde nicht gibt. Auch eine Alltagsszene steht in einer solchen Welt und zeigt sie im Hintergrund, im Fenster oder im Maßstab des Raums. Der Reportagestil beschreibt die fotografische Ausführung (Licht, Material, Glaubwürdigkeit). Er ist kein Auftrag zu unscheinbaren oder alltäglich-irdischen Motiven.
+3. **Wiedererkennung ist sehr wichtig.** Wer das Universum aus Filmen, Serien, Büchern, Spielen oder Comics kennt, soll es im Bild sofort wiedererkennen. Zeige deshalb die bekannten Motive des Universums: Schiffe und Schiffsklassen mit ihrer Silhouette, Stationen, Orte, Planeten, Bauwerke, Spezies, Uniformen und Kleidung, Farbwelt, Formensprache und typische Technik. Ein generisches Science-Fiction-Bild, das zu jedem beliebigen Universum passen würde, verfehlt das Ziel, auch wenn es technisch gelungen ist.
+
+4. **Figuren entsprechen den Originalwerken.** Jede erkennbare Figur muss so aussehen wie ihre Spezies oder ihr Volk im Originalwerk: Körperform und Proportionen, Physiognomie (Kopfform, Gesichtszüge, Stirn, Ohren, Augen, Haut- oder Fellfarbe, Zeichnungen, Gliedmaßen), Haartracht und Bart, Kleidung, Mode, Uniformen, Schmuck und Rangabzeichen, passend zur eingestellten Zeit. Besucher sollen die Figuren als die Wesen aus dem jeweiligen Universum wahrnehmen und nicht als schlechte Nachahmung. **Bei Alien-Figuren ist diese Qualitätskontrolle besonders wichtig.** Wer Science-Fiction und Fantasy kennt, kennt Aussehen, Mode, Haartracht und Physiognomie der Figuren oft sehr genau und legt großen Wert darauf, dass sie seinen Kenntnissen und Erwartungen entsprechen. Schon ein falsches Merkmal (falsche Stirnform, falsche Frisur, falsche Hautfarbe, falsche Tracht) entwertet das ganze Bild. Dasselbe gilt für Maschinenwesen, Roboter und die Menschen des jeweiligen Universums.
+
+### Vier Prüffragen für jedes Motiv
+
+- **Welt und Zeit:** Könnte die Szene nach Entfernen der fremden Wesen auf der Erde des 20. oder 21. Jahrhunderts spielen? Dann ist der Entwurf zu verwerfen.
+- **Wirkung:** Was an diesem Bild ist grandios? Lässt es sich nicht benennen, fehlen Maßstab, Schauplatz oder Blickwinkel.
+- **Wiedererkennung:** Woran erkennt ein Kenner das Universum, ohne Bildunterschrift und ohne Schriftzug oder Logo? Nenne mindestens ein konkretes bekanntes Motiv je Bild und halte es in der Motivliste fest.
+- **Figuren:** Entspricht jede erkennbare Figur ihrer Spezies im Originalwerk? Prüfe jede Figur einzeln, auch im Mittel- und Hintergrund, gegen die Figurenreferenz aus der Recherche: Körperform, Physiognomie, Haartracht, Kleidung und Mode. Würde ein Kenner die Figur ohne Zögern als Angehörigen dieser Spezies erkennen? Weicht eine Figur ab, wird das Bild korrigiert oder neu erzeugt.
+
+Die Wiedererkennung entsteht durch Motive, Formen und Farben der Vorlage, nicht durch Beschriftungen (siehe Abschnitt zu Beschriftungen und Hoheitszeichen). Bekannte Motive müssen zur eingestellten Zeit passen: kein Schiff, kein Bauwerk und keine Uniform aus einer anderen Epoche des Universums.
 
 ## Startauftrag
 
@@ -23,6 +42,10 @@ Jeder Schritt wird erst dann ausgeführt, wenn der Nutzer ihn ausdrücklich star
 ## Recherche zum Universum und zur Zivilisation
 
 Lies die zugehörigen Universe-, Power- und Civilization-Einträge auf https://www.futr.space/. Ordne die Civilization zeitlich und politisch ein. Recherchiere Bevölkerung, Kultur, Alltag, Berufe, Technik, Flotte, Industrie und vorhandene Raumstationen. Ermittle anhand möglichst offizieller Quellen, welche Symbole, Schiffstypen, Bauwerke, Orte und Ereignisse für diese Epoche belegt sind. Fasse die für die Bildauswahl wichtigen Befunde kurz auf Deutsch zusammen und verlinke die Quellen.
+
+**Erstelle dabei eine Liste der Wiedererkennungsmotive.** Sammle, was Kenner mit diesem Universum und dieser Epoche verbinden: bekannte Schiffe und Schiffsklassen, Stationen, Orte, Planeten, Bauwerke, Spezies, Uniformen, Farbwelt, Formensprache, typische Technik und berühmte Ereignisse. Vermerke je Eintrag die Quelle und ob er zur eingestellten Zeit passt. Diese Liste ist die Grundlage aller drei Motivlisten (siehe Leitbild).
+
+**Erstelle außerdem eine Figurenreferenz für jede Spezies und jedes Volk, das in den Bildern vorkommen kann.** Beschreibe anhand der Originalwerke und möglichst offizieller Quellen: Körperbau und Proportionen, Physiognomie mit allen unterscheidenden Merkmalen, Haut-, Fell- oder Oberflächenfarbe, Haartracht und Bart, Kleidung, Mode, Uniformen, Schmuck und Rangabzeichen. Halte Unterschiede nach Geschlecht, Alter, Stand, Beruf und Epoche fest, soweit sie belegt sind, und vermerke, welche Darstellung zur eingestellten Zeit gilt, wenn sich das Aussehen einer Spezies zwischen Werken oder Epochen unterscheidet. Bitte den Nutzer um Bildvorlagen, wenn die Beschreibung allein nicht ausreicht. Die Figurenreferenz wird in jeden Einzelprompt mit Figuren übernommen.
 
 ## Verbindliche Techlevel-Prüfung für alle drei Bildserien
 
@@ -58,13 +81,15 @@ Die Beispiele sind Prüffragen. Wähle die sichtbare Lösung passend zur jeweili
 
 ### Dokumentation und wiederholte Korrektur
 
-Halte zu jeder Motiv-ID in der Motivliste kurz fest, welches Techlevel und welche Epoche gelten, was belegt oder rekonstruiert ist, wie die Tätigkeit funktioniert und woran man das im Bild erkennt. Prüfe alle Entwürfe vor der jeweiligen Produktion. Ersetze unpassende Ideen und übernimm die konkrete Lösung sowie die Ausschlüsse in den Einzelprompt.
+Halte zu jeder Motiv-ID in der Motivliste kurz fest, welches Techlevel und welche Epoche gelten, was belegt oder rekonstruiert ist, wie die Tätigkeit funktioniert und woran man das im Bild erkennt. Halte außerdem die Antworten auf die vier Prüffragen des Leitbilds fest: Welt und Zeit, grandiose Wirkung, das konkrete Wiedererkennungsmotiv und die vorkommenden Spezies mit ihrer Figurenreferenz. Prüfe alle Entwürfe vor der jeweiligen Produktion. Ersetze unpassende Ideen und übernimm die konkrete Lösung sowie die Ausschlüsse in den Einzelprompt.
 
-Prüfe jede erzeugte Fassung in voller Größe und in kleiner Webansicht einschließlich der Bildränder. Vergleiche das sichtbare Ergebnis mit den sechs Kriterien. **Bei einer Abweichung ändere den Entwurf oder das Bild gezielt und wiederhole die vollständige Prüfung.** Dokumentiere Vorlage, Änderung, Ergebnis und offene Punkte im Katalog. Nur eine bestandene Fassung zählt als fertiges Motiv. Bleibt ein Problem nach wiederholten Versuchen bestehen, kennzeichne den Stand und die Lücke ausdrücklich.
+Prüfe jede erzeugte Fassung in voller Größe und in kleiner Webansicht einschließlich der Bildränder. Vergleiche das sichtbare Ergebnis mit den sechs Kriterien und den vier Prüffragen des Leitbilds. **Bei einer Abweichung ändere den Entwurf oder das Bild gezielt und wiederhole die vollständige Prüfung.** Dokumentiere Vorlage, Änderung, Ergebnis und offene Punkte im Katalog. Nur eine bestandene Fassung zählt als fertiges Motiv. Bleibt ein Problem nach wiederholten Versuchen bestehen, kennzeichne den Stand und die Lücke ausdrücklich.
 
 ## Serie 1 · Zehn typische Szenenbilder
 
 Prüfe besonders die Technik gewöhnlicher Haushalte, Berufe und öffentlicher Dienste. Zeige, wie sie Zeitaufwand, Handgriffe und Wege verändert.
+
+„Typisch" heißt typisch für dieses Universum, nicht alltäglich im irdischen Sinn. Auch jedes Szenenbild braucht ein Wiedererkennungsmotiv und einen Schauplatz, der die fantastische Welt zeigt (siehe Leitbild).
 
 Zeige, wie die Bevölkerung lebt und arbeitet und woran man ihre Zivilisation erkennt. Stelle weite Ansichten von Siedlungen, Landschaften, Flotte und Industrie in den Mittelpunkt. Besitzt die Civilization Raumstationen, zeige mindestens eine im räumlichen Zusammenhang, etwa über ihrer Heimatwelt oder beim Andocken. Bei einer Kultur ohne Raumfahrt können ein Hafen, Handelswege oder ein Großbauwerk ihre Reichweite sichtbar machen. Nutze nur wenige Nahaufnahmen von Menschen oder anderen Wesen, bevorzugt für eine aussagekräftige Geste im Alltag oder einen charakteristischen Arbeitsschritt.
 
@@ -142,6 +167,8 @@ Die eigentliche Produktion beginnt immer erst nach einer klaren Nutzerfreigabe. 
 ## Bilderstellung und Prüfung
 
 - Wende die verbindliche Techlevel-Prüfung vor und nach jeder Generierung der Serien 1 bis 3 an. Prüfe bei Korrekturen auch bereits stimmige Details erneut.
+- Wende ebenso die vier Prüffragen des Leitbilds vor und nach jeder Generierung an. Ein Bild, das wie die Erde des 20. oder 21. Jahrhunderts mit fremden Figuren wirkt, das keine grandiose Wirkung hat, in dem ein Kenner das Universum nicht wiedererkennt oder in dem eine Figur nicht ihrer Spezies im Originalwerk entspricht, zählt nicht als fertiges Motiv. Nimm das Wiedererkennungsmotiv, die Merkmale der Welt und die Figurenreferenz ausdrücklich in jeden Einzelprompt auf.
+- **Figurenkontrolle nach jeder Generierung.** Vergrößere jede erkennbare Figur und vergleiche sie Merkmal für Merkmal mit der Figurenreferenz: Körperform, Physiognomie, Haut- oder Fellfarbe, Haartracht, Kleidung, Mode und Abzeichen. Prüfe besonders die Alien-Figuren und auch kleine Figuren im Hintergrund. Typische Fehler sind menschliche Gesichter mit aufgesetzten Merkmalen, fehlende oder falsch geformte Kennzeichen der Spezies, irdische Frisuren und Alltagskleidung der Gegenwart. Dokumentiere das Ergebnis je Fassung im Katalog.
 
 - Generiere die Motive der jeweils freigegebenen Serie einzeln in 16:9. Schritt 1 umfasst zehn typische Szenenbilder, Schritt 2 umfasst zehn ikonische Motive und Schritt 3 umfasst zehn Industrie- und Raumfahrtmotive. Gestalte alle Bilder wie glaubwürdige Reportagefotografien im jeweils gewählten Stil **A – Natürlich brillant** oder **B – Kräftige Reportage** mit der für das Motiv geplanten Farbgebung, plausibler Beleuchtung, realistischen Materialien und dezenten Gebrauchsspuren.
 - Verwende hochgeladene Vorlagen für wiederkehrende Schiffe, Bauwerke und Figuren. Übernimm Silhouette, Proportionen und charakteristische Details auch beim Wechsel der Perspektive. Beachte ausdrücklich gewünschte Merkmale bei jeder erkennbaren Figur der betreffenden Spezies.
