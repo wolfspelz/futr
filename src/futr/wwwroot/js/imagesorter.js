@@ -146,7 +146,7 @@
     }
     function dragEnd() {
         dragging = false;
-        root.classList.remove('copy-mode');
+        root.classList.remove('copy-mode', 'from-unused');
         closeTemp(null);
         if (flashArea) {
             const a = flashArea;
@@ -178,6 +178,7 @@
             revertOnSpill: true,
             onStart: () => {
                 dragStart();
+                root.classList.toggle('from-unused', grid === unused);
                 // Copy mode from the start: the original stays, so no reordering in its own area
                 if (startCtrl && grid !== unused) sortable.option('sort', false);
             },
@@ -206,6 +207,76 @@
             onUpdate: e => { e.item.classList.add('changed'); refresh(); },
             onRemove: () => refresh(),
         });
+    });
+
+    // Trash can: only images of Unbenutzt that are unused in the saved data can be dropped here.
+    // The tile goes back to Unbenutzt at once; it only disappears after the dialog and the server confirmed.
+    const unusedArea = document.getElementById('isort-unused');
+    const savedUnused = new Set(order(unused));
+    const dialog = document.getElementById('isort-delete-dialog');
+    const deleteOk = document.getElementById('isort-delete-ok');
+    let deleteTile = null;
+
+    function askDelete(tile) {
+        const src = tile.dataset.src;
+        const local = src.startsWith(root.dataset.artworkUrl) || src.startsWith('/proxy/');
+        deleteTile = tile;
+        document.getElementById('isort-delete-img').src = tile.querySelector('img').src;
+        document.getElementById('isort-delete-cap').textContent = tile.title;
+        document.getElementById('isort-delete-src').textContent = src;
+        document.getElementById('isort-delete-warn').textContent = local
+            ? 'Die Bilddatei und die Metadaten in unused.yaml werden gelöscht.'
+            : 'Externes Bild: nur die Metadaten in unused.yaml werden gelöscht.';
+        deleteOk.disabled = false;
+        dialog.showModal();
+        document.getElementById('isort-delete-cancel').focus();
+    }
+
+    document.getElementById('isort-delete-cancel').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => { deleteTile = null; });
+
+    deleteOk.addEventListener('click', async () => {
+        const tile = deleteTile;
+        if (!tile) return;
+        const src = tile.dataset.src;
+        deleteOk.disabled = true;
+        try {
+            const token = root.querySelector('input[name="__RequestVerificationToken"]').value;
+            const response = await fetch(root.dataset.deleteUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'RequestVerificationToken': token },
+                body: JSON.stringify({ version: root.dataset.version, src: src }),
+            });
+            const data = await response.json().catch(() => ({ ok: false, error: 'HTTP ' + response.status }));
+            if (!data.ok) throw new Error(data.error || 'Fehler beim Löschen');
+            // Other unsaved changes stay valid: only unused.yaml and the image file changed
+            root.dataset.version = data.version;
+            savedUnused.delete(src);
+            initial.set(unusedArea, initial.get(unusedArea).split('\n').filter(s => s !== src).join('\n'));
+            tile.remove();
+            const lines = data.deleted.map(f => 'Datei gelöscht: ' + f).concat(data.changed.map(f => 'Geändert: ' + f));
+            showResult('Gelöscht: ' + src + (lines.length ? '\n' + lines.join('\n') : ''), false);
+        } catch (err) {
+            showResult(err.message, true);
+        }
+        dialog.close();
+        refresh();
+    });
+
+    Sortable.create(document.getElementById('isort-trash-drop'), {
+        group: { name: 'images', pull: false, put: (to, from) => from.el === unused },
+        sort: false,
+        animation: 0,
+        onAdd: e => {
+            const tile = e.item;
+            unused.insertBefore(tile, unused.children[e.oldIndex] || null);
+            refresh();
+            if (savedUnused.has(tile.dataset.src)) {
+                askDelete(tile);
+            } else {
+                showResult('Dieses Bild ist erst nach dem Speichern unbenutzt. Erst speichern, dann löschen:\n' + tile.dataset.src, true);
+            }
+        },
     });
 
     discardBtn.addEventListener('click', () => {

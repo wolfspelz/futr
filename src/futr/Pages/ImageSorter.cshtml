@@ -113,6 +113,27 @@
         .isort-unused .isort-grid:empty::after { content: "Hierher ziehen = aus dem Bereich entfernen. Von hier in einen Bereich ziehen = wieder verwenden"; min-height: 50px; }
         .isort-unused .isort-grid > .isort-tile:first-child { border: 1px solid var(--ink-faint); padding: 3px; box-shadow: none; }
         .isort-unused .isort-grid > .isort-tile:first-child .isort-main { display: none; }
+        .isort-trash { flex: 0 0 auto; position: relative; display: flex; gap: 8px; align-items: center; min-height: 64px; margin-top: 10px; padding: 8px 10px; border: 1px dashed var(--ink-dim); background: var(--paper-deep); color: var(--ink-dim); }
+        .isort-trash-icon { flex: 0 0 auto; }
+        .isort-trash-label { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; }
+        .isort-trash-label span { letter-spacing: 0; text-transform: none; color: var(--ink-faint); }
+        .isort-trash-drop { position: absolute; inset: 0; display: flex; align-items: center; justify-content: flex-end; padding: 4px 8px; }
+        .isort-trash-drop .isort-tile { width: 62px; cursor: default; border-color: var(--red-stamp); opacity: 1; }
+        .isort-trash-drop .isort-tile .isort-cap, .isort-trash-drop .isort-tile .isort-main { display: none; }
+        .isort.from-unused .isort-trash { border-color: var(--red-stamp); color: var(--red-stamp); }
+        .isort-trash:has(.isort-tile) { border-style: solid; border-color: var(--red-stamp); color: var(--red-stamp); outline: 2px solid var(--red-stamp); outline-offset: -3px; }
+        .isort-dialog { width: min(440px, calc(100vw - 32px)); box-sizing: border-box; background: var(--paper-raised); color: var(--ink); border: 1px solid var(--red-stamp); padding: 16px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6); }
+        .isort-dialog::backdrop { background: rgba(0, 0, 0, .55); }
+        .isort-dialog h2 { font-size: 1rem; font-weight: 600; margin: 0 0 10px; }
+        .isort-dialog img { display: block; width: 100%; max-height: 40vh; object-fit: contain; background: var(--paper); border: 1px solid var(--ink-faint); }
+        .isort-dialog p { margin: 8px 0 0; font-size: 0.8rem; line-height: 1.35; }
+        .isort-dialog-cap:empty { display: none; }
+        .isort-dialog-src { font-family: var(--font-mono); font-size: 0.68rem !important; color: var(--ink-dim); overflow-wrap: anywhere; }
+        .isort-dialog-warn { color: var(--red-stamp); }
+        .isort-dialog-buttons { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; }
+        .isort-danger { border-color: var(--red-stamp); color: var(--red-stamp); }
+        .isort-danger:hover { background: var(--red-stamp); border-color: var(--red-stamp); color: var(--paper-deep); }
+        .isort-dialog .btn:disabled { opacity: .35; cursor: default; }
         .isort-list a { display: block; padding: 4px 0; }
         .isort-detail { position: fixed; z-index: 50; box-sizing: border-box; width: 50vw; cursor: zoom-out; background: var(--paper-raised); border: 1px solid var(--cyan); padding: 4px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6); }
         .isort-detail img { display: block; width: 100%; max-height: 85vh; object-fit: contain; background: var(--paper); }
@@ -146,7 +167,9 @@
 
     <div class="isort" id="isort"
          data-version="@Model.Version"
-         data-save-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Save">
+         data-save-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Save"
+         data-delete-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Delete"
+         data-artwork-url="@FutrData.ArtworkUrl(universe)">
         @Html.AntiForgeryToken()
         <div class="isort-bar">
             <h1>Image Sorter <span class="dim">· @universe.Title</span></h1>
@@ -160,6 +183,7 @@
             <span><b>Klick</b> zeigt das Bild groß</span>
             <span><b>Erstes Bild</b> = Main</span>
             <span><b>Unbenutzt</b>: herausziehen = wieder verwenden</span>
+            <span><b>Papierkorb</b>: aus Unbenutzt hineinziehen = Datei und Metadaten löschen</span>
             <span><b>Auf eingeklappte Titelzeile ziehen</b> klappt vorübergehend auf</span>
             <span><span style="color:var(--pencil)">●</span> geändert</span>
         </div>
@@ -168,6 +192,13 @@
         <div class="isort-cols">
         <aside class="isort-side">
             @{ RenderArea(Model.Unused!, false); }
+            <div class="isort-trash" id="isort-trash" title="Bild aus Unbenutzt hierher ziehen: Datei und Metadaten löschen">
+                <svg class="isort-trash-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6" />
+                </svg>
+                <span class="isort-trash-label">Papierkorb<br /><span>löscht Datei und Metadaten</span></span>
+                <div class="isort-trash-drop" id="isort-trash-drop"></div>
+            </div>
         </aside>
         <div class="isort-content">
         @{ RenderArea(areas[ImageSorter.UniverseKey], false); }
@@ -196,6 +227,18 @@
         }
         </div>
         </div>
+
+        <dialog class="isort-dialog" id="isort-delete-dialog" aria-labelledby="isort-delete-title">
+            <h2 id="isort-delete-title">Bild wirklich löschen?</h2>
+            <img id="isort-delete-img" src="" alt="" />
+            <p class="isort-dialog-cap" id="isort-delete-cap"></p>
+            <p class="isort-dialog-src" id="isort-delete-src"></p>
+            <p class="isort-dialog-warn" id="isort-delete-warn"></p>
+            <div class="isort-dialog-buttons">
+                <button class="btn" type="button" id="isort-delete-cancel">Abbrechen</button>
+                <button class="btn isort-danger" type="button" id="isort-delete-ok">Löschen</button>
+            </div>
+        </dialog>
     </div>
 
 }

@@ -307,6 +307,118 @@ public class ImageSorter
         }
     }
 
+    public class DeleteResult
+    {
+        public string Error = "";
+        public bool Conflict;
+        public List<string> Changed = new();
+        public List<string> Deleted = new();
+        public string Version = "";
+    }
+
+    /// <summary>
+    /// Deletes an image of the Unbenutzt area for good: its entry in unused.yaml and its file (own artwork or proxy copy).
+    /// Images that an area or any other file in /data still uses are refused.
+    /// </summary>
+    public DeleteResult Delete(string version, string src, string today)
+    {
+        lock (SaveLock) {
+            var result = new DeleteResult();
+            if (version != Version()) {
+                result.Conflict = true;
+                result.Error = "Die Daten wurden seit dem Laden geändert. Bitte Seite neu laden.";
+                return result;
+            }
+
+            var sections = GetAreas().ToDictionary(a => a.Key, a => ImageYaml.Parse(ReadFile(a.File)));
+            var unusedText = ReadFile(UnusedFile);
+            var unusedSection = ImageYaml.Parse(unusedText);
+            if (string.IsNullOrEmpty(src) || !UnusedBlocks(sections, unusedSection, UsedElsewhere()).Any(b => b.Src == src)) {
+                result.Error = $"Nur unbenutzte Bilder können gelöscht werden. Erst speichern, dann löschen: {src}";
+                return result;
+            }
+            var reference = FindReference(src);
+            if (reference != "") {
+                result.Error = $"Bild wird noch verwendet in {reference}: {src}";
+                return result;
+            }
+
+            var file = LocalFile(src);
+            if (file != "" && System.IO.File.Exists(file)) {
+                System.IO.File.Delete(file);
+                result.Deleted.Add(RepoPath(file));
+                RemoveEmptyFolders(Path.GetDirectoryName(file) ?? "", ProxyFolder);
+            }
+
+            if (unusedSection.Blocks.Any(b => b.Src == src)) {
+                var rest = unusedSection.Blocks.Where(b => b.Src != "" && b.Src != src).ToList();
+                var newUnused = ImageYaml.SetImages(unusedText, rest, today, firstIsMain: false, keepEmpty: true);
+                if (newUnused != unusedText) {
+                    System.IO.File.WriteAllText(UnusedFile, newUnused, new UTF8Encoding(false));
+                    result.Changed.Add(RepoPath(UnusedFile));
+                }
+            }
+            result.Version = Version();
+            return result;
+        }
+    }
+
+    private string ProxyFolder => Path.Combine(_data.FolderPath, "proxy");
+
+    // The file behind an image of this universe: own artwork or proxy copy. "" for external URLs and for paths that leave their folder.
+    private string LocalFile(string src)
+    {
+        const string proxyUrl = "/proxy/";
+        string folder, relative;
+        if (IsOwnArtwork(src)) {
+            folder = ArtworkFolder;
+            relative = src[ArtworkUrl.Length..];
+        } else if (src.StartsWith(proxyUrl, StringComparison.OrdinalIgnoreCase)) {
+            folder = ProxyFolder;
+            relative = src[proxyUrl.Length..];
+        } else {
+            return "";
+        }
+        var root = Path.GetFullPath(folder) + Path.DirectorySeparatorChar;
+        var file = Path.GetFullPath(Path.Combine(folder, relative.Replace('/', Path.DirectorySeparatorChar)));
+        return file.StartsWith(root, StringComparison.OrdinalIgnoreCase) ? file : "";
+    }
+
+    // First yaml or markdown file of the universes that still mentions the image, e.g. a readme or another unused.yaml. "" if none.
+    private string FindReference(string src)
+    {
+        var universes = Path.Combine(_data.FolderPath, _data.UniversesSubfolder);
+        if (!Directory.Exists(universes)) {
+            return "";
+        }
+        var own = Path.GetFullPath(UnusedFile);
+        foreach (var file in Directory.EnumerateFiles(universes, "*", SearchOption.AllDirectories)) {
+            var extension = Path.GetExtension(file).ToLowerInvariant();
+            if (extension != ".yaml" && extension != ".yml" && extension != ".md") {
+                continue;
+            }
+            if (string.Equals(Path.GetFullPath(file), own, StringComparison.OrdinalIgnoreCase)) {
+                continue;
+            }
+            if (System.IO.File.ReadAllText(file).Contains(src, StringComparison.Ordinal)) {
+                return RepoPath(file);
+            }
+        }
+        return "";
+    }
+
+    // Removes the folder and its parents while they are empty, below the given root only (the proxy mirrors the URL path)
+    private static void RemoveEmptyFolders(string folder, string root)
+    {
+        var stop = Path.GetFullPath(root);
+        var current = Path.GetFullPath(folder);
+        while (current.Length > stop.Length && current.StartsWith(stop + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)
+            && Directory.Exists(current) && !Directory.EnumerateFileSystemEntries(current).Any()) {
+            Directory.Delete(current);
+            current = Path.GetDirectoryName(current) ?? "";
+        }
+    }
+
     private string RepoPath(string file) => Path.GetRelativePath(Path.GetFullPath(Path.Combine(_data.FolderPath, "..")), Path.GetFullPath(file)).Replace('\\', '/');
 
     private static bool HasBom(string file)

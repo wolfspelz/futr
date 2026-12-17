@@ -94,4 +94,59 @@ public class ImageSorterTest
         StringAssert.Contains(File.ReadAllText(unusedFile), "- src: " + src);
         CollectionAssert.AreEqual(new[] { src }, sorter.GetUnusedArea().Images.Select(i => i.Src).ToArray());
     }
+
+    [TestMethod]
+    [TestCategory("futr.ImageSorter")]
+    public void Delete_removes_the_file_and_the_metadata_of_an_unused_image()
+    {
+        var data = TempData("ship.jpg", "other.jpg");
+        var universe = data.GetUniverse("Test")!;
+        var src = "/universes/test/artwork/ship.jpg";
+        var artwork = Path.Combine(_temp, "universes", "Test", "_artwork");
+        var unusedFile = Path.Combine(artwork, ImageSorter.UnusedFileName);
+
+        // A save writes both artwork files to unused.yaml
+        var sorter = new ImageSorter(data, universe);
+        Assert.AreEqual("", sorter.Save(sorter.Version(), new() { [ImageSorter.UnusedKey] = new() }, Today).Error);
+        StringAssert.Contains(File.ReadAllText(unusedFile), "- src: " + src);
+
+        var result = sorter.Delete(sorter.Version(), src, Today);
+
+        Assert.AreEqual("", result.Error);
+        Assert.IsFalse(File.Exists(Path.Combine(artwork, "ship.jpg")));
+        Assert.IsTrue(File.Exists(Path.Combine(artwork, "other.jpg")));
+        Assert.IsFalse(File.ReadAllText(unusedFile).Contains(src));
+        StringAssert.Contains(File.ReadAllText(unusedFile), "/universes/test/artwork/other.jpg");
+        Assert.AreEqual(1, result.Deleted.Count);
+        Assert.AreEqual(sorter.Version(), result.Version);
+        CollectionAssert.AreEqual(new[] { "/universes/test/artwork/other.jpg" }, sorter.GetUnusedArea().Images.Select(i => i.Src).ToArray());
+    }
+
+    [TestMethod]
+    [TestCategory("futr.ImageSorter")]
+    public void Delete_refuses_images_that_are_still_used()
+    {
+        var data = TempData("ship.jpg", "readme-ship.jpg");
+        var universe = data.GetUniverse("Test")!;
+        var src = "/universes/test/artwork/ship.jpg";
+        var readmeSrc = "/universes/test/artwork/readme-ship.jpg";
+        var artwork = Path.Combine(_temp, "universes", "Test", "_artwork");
+        File.WriteAllText(Path.Combine(_temp, "universes", "Test", "Civ", "readme.md"), $"![Ship]({readmeSrc})\n");
+
+        var sorter = new ImageSorter(data, universe);
+        Assert.AreEqual("", sorter.Save(sorter.Version(), new() { ["civ:Civ"] = new() { src } }, Today).Error);
+
+        // Used by an area
+        Assert.AreNotEqual("", sorter.Delete(sorter.Version(), src, Today).Error);
+        // Mentioned in a readme only
+        Assert.AreNotEqual("", sorter.Delete(sorter.Version(), readmeSrc, Today).Error);
+        // Not an image of the universe, path leaving the artwork folder
+        Assert.AreNotEqual("", sorter.Delete(sorter.Version(), "/universes/test/artwork/../info.yaml", Today).Error);
+        // Stale version
+        Assert.IsTrue(sorter.Delete("stale", readmeSrc, Today).Conflict);
+
+        Assert.IsTrue(File.Exists(Path.Combine(artwork, "ship.jpg")));
+        Assert.IsTrue(File.Exists(Path.Combine(artwork, "readme-ship.jpg")));
+        Assert.IsTrue(File.Exists(Path.Combine(_temp, "universes", "Test", "info.yaml")));
+    }
 }

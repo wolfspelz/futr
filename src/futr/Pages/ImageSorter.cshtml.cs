@@ -69,4 +69,28 @@ public class ImageSorterModel : FutrPageModel
         }
         return new JsonResult(new { ok = true, changed = result.Changed, orphaned = result.Orphaned });
     }
+
+    public class DeleteRequest
+    {
+        public string Version { get; set; } = "";
+        public string Src { get; set; } = "";
+    }
+
+    /// <summary>Deletes an unused image for good: file and metadata. The page calls it from the trash can.</summary>
+    public IActionResult OnPostDelete(string? id, [FromBody] DeleteRequest request)
+    {
+        if (!ImageSorter.IsAllowed(HttpContext)) {
+            return NotFound();
+        }
+        var universe = string.IsNullOrEmpty(id) ? null : App.Data.GetUniverse(id);
+        if (universe == null) {
+            return NotFound();
+        }
+
+        var result = new ImageSorter(App.Data, universe).Delete(request.Version, request.Src, DateTime.Now.ToString("yyyy-MM-dd"));
+        if (result.Error != "") {
+            return new JsonResult(new { ok = false, conflict = result.Conflict, error = result.Error }) { StatusCode = result.Conflict ? 409 : 400 };
+        }
+        return new JsonResult(new { ok = true, changed = result.Changed, deleted = result.Deleted, version = result.Version });
+    }
 }
