@@ -1,6 +1,6 @@
 title: Posbis
 created: 2026-02-09
-changed: 2026-12-06
+changed: 2026-12-17
 tags: [index]
 order: 0
 images:
@@ -22,20 +22,6 @@ images:
   - src: /universes/perry-rhodan/artwork/posbis-on-the-surface.jpg
     text: "Posbis on the Surface 1"
     link: /universes/perry-rhodan/artwork/posbis-on-the-surface.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: ""
-  - src: /universes/perry-rhodan/artwork/posbis-on-the-surface-2.jpg
-    text: "Posbis on the Surface 2"
-    link: /universes/perry-rhodan/artwork/posbis-on-the-surface-2.jpg
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: ""
-  - src: /universes/perry-rhodan/artwork/posbis-on-the-surface-3.jpg
-    text: "Posbis on the Surface 3"
-    link: /universes/perry-rhodan/artwork/posbis-on-the-surface-3.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"

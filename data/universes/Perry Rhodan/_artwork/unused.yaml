@@ -1,0 +1,17 @@
+# Unused images of the universe Perry Rhodan: in no info.yaml of the universe, its powers or civilizations.
+# Kept by the Image Sorter and tools/image-mgmt/image-mgmt.py. The site does not read this file.
+images:
+  - src: /universes/perry-rhodan/artwork/posbis-on-the-surface-2.jpg
+    text: "Posbis on the Surface 2"
+    link: /universes/perry-rhodan/artwork/posbis-on-the-surface-2.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
+  - src: /universes/perry-rhodan/artwork/posbis-on-the-surface-3.jpg
+    text: "Posbis on the Surface 3"
+    link: /universes/perry-rhodan/artwork/posbis-on-the-surface-3.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: ""
