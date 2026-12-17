@@ -1,5 +1,5 @@
 ---
-name: myciv
+name: newciv
 description: Interactive research session to add a new civilization to FUTR
 argument-hint: [civilization-spec]
 ---
@@ -92,7 +92,7 @@ Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
 ```
 
 ### Step 6: Implementation (only after the signal)
-**No images.** This skill does not research, download, create or present images, and does not run the Image Selector. Images and the emblem of a civilization come later from the user as a separate image package. Write no `images:` key into new files and leave existing `images:` lists untouched.
+**No images in this step.** Images are generated afterwards in Step 7. Do not download or embed external images and do not run the Image Selector. Write no `images:` key into new files and leave existing `images:` lists untouched.
 
 0. **Tags question (REQUIRED, never skip)**: before any file is written, ask the user with the AskUserQuestion tool, as a question of its own in the session, which tags the new civilization gets. Present these options:
    - `[index, new]`
@@ -142,6 +142,15 @@ Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
 7. Verify all files created
 8. Check if `.claude/settings.local.json` was modified (new permissions added during research)
 9. Do NOT commit. Commit only when the user explicitly asks for it (see CLAUDE.md).
+10. Continue with Step 7 without asking.
+
+### Step 7: Image Gallery (after Step 6)
+Run the `civgallery` skill for the civilization just written: invoke it with the Skill tool (`civgallery`, argument: universe and civilization) and follow it completely. It researches images, emblems and logos, stops to present and refine the research, generates the three image series and the emblems with Codex on the user's command, stops for the refinement and takes the images over only on the user's explicit command.
+
+- Hand over the research of this session: the skill reuses what Steps 1 to 6 found.
+- Captions use the language confirmed in Step 1.
+- All image work lives in that skill. Do not generate, download or add images here.
+- The skill can also be run later on its own for an existing civilization. If the user wants no images now, skip this step and say so.
 
 ## Writing Style
 - **All descriptions and readme texts MUST be written in present tense** (historisches Prasens / historical present), regardless of language. Example: "Das Imperium umfasst 50.000 Welten" (not "umfasste"), "The Empire controls 150 worlds" (not "controlled").
@@ -328,7 +337,7 @@ The scale is the military and industrial weight of the power, not its number of 
 - Cross-check Kardashev against Earth 2023 (K=0.73) for sanity
 - Use existing metrics when possible before creating new ones
 - **Always update `showcaseMetrics`** in universe info.yaml to include all metrics with datapoints
-- **No images**: the skill adds none (see Step 6)
+- **Images only through Step 7** (the `civgallery` skill): generated with Codex, taken over only on the user's explicit command. No external images in `data/`, no API
 - **No files before the signal** (see Step 5)
 - **New universes MUST have `tags: [index, new]`** (plus `featured` if chosen); **civilizations get the tags the user chose**
 - **The tags question was asked with AskUserQuestion and answered** (see Step 6)

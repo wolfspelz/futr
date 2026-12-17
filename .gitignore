@@ -399,3 +399,6 @@ FodyWeavers.xsd
 
 # Local dev server log (./run)
 .run/
+
+# Image generation jobs (newciv Step 7)
+/output/

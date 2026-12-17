@@ -3,7 +3,9 @@ FUTR image tool
 
 Lists the images of all universes with the policy of their source, removes images
 from sources that do not allow copying (proxied or hotlinked) and adds first-party
-artwork. Images are not replaced: removing and adding are separate steps. Works on
+artwork. Images are not replaced: removing and adding are separate steps. "add" keeps
+JPEG and WebP files unchanged and turns PNG and any other format into a WebP (lossy
+colour, quality 90, the 8-bit alpha channel stays lossless). Works on
 the info.yaml files under data/ without reformatting them (text-based block editing).
 
 Usage (run from the repo root):
@@ -59,6 +61,12 @@ def die(msg, code=1):
 def slugify(text):
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
     return s or "image"
+
+
+# formats stored unchanged by "add" (Pillow format name -> file extension); anything else,
+# also PNG (the format the image generator delivers), becomes WebP
+KEEP_FORMATS = {"JPEG": ".jpg", "WEBP": ".webp"}
+WEBP_QUALITY = 90  # lossy colour; the alpha channel is stored lossless with 8 bit
 
 
 def artwork_dir(universe):
@@ -472,23 +480,33 @@ def cmd_add(args):
             die("entity has no images: key")
         pos = m.end() + 1
 
-    # convert and store artwork
+    # store artwork: JPEG and WebP are copied byte for byte, PNG and any other format
+    # become a WebP (lossy colour, lossless 8-bit alpha channel)
+    import shutil
     from PIL import Image
     src_file = Path(args.file)
     if not src_file.is_absolute():
         src_file = ROOT / src_file
     if not src_file.exists():
         die(f"file not found: {args.file}")
+    with Image.open(src_file) as probe:
+        ext = KEEP_FORMATS.get(probe.format)
     slug = slugify(args.slug or args.text)
     dest_dir = artwork_dir(universe)
     dest_dir.mkdir(parents=True, exist_ok=True)
-    dest = dest_dir / f"{slug}.jpg"
-    n = 2
-    while dest.exists():
-        dest = dest_dir / f"{slug}-{n}.jpg"
+    stem, n = slug, 2
+    while any(f.stem == stem for f in dest_dir.iterdir() if f.is_file()):
+        stem = f"{slug}-{n}"
         n += 1
-    im = Image.open(src_file).convert("RGB")
-    im.save(dest, "JPEG", quality=80, optimize=True, progressive=True)
+    if ext:
+        dest = dest_dir / f"{stem}{ext}"
+        shutil.copyfile(src_file, dest)
+    else:
+        dest = dest_dir / f"{stem}.webp"
+        with Image.open(src_file) as im:
+            has_alpha = "A" in im.getbands() or "transparency" in im.info
+            im.convert("RGBA" if has_alpha else "RGB").save(
+                dest, "WEBP", quality=WEBP_QUALITY, alpha_quality=100, method=6)
     src = artwork_url(universe) + dest.name
 
     text = text[:pos] + render_block(indent, src, args.text, args.tags or "", args.prompt) + text[pos:]
@@ -519,7 +537,7 @@ def main():
     p.add_argument("--reason")
     p.set_defaults(fn=cmd_source)
 
-    p = sub.add_parser("add", help="store a file as artwork and add its image block to the entity")
+    p = sub.add_parser("add", help="store a file as artwork (JPEG and WebP unchanged, PNG and other formats as WebP with alpha) and add its image block to the entity")
     p.add_argument("--entity", required=True)
     p.add_argument("--index", type=int, help="position of the new image, 1 = first (default: after the last one)")
     p.add_argument("--file", required=True)

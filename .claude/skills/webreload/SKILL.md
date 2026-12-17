@@ -1,5 +1,5 @@
 ---
-name: myreload
+name: webreload
 description: Reload FUTR data after code or content changes
 ---
 

@@ -15,7 +15,7 @@ data/
     ├── wanted.yaml                         # Universes we want, home page list (show: true = chip)
     └── {UniverseName}/
         ├── info.yaml
-        ├── _artwork/{slug}.jpg                 # First-party images, generated or hand-made (see Artwork)
+        ├── _artwork/{slug}.{webp,jpg}          # First-party images, generated or hand-made (see Artwork)
         ├── _artwork/unused.yaml                # Metadata of own images that no info.yaml uses
         ├── _powers/{PowerName}/info.yaml
         └── {CivilizationName}/
@@ -70,7 +70,7 @@ Applies to every info.yaml (metric, universe, power, civilization, datapoint).
 - Content that no human reviewed and formed an opinion on MUST carry `assessed` with the agent (see CLAUDE.md, section People, Opinions and Discussion).
 
 Examples:
-- Manually by a human, or by a model with an individual review by the human (e.g. the `myciv` skill): `editors: [wolfspelz]`, no `assessed`.
+- Manually by a human, or by a model with an individual review by the human (e.g. the `newciv` skill): `editors: [wolfspelz]`, no `assessed`.
 - By a model without an individual review, in bulk (e.g. one metric for all civilizations in one go) or entered right after its research: `editors: [wolfspelz]` and `assessed: anthropic-claude-opus-5-5`.
 
 - `<model-and-version>` is the actual model with its version (the model ID, e.g. `claude-opus-5-5`). Historic entries whose exact model is not known use `assessed: anthropic-claude-opus`.
@@ -302,7 +302,7 @@ images:
 ## Artwork (first-party images)
 
 Images we made ourselves, generated with ChatGPT or hand-made, live in
-`data/universes/{UniverseName}/_artwork/{slug}.jpg` and are served at `/universes/{universe-slug}/artwork/...` by ArtworkController
+`data/universes/{UniverseName}/_artwork/{slug}.webp` (or `.jpg`) and are served at `/universes/{universe-slug}/artwork/...` by ArtworkController
 (universe-slug: the universe folder name in lower case, other characters than a-z and 0-9 become `-`, e.g. `warhammer-40-000`).
 The folder `_artwork` starts with `_` like `_powers`, so it is not loaded as a civilization. The URL keeps `/artwork/` without underscore.
 The proxy folder is only for copies of external URLs and keeps their path.
@@ -321,7 +321,7 @@ Generated images carry this attribution and the prompt used:
 ```
 
 Images are not replaced: copyrighted images are removed from the proxy or from hotlinking, and own images are added to the artwork folder as a separate step. Which hosts may stay (`keep`) and which must go (`remove`) is decided per host in `data/image-sources.yaml`. Use `tools/image-mgmt/image-mgmt.py` for both
-(`inventory` lists the images with their policy, `remove` drops one, `add` stores a file as artwork and writes its block); never write
+(`inventory` lists the images with their policy, `remove` drops one, `add` stores a file as artwork and writes its block; it keeps JPEG and WebP files unchanged and turns PNG and any other format into a WebP, where an 8-bit alpha channel stays); never write
 these blocks by hand.
 
 ## Allowed Tools
