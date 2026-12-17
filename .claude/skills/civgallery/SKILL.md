@@ -44,7 +44,7 @@ The workflow document is binding for Leitbild, the four check questions, the Tec
 | Workflow document | In this skill |
 |---|---|
 | Production only after an explicit release per step | One release for everything: after the user's command in Step 2, motif planning and the first round of series 1, 2 and 3 and the emblems run without asking. Do not stop for approval of the motif lists or between the series. |
-| Step 4, emblems | Emblems and logos are part of the image research. The template images are asked for in Step 2. The emblems are then made in the first round together with the series. |
+| Step 4, emblems | Emblems and logos are part of the image research. In Step 2 the researched candidates are presented, then discussed, researched again or given a template image by the user. The emblems are then made in the first round together with the series. |
 | Chat download names, ZIP | Do not apply. The files live in the job folder under their export names. |
 | Uploaded templates | Reference images are files in `refs/`, passed to Codex with a role each. |
 | YAML entries in the catalog | The catalog lists the target entity per image. The yaml is written by `image-mgmt.py add` at the takeover, not by hand. |
@@ -73,7 +73,7 @@ Present, in German, compact and with the pictures embedded (absolute paths of th
 - gaps: what could not be documented or has no usable picture
 - links to `research.md` and `refs/index.md`
 
-**Emblem question, in the same message:** propose which emblems to generate and ask for a template image (Vorlagenbild) for each, as a local file. An emblem needs a template image. Without one no emblem is generated. The only exception: the user says explicitly that an emblem is to be made without a template (e.g. as a free design, from a description they give, or from a picture of the research they pick). Do not assume this, and do not substitute a picture from your own research for the user's template on your own. Do not ask again for templates the user already gave, or if the user already said that no emblem is wanted.
+**Emblem question, in the same message:** first present the researched emblem candidates, then ask. Show every candidate of the research as its own entry: name, whose it is, the description from the source, validity at the date of the civilization, source, and the picture found (embedded, absolute path in `refs/`) or "no picture found". Include the candidates that do not fit the date and say why they do not. Then propose which of them to generate and say for each what could serve as its template: a picture of the research, the text description only, or nothing usable. The user then decides per emblem: discuss the candidates, send you back to research (other emblems, better pictures, other sources), pick a picture of the research as template, or give an own template image (Vorlagenbild) as a local file. Do not ask for template images without showing the candidates first. An emblem needs a template image. Without one no emblem is generated. The only exception: the user says explicitly that an emblem is to be made without a template (e.g. as a free design, from a description they give, or from a picture of the research they pick). Do not assume this, and do not substitute a picture from your own research for the user's template on your own. Do not ask again for templates the user already gave, or if the user already said that no emblem is wanted.
 
 **Research refinement:** then work on the research together with the user, as often as they want: search for new data, new impressions, new scenes, new example images, other emblems, drop or correct findings. The user may also add own pictures and ideas. After each round update `research.md` and `refs/`, show what changed and wait again.
 
@@ -110,7 +110,7 @@ The user refers to single images or to groups ("iconic-03", "all industry images
 - **replace**: a new motif under the same ID, planned and checked as in Step 3
 - **drop**: mark the motif as dropped in the catalog. Files of earlier versions stay.
 - **add**: further motifs or variants, with new IDs or version numbers
-- **emblems**: the emblems of the first round are refined like the other images. For a further emblem the template rule of Step 2 applies: ask for a template image.
+- **emblems**: the emblems of the first round are refined like the other images. For a further emblem the emblem question of Step 2 applies: present the researched candidates, then discussion, new research or a template image from the user.
 
 Apply each request to all images of the named group, run the full check again, update catalog and style balance, show the changed images and wait. Repeat as often as the user wants. Never decide yourself that the refinement is over.
 
