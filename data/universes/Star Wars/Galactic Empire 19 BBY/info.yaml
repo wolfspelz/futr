@@ -1,10 +1,18 @@
 title: Galactic Empire 19 BBY
 created: 2026-12-15
-changed: 2026-12-16
+changed: 2026-12-17
 order: 0
 date: -19
 power: Galactic Republic and Empire
 tags: [index, new, featured]
+images:
+  - src: /universes/star-wars/artwork/kessel-run-complete-11-9-parsecs.jpg
+    text: "Kessel Run complete in 11.9 parsecs - illustration"
+    link: /universes/star-wars/artwork/kessel-run-complete-11-9-parsecs.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Photorealistic widescreen still from a space adventure. First-person pilot's view at the very moment of completing the Kessel Run in under 12 parsecs. No people visible. The lower third is a beautiful well-used 1970s analog space freighter dashboard, chipped black enamel, real metal switches and lights, with one prominent built-in amber luminous digital display showing exactly two lines: \"KESSEL RUN COMPLETE\" and in larger lettering \"11.9 PARSECS\". Through a panoramic round cockpit window with radial struts we see a spectacular close pass of a massive jagged asteroid at left and the last wisps of a turbulent russet nebula giving way to clear black starlit space, a blue planet's sunlit crescent rising at right. A low distant sun casts long streaks of light across worn instruments. Strong sensation of speed and relief coming out into the light. Convincing practical set photographed on 35mm film with a wide angle lens, subtle grain, physically realistic shadows, restrained natural colors, crisp realistic textures, no overlaid typography, no illustration."
 links:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire
     text: "Wookieepedia - Galactic Empire"
