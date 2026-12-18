@@ -15,7 +15,7 @@ Recherchiere zuerst das Universum und die Zivilisation und bereite auf dieser Gr
 
 Nach der Recherche und Analyse werden zunächst Motivlisten und Gestaltungsregeln vorbereitet. Die anschließende Produktion wird **nicht gesammelt im Voraus ausgelöst**, sondern nur auf Nutzeranweisung in dieser Reihenfolge:
 
-1. **Schritt 1 – Zehn typische Szenenbilder**
+1. **Schritt 1 – Life: zehn Bilder zum täglichen Leben der Bevölkerung**
 2. **Schritt 2 – Zehn ikonische Motive**
 3. **Schritt 3 – Zehn Motive zu Industrie, Raumfahrt und Industrie im All**
 4. **Schritt 4 – Embleme nach Nutzeranweisung als freigestellte PNGs mit transparentem Hintergrund**
@@ -44,17 +44,29 @@ Halte zu jeder Motiv-ID in der Motivliste kurz fest, welches Techlevel und welch
 
 Prüfe jede erzeugte Fassung in voller Größe und in kleiner Webansicht einschließlich der Bildränder. Vergleiche das sichtbare Ergebnis mit den sechs Kriterien und den vier Prüffragen des Leitbilds. **Bei einer Abweichung ändere den Entwurf oder das Bild gezielt und wiederhole die vollständige Prüfung.** Dokumentiere Vorlage, Änderung, Ergebnis und offene Punkte im Katalog. Nur eine bestandene Fassung zählt als fertiges Motiv. Bleibt ein Problem nach wiederholten Versuchen bestehen, kennzeichne den Stand und die Lücke ausdrücklich.
 
-## Serie 1 · Zehn typische Szenenbilder
+## Serie 1 · Life · Zehn Bilder zum täglichen Leben der Bevölkerung
 
-Prüfe besonders die Technik gewöhnlicher Haushalte, Berufe und öffentlicher Dienste. Zeige, wie sie Zeitaufwand, Handgriffe und Wege verändert.
+Diese Serie zeigt das tägliche Leben der Bevölkerung: was die Angehörigen dieser Zivilisation zu dieser Zeit an einem gewöhnlichen Tag tun, in ihrer fantastischen, futuristischen Umgebung. Jedes Bild zeigt typische Vertreter der Bevölkerung bei einem normalen Ablauf und typische Elemente der Zivilisation zu dieser Zeit: Architektur, Technik, Verkehr, Kleidung, Gerät und Landschaft.
 
-„Typisch" heißt typisch für dieses Universum, nicht alltäglich im irdischen Sinn. Auch jedes Szenenbild braucht ein Wiedererkennungsmotiv und einen Schauplatz, der die fantastische Welt zeigt (siehe Leitbild).
+**Typische Vertreter der Bevölkerung.** Zeige die Bevölkerung so, wie sie zusammengesetzt ist, egal ob sie aus einem Volk oder aus mehreren besteht. Bei mehreren Völkern, Spezies oder Maschinenwesen kommen sie über die zehn Bilder hinweg etwa in dem Verhältnis vor, in dem sie in der Bevölkerung vorkommen, und dort, wo sie leben und arbeiten. Gemeint sind gewöhnliche Angehörige der Bevölkerung, keine Herrscher, Helden oder namentlich bekannten Personen. Für jede Figur gilt die Figurenreferenz.
 
-Zeige, wie die Bevölkerung lebt und arbeitet und woran man ihre Zivilisation erkennt. Stelle weite Ansichten von Siedlungen, Landschaften, Flotte und Industrie in den Mittelpunkt. Besitzt die Civilization Raumstationen, zeige mindestens eine im räumlichen Zusammenhang, etwa über ihrer Heimatwelt oder beim Andocken. Bei einer Kultur ohne Raumfahrt können ein Hafen, Handelswege oder ein Großbauwerk ihre Reichweite sichtbar machen. Nutze nur wenige Nahaufnahmen von Menschen oder anderen Wesen, bevorzugt für eine aussagekräftige Geste im Alltag oder einen charakteristischen Arbeitsschritt.
+**Überlege vor der Motivwahl, welche normalen Abläufe es in dieser Zivilisation gibt.** Lege dazu eine Liste der Abläufe an und wähle die zehn Motive daraus. Frage jeweils: Wer tut was, wie oft, wo und mit welcher Technik?
+
+- Das gewöhnliche Leben: Wohnen, Essen und Versorgung, Familie, Wege und Verkehr, Einkauf und Markt, Schule und Ausbildung, Arztbesuch, Freizeit, Sport, Feste, Glaube und Brauch.
+- Das Berufsleben: der Arbeitstag von Forschern und Wissenschaftlern, Ingenieuren und Technikern, ebenso von Bauern, Händlern, Ärzten, Lehrern, Verwaltungsleuten, Schiffs- und Stationsbesatzungen und allen Berufen, die für diese Zivilisation kennzeichnend sind.
+- Die Orte: die Hauptstadt und die Hauptplaneten, Randplaneten und Kolonien, dazu Stationen, Schiffe und Außenposten, soweit die Zivilisation sie hat. Das Leben in der Hauptstadt und das Leben in einer jungen Kolonie oder auf einem Randplaneten unterscheiden sich, und die Serie zeigt beides.
+
+Verteile die zehn Motive über Lebensbereiche, Berufe und Orte. Kein Bereich und kein Ort soll die Serie beherrschen. Prüfe besonders die Technik gewöhnlicher Haushalte, Berufe und öffentlicher Dienste. Zeige, wie sie Zeitaufwand, Handgriffe und Wege verändert.
+
+**Life heißt das tägliche Leben in diesem Universum, nicht der Alltag der Erde.** Auch jedes Bild dieser Serie braucht ein Wiedererkennungsmotiv und einen Schauplatz, der die fantastische Welt zeigt (siehe Leitbild): Der Ablauf ist gewöhnlich, die Welt, in der er stattfindet, ist es nicht. Wähle den Bildausschnitt so, dass man die Figuren und ihr Tun klar erkennt und zugleich die Welt sieht, im Hintergrund, im Fenster oder im Maßstab des Raums. Eine reine Weitansicht ohne erkennbares Tun der Bevölkerung gehört nicht in diese Serie, eine Nahaufnahme ohne Umgebung ebenso wenig. Besitzt die Civilization Raumstationen, zeige mindestens einmal das Leben auf einer Station oder mit Blick auf sie. Bei einer Kultur ohne Raumfahrt zeigen Hafen, Markt, Handelsweg oder Großbauwerk ihre Welt.
+
+**Abgrenzung zu den anderen Serien.** Berühmte Schiffe, Orte und Ereignisse als Hauptmotiv gehören in Serie 2, der Weg des Materials durch Gewinnung, Fertigung und Transport in Serie 3. Ein Ingenieur oder eine Forscherin gehört in Serie 1, wenn das Bild ihren Arbeitstag zeigt: die Person, ihre Handgriffe, ihre Kollegen und ihren Arbeitsplatz.
 
 ## Serie 2 · Zehn ikonische Motive
 
 Prüfe die zeitgenössische Nutzung des ikonischen Motivs und seine Umgebung. Bewahre belegte Silhouetten und die Datierung des Ereignisses.
+
+**Ikonisch heißt ikonisch für diese Zivilisation und für das Werk, aus dem sie stammt:** den Film, die Serie, das Buch, das Spiel oder den Comic. Gesucht sind die Szenen, die die Leute wiedererkennen: wichtige Wendepunkte, entscheidende Szenen und die Bilder, die jeder mit diesem Werk verbindet. Überlege vor der Motivwahl, welche Szenen das sind, und lege dazu eine Liste an: Welche Momente haben die Geschichte dieser Zivilisation gewendet oder entschieden? Welche Szenen kennt auch, wer das Werk nur einmal gesehen oder gelesen hat? Vermerke je Szene das Werk, die Stelle (Film, Folge, Band) und ob sie zur eingestellten Zeit passt. Der größere Teil der zehn Motive soll aus dieser Liste kommen. Stelle eine Szene so nach, dass ein Kenner sie ohne Bildunterschrift erkennt: Ort, Schiffe, Figuren mit ihrer Figurenreferenz, Lage und Augenblick. Das Bild zeigt die Szene aus der Welt heraus, als wäre ein Fotograf dabei gewesen, und kopiert weder ein Filmbild noch ein Titelbild noch das Gesicht eines Schauspielers.
 
 Wähle zehn zusätzliche, möglichst namentlich identifizierbare Schiffe, Stationen, Gebäude, Orte, Landschaften, Planeten oder Situationen. Bevorzuge eine für das Motiv unverwechselbare Ansicht, etwa die Silhouette eines bestimmten Schiffs, die Architektur eines bekannten Ortes oder den entscheidenden Moment eines Ereignisses. Gleiche die Auswahl mit Serie 1 und vorhandenen früheren Motivlisten ab, damit jedes Bild etwas Eigenes zeigt. Kennzeichne historische Rückblicke mit dem jeweiligen Jahr.
 
@@ -79,7 +91,7 @@ Die fotografische Grundlage, die Varianten A, B und C und die Beispiele stehen i
 
 Die eigentliche Produktion beginnt immer erst nach einer klaren Nutzerfreigabe. Standardmäßig wird nach der Recherche nur analysiert, geplant und dokumentiert.
 
-- **Bei Start von Schritt 1** werden ausschließlich die zehn typischen Szenenbilder produziert.
+- **Bei Start von Schritt 1** werden ausschließlich die zehn Life-Bilder produziert.
 - **Bei Start von Schritt 2** werden ausschließlich die zehn ikonischen Motive produziert.
 - **Bei Start von Schritt 3** werden ausschließlich die zehn Industrie- und Raumfahrtmotive produziert.
 - **Bei Start von Schritt 4** werden ausschließlich die vom Nutzer konkret benannten Embleme produziert oder überarbeitet.
@@ -92,7 +104,7 @@ Die eigentliche Produktion beginnt immer erst nach einer klaren Nutzerfreigabe. 
 - Wende ebenso die vier Prüffragen des Leitbilds vor und nach jeder Generierung an. Ein Bild, das wie die Erde des 20. oder 21. Jahrhunderts mit fremden Figuren wirkt, das keine grandiose Wirkung hat, in dem ein Kenner das Universum nicht wiedererkennt oder in dem eine Figur nicht ihrer Spezies im Originalwerk entspricht, zählt nicht als fertiges Motiv. Nimm das Wiedererkennungsmotiv, die Merkmale der Welt und die Figurenreferenz ausdrücklich in jeden Einzelprompt auf.
 - **Figurenkontrolle nach jeder Generierung.** Vergrößere jede erkennbare Figur und vergleiche sie Merkmal für Merkmal mit der Figurenreferenz: Körperform, Physiognomie, Haut- oder Fellfarbe, Haartracht, Kleidung, Mode und Abzeichen. Prüfe besonders die Alien-Figuren und auch kleine Figuren im Hintergrund. Typische Fehler sind menschliche Gesichter mit aufgesetzten Merkmalen, fehlende oder falsch geformte Kennzeichen der Spezies, irdische Frisuren und Alltagskleidung der Gegenwart. Dokumentiere das Ergebnis je Fassung im Katalog.
 
-- Generiere die Motive der jeweils freigegebenen Serie einzeln in 16:9. Schritt 1 umfasst zehn typische Szenenbilder, Schritt 2 umfasst zehn ikonische Motive und Schritt 3 umfasst zehn Industrie- und Raumfahrtmotive. Gestalte alle Bilder wie glaubwürdige Reportagefotografien im jeweils gewählten Stil **A – Natürlich brillant**, **B – Kräftige Reportage** oder **C – Gebraucht** mit der für das Motiv geplanten Farbgebung, plausibler Beleuchtung, realistischen Materialien und dezenten Gebrauchsspuren.
+- Generiere die Motive der jeweils freigegebenen Serie einzeln in 16:9. Schritt 1 umfasst zehn Life-Bilder, Schritt 2 umfasst zehn ikonische Motive und Schritt 3 umfasst zehn Industrie- und Raumfahrtmotive. Gestalte alle Bilder wie glaubwürdige Reportagefotografien im jeweils gewählten Stil **A – Natürlich brillant**, **B – Kräftige Reportage** oder **C – Gebraucht** mit der für das Motiv geplanten Farbgebung, plausibler Beleuchtung, realistischen Materialien und dezenten Gebrauchsspuren.
 - Verwende hochgeladene Vorlagen für wiederkehrende Schiffe, Bauwerke und Figuren. Übernimm Silhouette, Proportionen und charakteristische Details auch beim Wechsel der Perspektive. Beachte ausdrücklich gewünschte Merkmale bei jeder erkennbaren Figur der betreffenden Spezies.
 - **Prüfe jedes Bild in kleiner Webansicht gegen die dokumentierte Stilwahl.** Bei A müssen die ursprüngliche Stimmung, fein abgestufte Schatten und klar erkennbare Materialfarben zusammenwirken. Bei B muss die gesamte Szene auch ohne ihre auffälligsten Akzente farbkräftig und räumlich gegliedert wirken. Bei C muss der Ort benutzt wirken, mit Abrieb, Schmutz in Ecken, Patina und einzelnen Reparaturen, ohne kaputt oder insgesamt schmutzig zu sein. Korrigiere bei Bedarf Licht, Weißabgleich und große Farbflächen entsprechend dem gewählten Stil. Prüfe bei allen Varianten Hauttöne, helle Reflexe und die Plausibilität der Akzente.
 - Prüfe Motivanzahl, sichtbare Anatomie, Zahl der Schiffe, Silhouetten, zeitliche Zuordnung sowie die natürliche Notwendigkeit aller Beschriftungen und Hoheitszeichen. Bessere erkennbare Abweichungen gezielt aus.
@@ -126,7 +138,7 @@ Erstelle zum Abschluss eine herunterladbare Markdown-Datei (`.md`) und aktualisi
 
 - Prüfe für jede Hauptfassung der drei Serien den dokumentierten Abgleich von Techlevel, kultureller Identität, Epoche, sichtbarem Ablauf und physikalischer Umgebung. Eine offene Abweichung verhindert die Abschlussfreigabe des betroffenen Motivs.
 
-- Lege vor der Generierung eine Soll-Liste mit stabilen Motiv-IDs an. Verwende für Schritt 1 typical-01–typical-10, für Schritt 2 iconic-01–iconic-10, für Schritt 3 industry-01–industry-10 und für Schritt 4 frei definierte Emblem-IDs emblem-01, emblem-02, emblem-03 usw. Überprüfe nach jedem Generierungsschritt die tatsächlich ausgegebenen Einzelbilder gegen diese Liste.
+- Lege vor der Generierung eine Soll-Liste mit stabilen Motiv-IDs an. Verwende für Schritt 1 life-01–life-10, für Schritt 2 iconic-01–iconic-10, für Schritt 3 industry-01–industry-10 und für Schritt 4 frei definierte Emblem-IDs emblem-01, emblem-02, emblem-03 usw. Überprüfe nach jedem Generierungsschritt die tatsächlich ausgegebenen Einzelbilder gegen diese Liste.
 - Zähle Varianten, Collagen, Kontaktbögen, Fehlgenerierungen und abgebrochene Ausgaben niemals als zusätzliche erfüllte Motive. Generiere fehlende Motive gezielt; bei wiederholter falscher Ausgabe brich den fehlerhaften Versuch ab und dokumentiere die Lücke.
 - Prüfe jedes Motiv auf Epoche, sichtbare Schriftzüge, Schiffsnamen, Silhouetten, Technologie und Physik (z. B. Schwerkraft und Vakuum). Verwende aktuelle FUTR-Daten als projektspezifische Grundlage. Kennzeichne nicht überprüfte Rekonstruktionen.
 - Vergib für jede Fassung einen eindeutigen inhaltlichen Exportnamen, z. B. `earth-alliance-2245-iconic-03-hyperion-cruiser-v02.png`. Keine Überschreibung früherer Fassungen. Die Hauptfassung wird im Katalog markiert, nicht durch Löschen der Varianten.
@@ -140,4 +152,4 @@ Erstelle zum Abschluss eine herunterladbare Markdown-Datei (`.md`) und aktualisi
 - Erfasse Generierungs- und Änderungsprompts zeitgleich mit der Erstellung. Wenn der tatsächlich übermittelte Prompt nicht zugänglich ist, kennzeichne dies; eine rekonstruierte Motivbeschreibung ist kein Originalprompt.
 - Der Abschlusskatalog enthält sämtliche Motive, verfügbare Varianten, Fehlgenerierungen, Status, Zuordnungstabelle, Titel, Beschreibung, Bildunterschrift, Alt-Text, Prompt, Quellen und FUTR-YAML. Nicht verifizierte Pfade, Namen und Lizenzen bleiben ausdrücklich offen; keine erfundenen Angaben.
 - **Stilbilanz nach jedem Produktionsschritt und bei Wechsel der Hauptfassung.** Gib die Anzahl A/B/C je Serie und insgesamt an. Trenne bereits fertiggestellte von noch geplanten Motiven. Zähle pro Motiv-ID genau eine ausgewählte Hauptfassung. Embleme, frühere Fassungen und Fehlversuche bleiben außerhalb der Stilbilanz. Berücksichtige vor jeder weiteren Serie die tatsächliche Verteilung der bisherigen Serien. Prüfe abschließend, dass A, B und C zusammen 30 Motive ergeben und die Verteilung möglichst nahe bei 10 zu 10 zu 10 liegt.
-- Abschlussprüfung: Schritt 1 genau 10 freigegebene typische Szenenbilder, Schritt 2 genau 10 freigegebene ikonische Motive, Schritt 3 genau 10 geprüfte Industrie- und Raumfahrtmotive, Schritt 4 genau die vom Nutzer angeforderten Embleme, vollständiger Katalog und überprüfte Exportdateien. Bei Abweichungen ausdrücklich als Zwischenstand ausgeben, niemals als abgeschlossen.
+- Abschlussprüfung: Schritt 1 genau 10 freigegebene Life-Bilder, Schritt 2 genau 10 freigegebene ikonische Motive, Schritt 3 genau 10 geprüfte Industrie- und Raumfahrtmotive, Schritt 4 genau die vom Nutzer angeforderten Embleme, vollständiger Katalog und überprüfte Exportdateien. Bei Abweichungen ausdrücklich als Zwischenstand ausgeben, niemals als abgeschlossen.

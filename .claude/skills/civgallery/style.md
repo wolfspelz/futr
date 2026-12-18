@@ -23,7 +23,7 @@ Die Wiedererkennung entsteht durch Motive, Formen und Farben der Vorlage, nicht 
 
 ## Verbindliche Techlevel-Prüfung für alle drei Bildserien
 
-**Diese Prüfung gilt für alle 30 Motive, jede Variante und jede Überarbeitung.** Sie umfasst typische Alltagsszenen, ikonische Motive sowie Industrie und Raumfahrt. Maßstab ist das Techlevel der dargestellten Zivilisation am jeweiligen Ort und zum jeweiligen Zeitpunkt. Aus Sicht des 21. Jahrhunderts hochentwickelte Gesellschaften müssen in allen dargestellten Lebensbereichen als solche erkennbar sein. Das gilt auch für eine gewöhnliche Wohnung, ein Dorf, eine Werkstatt oder einen Markt weit entfernt vom Regierungssitz.
+**Diese Prüfung gilt für alle 30 Motive, jede Variante und jede Überarbeitung.** Sie umfasst das tägliche Leben der Bevölkerung (Life), ikonische Motive sowie Industrie und Raumfahrt. Maßstab ist das Techlevel der dargestellten Zivilisation am jeweiligen Ort und zum jeweiligen Zeitpunkt. Aus Sicht des 21. Jahrhunderts hochentwickelte Gesellschaften müssen in allen dargestellten Lebensbereichen als solche erkennbar sein. Das gilt auch für eine gewöhnliche Wohnung, ein Dorf, eine Werkstatt oder einen Markt weit entfernt vom Regierungssitz.
 
 ### Vor jedem Einzelprompt
 

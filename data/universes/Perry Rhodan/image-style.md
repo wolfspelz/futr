@@ -17,6 +17,7 @@ Der Leitfaden wird schrittweise entwickelt: zuerst aus der Bildrecherche, dann a
 - **Modernisierung** (Vorgabe). Keine Blechroboter mit Nieten und Schlauchgelenken, keine Raketenflossen, keine Glashelme, keine Raumanzüge wie Taucheranzüge, keine Zeigerinstrumente, Kippschalter und Bandspulen, keine Kettenpanzer, keine Autos und Uniformschnitte der Nachkriegszeit. Raumschiffe sind moderne Großraumschiffe im richtigen Maßstab. Technik zeigt sich durch Felder, Holoprojektionen, glatte Bedienflächen und Antigrav. „Sieht nach 60er Jahren aus“ ist ein Grund für eine Korrektur.
 - **Keine Fantasy, kein Mittelalter** (Erfahrung). Bildgeneratoren machen aus Händlern mit rotem Bart Fantasy-Zwerge, aus einem Hafenviertel einen mittelalterlichen Basar und aus einer Thronhalle eine Kathedrale. Jeder Prompt schließt das ausdrücklich aus.
 - **Keine fliegenden Untertassen** (Erfahrung). Kleine Schiffe, Beiboote, Gleiter und Roboter geraten leicht zu Untertassen. Gleiter sind schlanke Antigravfahrzeuge ohne Flügel und Flossen.
+- **Persönliche Fahrzeuge** (Vorgabe). Sie haben verschiedene, interessante Formen, etwa Tropfen, aufrechte Kapsel oder offener Schlitten.
 - **Maßstab** (Erfahrung). Große Figuren, große Fenster und große Roboter neben einem Schiff lassen ein 800-m-Schiff wie ein 60-m-Boot wirken. Neben einem Großraumschiff sind Personen kaum sichtbare Punkte, Schleusen und Geschütze klein im Verhältnis zum Rumpf.
 
 ## Raumschiffe
@@ -33,6 +34,8 @@ Der Leitfaden wird schrittweise entwickelt: zuerst aus der Bildrecherche, dann a
 - **Kanon:** Kugel aus bläulich schimmerndem Arkonstahl mit Ringwulst am Äquator, darin die Impulstriebwerke (18 bei den klassischen Schiffen), gelandet auf zwölf teleskopierbaren Landestützen. Größenklassen von 60 m bis 1.500 m Durchmesser. Arkonidische und terranische Schiffe sind außen gleich.
 - **Echte Kugel** (Erfahrung). Der Umriss ist ein Kreis, die untere Halbkugel so groß wie die obere. Häufigste Fehler: Glocke, Eichel, Ei, Kuppel auf einer Scheibe, abgeflachter Rumpf, Ring bei zwei Dritteln der Höhe.
 - **Landestützen** (Erfahrung). Kräftige Teleskopstützen im Verhältnis zum Schiff. Keine dünnen Insektenbeine, und nicht so lang, dass das Schiff wie ein Wasserturm wirkt.
+- **Schräg oder senkrecht** (Vorgabe). Die Stützen können schräg nach außen stehen oder senkrecht als Ring von Säulen.
+- **Kugelform beim Ändern der Stützen** (Erfahrung). Wer die Stützen ändert, verliert leicht die Kugelform: Der Ring rutscht nach unten und die untere Halbkugel wird gestaucht. Im selben Auftrag die volle Kugel und den Ring auf halber Höhe ausdrücklich verlangen.
 - **Vollständiger Kreis** (Vorgabe). Die Landestützen bilden einen vollständigen, gleichmäßigen Kreis. Auch die vorderen Stützen vor dem Rumpf sind zu sehen, nicht nur die seitlichen und hinteren.
 - **Schleuse** (Vorgabe). Die Bodenschleuse ist eckig mit leicht gerundeten Ecken. Davor liegt eine Energierampe oder eine feste Stahlrampe.
 - **Größenklassen um 2040** (Kanon). 60 m Kaulquappe (Beiboot), 100 m STAATEN-Klasse, 200 m TERRA-Klasse, 800 m STARDUST-Klasse, 1.500 m IMPERIUMS-Klasse (TITAN, DRUSUS). Die 500-m-SOLAR-Klasse ist 2040 noch im Bau.
@@ -57,22 +60,34 @@ Der Ringwulst sieht nicht bei jedem Schiff gleich aus (Vorgabe). Seine Höhe und
 
 ### Kugelraumer: Oberfläche und Geräte
 
-Die Kugel ist nicht glatt (Vorgabe). Sie hat eine strukturierte Oberfläche und ist moderat mit Gerät besetzt:
+Raumschiffe haben eine einigermaßen glatte Oberfläche, auf der zusätzliche Geräte sitzen (Vorgabe). Das gilt für Kugelraumer und für die anderen Raumschiffe.
 
-- zusätzliche Panzer- und Wartungsplatten, Schleusen, Hangartore
-- kleine Fensteröffnungen
-- Messgeräte, Sensorfelder, Ortungsanlagen
-- am oberen Pol eine Polkuppel und kleine Antennen
-- bei Kriegsschiffen Geschützkuppeln. Transformkanonen gibt es erst ab 2112 (Kanon) und nur in Bildern ab diesem Datum. In Bildern um 2040 sind es Impulskanonen (Vorgabe).
-
-Die Dichte wird für jedes Schiff einzeln festgelegt, getrennt für Kugel und Ringwulst: von sparsam bis dicht besetzt. Auch der Ringwulst kann Geräte tragen. Alle Aufbauten bleiben klein im Verhältnis zum Rumpf, damit der Maßstab stimmt und der Umriss eine Kugel bleibt.
-
-Abgrenzung (Erfahrung): Gemeint sind erkennbare technische Geräte in der Formensprache der Welt. Nicht gemeint sind Noppen, Kügelchen und Pickel, die den Rumpf gleichmäßig überziehen, Antennenwälder und Gittermasten heutiger Bauart.
+- **Glatte Haut, keine Stahlplatten** (Vorgabe). Der Rumpf ist eine durchgehende, einigermaßen glatte Haut aus Arkonstahl in gleichmäßigem Ton, mit wenigen feinen Fugen. Er ist kein Flickwerk aus aufgeschweißten oder aufmontierten Stahlplatten, zeigt keine Nieten und Schrauben und keine Platten in verschiedenen Farbtönen. Das gilt besonders für neue Schiffe und für Schiffe in der Werft.
+- **Geräte auf der Haut** (Vorgabe). Auf der glatten Haut sitzen, moderat verteilt:
+  - Applikationen, Schleusen und Hangartore
+  - kleine Fensteröffnungen
+  - Messgeräte, Sensorfelder, Ortungs- und Funkeinrichtungen
+  - am oberen Pol eine Polkuppel und kleine Antennen
+  - bei Kriegsschiffen Geschützkuppeln und Kanonen. Transformkanonen gibt es erst ab 2112 (Kanon) und nur in Bildern ab diesem Datum. In Bildern um 2040 sind es Impulskanonen (Vorgabe).
+- **Aufgeschweißte Stahlplatten nur bei wirklich alten Schiffen** (Vorgabe), und nur, wenn die Szene es erfordert: ein Wrack, ein Schiff, das seit Jahrhunderten ohne Wartung fliegt, eine sichtbare Reparatur.
+- **Dichte** (Vorgabe). Sie wird für jedes Schiff einzeln festgelegt, getrennt für Kugel und Ringwulst: von sparsam bis dicht besetzt. Auch der Ringwulst kann Geräte tragen. Alle Aufbauten bleiben klein im Verhältnis zum Rumpf, damit der Maßstab stimmt und der Umriss eine Kugel bleibt.
+- **Weder Raster noch Flickwerk** (Erfahrung). Bildgeneratoren überziehen den Rumpf gern mit einem Gradnetz oder Fliesenraster. Wer stattdessen „unregelmäßige Panzerplatten“ verlangt, bekommt ein Flickwerk aus aufgeschweißten Stahlplatten. Beides ist falsch. Geholfen hat: glatte Haut mit wenigen feinen Fugen verlangen und die Geräte einzeln nennen.
+- **Abgrenzung** (Erfahrung). Gemeint sind erkennbare technische Geräte in der Formensprache der Welt. Nicht gemeint sind Noppen, Kügelchen und Pickel, die den Rumpf gleichmäßig überziehen, Antennenwälder und Gittermasten heutiger Bauart.
 
 ### Kugelraumer: Triebwerke
 
 - **Lage** (Kanon): im Ringwulst, Schub nach unten.
 - **Form** (Vorgabe). Die Triebwerke müssen keine bloßen Löcher in der Unterseite sein. Sie können Zylinder oder ausgeformte Triebwerksgondeln sein, die aus dem Ringwulst herausragen, nach unten und auch nach oben.
+- **Varianten** (Vorgabe). Die Triebwerke sehen nicht bei jedem Schiff gleich aus. Zwischen den Bildern und zwischen den Schiffsklassen wird bewusst variiert, keine Bauform wird zum Standard. Möglich sind unter anderem:
+  - Triebwerke, die nur nach unten zeigen
+  - ein Durchstich durch den Ringwulst von oben nach unten, sodass die Triebwerke nach oben und nach unten zeigen
+  - mit sichtbarer Triebwerksöffnung oder ohne
+  - ein Ring um die Triebwerksöffnung, ein doppelter oder ein dreifacher Ring
+  - kompliziertere Elemente an den Triebwerksöffnungen
+- **Mächtig, nicht dünn** (Vorgabe). Impulstriebwerke sind sehr mächtig und sehen so aus: groß und breit. Triebwerke, die den Ringwulst durchstoßen und oben und unten herausschauen, ragen nur wenig aus dem Wulst heraus und sind breite, gedrungene Körper mit triebwerksartigen Elementen, etwa Düsenkragen, Ringe, Kühlrippen oder Lamellen. Sie sind keine schlichten Zylinder.
+- **Triebwerksgürtel ohne sichtbaren Wulst** (Vorgabe). Breite Triebwerke können so dicht stehen, dass sie den Gürtel um den Äquator allein bilden und kein Ringwulst als eigener Körper zu sehen ist. Das ist zulässig, aber nur in Ausnahmen, also sehr selten, und nicht die Regel. In der Regel bleibt der Ringwulst als Körper sichtbar, und die Triebwerke sitzen in ihm.
+- **Dünne Stecken** (Erfahrung). In den ersten Bildern mit Durchstich gerieten die Triebwerke zu schmalen, schlichten Stiften, die weit aus dem Wulst ragten und wie durch den Ring gesteckte Stecken wirkten. Das Herausragen lässt sie besonders dünn wirken.
+- **Eine erprobte Variante** (Erfahrung). Düsenringe mit eigenem dicken Kragen, die unten aus dem Ringwulst heraushängen, innen mit abgestuften kleineren Ringen. Bei einem großen Wulst (ein Viertel bis ein Drittel des Kugeldurchmessers hoch) passen sie gut und sind auch aus der Ferne und vom Boden aus zu sehen. Das ist eine Möglichkeit unter mehreren, nicht die Regel.
 - **Sichtbarkeit** (Vorgabe). Ob man die Triebwerksöffnungen sieht, hängt vom Blickwinkel ab, siehe Perspektive. Herausragende Triebwerkskörper können auch von oben sichtbar sein, die Öffnungen an der Unterseite nicht.
 - **Betrieb** (Vorgabe). Triebwerke laufen nur, wenn die Szene es verlangt: im Flug unter Schub, bei Start und Landung. Steht das Schiff am Boden, liegt es in der Werft oder ist es im Bau, sind sie aus: dunkle Öffnungen ohne Leuchten.
 - **Start vom Boden** (Vorgabe). Ein startendes Schiff feuert mit langen Triebwerksstrahlen. Die Rauchwolke reicht bis zum Boden, dazu kann eine Staubwolke kommen, die sehr in die Breite geht. Im Vakuum gibt es keine Rauchfahnen.
@@ -133,6 +148,7 @@ Für jede Figur gilt: Sie muss als Angehöriger ihres Volkes erkennbar sein, und
 - **Kanon:** rotes Haar, rote Bärte, oft zu Zöpfen geflochten, rosige Haut, kräftig. Patriarchen um 2 m. Galaktische Händler, die in Sippen auf ihren Schiffen leben.
 - **Keine Fantasy-Zwerge** (Vorgabe). Springer sind meistens hochgewachsen. Keine gedrungenen Körper, keine mittelalterliche Tracht, keine Kettenhemden, Lederbeutel, Fellkragen und Goldketten.
 - **Verschieden** (Vorgabe). Nicht alle Springer sehen gleich aus. Statur, Alter und Gesicht variieren. Die Haarfarbe ist meistens Rot, darf aber etwas variieren, etwa kupfern, rotblond, dunkelrot oder ergraut. Nicht jeder trägt Zöpfe, nicht jeder Mann einen Bart. Frauen und Kinder gehören zur Sippe.
+- **Wild und verschieden** (Vorgabe). Haare und Bärte dürfen wild sein: abstehende Schöpfe, lange Bärte, widerspenstige Zöpfe. Zwei Springer im selben Bild unterscheiden sich stark in Frisur, Bart und Kleidung. Gleich geschnittene Sippenmäntel wirken wie eine Uniform.
 - **Kleidung** (Vorgabe). Von der Borduniform bis zum weiten Gewand. Springer sind Händler und passen sich auch der Mode des Ortes an, an dem sie handeln. Bewährt haben sich moderne Sippenmäntel in den Farben der Sippe.
 
 ### Aras
@@ -221,3 +237,8 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 
 - 2026-12-18: erste Fassung aus der Galerie Großes Imperium 2040.
 - 2026-12-18: zweite Fassung, ergänzt aus der Galerie Solares Imperium 2040: Landestützen, Schleuse, Start, Triebwerksfarben, Walzenraumer, ovale Passagierschiffe, STARDUST, Kleinschiffe, Größenklassen, Terraner, Ilts, Swoon, Ferronen, Topsider, Terrania, Wanderer, Zeit und Motivwahl.
+- 2026-12-18: aus der Verfeinerung von typical-08 (Ankunft auf Aralon) der Galerie Großes Imperium 2040: persönliche Fahrzeuge, Landestützen schräg oder senkrecht, Kugelform beim Ändern der Stützen, wilde und verschiedene Springer.
+- 2026-12-18: Triebwerke der Kugelraumer: Varianten und eine erprobte Variante, aus dem Testbild des Kugelraumers und typical-08 v07 der Galerie Großes Imperium 2040.
+- 2026-12-18: Triebwerke mit Durchstich: mächtig und breit, nur wenig herausragend, mit triebwerksartigen Elementen (aus iconic-10, typical-12, industry-08 der Galerie Großes Imperium 2040).
+- 2026-12-18: Oberfläche der Raumschiffe neu gefasst: glatte Haut mit Geräten, aufgeschweißte Stahlplatten nur bei wirklich alten Schiffen (aus der Anpassung der Galerie Großes Imperium 2040 an den Leitfaden).
+- 2026-12-18: Triebwerksgürtel ohne sichtbaren Wulst: zulässig, aber sehr selten (aus iconic-10 v05 und typical-12 v04 der Galerie Großes Imperium 2040).
