@@ -1,0 +1,25 @@
+created: 2026-12-18
+changed: 2026-12-18
+value: 300000
+min: 150000
+max: 600000
+confidence: calculatedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/132._Einsatzgeschwader_%22Kristallprinz%22
+    text: "Perrypedia: 132. Einsatzgeschwader »Kristallprinz«"
+  - link: https://www.perrypedia.de/wiki/Arkonidische_Flotte
+    text: "Perrypedia: Arkonidische Flotte"
+  - link: https://www.perrypedia.de/wiki/Methankriege
+    text: "Perrypedia: Methankriege"
+editors: [wolfspelz]
+readme: |
+  Gezählt sind Leichte Kreuzer (100 m) und größer: Schwere Kreuzer, Schlachtkreuzer und Schlachtschiffe. Beiboote, Zerstörer und Jäger zählen nicht.
+
+  Eine Gesamtzahl nennt keine Quelle. Die Rechnung:
+  - Atlans 132. Einsatzgeschwader hat nach der Aufrüstung auf Sollstärke 1010 Schiffe.
+  - Die Nummer belegt mindestens 132 solcher Geschwader: 132 × 1010 = rund 133.000 Schiffe.
+  - Dazu kommen die Sektorflotten. Ein Keon'athor führt bis zu 10.000, ein De-Keon'athor bis zu 50.000 Schiffe.
+
+  Die Maahks haben zeitweise über 800.000 Schiffe und sind der arkonidischen Flotte an Zahl klar überlegen. Daraus ergibt sich die Obergrenze von 600.000.

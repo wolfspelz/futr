@@ -1,0 +1,22 @@
+created: 2026-12-18
+changed: 2026-12-18
+value: 2000
+min: 100
+max: 5000
+confidence: wildGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium
+    text: "Perrypedia: Großes Imperium"
+  - link: https://www.perrypedia.de/wiki/Arkoniden
+    text: "Perrypedia: Arkoniden"
+  - link: https://www.perrypedia.de/wiki/Naats
+    text: "Perrypedia: Naats"
+editors: [wolfspelz]
+readme: |
+  Eine Gesamtzahl nennt keine Quelle. Perrypedia schreibt, dem Imperium gehörten viele nicht arkonidische Völker an, zählt 26 auf und ergänzt, damit seien bei weitem nicht alle genannt. Schon in den ersten 60 Jahren unterwerfen die Arkoniden alle Völker des Kugelsternhaufens.
+
+  Schätzung: Die rund 50.000 bewohnten Welten sind Kolonien oder integrierte Welten mit Fremdvölkern. Ist jede 25. davon die Heimat eines eigenen Volkes, sind es 2000 Völker.
+
+  Das Minimum von 100 entspricht den namentlich bekannten Völkern, das Maximum von 5000 jeder zehnten Welt. Völker arkonidischer Abstammung wie Zaliter oder Ekhoniden zählen nicht als eigene Spezies. Für die Kriegszeit sicher belegt sind die Naats.

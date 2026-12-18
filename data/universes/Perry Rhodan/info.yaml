@@ -4,6 +4,7 @@ changed: 2026-12-18
 tags: [featured, index, new]
 order: 500
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Warships, Government, Civilization Age, Techlevel, Domain, Reach]
+calendar: { before: "v. u. Z.", zero: false }                  # vor unserer Zeitrechnung; years after 0 stay plain
 images:
   - src: https://bilder.deutschlandfunk.de/FI/LE/_6/95/FILE_6956b8ec0aa62e22df94fb3c00647812/perry-rhodan-jpg-100-1920x1080.jpg
     text: Perry Rhodan - Noch immer im Weltraum unterwegs
@@ -110,3 +111,36 @@ links:
     text: Official Website
   - link: https://en.wikipedia.org/wiki/Perry_Rhodan
     text: Wikipedia
+sources:
+  # Perrypedia: Großes Imperium um 8000 v. u. Z. (Methankriege)
+  - https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium  # founding, government, extent, list of 26 subject peoples
+  - https://www.perrypedia.de/wiki/Methankriege  # dates, battles, 800,000 Maahk ships
+  - https://www.perrypedia.de/wiki/9._Jahrtausend_v._Chr.  # year by year 8084 to 8002: Atlan, Khorsal, Larsaf, Regeneration
+  - https://www.perrypedia.de/wiki/8._Jahrtausend_v._Chr.  # around 8000: Konverterkanone, Druuf, sinking of Atlantis
+  - https://www.perrypedia.de/wiki/8005_v._Chr.  # events of the Atlantis miniseries
+  - https://www.perrypedia.de/wiki/Atlan  # birth 8045, career
+  - https://www.perrypedia.de/wiki/132._Einsatzgeschwader_%22Kristallprinz%22  # 45 units, later 1010 ships, 9. Flottille
+  - https://www.perrypedia.de/wiki/TOSOMA  # 800 m Imperium class, armament
+  - https://www.perrypedia.de/wiki/Khorsal  # 23. Auffangschlacht, gravitation bombs
+  - https://www.perrypedia.de/wiki/Unternehmen_Regeneration  # 1500 m colony ship of 8004
+  - https://www.perrypedia.de/wiki/Arkonidische_Flotte  # ranks, ship classes, unit sizes
+  - https://www.perrypedia.de/wiki/Konverterkanone  # plans from ES in 8002
+  - https://www.perrypedia.de/wiki/Gonozal_VII.  # 207th Imperator, 8084 to 8040
+  - https://www.perrypedia.de/wiki/Orbanaschol_III.  # 8040 to 8020
+  - https://www.perrypedia.de/wiki/Gonozal_VII._(Upoc)  # 8020 to 7997
+  - https://www.perrypedia.de/wiki/Imperator_(Arkoniden)  # list of Imperators, councils
+  - https://www.perrypedia.de/wiki/Arkonidische_Zeitrechnung  # da Ark conversion, 1 da Ark year = 1.182 Earth years
+  - https://www.perrypedia.de/wiki/Arkoniden  # history, 72 Arkonide peoples, "über 50.000 Welten"
+  - https://www.perrypedia.de/wiki/Arkon  # Tiga Ranton, fortress ring
+  - https://www.perrypedia.de/wiki/Arkon_I  # 10 billion inhabitants in 1984
+  - https://www.perrypedia.de/wiki/Arkon_III_(bis_2329)  # war world since 10.498 da Ark, 25,000 yards
+  - https://www.perrypedia.de/wiki/Thantur-Lok  # M 13: 99 ly, 100,000 suns, 1000 inhabited worlds in 2047
+  - https://www.perrypedia.de/wiki/Kristallimperium  # subject peoples that later form their own realms
+  - https://www.perrypedia.de/wiki/Maahks  # ship classes
+  - https://www.perrypedia.de/wiki/Naats  # uprising plan 8050
+  - https://www.perrypedia.de/wiki/Zaliter  # Zalit settled in the 13th millennium
+  - https://www.perrypedia.de/wiki/Mehandor  # Springer, trade monopoly only from 12.166 da Ark
+  - https://www.perrypedia.de/wiki/Aras
+  - https://www.perrypedia.de/wiki/Transitionstriebwerk  # jump ranges
+  # Forums
+  - https://forum.perry-rhodan.net/viewtopic.php?t=13663  # Arkonide language and culture of the Methankrieg era

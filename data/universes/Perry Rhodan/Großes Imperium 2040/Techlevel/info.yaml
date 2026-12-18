@@ -1,10 +1,12 @@
 created: 2026-02-09
-changed: 2026-02-09
+changed: 2026-12-18
 tags: [index]
-value: 10
+value: 9
 confidence: informedGuess
 editors: [wolfspelz]
 references:
+  - link: https://www.perrypedia.de/wiki/Transitionstriebwerk
+    text: "Perrypedia - Transitionstriebwerk"
   - link: https://www.perrypedia.de/wiki/Transmitter
     text: "Perrypedia - Transmitter"
   - link: https://www.perrypedia.de/wiki/Großes_Imperium
@@ -12,10 +14,8 @@ references:
   - link: https://www.perrypedia.de/wiki/Robotregent
     text: "Perrypedia - Robotregent"
 readme: |
-  TL 10 Matter Mastery. The Arkonides possess transmitter technology (Materietransmitter)
-  of Lemurian origin, enabling instantaneous matter teleportation via hyperspace.
-  Around 2040, transmitters are banned by imperial decree (Nardonn XX, due to Ferm disease),
-  but the technology exists and the capability is proven. The ban is lifted in 2043 by Atlan.
-  TL rates capability, not current policy. The Arkonides can build and operate transmitters.
-  Robotregent is a giant positronic brain (TL 7) governing ~50,000 inhabited worlds.
-  Transition drives (TL 9) and structural fields are secondary to transmitter tech.
+  TL 9 FTL. The hardest technology in general use is the transition drive, the jump through hyperspace, together with structural fields, impulse weapons and energy screens.
+
+  TL 10 Matter Mastery would overstate it. The Arkonides do know transmitter technology (Materietransmitter) of Lemurian origin, but around 2040 transmitters are banned by imperial decree (Nardonn XX, due to Ferm disease) and play no role in the Empire. The ban is lifted in 2043 by Atlan. A single inherited device type does not make the Empire a master of matter.
+
+  The Robotregent is a giant positronic brain (TL 7) governing about 50,000 inhabited worlds.

@@ -1,0 +1,18 @@
+created: 2026-12-18
+changed: 2026-12-18
+value: 50000
+min: 20000
+max: 60000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Arkoniden
+    text: "Perrypedia: Arkoniden"
+  - link: https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium
+    text: "Perrypedia: Großes Imperium"
+editors: [wolfspelz]
+readme: |
+  Für die Zeit der Methankriege nennt keine Quelle eine Zahl. Perrypedia schreibt undatiert, das Imperium beherrsche über 50.000 Welten, und erzählt das vor den Methankriegen. Für 2047 werden ebenfalls 50.000 bewohnte Welten geschätzt.
+
+  Der Wert übernimmt diese Größenordnung. Das Minimum von 20.000 steht für den Fall, dass ein großer Teil der Welten erst nach dem Krieg besiedelt wird.

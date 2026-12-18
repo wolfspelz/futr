@@ -1,0 +1,18 @@
+created: 2026-12-18
+changed: 2026-12-18
+value: 30000
+min: 20000
+max: 35000
+confidence: informedGuess
+tags: [index]
+order: 0
+references:
+  - link: https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium
+    text: "Perrypedia: Großes Imperium"
+  - link: https://www.perrypedia.de/wiki/Methankriege
+    text: "Perrypedia: Methankriege"
+editors: [wolfspelz]
+readme: |
+  Perrypedia gibt die Ausdehnung des Imperiums undatiert mit 30.000 bis 35.000 Lichtjahren Durchmesser an, ausgehend vom Kugelsternhaufen Thantur-Lok (M 13).
+
+  Für die Kriegszeit ist das untere Ende angesetzt. Die Maahks halten Teile des Raums, etwa das Iskolart-System von 8070 bis zur Rückeroberung um 8005.

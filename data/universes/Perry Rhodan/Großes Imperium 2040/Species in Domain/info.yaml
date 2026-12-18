@@ -1,17 +1,22 @@
 created: 2026-12-13
-changed: 2026-12-13
-value: 27
-min: 27
-max: 300
-confidence: informedGuess
+changed: 2026-12-18
+value: 1500
+min: 100
+max: 4000
+confidence: wildGuess
 tags: [index]
 order: 0
 references:
   - link: https://www.perrypedia.de/wiki/Gro%C3%9Fes_Imperium
     text: "Perrypedia - Großes Imperium"
+  - link: https://www.perrypedia.de/wiki/Kristallimperium
+    text: "Perrypedia - Kristallimperium"
+editors: [wolfspelz]
 readme: |
-  Arkonides plus 26 subject peoples that Perrypedia names: Andooz, Dron, Elloanty, Froghs, Gefirnen, Gijahthrakos, Hasproner, Ishkhorer, Laurelianer, Longhoner, Manoler, Miir, Mispaner, Mooff, Morannii, Motuner, Naats, Orbeki, Scü, Swoon, Taa, Therborer, Topsider, Trebolaner, Unither and Volater.
+  No source gives a total. Perrypedia names 26 subject peoples besides the Arkonides: Andooz, Dron, Elloanty, Froghs, Gefirnen, Gijahthrakos, Hasproner, Ishkhorer, Laurelianer, Longhoner, Manoler, Miir, Mispaner, Mooff, Morannii, Motuner, Naats, Orbeki, Scü, Swoon, Taa, Therborer, Topsider, Trebolaner, Unither and Volater. It says the list is far from complete.
 
-  The value is a minimum. Perrypedia says the list is far from complete, and no source gives a total. With 50,000 inhabited worlds the real number is likely in the hundreds (max 300, an estimate).
+  Estimate: the 50,000 inhabited worlds are colonies or integrated worlds with foreign peoples. If every 25th of them is the home of a people of its own, that gives 2,000 peoples, the value used for the Empire of 8000 BCE.
 
-  Peoples descended from Arkonides, such as Springer, Aras and Zaliter, are not counted separately.
+  For 2040 the value is lower, 1,500. Some peoples that were part of the Empire in earlier times have their own domains by now, for example the Unither, the Topsider and the Naats.
+
+  The minimum of 100 stands for the peoples known by name. Peoples descended from Arkonides, such as Springer, Aras and Zaliter, are not counted separately.
