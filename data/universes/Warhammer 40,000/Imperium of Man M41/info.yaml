@@ -22,7 +22,7 @@ images:
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
   - src: /universes/warhammer-40-000/artwork/mars-ecumenopolis-ring-of-iron.jpg
-    text: "Mars ecumenopolis, forge world with the Ring of Iron - illustration"
+    text: "Mars ecumenopolis, forge world with the Ring of Iron"
     link: /universes/warhammer-40-000/artwork/mars-ecumenopolis-ring-of-iron.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

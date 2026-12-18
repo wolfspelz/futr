@@ -127,7 +127,7 @@ Nothing is written under `data/` before the user explicitly says to take the ima
 
 - **Target**: the user can name universe, power or civilization, for all images, for a group or per image. **Default is the universe** if nothing is said.
 - Take over the main versions that are not dropped and not open, in the order of the series, unless the user names a selection or an order. Tell the user which open motifs are left out.
-- Per image as in the `image` skill, section Add: `--entity` is the target folder, `--text` the caption in the language of the readme texts of the target (when called from `newciv`: the language confirmed there), `--prompt` the exact prompt of that version.
+- Per image as in the `image` skill, section Add: `--entity` is the target folder, `--text` the caption in the language of the readme texts of the target (when called from `newciv`: the language confirmed there) and without any added notes on style, reconstruction or flashback (never "(Stil C, gebraucht)", "(frei rekonstruiert)", "(freier Entwurf)", "(Rückblick)", "free interpretation" or similar, such notes belong only in `catalog.md` and `motifs.md`; a year may stay), `--prompt` the exact prompt of that version.
 - `main` tag: only on the image the user names. If the target has no main image and the user named none, ask once which image becomes the main image.
 - Emblems are taken over the same way, with their alpha channel (`image-mgmt.py add` turns the PNG into a WebP and keeps the 8-bit alpha channel). Their target is the entity the user names, default the universe.
 - New images are added after the existing images of the target unless the user names a position.

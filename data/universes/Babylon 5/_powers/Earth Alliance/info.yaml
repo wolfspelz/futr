@@ -13,7 +13,7 @@ images:
     prompt: "Single authentic widescreen 16:9 RAW reportage photograph from inside Babylon 5 Earth Alliance June 2245 before Minbari war. A – Natürlich brillant: delicate gradients, fresh natural local colors, subtle light and shadow. Station Io transfer hub in Jupiter system. Complete compact human orbital outpost with two coaxial ribbed spinning cylindrical habitat drums and slim axial docking scaffolds, one small transfer shuttle approaching. Below, curved Io mottled sulfur yellow white and black volcanic plains without atmosphere, Jupiter partially visible far beyond limb. Weak raking sunlight. Physically plausible light, true photographic material textures, fine wear, restrained contrast, no CGI aesthetic, no HDR, no typography or logos except explicitly requested. Preserve margins."
     tags: [main]
   - src: /universes/babylon-5/artwork/earth-alliance-seal.jpg
-    text: "Seal of the Earth Alliance - free interpretation"
+    text: "Seal of the Earth Alliance"
     link: /universes/babylon-5/artwork/earth-alliance-seal.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

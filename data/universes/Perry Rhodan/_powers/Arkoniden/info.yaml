@@ -13,7 +13,7 @@ images:
     prompt: ""
     tags: [main]
   - src: /universes/perry-rhodan/artwork/solares-imperium-2040-industry-05-orbitaldock-ueber-terra-stil-c.webp
-    text: "Orbitaldock über Terra: Wartung eines Schlachtschiffs (frei rekonstruiert) (Stil C, gebraucht)"
+    text: "Orbitaldock über Terra: Wartung eines Schlachtschiffs"
     link: /universes/perry-rhodan/artwork/solares-imperium-2040-industry-05-orbitaldock-ueber-terra-stil-c.webp
     author: Heiner Wolf (generated with Codex gpt-6.3-astra)
     license: CC BY-SA 4.0
