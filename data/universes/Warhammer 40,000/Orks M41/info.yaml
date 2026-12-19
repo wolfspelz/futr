@@ -1,6 +1,6 @@
 title: Orks M41
 created: 2026-01-27
-changed: 2026-12-06
+changed: 2026-12-19
 order: 0
 date: 41000
 power: Orks
@@ -14,12 +14,6 @@ images:
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: ""
     tags: [main]
-  - src: https://assets.warhammer-community.com/articles/3f4b8f62-4868-4f77-ba82-0485dbe02395/r7sfbpmqkmto3u62.jpg
-    text: Ork WAAAGH!
-    link: https://www.warhammer-community.com/en-gb/articles/7cJUmBPc/warhammer-40000-faction-focus-orks/
-    author: Games Workshop
-    license: © Games Workshop
-    legal: Copyrighted by Games Workshop. Shown as a pictorial quotation (Bildzitat, § 51 UrhG) with source attribution, not under a license. All rights remain with the rights holder. Rights holders can request removal via the Imprint page.
   - src: /universes/warhammer-40-000/artwork/orks-street-life.jpg
     text: "Ork town at dusk, street life"
     link: /universes/warhammer-40-000/artwork/orks-street-life.jpg
