@@ -1,6 +1,6 @@
 # Bildstil Perry Rhodan
 
-Stand: 2026-12-18, zweite Fassung.
+Stand: 2026-12-19, vierte Fassung.
 
 Dieser Leitfaden beschreibt, wie Bilder aus dem Perry-Rhodan-Universum aussehen sollen. Er ergänzt den allgemeinen FUTR-Bildstil (`.claude/skills/civgallery/style.md`) um alles, was nur für dieses Universum gilt. Wo beide sich widersprechen, gilt für Perry-Rhodan-Bilder dieser Leitfaden.
 
@@ -37,6 +37,8 @@ Der Leitfaden wird schrittweise entwickelt: zuerst aus der Bildrecherche, dann a
 - **Schräg oder senkrecht** (Vorgabe). Die Stützen können schräg nach außen stehen oder senkrecht als Ring von Säulen.
 - **Kugelform beim Ändern der Stützen** (Erfahrung). Wer die Stützen ändert, verliert leicht die Kugelform: Der Ring rutscht nach unten und die untere Halbkugel wird gestaucht. Im selben Auftrag die volle Kugel und den Ring auf halber Höhe ausdrücklich verlangen.
 - **Vollständiger Kreis** (Vorgabe). Die Landestützen bilden einen vollständigen, gleichmäßigen Kreis. Auch die vorderen Stützen vor dem Rumpf sind zu sehen, nicht nur die seitlichen und hinteren.
+- **Ansatzpunkte der Landestützen** (Vorgabe). Die Stützen setzen auf einem waagrechten Kreis der unteren Halbkugel an. Ihre Ansatzpunkte am Rumpf bilden im Bild eine Ellipse wie der Ringwulst, mit derselben Abflachung, nur kleiner und tiefer. Das gilt auch, während die Stützen beim Start eingezogen werden.
+- **Vordere Stützen fehlen** (Erfahrung). In neuen Bildern fehlen die vorderen Stützen vor dem Rumpf fast immer, sodass der Kreis vorn offen bleibt. Im Auftrag ausdrücklich zwei Stützen vor dem Rumpf verlangen.
 - **Schleuse** (Vorgabe). Die Bodenschleuse ist eckig mit leicht gerundeten Ecken. Davor liegt eine Energierampe oder eine feste Stahlrampe.
 - **Größenklassen um 2040** (Kanon). 60 m Kaulquappe (Beiboot), 100 m STAATEN-Klasse, 200 m TERRA-Klasse, 800 m STARDUST-Klasse, 1.500 m IMPERIUMS-Klasse (TITAN, DRUSUS). Die 500-m-SOLAR-Klasse ist 2040 noch im Bau.
 
@@ -60,10 +62,23 @@ Der Ringwulst sieht nicht bei jedem Schiff gleich aus (Vorgabe). Seine Höhe und
 
 ### Kugelraumer: Oberfläche und Geräte
 
-Raumschiffe haben eine einigermaßen glatte Oberfläche, auf der zusätzliche Geräte sitzen (Vorgabe). Das gilt für Kugelraumer und für die anderen Raumschiffe.
+Vorbild für die Machart der Kugelraumer ist die K-224-33 (`_artwork/kugelraumer-k-224-33.jpg`) (Vorgabe). Die anderen Raumschiffe, etwa die Walzenraumer, haben eine einigermaßen glatte Oberfläche, auf der zusätzliche Geräte sitzen (Vorgabe).
 
-- **Glatte Haut, keine Stahlplatten** (Vorgabe). Der Rumpf ist eine durchgehende, einigermaßen glatte Haut aus Arkonstahl in gleichmäßigem Ton, mit wenigen feinen Fugen. Er ist kein Flickwerk aus aufgeschweißten oder aufmontierten Stahlplatten, zeigt keine Nieten und Schrauben und keine Platten in verschiedenen Farbtönen. Das gilt besonders für neue Schiffe und für Schiffe in der Werft.
-- **Geräte auf der Haut** (Vorgabe). Auf der glatten Haut sitzen, moderat verteilt:
+- **Vorbild K-224-33** (Vorgabe). Die K-224-33 liefert die Machart, nicht das Aussehen: den Aufbau der Kugel aus waagrechten, leicht abgestuften Gürteln, tiefe Gerätebuchten mit Klammern, Fensterlinien, Warnfelder, Rundluken und lackierte, leicht abgenutzte Panzerung. Jedes Schiff behält seinen eigenen Charakter: Farbe, Form des Ringwulstes, Triebwerke, Stützen und Alter. Es wird keine Kopie der K-224-33: kein blau-weiß segmentierter Ring als Standard, kein großes Schachbrett, kein Schriftzug, kein Emblem von ihr. Ein altes Schiff bleibt alt, ein Robotschiff bleibt dunkel und kalt, eine Yacht bleibt weiß und makellos.
+- **Geordnete Gürtel** (Erfahrung). Ruhige, geschlossene, fein gefugte Plattengürtel wechseln sich mit wenigen besonderen Gürteln ab: ein oder zwei durchgehende Gürtel aus gleichmäßig gereihten Gerätebuchten, ein oder zwei Gürtel aus Fensterlinien, ein schmaler farbiger Gürtel, dazu einzelne große Luken als Akzent. Falsch sind Buchten, die verstreut im Rumpf sitzen: Sie wirken wie herausgefallene Ziegel.
+- **Details nach Größe** (Vorgabe). Je größer das Schiff, desto kleiner und zahlreicher die Details. Ein großes Schiff darf nie wie ein vergrößertes kleines aussehen. Richtwerte:
+
+  | Durchmesser | Gürtel | Details |
+  |---|---|---|
+  | 60 m | 4 bis 6 | wenige große Elemente, einzelne Fenster lesbar |
+  | 100 m | 6 bis 7 | wie bei der K-224-33 |
+  | 200 m | 8 bis 9 | Fenster als feine Punktreihen, Buchten etwa 1/25 des Durchmessers |
+  | 500 m | etwa 12 | Fenster nur als dünne Lichtlinien, Buchten höchstens 1/40 |
+  | 800 m | etwa 15 | Fenster als Lichtkörner, Buchten höchstens 1/60 |
+  | 1.500 m | über 20, eher 30 | Fenster wie Lichtstaub, Hunderte winzige Buchten, höchstens 1/120 |
+
+- **Buchten geraten zu groß** (Erfahrung). Bildgeneratoren machen die Gerätebuchten an Schiffen ab 500 m fast immer zu groß, das Schiff wirkt dann kleiner. Im Auftrag die Höhe des Buchtengürtels in Pixeln angeben.
+- **Geräte auf der Haut** (Vorgabe). Zwischen und auf den Gürteln sitzen, moderat verteilt:
   - Applikationen, Schleusen und Hangartore
   - kleine Fensteröffnungen
   - Messgeräte, Sensorfelder, Ortungs- und Funkeinrichtungen
@@ -71,8 +86,9 @@ Raumschiffe haben eine einigermaßen glatte Oberfläche, auf der zusätzliche Ge
   - bei Kriegsschiffen Geschützkuppeln und Kanonen. Transformkanonen gibt es erst ab 2112 (Kanon) und nur in Bildern ab diesem Datum. In Bildern um 2040 sind es Impulskanonen (Vorgabe).
 - **Aufgeschweißte Stahlplatten nur bei wirklich alten Schiffen** (Vorgabe), und nur, wenn die Szene es erfordert: ein Wrack, ein Schiff, das seit Jahrhunderten ohne Wartung fliegt, eine sichtbare Reparatur.
 - **Dichte** (Vorgabe). Sie wird für jedes Schiff einzeln festgelegt, getrennt für Kugel und Ringwulst: von sparsam bis dicht besetzt. Auch der Ringwulst kann Geräte tragen. Alle Aufbauten bleiben klein im Verhältnis zum Rumpf, damit der Maßstab stimmt und der Umriss eine Kugel bleibt.
-- **Weder Raster noch Flickwerk** (Erfahrung). Bildgeneratoren überziehen den Rumpf gern mit einem Gradnetz oder Fliesenraster. Wer stattdessen „unregelmäßige Panzerplatten“ verlangt, bekommt ein Flickwerk aus aufgeschweißten Stahlplatten. Beides ist falsch. Geholfen hat: glatte Haut mit wenigen feinen Fugen verlangen und die Geräte einzeln nennen.
+- **Weder Raster noch Flickwerk** (Erfahrung). Bildgeneratoren überziehen den Rumpf gern mit einem Gradnetz oder Fliesenraster. Wer stattdessen „unregelmäßige Panzerplatten“ verlangt, bekommt ein Flickwerk aus aufgeschweißten Stahlplatten. Beides ist falsch. Geholfen hat: ruhige, fein gefugte Plattengürtel verlangen und die besonderen Gürtel und Geräte einzeln nennen.
 - **Abgrenzung** (Erfahrung). Gemeint sind erkennbare technische Geräte in der Formensprache der Welt. Nicht gemeint sind Noppen, Kügelchen und Pickel, die den Rumpf gleichmäßig überziehen, Antennenwälder und Gittermasten heutiger Bauart.
+- **Größe der Geräte** (Erfahrung). Wer „mehr Geräte“ verlangt, bekommt sie leicht zu groß, und das Schiff wirkt kleiner. Die Größe im Auftrag am Schiffsdurchmesser festmachen, etwa: eine Geschützkuppel höchstens ein Fünfzigstel des Durchmessers.
 
 ### Kugelraumer: Triebwerke
 
@@ -91,6 +107,8 @@ Raumschiffe haben eine einigermaßen glatte Oberfläche, auf der zusätzliche Ge
 - **Sichtbarkeit** (Vorgabe). Ob man die Triebwerksöffnungen sieht, hängt vom Blickwinkel ab, siehe Perspektive. Herausragende Triebwerkskörper können auch von oben sichtbar sein, die Öffnungen an der Unterseite nicht.
 - **Betrieb** (Vorgabe). Triebwerke laufen nur, wenn die Szene es verlangt: im Flug unter Schub, bei Start und Landung. Steht das Schiff am Boden, liegt es in der Werft oder ist es im Bau, sind sie aus: dunkle Öffnungen ohne Leuchten.
 - **Start vom Boden** (Vorgabe). Ein startendes Schiff feuert mit langen Triebwerksstrahlen. Die Rauchwolke reicht bis zum Boden, dazu kann eine Staubwolke kommen, die sehr in die Breite geht. Im Vakuum gibt es keine Rauchfahnen.
+- **Alarmstart** (Vorgabe). Der Alarmstart eines Großraumschiffs verwüstet das Startfeld: breite Feuersäulen, eine Abgas- und Staubwolke, die sich weit zur Seite und bis zur Kamera wälzt, aufgewirbelte Trümmer und Zerstörungen am Boden.
+- **Alarmstart: rundum gleich stark** (Vorgabe). Die vorderen Triebwerke richten genauso viel Rauch und Schaden an wie die hinteren. Die Wolke steht auch vor dem Schiff und verdeckt die untere Hälfte der Kugel samt Landestützen und Schleuse. Zu sehen sind nur die obere Halbkugel, der Ringwulst und die Feuersäulen.
 - **Aussehen im Betrieb** (Vorgabe). Die Farbe der Triebwerksstrahlen variiert zwischen den Bildern: mal blauweiß, mal rot, mal orange. Kein Raketenfeuer wie in den 1960ern.
 
 ### Walzenraumer der Springer
@@ -99,6 +117,11 @@ Raumschiffe haben eine einigermaßen glatte Oberfläche, auf der zusätzliche Ge
 - **Gelandet** (Vorgabe). Ein Walzenraumer kann liegend gelandet sein oder stehend, dann mit senkrechten Landestützen auf vier Seiten. Das richtet sich nach der Szene.
 - **Kein Ringwulst** (Vorgabe). Die Ladeluken sind klein im Verhältnis zum Schiff und alle gleich groß. Beim liegenden Schiff sind die Landestützen vorn und hinten vollständig und symmetrisch verteilt.
 - **Erfahrung:** Rumpf ohne Rost als Flächenfarbe, Bug als glatte Kappe. Farbige Sippenstreifen am Rumpf funktionieren gut als Erkennungszeichen.
+
+### Spindelschiffe der Topsider
+
+- **Kanon** (Perrypedia, Risszeichnung PR 479): schlanker Zylinder von 300 m Länge und 18 m Dicke, in der Mitte eine Kommandokugel von 48 m Durchmesser, am Heck vier Flossen mit Triebwerken.
+- **Gelandet** (Vorgabe, nicht belegt). Das Schiff steht aufrecht auf dem Heck.
 
 ### Ovale Passagierschiffe
 
@@ -133,17 +156,22 @@ Für jede Figur gilt: Sie muss als Angehöriger ihres Volkes erkennbar sein, und
 
 ### Naats
 
-- **Kanon:** 3 m groß, füllig, kurze Säulenbeine, lange kräftige Arme, großer haarloser Kugelkopf ohne Nase, drei Augen, großer dünnlippiger Mund, schwarze Lederhaut.
-- **Aussehen nach den gelungenen Bildern** (Vorgabe, vor allem der Naat im Kommandosessel der Robotschiffbrücke):
-  - sehr kräftig und massig gebaut, tonnenförmiger Rumpf, breite Schultern, dicker Hals mit Hautfalten
-  - Haut anthrazit bis schwarz, matt, ledrig, fein genarbt
-  - Kopf kugelrund und völlig haarlos, ohne Nase, ohne Nasenlöcher und ohne Ohren
-  - drei große runde Augen im Dreieck: zwei nebeneinander, das dritte mittig darüber auf der Stirn
-  - breiter, schmallippiger, geschlossener Mund
-  - sehr große Hände mit dicken Fingern
-  - Kleidung: dunkle, schwere Gewänder, darüber ein Geschirr aus gekreuzten Gurten und Platten aus mattem Metall, breite Armmanschetten, Gürtel, geometrische Reliefbänder
+- **Kanon:** 3 m groß. Ein wanstiger Rumpf ruht auf zwei kurzen, säulenartigen Beinen. Lange kräftige Arme, großer haarloser Kugelkopf ohne Nase, drei Augen.
+- **Vorbild für Gesicht und Haut** (Vorgabe): der Naat im weißen Raumanzug auf dem Titelbild von PERRY RHODAN NEO 34 „Die Ehre der Naats“. Das Titelbild von NEO 45 „Mutanten in Not“ ergänzt nur, was dort nicht zu sehen ist: unteres Ende des Mundes, Haut an Armen und Beinen. Beides ersetzt die schwarze Lederhaut und den breiten, dünnlippigen Mund der älteren Beschreibungen.
+  - **Mund:** eine hohe, schmale, senkrechte Öffnung wie ein Spitzbogen. Die Spitze sitzt in der Gesichtsmitte, knapp unter den Augen, nach unten wird die Öffnung breiter und endet gerundet. Der Rand ist ein heller, wulstiger Saum aus schmalen Falten, innen ist es dunkel. Falten und schmale Schuppen laufen strahlenförmig vom Mund weg. Kein waagerechter Mund, keine Lippen, keine Zähne.
+  - **Augen:** drei gleich große Augen in einem flachen Bogen über dem Mund, links, Mitte, rechts. Das mittlere steht nur wenig höher. Kein drittes Auge auf der Stirn, kein Dreieck. Mandelförmig, schmal, tief liegend, mit Augenweiß und blauvioletter Iris, darüber schwere, schuppige Brauenwülste. Der Blick ist streng.
+  - **Keine Nase** und auch keine Nasenlöcher oder andere Öffnungen über dem Mund. Der Mund ist die einzige Öffnung im Gesicht. Keine Ohren, kein Kinn.
+  - **Haut:** am ganzen Körper geschuppt, matt und hornig, mit dunklen Fugen. Am Kopf unregelmäßig, blattartig bis kieselförmig, an Armen und Beinen große, rissige Hornplatten, an Hals und Gelenken feiner und heller.
+  - **Farbe:** olivbraun bis graubraun, um den Mund blassgrün, an Wangen, Schläfen und Armen leicht ocker. Nicht schwarz, nicht anthrazit, nicht grellgrün.
+- **Körper** (Vorgabe):
+  - sehr massig, wanstiger Rumpf mit deutlich vorgewölbtem Bauch, breite Schultern, sehr kurzer dicker Hals, kurze Säulenbeine
+  - sehr große, geschuppte Hände mit dicken Fingern und stumpfen Nägeln
+- **Kleidung, immer wieder anders** (Vorgabe). Naats tragen sehr verschiedene Kleidung, je nach Anlass, Aufgabe, Rang und Ort. Jede Szene bekommt ihre eigene Kleidung, und auch mehrere Naats im selben Bild sind verschieden gekleidet, außer bei einer Uniform. Sonst wird alles ein Einheitsbrei.
+  - Die Kleidung auf der Referenztafel (dunkles, schweres Gewand, Geschirr aus gekreuzten Gurten und Metallplatten, Armmanschetten, breiter Gürtel) ist nur ein Beispiel. Verbindlich sind an der Tafel nur Körper, Gesicht und Haut.
+  - Anregungen: Raumanzug, Flottenuniform, Kampfanzug, Arbeitskleidung im Hafen, Ausbilderkleidung, weite Stadtgewänder und Staubmäntel auf Naat, Festgewand, Amtstracht, leichte Kleidung, die Arme und Beine frei lässt. Auch Farben, Stoffe, Schnitt und Schmuck wechseln, nicht immer Schwarz und Braun mit Gurten.
+  - Der Schnitt folgt dem Körper: wanstiger Rumpf, kurze Säulenbeine, lange Arme. Keine Menschenkleidung in Übergröße.
 - **Haltung** (Vorgabe). Naats sind fähig, stolz und haben eine eigene Kultur. Sie sind keine Handlanger. Aus ihrer Sicht führen sie das Imperium, und das zeigt sich in Haltung und Ausdruck: aufrecht, ruhig, überlegen.
-- **Häufige Fehler** (Erfahrung): angedeutete Nase oder Nasenlöcher, Ohren, nur zwei Augen, offener Mund, Gorilla- oder Affenhaltung, Tatzen statt Füßen, zu kurze Arme, nicht größer als die Menschen daneben, glattes puppenhaftes Gesicht.
+- **Häufige Fehler** (Erfahrung): waagerechter Mund mit Lippen, drittes Auge auf der Stirn, runde Glotzaugen, glatte schwarze Haut, angedeutete Nase oder Nasenlöcher, Ohren, nur zwei Augen, Gorilla- oder Affenhaltung, Tatzen statt Füßen, zu kurze Arme, zu lange Beine, nicht größer als die Menschen daneben, puppenhaftes Gesicht, in jedem Bild dasselbe Gurtgeschirr.
 
 ### Springer (Mehandor)
 
@@ -197,6 +225,7 @@ Für jede Figur gilt: Sie muss als Angehöriger ihres Volkes erkennbar sein, und
 
 - **Kanon:** etwa 30 cm groß, aufrechte gelbe „Gurke“ ohne Hals, große vorquellende Augen, vier Arme mit feinen Fingern, zwei Beine. Mikrotechniker.
 - **Erfahrung:** Auf einer Menschenhand geraten sie kleiner als 30 cm.
+- **Banane und zwei Arme** (Erfahrung). Bildgeneratoren machen aus der „Gurke“ eine gebogene Banane und lassen zwei der vier Arme weg. Geholfen hat, einen geraden, gleichmäßig dicken Körper mit stumpfem Kopfende und ausdrücklich zwei Armpaare zu verlangen.
 
 ### Ferronen
 
@@ -230,9 +259,8 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 
 ## Offene Punkte
 
-- Schiffsformen weiterer Völker (Aras, Topsider, Posbis und andere) sind hier noch nicht beschrieben.
+- Schiffsformen weiterer Völker (Aras, Posbis und andere) sind hier noch nicht beschrieben.
 - Zivile Kleidung von Zalitern, Überschweren und Aras über die Berufsumhänge hinaus ist nicht belegt.
-- Die neuen Regeln zu Ringgröße, Oberflächengerät und Triebwerksformen sind noch in keinem Bild erprobt. Die Bilder des Großen Imperiums 2040 zeigen noch glatte oder schlicht geplattete Rümpfe und Triebwerke als Löcher.
 - Für die Posbis fehlt ein eigener Abschnitt.
 
 ## Änderungen
@@ -245,3 +273,8 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 - 2026-12-18: Oberfläche der Raumschiffe neu gefasst: glatte Haut mit Geräten, aufgeschweißte Stahlplatten nur bei wirklich alten Schiffen (aus der Anpassung der Galerie Großes Imperium 2040 an den Leitfaden).
 - 2026-12-18: Triebwerksgürtel ohne sichtbaren Wulst: zulässig, aber sehr selten (aus iconic-10 v05 und typical-12 v04 der Galerie Großes Imperium 2040).
 - 2026-12-19: Völker: Geschlechter eins zu eins gemischt, wo es möglich ist.
+- 2026-12-19: Ansatzpunkte der Landestützen, fehlende vordere Stützen, Alarmstart, Größe der Geräte am Schiffsdurchmesser (aus iconic-06 und iconic-10 der Galerie Großes Imperium 2040).
+- 2026-12-19: Spindelschiffe der Topsider (aus typical-03 der Galerie Großes Imperium 2040), Körperform und Arme der Swoon (aus dem ersetzten Motiv „Die Mikrowerkstätten von Swoofon“ derselben Galerie).
+- 2026-12-19: Alarmstart rundum gleich stark, untere Kugelhälfte in der Wolke (aus iconic-06 v10 der Galerie Großes Imperium 2040).
+- 2026-12-19: dritte Fassung, Oberfläche der Kugelraumer neu gefasst: Vorbild K-224-33, geordnete Gürtel, Details nach Größe; ersetzt die Regel „Glatte Haut, keine Stahlplatten“ (aus der Serie k224b der Galerie Großes Imperium 2040, 18 Bilder). Der offene Punkt zu den noch nicht erprobten Regeln ist erledigt.
+- 2026-12-19: vierte Fassung, Aussehen der Naats neu gefasst: senkrechter Spitzbogenmund, drei Augen im flachen Bogen, geschuppte olivbraune Haut, wanstiger Rumpf auf kurzen Säulenbeinen, keine Nase und keine Öffnungen über dem Mund (Vorbild Titelbild NEO 34, ergänzt durch NEO 45), Kleidung je nach Anlass und Szene verschieden.
