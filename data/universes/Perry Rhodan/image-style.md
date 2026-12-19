@@ -123,6 +123,8 @@ Im Vakuum stehen keine ungeschützten Personen auf Außendecks (Erfahrung). Pers
 
 Für jede Figur gilt: Sie muss als Angehöriger ihres Volkes erkennbar sein, und zwei Figuren desselben Volkes sehen trotzdem nicht gleich aus. Bildgeneratoren erzeugen gern Drillinge (Erfahrung). Alter, Statur, Frisur und Kleidung variieren.
 
+**Geschlechter eins zu eins** (Vorgabe). Bei Humanoiden und bei allen anderen Völkern, bei denen es möglich ist, werden die Geschlechter im Verhältnis eins zu eins gemischt. Das gilt in jedem Bild mit mehreren Figuren, auch für Besatzungen, Arbeiter und Hintergrundfiguren. Bei Bildern mit nur einer Figur gilt es über die Galerie hinweg. Der Prompt nennt die Verteilung ausdrücklich. Ausgenommen sind Szenen mit festgelegten Personen (etwa Rhodan und Bull 1971) und Völker ohne erkennbare Geschlechter, etwa Roboter.
+
 ### Arkoniden
 
 - **Kanon:** 1,70 bis 2,20 m, schlank und langgliedrig, schmaler langer Schädel, hohe Stirn, samtbraune Haut (kein Albino), weißes oder weißblondes Haar, rote oder rötliche Iris, kaum Bart. Der Adel trägt das Mehinda, eine bläulich-grünlich schimmernde Gesichtsbemalung.
@@ -242,3 +244,4 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 - 2026-12-18: Triebwerke mit Durchstich: mächtig und breit, nur wenig herausragend, mit triebwerksartigen Elementen (aus iconic-10, typical-12, industry-08 der Galerie Großes Imperium 2040).
 - 2026-12-18: Oberfläche der Raumschiffe neu gefasst: glatte Haut mit Geräten, aufgeschweißte Stahlplatten nur bei wirklich alten Schiffen (aus der Anpassung der Galerie Großes Imperium 2040 an den Leitfaden).
 - 2026-12-18: Triebwerksgürtel ohne sichtbaren Wulst: zulässig, aber sehr selten (aus iconic-10 v05 und typical-12 v04 der Galerie Großes Imperium 2040).
+- 2026-12-19: Völker: Geschlechter eins zu eins gemischt, wo es möglich ist.
