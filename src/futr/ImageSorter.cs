@@ -24,6 +24,7 @@ public class ImageSorter
     private const string ArtworkLicense = "CC BY-SA 4.0";
     private const string ArtworkLegal = "https://creativecommons.org/licenses/by-sa/4.0/";
     private static readonly string[] ImageExtensions = { ".jpg", ".jpeg", ".png", ".webp", ".gif" };
+    private static readonly string[] ReferenceExtensions = { ".yaml", ".yml", ".md" };
 
     private static readonly object SaveLock = new();
 
@@ -167,6 +168,9 @@ public class ImageSorter
                 result.Add(ArtworkBlock(src));
             }
         }
+        // Files that only a readme or another file mentions are not unused
+        var references = FindReferences(result.Select(b => b.Src).ToList());
+        result.RemoveAll(b => references.ContainsKey(b.Src));
         return result;
     }
 
@@ -313,12 +317,13 @@ public class ImageSorter
         public bool Conflict;
         public List<string> Changed = new();
         public List<string> Deleted = new();
+        public string UsedIn = "";          // File that still uses the image, so the image file was kept
         public string Version = "";
     }
 
     /// <summary>
-    /// Deletes an image of the Unbenutzt area for good: its entry in unused.yaml and its file (own artwork or proxy copy).
-    /// Images that an area or any other file in /data still uses are refused.
+    /// Removes an image from the Unbenutzt area: its entry in unused.yaml and its file (own artwork or proxy copy).
+    /// The file is only deleted if nothing else in /data uses the image. Otherwise only the entry goes.
     /// </summary>
     public DeleteResult Delete(string version, string src, string today)
     {
@@ -333,24 +338,21 @@ public class ImageSorter
             var sections = GetAreas().ToDictionary(a => a.Key, a => ImageYaml.Parse(ReadFile(a.File)));
             var unusedText = ReadFile(UnusedFile);
             var unusedSection = ImageYaml.Parse(unusedText);
-            if (string.IsNullOrEmpty(src) || !UnusedBlocks(sections, unusedSection, UsedElsewhere()).Any(b => b.Src == src)) {
+            var listed = unusedSection.Blocks.Any(b => b.Src == src);
+            if (string.IsNullOrEmpty(src) || (!listed && !UnusedBlocks(sections, unusedSection, UsedElsewhere()).Any(b => b.Src == src))) {
                 result.Error = $"Nur unbenutzte Bilder können gelöscht werden. Erst speichern, dann löschen: {src}";
                 return result;
             }
-            var reference = FindReference(src);
-            if (reference != "") {
-                result.Error = $"Bild wird noch verwendet in {reference}: {src}";
-                return result;
-            }
 
-            var file = LocalFile(src);
+            result.UsedIn = FindReference(src);
+            var file = result.UsedIn == "" ? LocalFile(src) : "";
             if (file != "" && System.IO.File.Exists(file)) {
                 System.IO.File.Delete(file);
                 result.Deleted.Add(RepoPath(file));
                 RemoveEmptyFolders(Path.GetDirectoryName(file) ?? "", ProxyFolder);
             }
 
-            if (unusedSection.Blocks.Any(b => b.Src == src)) {
+            if (listed) {
                 var rest = unusedSection.Blocks.Where(b => b.Src != "" && b.Src != src).ToList();
                 var newUnused = ImageYaml.SetImages(unusedText, rest, today, firstIsMain: false, keepEmpty: true);
                 if (newUnused != unusedText) {
@@ -384,27 +386,39 @@ public class ImageSorter
         return file.StartsWith(root, StringComparison.OrdinalIgnoreCase) ? file : "";
     }
 
-    // First yaml or markdown file of the universes that still mentions the image, e.g. a readme or another unused.yaml. "" if none.
-    private string FindReference(string src)
+    /// <summary>
+    /// The yaml or markdown file in /data that uses the image, e.g. the info.yaml of a civilization or a readme. "" if none.
+    /// The unused.yaml of this universe does not count as use.
+    /// </summary>
+    public string FindReference(string src) => FindReferences(new[] { src }).GetValueOrDefault(src, "");
+
+    // For each used image one file that uses it. Reads the files of /data once, without the proxy folder.
+    // Ignores the case: the file system may do so too, and a file kept by mistake does less harm than one deleted by mistake.
+    private Dictionary<string, string> FindReferences(IReadOnlyCollection<string> srcs)
     {
-        var universes = Path.Combine(_data.FolderPath, _data.UniversesSubfolder);
-        if (!Directory.Exists(universes)) {
-            return "";
+        var result = new Dictionary<string, string>();
+        var open = srcs.Where(s => s != "").ToHashSet();
+        if (open.Count == 0) {
+            return result;
         }
         var own = Path.GetFullPath(UnusedFile);
-        foreach (var file in Directory.EnumerateFiles(universes, "*", SearchOption.AllDirectories)) {
-            var extension = Path.GetExtension(file).ToLowerInvariant();
-            if (extension != ".yaml" && extension != ".yml" && extension != ".md") {
-                continue;
+        var files = Directory.EnumerateDirectories(_data.FolderPath)
+            .Where(d => !string.Equals(Path.GetFullPath(d), Path.GetFullPath(ProxyFolder), StringComparison.OrdinalIgnoreCase))
+            .SelectMany(d => Directory.EnumerateFiles(d, "*", SearchOption.AllDirectories))
+            .Concat(Directory.EnumerateFiles(_data.FolderPath))
+            .Where(f => ReferenceExtensions.Contains(Path.GetExtension(f).ToLowerInvariant()))
+            .Where(f => !string.Equals(Path.GetFullPath(f), own, StringComparison.OrdinalIgnoreCase));
+        foreach (var file in files) {
+            var text = System.IO.File.ReadAllText(file);
+            foreach (var src in open.Where(s => text.Contains(s, StringComparison.OrdinalIgnoreCase)).ToList()) {
+                result[src] = RepoPath(file);
+                open.Remove(src);
             }
-            if (string.Equals(Path.GetFullPath(file), own, StringComparison.OrdinalIgnoreCase)) {
-                continue;
-            }
-            if (System.IO.File.ReadAllText(file).Contains(src, StringComparison.Ordinal)) {
-                return RepoPath(file);
+            if (open.Count == 0) {
+                break;
             }
         }
-        return "";
+        return result;
     }
 
     // Removes the folder and its parents while they are empty, below the given root only (the proxy mirrors the URL path)

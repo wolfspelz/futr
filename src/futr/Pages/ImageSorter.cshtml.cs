@@ -76,7 +76,20 @@ public class ImageSorterModel : FutrPageModel
         public string Src { get; set; } = "";
     }
 
-    /// <summary>Deletes an unused image for good: file and metadata. The page calls it from the trash can.</summary>
+    /// <summary>The file that still uses an image, "" if none. The page asks before it shows the delete dialog.</summary>
+    public IActionResult OnGetUsage(string? id, string? src)
+    {
+        if (!ImageSorter.IsAllowed(HttpContext)) {
+            return NotFound();
+        }
+        var universe = string.IsNullOrEmpty(id) ? null : App.Data.GetUniverse(id);
+        if (universe == null || string.IsNullOrEmpty(src)) {
+            return NotFound();
+        }
+        return new JsonResult(new { ok = true, usedIn = new ImageSorter(App.Data, universe).FindReference(src) });
+    }
+
+    /// <summary>Removes an image from Unbenutzt: metadata, and the file if nothing else uses it. The page calls it from the trash can.</summary>
     public IActionResult OnPostDelete(string? id, [FromBody] DeleteRequest request)
     {
         if (!ImageSorter.IsAllowed(HttpContext)) {
@@ -91,6 +104,6 @@ public class ImageSorterModel : FutrPageModel
         if (result.Error != "") {
             return new JsonResult(new { ok = false, conflict = result.Conflict, error = result.Error }) { StatusCode = result.Conflict ? 409 : 400 };
         }
-        return new JsonResult(new { ok = true, changed = result.Changed, deleted = result.Deleted, version = result.Version });
+        return new JsonResult(new { ok = true, changed = result.Changed, deleted = result.Deleted, usedIn = result.UsedIn, version = result.Version });
     }
 }

@@ -124,29 +124,59 @@ public class ImageSorterTest
 
     [TestMethod]
     [TestCategory("futr.ImageSorter")]
-    public void Delete_refuses_images_that_are_still_used()
+    public void Delete_keeps_the_file_of_an_image_that_is_still_used_and_removes_only_its_unused_entry()
     {
-        var data = TempData("ship.jpg", "readme-ship.jpg");
+        var data = TempData("civ-ship.jpg", "readme-ship.jpg", "metric-ship.jpg", "case-ship.jpg");
         var universe = data.GetUniverse("Test")!;
-        var src = "/universes/test/artwork/ship.jpg";
-        var readmeSrc = "/universes/test/artwork/readme-ship.jpg";
-        var artwork = Path.Combine(_temp, "universes", "Test", "_artwork");
-        File.WriteAllText(Path.Combine(_temp, "universes", "Test", "Civ", "readme.md"), $"![Ship]({readmeSrc})\n");
+        var folder = Path.Combine(_temp, "universes", "Test");
+        var unusedFile = Path.Combine(folder, "_artwork", ImageSorter.UnusedFileName);
+        string Src(string name) => $"/universes/test/artwork/{name}-ship.jpg";
 
+        // All four get an entry in unused.yaml, then other files use them without the Image Sorter
         var sorter = new ImageSorter(data, universe);
+        Assert.AreEqual("", sorter.Save(sorter.Version(), new() { [ImageSorter.UnusedKey] = new() }, Today).Error);
+        Directory.CreateDirectory(Path.Combine(_temp, "metrics", "Size"));
+        File.WriteAllText(Path.Combine(folder, "info.yaml"), $"title: Test\ntags: [index]\nimages:\n  - src: {Src("civ")}\n    text: Ship\n");
+        File.WriteAllText(Path.Combine(folder, "Civ", "readme.md"), $"![Ship]({Src("readme")})\n![Ship]({Src("case").ToUpperInvariant()})\n");
+        File.WriteAllText(Path.Combine(_temp, "metrics", "Size", "info.yaml"), $"images:\n  - src: {Src("metric")}\n");
+        data = new FutrData();
+        data.Load(_temp);
+        sorter = new ImageSorter(data, data.GetUniverse("Test")!);
+
+        foreach (var name in new[] { "civ", "readme", "metric", "case" }) {
+            StringAssert.Contains(File.ReadAllText(unusedFile), Src(name));
+
+            var result = sorter.Delete(sorter.Version(), Src(name), Today);
+
+            Assert.AreEqual("", result.Error, name);
+            Assert.AreNotEqual("", result.UsedIn, name);
+            Assert.AreEqual(0, result.Deleted.Count, name);
+            Assert.IsTrue(File.Exists(Path.Combine(folder, "_artwork", name + "-ship.jpg")), name);
+            Assert.IsFalse(File.ReadAllText(unusedFile).Contains(Src(name)), name);
+        }
+        StringAssert.Contains(File.ReadAllText(Path.Combine(folder, "info.yaml")), Src("civ"));
+        Assert.AreEqual(0, sorter.GetUnusedArea().Images.Count, "used files do not come back as unused");
+    }
+
+    [TestMethod]
+    [TestCategory("futr.ImageSorter")]
+    public void Delete_refuses_images_that_are_not_in_the_unused_area()
+    {
+        var data = TempData("ship.jpg");
+        var src = "/universes/test/artwork/ship.jpg";
+        var folder = Path.Combine(_temp, "universes", "Test");
+
+        var sorter = new ImageSorter(data, data.GetUniverse("Test")!);
         Assert.AreEqual("", sorter.Save(sorter.Version(), new() { ["civ:Civ"] = new() { src } }, Today).Error);
 
-        // Used by an area
+        // Used by an area and not in unused.yaml
         Assert.AreNotEqual("", sorter.Delete(sorter.Version(), src, Today).Error);
-        // Mentioned in a readme only
-        Assert.AreNotEqual("", sorter.Delete(sorter.Version(), readmeSrc, Today).Error);
         // Not an image of the universe, path leaving the artwork folder
         Assert.AreNotEqual("", sorter.Delete(sorter.Version(), "/universes/test/artwork/../info.yaml", Today).Error);
         // Stale version
-        Assert.IsTrue(sorter.Delete("stale", readmeSrc, Today).Conflict);
+        Assert.IsTrue(sorter.Delete("stale", src, Today).Conflict);
 
-        Assert.IsTrue(File.Exists(Path.Combine(artwork, "ship.jpg")));
-        Assert.IsTrue(File.Exists(Path.Combine(artwork, "readme-ship.jpg")));
-        Assert.IsTrue(File.Exists(Path.Combine(_temp, "universes", "Test", "info.yaml")));
+        Assert.IsTrue(File.Exists(Path.Combine(folder, "_artwork", "ship.jpg")));
+        Assert.IsTrue(File.Exists(Path.Combine(folder, "info.yaml")));
     }
 }

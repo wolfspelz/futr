@@ -169,6 +169,7 @@
          data-version="@Model.Version"
          data-save-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Save"
          data-delete-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Delete"
+         data-usage-url="/ImageSorter/@Uri.EscapeDataString(Model.Id)?handler=Usage"
          data-artwork-url="@FutrData.ArtworkUrl(universe)">
         @Html.AntiForgeryToken()
         <div class="isort-bar">
@@ -183,7 +184,7 @@
             <span><b>Klick</b> zeigt das Bild groß</span>
             <span><b>Erstes Bild</b> = Main</span>
             <span><b>Unbenutzt</b>: herausziehen = wieder verwenden</span>
-            <span><b>Papierkorb</b>: aus Unbenutzt hineinziehen = Datei und Metadaten löschen</span>
+            <span><b>Papierkorb</b>: aus Unbenutzt hineinziehen = Metadaten löschen, die Datei nur, wenn sie nirgends mehr benutzt wird</span>
             <span><b>Auf eingeklappte Titelzeile ziehen</b> klappt vorübergehend auf</span>
             <span><span style="color:var(--pencil)">●</span> geändert</span>
         </div>
@@ -192,11 +193,11 @@
         <div class="isort-cols">
         <aside class="isort-side">
             @{ RenderArea(Model.Unused!, false); }
-            <div class="isort-trash" id="isort-trash" title="Bild aus Unbenutzt hierher ziehen: Datei und Metadaten löschen">
+            <div class="isort-trash" id="isort-trash" title="Bild aus Unbenutzt hierher ziehen: Metadaten löschen, die Datei nur, wenn sie nirgends mehr benutzt wird">
                 <svg class="isort-trash-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6" />
                 </svg>
-                <span class="isort-trash-label">Papierkorb<br /><span>löscht Datei und Metadaten</span></span>
+                <span class="isort-trash-label">Papierkorb<br /><span>löscht nur Unbenutztes</span></span>
                 <div class="isort-trash-drop" id="isort-trash-drop"></div>
             </div>
         </aside>

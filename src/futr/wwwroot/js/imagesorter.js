@@ -217,16 +217,31 @@
     const deleteOk = document.getElementById('isort-delete-ok');
     let deleteTile = null;
 
-    function askDelete(tile) {
+    // The server says whether something still uses the image. Then only its entry goes and the file stays.
+    async function askDelete(tile) {
         const src = tile.dataset.src;
+        let usedIn;
+        try {
+            const response = await fetch(root.dataset.usageUrl + '&src=' + encodeURIComponent(src));
+            if (!response.ok) throw new Error('HTTP ' + response.status);
+            usedIn = (await response.json()).usedIn;
+        } catch (err) {
+            showResult('Verwendung nicht prüfbar, nichts gelöscht: ' + err.message, true);
+            return;
+        }
+        if (dialog.open) return;
         const local = src.startsWith(root.dataset.artworkUrl) || src.startsWith('/proxy/');
         deleteTile = tile;
         document.getElementById('isort-delete-img').src = tile.querySelector('img').src;
         document.getElementById('isort-delete-cap').textContent = tile.title;
         document.getElementById('isort-delete-src').textContent = src;
-        document.getElementById('isort-delete-warn').textContent = local
-            ? 'Die Bilddatei und die Metadaten in unused.yaml werden gelöscht.'
-            : 'Externes Bild: nur die Metadaten in unused.yaml werden gelöscht.';
+        document.getElementById('isort-delete-title').textContent = usedIn ? 'Bild aus Unbenutzt entfernen?' : 'Bild wirklich löschen?';
+        deleteOk.textContent = usedIn ? 'Entfernen' : 'Löschen';
+        document.getElementById('isort-delete-warn').textContent = usedIn
+            ? 'Wird noch benutzt in ' + usedIn + '. Nur der Eintrag in unused.yaml wird entfernt, die Bilddatei bleibt.'
+            : local
+                ? 'Wird nirgends mehr benutzt. Die Bilddatei und die Metadaten in unused.yaml werden gelöscht.'
+                : 'Externes Bild: nur die Metadaten in unused.yaml werden gelöscht.';
         deleteOk.disabled = false;
         dialog.showModal();
         document.getElementById('isort-delete-cancel').focus();
@@ -255,7 +270,8 @@
             initial.set(unusedArea, initial.get(unusedArea).split('\n').filter(s => s !== src).join('\n'));
             tile.remove();
             const lines = data.deleted.map(f => 'Datei gelöscht: ' + f).concat(data.changed.map(f => 'Geändert: ' + f));
-            showResult('Gelöscht: ' + src + (lines.length ? '\n' + lines.join('\n') : ''), false);
+            if (data.usedIn) lines.unshift('Bilddatei bleibt, benutzt in: ' + data.usedIn);
+            showResult((data.usedIn ? 'Aus Unbenutzt entfernt: ' : 'Gelöscht: ') + src + (lines.length ? '\n' + lines.join('\n') : ''), false);
         } catch (err) {
             showResult(err.message, true);
         }
