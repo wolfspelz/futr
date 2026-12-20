@@ -1,6 +1,6 @@
 title: Techlevel
 created: 2026-02-09
-changed: 2026-12-02
+changed: 2026-12-20
 editors: [wolfspelz]
 order: 0.1
 tags: [index]
@@ -160,8 +160,10 @@ readme: |
   - Star Trek: Andorians 2161: Warp 5+, shields, particle weapons
   - Star Trek: Klingon Empire 2161: Warp 6, disruptors, photon torpedoes
   - Star Trek: Vulcans 2063: mature warp-capable, established interstellar presence
+  - Star Wars: Galactic Republic, Galactic Empire: hyperdrive, deflector shields, turbolasers, clone armies, no matter conversion on demand
   - Star Wars: Rebel Alliance, New Republic, Chiss Ascendancy, Mandalorians: hyperdrive, repulsorlift, blasters, shields
   - Perry Rhodan: Terrans at First Contact (1971-1984): reverse-engineered Arkonide FTL
+  - Perry Rhodan: Großes Imperium 2040: transition drive FTL, structural fields, matter transmitters known but banned
   - Perry Rhodan: Solares Imperium 2040: transition drive FTL, impulse weapons
   - Perry Rhodan: Topsider, Blues/Gataser, Springer: interstellar drives and energy weapons
   - Honorverse: Manticore 1903 PD: hyperspace FTL, impeller wedge gravitics, no replicators
@@ -201,9 +203,7 @@ readme: |
   - Star Trek: Dominion: polaron weapons, bioengineered soldiers, transporters
   - Star Trek: Federation 32nd century: programmable matter, personal transporters, spore drive
   - Star Trek: Progenitors / Ancient Humanoids: galaxy-wide DNA seeding program
-  - Star Wars: Galactic Republic, Galactic Empire: Death Star superlaser (total planetary conversion), cloning
   - Star Wars: Yuuzhan Vong: biotech worldshaping, dovin basal gravity manipulation
-  - Perry Rhodan: Großes Imperium 2040: transmitter networks (matter teleportation)
   - Perry Rhodan: Posbis 2114: transmitter technology, Transformkanone
   - Perry Rhodan: Akonen: Sonnentransmitter builders
   - Perry Rhodan: Terrans Solar Empire (late): Paratron shields, intergalactic Dimesexta drives
