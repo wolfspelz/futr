@@ -11,8 +11,8 @@
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Civilizations";
         ViewData["MetaDescription"] = "Civilizations include: " + string.Join(", ", Model.List.Select(x => x.Title));
     }
-    ViewData["MetaImage"] = "/images/cover.jpg";
-    ViewData["MetaImageAlt"] = " Fictional Universe Taxonomy Research Project cover image";
+    ViewData["MetaImage"] = "/images/preview.png";
+    ViewData["MetaImageAlt"] = "FUTR, Fictional Universe Taxonomy Research. Civilizations measured: a caliper around a planet and a chart of civilizations by population and techlevel";
 }
 
 @if (Model.Item == null) {

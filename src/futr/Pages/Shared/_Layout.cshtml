@@ -25,7 +25,7 @@
 
     <script>try { if (localStorage.getItem('futr-bp-theme') === 'paper') document.documentElement.setAttribute('data-theme', 'paper'); } catch (e) { }</script>
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="icon" type="image/x-icon" href="~/images/favicon.png" />
+    <link rel="icon" type="image/png" href="~/images/favicon.png" asp-append-version="true" />
 
     @RenderSection("Styles", required: false)
 </head>
@@ -35,7 +35,7 @@
 
         <header class="hdr">
             <a class="brand" href="/" aria-label="@App.Config.AppAcronym home">
-                <span class="brand-mark" aria-hidden="true"></span>
+                <svg class="brand-mark" aria-hidden="true" viewBox="174 244 676 532"><path d="M180 250H844V350H800V640L724 720V350H300V720L224 640V350H180Z" class="frame-part"/><path d="M272 262v62M332 262v38M392 262v62M452 262v38M512 262v62M572 262v38M632 262v62M692 262v38M752 262v62" class="ticks"/><circle cx="512" cy="575" r="200" class="planet"/><path d="M345 685Q520 700 690 485A200 200 0 0 1 345 685Z" class="shade"/></svg>
                 <span class="brand-text">
                     <span class="big">@App.Config.AppAcronym</span>
                     <span class="small">@App.Config.AppTitle</span>
