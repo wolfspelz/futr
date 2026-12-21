@@ -10,12 +10,14 @@ Set up so far: r/FUTRspace, the Facebook page and the Facebook group (see Status
 | Reddit | [r/FUTRspace](https://www.reddit.com/r/FUTRspace/) | 2026-12-20, by a human |
 | Facebook page | [facebook.com/futrspace](https://www.facebook.com/futrspace/) (id 61597565924729) | 2026-12-21, by an agent (Claude Fable 5.2) in the browser of a human |
 | Facebook group | [facebook.com/groups/futrspace](https://www.facebook.com/groups/futrspace/) (id 42020024034263439) | 2026-12-21, same way. The page is its admin |
-| Instagram | | not yet |
-| Threads | | not yet |
-| Pinterest | | not yet |
+| Instagram | `futrspace` | Signed up by a human on 2026-12-21. Instagram suspended the account right away, an appeal is sent. Wait for the answer, do not sign up again |
+| Threads | | not yet, needs the Instagram account |
+| Pinterest | [pinterest.com/futrspace](https://www.pinterest.com/futrspace/) | 2026-12-21, business account signed up by a human, filled in by an agent (Claude Fable 5.2) in the browser of a human |
 
 What the Facebook page has: name, bio, category Science Website, page type Business, website, profile picture, cover, user name.
 What the Facebook group has: name, description, public, cover, address, the six rules.
+What the Pinterest account has: name, user name, about, website, link to our imprint (futr.space/Imprint), profile picture, cover, the empty public board "Civilizations compared".
+Not done on Pinterest: no pin yet. The website is not claimed yet: the tag `p:domain_verify` is in `_Layout.cshtml`, after the next publish of the website press Claim under Settings, Link to Pinterest, Websites.
 Not done on Facebook: no post yet, nobody invited, no imprint under "Privacy and legal info" of the page.
 
 ## Name
