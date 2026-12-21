@@ -17,7 +17,8 @@ Set up so far: r/FUTRspace, the Facebook page and the Facebook group (see Status
 What the Facebook page has: name, bio, category Science Website, page type Business, website, profile picture, cover, user name.
 What the Facebook group has: name, description, public, cover, address, the six rules.
 What the Pinterest account has: name, user name, about, website, link to our imprint (futr.space/Imprint), profile picture, cover, the empty public board "Civilizations compared".
-Not done on Pinterest: no pin yet. The website is not claimed yet: the tag `p:domain_verify` is in `_Layout.cshtml`, after the next publish of the website press Claim under Settings, Link to Pinterest, Websites.
+The website futr.space is claimed (2026-12-21, by the tag `p:domain_verify` in `_Layout.cshtml`, which has to stay there). The Pinterest tracking tag that Pinterest offers after that is not installed.
+Not done on Pinterest: no pin yet.
 Not done on Facebook: no post yet, nobody invited, no imprint under "Privacy and legal info" of the page.
 
 ## Name
