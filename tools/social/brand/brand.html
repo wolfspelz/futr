@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- Profile pictures and cover images for our social media accounts. Rendered to assets/social-*.png by render.sh.
+     ?a=avatar | cover&w=..&h=..  (w, h in CSS pixels, rendered at double size) -->
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Jost"; font-weight: 400 600; src: url("../../../src/futr/wwwroot/fonts/jost-latin.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400 600; src: url("../../../src/futr/wwwroot/fonts/jetbrains-mono-latin.woff2") format("woff2"); }
+html, body { margin: 0; }
+body { width: 100vw; height: 100vh; overflow: hidden; color: #eaf3ff; font-family: "Jost", sans-serif;
+  background-color: #0d2f63;
+  background-image:
+    linear-gradient(to right, rgba(210,228,255,.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(210,228,255,.14) 1px, transparent 1px),
+    linear-gradient(to right, rgba(210,228,255,.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(210,228,255,.06) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+  display: flex; align-items: center; justify-content: center; }
+.avatar svg { width: 56vw; }
+.cover { display: grid; grid-template-columns: auto auto; width: 88vw; }
+.cover > div { display: flex; align-items: center; padding: 1.6vw 0; }
+.cover .tl, .cover .bl { padding-right: 3vw; border-right: 1.5px solid rgba(234,243,255,.55); }
+.cover .tr, .cover .br { padding-left: 3vw; }
+.cover .tl, .cover .tr { border-bottom: 1.5px solid rgba(234,243,255,.55); }
+.cover .tl { gap: 2.2vw; padding-top: 0; }
+.cover .tr { padding-top: 0; }
+.cover .bl, .cover .br { padding-bottom: 0; }
+.cover .tl svg { height: 9vw; }
+.cover .name { font-size: 11vw; font-weight: 600; line-height: .9; letter-spacing: .01em; }
+.cover .long { font-size: 3.7vw; line-height: 1.18; font-weight: 500; white-space: nowrap; }
+.cover .long b { color: #8fe8ff; font-weight: 600; }
+.cover .claim { font-size: 7.2vw; line-height: 1.02; }
+.cover .claim i { display: inline-block; }
+.cover .br { position: relative; }
+.chart { position: absolute; overflow: visible; }
+.chart text { font-family: "JetBrains Mono", monospace; font-size: 13px; letter-spacing: .14em; fill: #c9dcf7; }
+</style></head><body>
+<script>
+const q = new URLSearchParams(location.search);
+const logo = '<svg viewBox="174 244 676 532"><path d="M180 250H844V350H800V640L724 720V350H300V720L224 640V350H180Z" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="12" stroke-linejoin="round"/><path d="M272 262v62M332 262v38M392 262v62M452 262v38M512 262v62M572 262v38M632 262v62M692 262v38M752 262v62" stroke="#0d2f63" stroke-width="18"/><path d="M605 564L603 572L599 580L594 589L587 598L578 606L567 615L555 623L541 630L526 637L510 644L492 649L474 653L456 656L437 657L419 657L400 656L383 652L367 647L352 641L339 632L328 622L320 610L314 597L312 582L313 567L317 550L325 532L337 514L353 495L372 477L394 459L421 442L450 426L482 411L517 398L553 388L591 379L630 374L669 371L708 372L708 372L664 378L623 386L584 397L548 410L516 424L488 440L463 455L443 471L426 487L413 503L403 517L397 531L393 544L393 556L394 566L398 575L404 583L411 589L419 594L428 598L438 600L448 601L457 602L467 602L476 600L485 599L493 597L500 594L506 591L511 588L516 585L519 582L522 579L524 576L526 573L526 571L526 569L526 567L525 566L523 565ZM419 566L421 558L425 550L430 541L437 532L446 524L457 515L469 507L483 500L498 493L514 486L532 481L550 477L568 474L587 473L605 473L624 474L641 478L657 483L672 489L685 498L696 508L704 520L710 533L712 548L711 563L707 580L699 598L687 616L671 635L652 653L630 671L603 688L574 704L542 719L507 732L471 742L433 751L394 756L355 759L316 758L316 758L360 752L401 744L440 733L476 720L508 706L536 690L561 675L581 659L598 643L611 627L621 613L627 599L631 586L631 574L630 564L626 555L620 547L613 541L605 536L596 532L586 530L576 529L567 528L557 528L548 530L539 531L531 533L524 536L518 539L513 542L508 545L505 548L502 551L500 554L498 557L498 559L498 561L498 563L499 564L501 565ZM608 535L610 546L607 558L601 570L592 581L579 592L564 603L547 611L528 618L509 623L490 625L472 626L456 623L441 619L429 613L421 605L416 595L414 584L417 572L423 560L432 549L445 538L460 527L477 519L496 512L515 507L534 505L552 504L568 507L583 511L595 517L603 525Z" fill="#8fe8ff"/></svg>';
+function chart(w, h) {
+  // Not real data: a fixed cloud in the shape of the Techlevel over Population chart of the website.
+  // w, h: size of the plot in px, from the y axis to the end of the x axis and from the top of the y axis to the x axis.
+  const u = innerWidth * .27 / 480, W = w / u, H = h / u; // u: px per drawing unit
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  let o = `<svg class="chart" viewBox="0 0 ${W} ${H}"><path d="M0 0V${H}H${W}" fill="none" stroke="#c9dcf7" stroke-width="1.5"/>`;
+  for (let x = 50; x < W - 30; x += 56) o += `<path d="M${x} ${H}v8" stroke="#c9dcf7" stroke-width="1.5"/>`;
+  o += `<text x="12" y="12">↑ TECHLEVEL</text><text x="${W}" y="${H + 28}" text-anchor="end">POPULATION →</text>`;
+  for (let i = 0; i < 26; i++) { const t = r(); const x = (140 + t * 270 + r() * 20) / 440 * W, y = (134 - t * 95 + (r() - .5) * 60) / 198 * H;
+    o += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(8 + r() * 6).toFixed(1)}" fill="#0d2f63" fill-opacity=".55" stroke="#eaf3ff" stroke-width="2"/>`; }
+  for (let i = 0; i < 12; i++) { const t = i / 11; const x = (25 + t * 150 + r() * 12) / 440 * W, y = (184 - t * 70 + (r() - .5) * 12) / 198 * H;
+    o += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(4 + t * 4).toFixed(1)}" fill="#8fe8ff" fill-opacity=".8" stroke="#8fe8ff" stroke-width="1.5"/>`; }
+  return o + '</svg>';
+}
+// Ink box of a text in a font, relative to its alignment point: left and right edge, height above the baseline
+function ink(el, text) {
+  const cs = getComputedStyle(el), c = document.createElement('canvas').getContext('2d');
+  c.font = `${cs.fontWeight} ${cs.fontSize} Jost`;
+  const m = c.measureText(text);
+  return { left: -m.actualBoundingBoxLeft, right: m.width - m.actualBoundingBoxRight, up: m.actualBoundingBoxAscent };
+}
+async function cover() {
+  document.body.innerHTML += `<div class="cover"><div class="tl">${logo}<div class="name">FUTR</div></div>
+  <div class="tr"><div class="long"><span><b>F</b>ictional <b>U</b>niverse</span><br><span><b>T</b>axonomy <b>R</b>esearch</span></div></div>
+  <div class="bl"><div class="claim">Civilizations<i></i><br>Measured<i></i></div></div><div class="br"></div></div>`;
+  await Promise.all(['400', '500', '600'].map(w => document.fonts.load(w + ' 20px Jost')));
+  // The plot is as wide as the words above it and as high as "Civilizations Measured" beside it; the x axis sits on the baseline of "Measured"
+  const $ = s => document.querySelector(s), box = e => e.getBoundingClientRect();
+  const lines = [...document.querySelectorAll('.long span')], b = $('.long b');
+  const left = box(lines[0]).left + ink(b, 'F').left;
+  const right = Math.max(box(lines[0]).right - ink($('.long'), 'e').right, box(lines[1]).right - ink($('.long'), 'h').right);
+  const base = [...document.querySelectorAll('.claim i')].map(i => box(i).bottom); // baselines of the two lines
+  const top = base[0] - ink($('.claim'), 'Civilizations').up;
+  const br = $('.br'), o = box(br);
+  br.innerHTML = chart(right - left, base[1] - top);
+  // In vw like the rest of the layout: Chrome lays the page out once more at the final size for the screenshot
+  const vw = v => v / innerWidth * 100 + 'vw';
+  Object.assign(br.firstChild.style, { left: vw(left - o.left), top: vw(top - o.top), width: vw(right - left), height: vw(base[1] - top) });
+}
+if (q.get('a') === 'avatar') document.body.innerHTML += `<div class="avatar">${logo}</div>`;
+else cover();
+</script></body></html>

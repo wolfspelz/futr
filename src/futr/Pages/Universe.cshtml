@@ -7,13 +7,13 @@
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Universes";
         ViewData["MetaDescription"] = "Universes include: " + string.Join(", ", Model.List.Where(x => x.Tags.Contains("index")).OrderBy(x => x.Title).Select(x => x.Title).ToArray());
         ViewData["MetaImage"] = "/images/preview.png";
-        ViewData["MetaImageAlt"] = "FUTR, Fictional Universe Taxonomy Research. Civilizations measured: a caliper around a planet and a chart of civilizations by population and techlevel";
+        ViewData["MetaImageAlt"] = "FUTR, Fictional Universe Taxonomy Research. Civilizations Measured: a caliper around a galaxy and a chart of civilizations by population and techlevel";
     } else {
         ViewData["Title"] = "Universe " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Universe " + Model.Item.Title;
         ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
         ViewData["MetaImage"] = "/images/preview.png";
-        ViewData["MetaImageAlt"] = "FUTR, Fictional Universe Taxonomy Research. Civilizations measured: a caliper around a planet and a chart of civilizations by population and techlevel";
+        ViewData["MetaImageAlt"] = "FUTR, Fictional Universe Taxonomy Research. Civilizations Measured: a caliper around a galaxy and a chart of civilizations by population and techlevel";
     }
 }
 
