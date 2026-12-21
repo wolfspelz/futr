@@ -161,8 +161,7 @@ p { margin: 0 0 1em; }
 .brand-mark { width: 60px; height: 48px; flex: none; }
 .brand-mark .frame-part { fill: currentColor; stroke: currentColor; stroke-width: 12; stroke-linejoin: round; }
 .brand-mark .ticks { stroke: var(--paper); stroke-width: 18; }
-.brand-mark .planet { fill: var(--cyan); }
-.brand-mark .shade { fill: var(--paper); fill-opacity: 0.28; }
+.brand-mark .galaxy { fill: var(--cyan); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-text .big { font-size: 2.4rem; font-weight: 600; letter-spacing: 0.22em; }
 .brand-text .small { font-size: 0.62rem; letter-spacing: 0.16em; color: var(--ink-dim); text-transform: uppercase; font-family: var(--font-mono); }
