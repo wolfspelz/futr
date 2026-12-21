@@ -1,0 +1,1804 @@
+# Communities of other people on our social media channels, for the universes we have or want, and our posts there.
+# The texts of the posts are in community-posts.md, the rules for them in questions.md.
+# Posts on our own accounts and on r/FUTRspace are made with social.py and are not listed here.
+#
+# Four things are tracked: the universe, the channel, the communities of the universe on that channel (often several),
+# and our posts there.
+#
+# channels:   the channels of social.py
+#   community:   what a community is on this channel. A first description, check it when the channel is researched.
+#   action:      what we can do there
+#   researched:  date of the last research, missing = not researched
+#   note:        how far the research went and what it could not see
+# universes:  those of data/universes/wanted.yaml, in its order, then universes we have that are not on that list.
+#             Whether we have data for a universe is not stored here, see data/universes.
+#   name:        folder name in data/universes, also for universes we do not have yet
+#   none_found:  channels that were researched without finding a community.
+#                A channel that is neither here nor in communities was not researched for this universe.
+#   communities:
+#     channel:   key from channels
+#     name:      as the channel writes it: r/name on Reddit, the name of the group or page on Facebook,
+#                #tag or @account on Instagram and Threads, the name of the board on Pinterest
+#     members:   members, followers or posts under a tag, whatever the channel counts, as of `researched` of the channel
+#     posts_month: posts in the last month, as Facebook shows it on the About page of a group. Missing = not known.
+#     kind:      lore = made for questions about the world, the best place for us. main = the big general community,
+#                mostly news, pictures and fan art. author = about the author, not only this universe.
+#                game = about playing the game. text only = no link or picture posts.
+#                restricted = only approved users may post. private = not readable.
+#     rules:     date on which we read the rules of the community, missing = not read. Read them before the first post.
+#     url:       address of the community. Not needed on Reddit, where the name is the address.
+#     seen:      search = only seen in the results of a web search, not opened on the channel.
+#                Missing = opened and looked at on the channel itself.
+#     note:      anything else. "Count: ..." says what was counted and where the number is from.
+# general:    communities that are not bound to one universe, same fields as communities.
+#   topic:       general = science fiction as a whole, worldbuilding = making and analysing fictional worlds
+#             Rule 4 of questions.md still holds: a post stays inside one universe.
+# posts:      one entry per post
+#   id:          running number
+#   channel, community: where it was posted, as in communities
+#   universe:    name of the universe, or all
+#   result:      online, removed, ...
+#
+# How active a community is, is only known for Facebook groups (posts_month). On Reddit small and restricted ones may be dead.
+# Verified on 2026-12-21: every entry without `seen: search` was opened on its channel on that day, and its members come from there.
+# Entries with `seen: search` are leads, not checked communities: open them before relying on them.
+#
+# Reddit, 2026-12-21: about 190 subreddit names were tried (/r/<name>/about.json, in the browser, logged in).
+# Reddit's search for communities was not available that way, so the list has only names that somebody thought of.
+# These names do not exist or are banned: PoulAnderson, VernorVinge, zonesofthought, AFireUponTheDeep, KeithLaumer,
+# Bolo_Universe, codominium, JerryPournelle, Pournelle, AlanDeanFoster, HumanxCommonwealth, Lensman, EEDocSmith, V_TV,
+# V_series, VTheSeries, TranshumanSpace, DavidBrin, UpliftUniverse, upliftsaga, Xeelee, PANEC.
+# After about 240 requests Reddit refused further ones, so leave some time between larger lookups.
+
+channels:
+  reddit:
+    community: "subreddit"
+    action: "post a question as a text post, if the rules allow it"
+    researched: 2026-12-21
+    note: "Names tried on Reddit itself, more names from a web search, all checked on Reddit (about.json). Reddit's own search for communities and the lists of new posts were not available, so activity is unknown."
+  facebook:
+    community: "group (public or private, often with approval of members and posts), fan page"
+    action: "post in a group as a member, comment on a page"
+    researched: 2026-12-21
+    note: "All universes, by web search (DuckDuckGo, site:facebook.com/groups). Found by search, then each group and page was read without login on 2026-12-21: members and posts per month of groups come from their About page, followers of pages from the page. Rules were not read. Five pages from the search were dropped: four are gone (not available even logged in), one was an unofficial topic page for Vernor Vinge with 0 followers. Coverage is thin for Eve Online, Alien, Avatar, Battlestar Galactica, Farscape and Foundation."
+  instagram:
+    community: "no groups. Hashtags (instagram.com/popular/<tag>/ without login) and fan accounts. Broadcast channels are one-way and only for followers"
+    action: "use the hashtag on our own posts, comment on fan accounts"
+    researched: 2026-12-21
+    note: "Only general, worldbuilding, Star Wars, Star Trek, Warhammer 40,000 and Perry Rhodan. Accounts were opened logged in on 2026-12-21, their followers come from the profile. Two accounts named by third-party rankings were wrong: one does not exist, one has 49 followers. Hashtag pages show no post count, the counts there are from third-party tools and disagree."
+  threads:
+    community: "topic tags, one per post. Since October 2025 some tags are communities that one joins, since December 2026 users can nominate topics"
+    action: "post with the topic tag, or join the community and post there"
+    researched: 2026-12-21
+    note: "Only general, worldbuilding and Star Wars, Star Trek, Dune, Warhammer 40,000, Doctor Who, Mass Effect, The Expanse, Stargate, Babylon 5, Perry Rhodan. Search without login (threads.com/search?q=...&serp_type=tags) shows the tags, but no member counts and not whether a tag is a community. No worldbuilding tag found."
+  pinterest:
+    community: "no communities. Boards, and group boards with several collaborators, by invitation or by a request the owner approves. Group boards spread pins less than they used to"
+    action: "follow and comment, pin to a group board as a collaborator. A place to find pictures, not to discuss"
+    researched: 2026-12-21
+    note: "Only general, worldbuilding, Star Wars, Star Trek, Warhammer 40,000, Mass Effect and Perry Rhodan. Board search without login shows pins and collaborators, no followers. The note of a board gives its pins."
+
+universes:
+  - name: "Star Wars"
+    communities:
+      - channel: reddit
+        name: r/MawInstallation
+        members: 230649
+        kind: "lore, text only"
+      - channel: reddit
+        name: r/StarWarsLore
+        members: 15148
+        kind: "lore"
+      - channel: reddit
+        name: r/StarWarsEU
+        members: 349731
+        kind: "Legends and Expanded Universe"
+      - channel: reddit
+        name: r/starwarscanon
+        members: 64518
+        kind: "current canon"
+      - channel: reddit
+        name: r/StarWarsCantina
+        members: 233211
+        kind: "general"
+      - channel: reddit
+        name: r/starwarsspeculation
+        members: 265589
+        kind: "speculation about coming films and shows"
+      - channel: reddit
+        name: r/StarWars
+        members: 4717532
+        kind: "main, reportedly no polls"
+      - channel: reddit
+        name: r/StarWarsBookClub
+        members: 2148
+        kind: "book club, restricted"
+        note: "Still on Thrawn: Alliances (2018), probably dead"
+      - channel: reddit
+        name: r/clonewars
+        members: 145925
+        kind: "TV series"
+      - channel: reddit
+        name: r/starwarsbooks
+        members: 47319
+        kind: "books"
+      - channel: facebook
+        name: "Star Wars Books, Comics & Lore"
+        url: https://www.facebook.com/groups/starwarsbooksandcomicfanatics/
+        members: 11125
+        posts_month: 68
+        kind: "group, lore, private"
+        note: "Books and comics. Founded 2015"
+      - channel: facebook
+        name: "The Alliance of Star Wars Fanatics"
+        url: https://www.facebook.com/groups/TheAllianceofStarWarsFanatics/
+        members: 23618
+        posts_month: 41
+        kind: "group, private"
+        note: "Whole franchise. Founded 2015"
+      - channel: facebook
+        name: "Star Wars: theories, lore, characters and all around discussions"
+        url: https://www.facebook.com/groups/1283283505151287/
+        members: 3336
+        posts_month: 71
+        kind: "group, lore"
+        note: "Rules are in a pinned post. Founded 2017"
+      - channel: instagram
+        name: "@starwars_lore"
+        url: https://www.instagram.com/starwars_lore/
+        members: 49
+        kind: "fan account, lore"
+        note: "Count: followers on the profile, 11 posts. The 304K of an older ranking is not this account. Too small to matter"
+      - channel: instagram
+        name: "@star.wars.theory"
+        url: https://www.instagram.com/star.wars.theory/
+        members: 427000
+        kind: "fan account, lore"
+        note: "Count: followers on the profile, 3,568 posts. Account of the YouTuber Star Wars Theory"
+      - channel: threads
+        name: "Star Wars"
+        url: https://www.threads.com/search?q=Star%20Wars&serp_type=tags&tag_id=18403079023041540
+        kind: "topic tag"
+      - channel: pinterest
+        name: "Star Wars Group Board (@sallyhenry71)"
+        url: https://www.pinterest.com/sallyhenry71/star-wars-group-board/
+        kind: "group board"
+        note: "9 collaborators, 102 pins"
+      - channel: pinterest
+        name: "mood board: star wars (@riverbankx)"
+        url: https://www.pinterest.com/riverbankx/mood-board-star-wars/
+        kind: "board"
+        note: "1k pins"
+  - name: "Star Trek"
+    communities:
+      - channel: reddit
+        name: r/DaystromInstitute
+        members: 100351
+        kind: "lore, text only"
+      - channel: reddit
+        name: r/StarTrekStarships
+        members: 59647
+        kind: "ships"
+      - channel: reddit
+        name: r/startrek
+        members: 1068539
+        kind: "main"
+      - channel: reddit
+        name: r/Treknobabble
+        members: 37937
+        kind: "main"
+        note: "its wiki keeps a list of active Star Trek subreddits"
+      - channel: reddit
+        name: r/ClassicTrek
+        members: 17211
+        kind: "main"
+        note: "TOS to ENT and the films"
+      - channel: reddit
+        name: r/Star_Trek_
+        members: 52817
+        kind: "main"
+      - channel: reddit
+        name: r/UnitedFederation
+        members: 2338
+        kind: "hub, restricted"
+        note: "Automated: shows the posts of its member subreddits"
+      - channel: facebook
+        name: "STAR TREK BOOKS DISCUSSION GROUP"
+        url: https://www.facebook.com/groups/TrekBooks/
+        members: 1150
+        posts_month: 32
+        kind: "group, private"
+        note: "Founded 2015"
+      - channel: facebook
+        name: "Star Trek: Original Era Roundtable"
+        url: https://www.facebook.com/groups/2790621151096613/
+        members: 110784
+        posts_month: 377
+        kind: "group, lore"
+        note: "Canon discussions. Founded 2023"
+      - channel: facebook
+        name: "Trek Talking"
+        url: https://www.facebook.com/TrekTalkingandbeyond/
+        members: 238176
+        kind: "page"
+        note: "Count: followers."
+      - channel: instagram
+        name: "#startrek"
+        url: https://www.instagram.com/popular/startrek/
+        members: 2190000
+        kind: "hashtag"
+        note: "Count: ~2.19M posts (third-party tool). Tag page opened logged in on 2026-12-21: it exists, Instagram shows no post count"
+      - channel: instagram
+        name: "@stobiesgalaxy"
+        url: https://www.instagram.com/stobiesgalaxy/
+        members: 2333
+        kind: "fan account"
+        note: "Count: followers on the profile, 973 posts. Jay Stobie, writer for StarTrek.com and StarWars.com"
+      - channel: threads
+        name: "Star Trek"
+        url: https://www.threads.com/search?q=Star%20Trek&serp_type=tags&tag_id=18404816749035104
+        kind: "topic tag"
+      - channel: threads
+        name: "@trekgeeks"
+        url: https://www.threads.com/@trekgeeks
+        kind: "fan account"
+        note: "content not checked"
+      - channel: pinterest
+        name: "Star Trek (@nickalivewebsite)"
+        url: https://www.pinterest.com/nickalivewebsite/star-trek/
+        kind: "board"
+        note: "2.7k pins, fan news site"
+      - channel: pinterest
+        name: "STAR TREK (@rackumj)"
+        url: https://www.pinterest.com/rackumj/star-trek/
+        kind: "board"
+        note: "2k pins"
+  - name: "Babylon 5"
+    communities:
+      - channel: reddit
+        name: r/babylon5
+        members: 53487
+        kind: "main"
+      - channel: facebook
+        name: "BABYLON 5 - THE PLACE TO BE"
+        url: https://www.facebook.com/groups/babylon5tptb/
+        members: 2599
+        posts_month: 3
+        kind: "group, private"
+        note: "Founded 2011"
+      - channel: facebook
+        name: "Babylon 5"
+        url: https://www.facebook.com/groups/TheDawnoftheThirdAge/
+        members: 29956
+        posts_month: 205
+        kind: "group"
+        note: "Founded 2006"
+      - channel: facebook
+        name: "BABYLON 5 ZOCALO"
+        url: https://www.facebook.com/groups/babylon5/
+        members: 1157
+        posts_month: 12
+        kind: "group"
+        note: "Founded 2011"
+      - channel: threads
+        name: Babylon5
+        url: https://www.threads.com/search?q=Babylon5&serp_type=tags&tag_id=18397943095007007
+        kind: "topic tag"
+        note: "a second tag of the same name exists"
+  - name: "Dune"
+    communities:
+      - channel: reddit
+        name: r/dune
+        members: 682577
+        kind: "main"
+      - channel: reddit
+        name: r/dunelore
+        kind: "private"
+      - channel: reddit
+        name: r/Arrakis
+        members: 125
+        kind: "tiny"
+      - channel: reddit
+        name: r/DuneProphecy
+        members: 5220
+        kind: "TV series"
+      - channel: facebook
+        name: Dune
+        url: https://www.facebook.com/groups/2204512110/
+        members: 222771
+        posts_month: 1607
+        kind: "group, main"
+        note: "Books, expanded universe and films, many lore posts. Founded 2006"
+      - channel: facebook
+        name: "Orthodox Herbertarians"
+        url: https://www.facebook.com/groups/Jacurutu/
+        members: 947
+        posts_month: 116
+        kind: "group, lore, private"
+        note: "Only Frank Herbert's original books. Founded 2008"
+      - channel: facebook
+        name: "Frank Herbert's Dune..Arrakis...Desert Planet."
+        url: https://www.facebook.com/groups/145934548910263/
+        members: 5587
+        posts_month: 0
+        kind: "group, private"
+        note: "Counts the expanded universe as canon. Founded 2014"
+      - channel: threads
+        name: Dune
+        url: https://www.threads.com/search?q=Dune&serp_type=tags&tag_id=18380913568066149
+        kind: "topic tag"
+  - name: "Perry Rhodan"
+    none_found: [threads]
+    communities:
+      - channel: reddit
+        name: r/PerryRhodan
+        members: 1673
+        kind: "main"
+      - channel: facebook
+        name: "Perry Rhodan - Erbe des Universums"
+        url: https://www.facebook.com/groups/209400602559944/
+        members: 13756
+        posts_month: 103
+        kind: "group, German"
+        note: "Current issues. Founded 2013"
+      - channel: facebook
+        name: "Perry Rhodan/Atlan Fan Club"
+        url: https://www.facebook.com/groups/166111420222966/
+        members: 128
+        posts_month: 2
+        kind: "group, German"
+        note: "Founded 2013"
+      - channel: facebook
+        name: "Perry Rhodan"
+        url: https://www.facebook.com/groups/perry.rhodan.international/
+        members: 7248
+        posts_month: 73
+        kind: "group"
+        note: "International. Founded 2007"
+      - channel: facebook
+        name: "English Perry Rhodan & ATLAN"
+        url: https://www.facebook.com/groups/393485724883517/
+        members: 782
+        posts_month: 13
+        kind: "group"
+        note: "Founded 2019"
+      - channel: facebook
+        name: "PERRY RHODAN-Redaktion"
+        url: https://www.facebook.com/Perryversum/
+        members: 16292
+        kind: "page, German, official"
+        note: "Count: followers. Page of the publisher"
+      - channel: instagram
+        name: "#perryrhodan"
+        url: https://www.instagram.com/popular/perryrhodan/
+        kind: "hashtag, German"
+      - channel: instagram
+        name: "@perryversum"
+        url: https://www.instagram.com/perryversum/
+        kind: "account, German"
+        note: "top on #perryrhodan, not clear whether official or fan-run"
+      - channel: instagram
+        name: "@dominik.liest"
+        url: https://www.instagram.com/dominik.liest/
+        kind: "fan account, German"
+        note: "a reader"
+      - channel: pinterest
+        name: "Perry Rhodan (@schultzestephan2)"
+        url: https://www.pinterest.com/schultzestephan2/perry-rhodan/
+        kind: "board"
+        note: "20.7k pins"
+      - channel: pinterest
+        name: "Perry Rhodan (@karstenwincierz)"
+        url: https://www.pinterest.com/karstenwincierz/perry-rhodan/
+        kind: "board"
+        note: "2.3k pins"
+      - channel: pinterest
+        name: "Perry Rhodan (@skropka)"
+        url: https://www.pinterest.com/skropka/perry-rhodan/
+        kind: "group board"
+        note: "1 collaborator, 635 pins"
+  - name: "The Culture"
+    communities:
+      - channel: reddit
+        name: r/TheCulture
+        members: 29894
+        kind: "main, text only"
+      - channel: reddit
+        name: r/Iainmbanks
+        members: 815
+        kind: "author"
+      - channel: facebook
+        name: "The Culture by Iain M. Banks"
+        url: https://www.facebook.com/groups/TheCulture.IainMBanks/
+        members: 15990
+        posts_month: 38
+        kind: "group, main, private"
+        note: "Founded 2013"
+      - channel: facebook
+        name: "Iain M. Banks The Culture Lovers Group"
+        url: https://www.facebook.com/groups/2343890409485168/
+        members: 28
+        posts_month: 20
+        kind: "group"
+        note: "Art, music, discussion. Founded 2026"
+      - channel: facebook
+        name: "Fans of the Culture novels by Iain M Banks"
+        url: https://www.facebook.com/groups/337825399637793/
+        members: 1443
+        posts_month: 0
+        kind: "group"
+        note: "Founded 2012"
+  - name: "Known Space"
+    communities:
+      - channel: reddit
+        name: r/RingWorld
+        members: 306
+        kind: "main"
+      - channel: reddit
+        name: r/knownspace
+        members: 165
+        kind: "restricted"
+      - channel: reddit
+        name: r/LarryNiven
+        members: 136
+        kind: "author, restricted"
+      - channel: facebook
+        name: "Larry Niven Fans"
+        url: https://www.facebook.com/groups/95814661182/
+        members: 9461
+        posts_month: 79
+        kind: "group, author"
+        note: "Has Known Space species threads. Founded 2009"
+  - name: "Honorverse"
+    communities:
+      - channel: reddit
+        name: r/Honorverse
+        members: 3062
+        kind: "main"
+      - channel: reddit
+        name: r/honorharrington
+        members: 329
+        kind: "main"
+      - channel: facebook
+        name: "The Royal Manticoran Navy: The Official Honor Harrington Fan Association"
+        url: https://www.facebook.com/groups/TRMN.ORG/
+        members: 3896
+        posts_month: 31
+        kind: "group, main, lore"
+        note: "Official fan association. trmn.org lists further groups, one of them for Honorverse questions. Founded 2010"
+      - channel: facebook
+        name: "Grayson Space Navy: A Component of TRMN"
+        url: https://www.facebook.com/groups/graysonnavy/
+        members: 575
+        posts_month: 101
+        kind: "group, private"
+        note: "Founded 2012"
+      - channel: facebook
+        name: "Honorverse Today"
+        url: https://www.facebook.com/people/Honorverse-Today/100084922120856/
+        members: 142
+        kind: "page"
+        note: "Count: followers. Podcast"
+  - name: "Firefly"
+    communities:
+      - channel: reddit
+        name: r/firefly
+        members: 183753
+        kind: "main"
+      - channel: reddit
+        name: r/browncoats
+        members: 2096
+        kind: "restricted"
+      - channel: facebook
+        name: "Browncoats: Firefly and Serenity"
+        url: https://www.facebook.com/groups/fireflybrowncoats/
+        members: 60600
+        kind: "group, public, main"
+        note: "active"
+      - channel: facebook
+        name: "Firefly Fans aka Browncoats"
+        url: https://www.facebook.com/FireflyBrowncoats/
+        members: 1858
+        kind: "page"
+        note: "Count: followers."
+  - name: "Eve Online"
+    none_found: [facebook]
+    communities:
+      - channel: reddit
+        name: r/Eve
+        members: 226340
+        kind: "game"
+      - channel: reddit
+        name: r/eveonline
+        members: 15637
+        kind: "game"
+  - name: "Alliance-Union"
+    communities:
+      - channel: reddit
+        name: r/cjcherryh
+        members: 216
+        kind: "author"
+      - channel: facebook
+        name: "CJ Cherryh"
+        url: https://www.facebook.com/cherryhauthorsite/
+        members: 442
+        kind: "page, author"
+        note: "Count: followers."
+  - name: "Technic Civilization"
+    none_found: [reddit]
+    communities:
+      - channel: facebook
+        name: "Poul Anderson"
+        url: https://www.facebook.com/p/Poul-Anderson-100051592043679/
+        members: 6185
+        kind: "page, author"
+        note: "Count: followers. Unclear who runs it"
+  - name: "Zones of Thought"
+    none_found: [reddit, facebook]
+  - name: "Traveller"
+    communities:
+      - channel: reddit
+        name: r/traveller
+        members: 20421
+        kind: "game"
+      - channel: reddit
+        name: r/TravellerRPG
+        members: 770
+        kind: "game, restricted"
+      - channel: facebook
+        name: "Traveller RPG Talk"
+        url: https://www.facebook.com/groups/617697331583694/
+        members: 4367
+        posts_month: 90
+        kind: "group, game"
+        note: "Founded 2013"
+      - channel: facebook
+        name: "Traveller SF RPG (Mongoose Publishing, 2nd Edition Only)"
+        url: https://www.facebook.com/groups/1667285944257792/
+        members: 36
+        posts_month: 0
+        kind: "group, game"
+        note: "Founded 2026"
+      - channel: facebook
+        name: "Virtual Traveller"
+        url: https://www.facebook.com/groups/virtualtravellerrpg/
+        members: 1460
+        posts_month: 2
+        kind: "group, game, private"
+        note: "Online roleplaying. Founded 2020"
+  - name: "PANEC"
+    none_found: [reddit]
+    communities:
+      - channel: facebook
+        name: Panec
+        url: https://www.facebook.com/PostApocalypticNearEarthCampaign/
+        members: 98
+        kind: "page, game"
+        note: "Count: followers. Post-Apocalyptic Near Earth Campaign, a tabletop RPG setting. This is our PANEC"
+  - name: "Galactic Developments"
+    none_found: [reddit]
+    communities:
+      - channel: facebook
+        name: "Galactic Developments"
+        url: https://www.facebook.com/GalacticDevelopments/
+        members: 474
+        kind: "page, German, main"
+        note: "Count: followers."
+  - name: "Alien"
+    none_found: [facebook]
+    communities:
+      - channel: reddit
+        name: r/LV426
+        members: 319718
+        kind: "main, Alien and Predator"
+      - channel: reddit
+        name: r/alienrpg
+        members: 17195
+        kind: "game"
+  - name: "Avatar"
+    communities:
+      - channel: reddit
+        name: r/Avatar
+        members: 780084
+        kind: "main"
+      - channel: facebook
+        name: "Avatar Forums"
+        url: https://www.facebook.com/AvatarForums/
+        members: 8501
+        kind: "page"
+        note: "Count: followers. Page of the Avatar Forums site"
+  - name: "Battlestar Galactica"
+    communities:
+      - channel: reddit
+        name: r/BSG
+        members: 76558
+        kind: "main"
+      - channel: facebook
+        name: "Battlestar Galactica Fanclub"
+        url: https://www.facebook.com/bfcfanclub2000/
+        members: 19431
+        kind: "page"
+        note: "Count: followers. Both series"
+      - channel: facebook
+        name: "Battlestar Galactica 1978"
+        url: https://www.facebook.com/BSG78/
+        members: 93024
+        kind: "page"
+        note: "Count: followers. Original series"
+      - channel: facebook
+        name: "Colonial Ministry of Defense: A Battlestar Galactica Fan Club"
+        url: https://www.facebook.com/ColonialMinistryofDefense/
+        members: 913
+        kind: "page"
+        note: "Count: followers."
+  - name: "Bolo"
+    none_found: [reddit, facebook]
+  - name: "CoDominium"
+    none_found: [reddit, facebook]
+  - name: "Farscape"
+    communities:
+      - channel: reddit
+        name: r/farscape
+        members: 30168
+        kind: "main"
+      - channel: facebook
+        name: Farscapenow
+        url: https://www.facebook.com/farscapenow/
+        members: 2280
+        kind: "page"
+        note: "Count: followers. 2K followers (search summary). campaign for more Farscape"
+  - name: "Foundation"
+    communities:
+      - channel: reddit
+        name: r/asimov
+        members: 28176
+        kind: "author"
+      - channel: reddit
+        name: r/TheFoundation
+        members: 5840
+        kind: "books and TV series"
+      - channel: reddit
+        name: r/FoundationTV
+        members: 61508
+        kind: "TV series"
+      - channel: facebook
+        name: "Foundation Series"
+        url: https://www.facebook.com/FoundationSeries/
+        members: 311
+        kind: "page"
+        note: "Count: followers. The 31.5K of a search summary is wrong. Covers and news"
+  - name: "Humanx Commonwealth"
+    none_found: [reddit]
+    communities:
+      - channel: facebook
+        name: "Alan Dean Foster Fan Page"
+        url: https://www.facebook.com/AlanDeanFoster/
+        members: 3455
+        kind: "page, author"
+        note: "Count: followers. Run by the author and his publisher"
+  - name: "Hyperion"
+    none_found: [facebook]
+    communities:
+      - channel: reddit
+        name: r/Hyperion
+        members: 24259
+        kind: "main"
+      - channel: reddit
+        name: r/DanSimmons
+        members: 617
+        kind: "author"
+  - name: "Lensman"
+    none_found: [reddit, facebook]
+  - name: "Mass Effect"
+    communities:
+      - channel: reddit
+        name: r/masseffectlore
+        members: 13702
+        kind: "lore, text only"
+        rules: 2026-12-21
+      - channel: reddit
+        name: r/masseffect
+        members: 497223
+        kind: "main"
+      - channel: reddit
+        name: r/MassEffectAndromeda
+        members: 51776
+        kind: "Andromeda only"
+      - channel: facebook
+        name: "The Mass Effect Community"
+        url: https://www.facebook.com/groups/masseffectuniverse/
+        members: 54574
+        posts_month: 214
+        kind: "group"
+        note: "Founded 2015"
+      - channel: facebook
+        name: "Mass Effect Alliance"
+        url: https://www.facebook.com/groups/mass.effect.aliance/
+        members: 1288
+        posts_month: 10
+        kind: "group, lore"
+        note: "Has lore threads. Founded 2012"
+      - channel: facebook
+        name: "MASS Effect and Dragon AGE"
+        url: https://www.facebook.com/groups/548476312209382/
+        members: 9098
+        posts_month: 170
+        kind: "group"
+        note: "Mixed with Dragon Age. Founded 2017"
+      - channel: threads
+        name: "Mass Effect"
+        url: https://www.threads.com/search?q=Mass%20Effect&serp_type=tags&tag_id=18276982585080215
+        kind: "topic tag"
+        note: "most posts go to Gaming Threads"
+      - channel: pinterest
+        name: "Mass Effect (@jennmunoz360)"
+        url: https://www.pinterest.com/jennmunoz360/mass-effect/
+        kind: "board"
+        note: "16.9k pins"
+      - channel: pinterest
+        name: "Mass Effect (@cybergstutter)"
+        url: https://www.pinterest.com/cybergstutter/mass-effect/
+        kind: "board"
+        note: "5.5k pins"
+  - name: "Orion's Arm"
+    communities:
+      - channel: reddit
+        name: r/OrionsArm
+        members: 1522
+        kind: "main"
+      - channel: facebook
+        name: "Orion's Arm"
+        url: https://www.facebook.com/orionsarm/
+        members: 1754
+        kind: "page, main, official"
+        note: "Count: followers. Posts about new articles"
+  - name: "Predator"
+    communities:
+      - channel: reddit
+        name: r/predator
+        members: 71945
+        kind: "main"
+      - channel: reddit
+        name: r/LV426
+        members: 319718
+        kind: "main, Alien and Predator"
+      - channel: facebook
+        name: PREDATORS
+        url: https://www.facebook.com/groups/1315067995863901/
+        members: 358863
+        posts_month: 859
+        kind: "group"
+        note: "Posts discuss Yautja lore, also fan art. Founded 2023"
+      - channel: facebook
+        name: "PREDATORS - Blooded Warriors of Yautja Prime"
+        url: https://www.facebook.com/groups/1172175747674146/
+        members: 23965
+        posts_month: 41
+        kind: "group"
+        note: "Founded 2025"
+      - channel: facebook
+        name: Predator/Yautja
+        url: https://www.facebook.com/SpaceHuntersZone/
+        members: 10174
+        kind: "page"
+        note: "Count: followers."
+  - name: "Revelation Space"
+    communities:
+      - channel: reddit
+        name: r/AlastairReynolds
+        members: 1345
+        kind: "author"
+      - channel: reddit
+        name: r/revelationspace
+        kind: "private"
+      - channel: facebook
+        name: "Alastair Reynolds - Revelation Space Universe"
+        url: https://www.facebook.com/groups/2221066804/
+        members: 675
+        posts_month: 0
+        kind: "group, lore, author"
+        note: "Reading-order and universe threads. Founded 2007"
+      - channel: facebook
+        name: "Alastair Reynolds Fan Club"
+        url: https://www.facebook.com/groups/2301112178/
+        members: 2556
+        posts_month: 2
+        kind: "group, author"
+        note: "Active, many Revelation Space posts. Founded 2007"
+      - channel: facebook
+        name: "Alastair Reynolds Fan Club and Revelation Space Travel Agency"
+        url: https://www.facebook.com/groups/768491191421042/
+        members: 402
+        posts_month: 0
+        kind: "group, author, private"
+        note: "Founded 2023"
+  - name: "StarCraft"
+    communities:
+      - channel: reddit
+        name: r/starcraft
+        members: 331479
+        kind: "game and e-sports"
+      - channel: reddit
+        name: r/starcraft2
+        members: 80345
+        kind: "game"
+      - channel: reddit
+        name: r/StarcraftLore
+        members: 237
+        kind: "lore, restricted"
+      - channel: facebook
+        name: "Starcraft Lore"
+        url: https://www.facebook.com/groups/520806075598383/
+        members: 35
+        posts_month: 0
+        kind: "group, lore, game, private"
+        note: "Snippet suggests low activity. Founded 2021"
+      - channel: facebook
+        name: "Starcraft 2 (NA)"
+        url: https://www.facebook.com/groups/2179791005428090/
+        members: 3225
+        posts_month: 1
+        kind: "group, game"
+        note: "Mainly gameplay, some lore posts. Founded 2018"
+  - name: "Stargate"
+    none_found: [threads]
+    communities:
+      - channel: reddit
+        name: r/Stargate
+        members: 213488
+        kind: "main"
+      - channel: facebook
+        name: "Stargate SG1"
+        url: https://www.facebook.com/groups/191294792734/
+        members: 225861
+        posts_month: 651
+        kind: "group, main"
+        note: "Since 2009, now for the whole franchise. Founded 2009"
+      - channel: facebook
+        name: "Stargate Fans United"
+        url: https://www.facebook.com/groups/stargatefansunited/
+        members: 165816
+        posts_month: 511
+        kind: "group"
+        note: "Discussion of the shows, film and reboot. Founded 2010"
+      - channel: facebook
+        name: Alterans
+        url: https://www.facebook.com/Anchients
+        members: 49
+        kind: "page"
+        note: "Count: followers. Named after the Ancients of Stargate. The 35,045 of a search snippet is not this page. Too small to matter"
+  - name: "Starship Troopers"
+    communities:
+      - channel: reddit
+        name: r/starshiptroopers
+        members: 36500
+        kind: "main"
+      - channel: reddit
+        name: r/heinlein
+        members: 6208
+        kind: "author"
+      - channel: facebook
+        name: "Starship Troopers FedNet"
+        url: https://www.facebook.com/StarshipTroopersFedNet/
+        members: 3918
+        kind: "page"
+        note: "Count: followers. Calls itself the biggest fan page, news, data and memes"
+  - name: "TekWar"
+    communities:
+      - channel: reddit
+        name: r/TekWar
+        members: 77
+        kind: "restricted"
+      - channel: facebook
+        name: "TekWar TV Series"
+        url: https://www.facebook.com/people/TekWar-TV-Series/100070773159742/
+        members: 82
+        kind: "page"
+        note: "Count: followers."
+  - name: "V"
+    none_found: [reddit]
+    communities:
+      - channel: facebook
+        name: "V Visitors"
+        url: https://www.facebook.com/groups/42607805479/
+        members: 27259
+        posts_month: 119
+        kind: "group"
+        note: "1983 miniseries, Final Battle. Founded 2008"
+      - channel: facebook
+        name: "V - The Original Series"
+        url: https://www.facebook.com/RedDustFans/
+        members: 15369
+        kind: "page"
+        note: "Count: followers. 4K followers (search snippet)"
+      - channel: facebook
+        name: "V VISITORS 80's TV SERIES FANS COSPLAY BUY SELL TRADE"
+        url: https://www.facebook.com/groups/795763701123400/
+        members: 30156
+        posts_month: 103
+        kind: "group"
+        note: "Mixed: memories plus buy/sell and cosplay. Founded 2021"
+  - name: "Xeelee"
+    communities:
+      - channel: reddit
+        name: r/stephenbaxter
+        members: 513
+        kind: "author"
+      - channel: reddit
+        name: r/Xeeleeverse
+        members: 413
+        kind: "restricted"
+        note: "seen on a mirror snapshot from 2021"
+      - channel: facebook
+        name: "Stephen Baxter"
+        url: https://www.facebook.com/groups/stephenbaxter/
+        members: 605
+        posts_month: 0
+        kind: "group, author"
+        note: "Fan group, many Xeelee threads. Founded 2009"
+  - name: "Bobiverse"
+    communities:
+      - channel: reddit
+        name: r/bobiverse
+        members: 36499
+        kind: "main"
+      - channel: facebook
+        name: "Fans of the Bobiverse"
+        url: https://www.facebook.com/groups/1799161286792847/
+        members: 6584
+        posts_month: 24
+        kind: "group, private"
+        note: "Founded 2017"
+      - channel: facebook
+        name: "Outlandish! Fans of Dennis E. Taylor"
+        url: https://www.facebook.com/groups/867571543580890/
+        members: 1439
+        posts_month: 0
+        kind: "group, author, private"
+        note: "Founded 2019"
+      - channel: facebook
+        name: Bobiverse
+        url: https://www.facebook.com/bobiverse/
+        members: 1107
+        kind: "page"
+        note: "Count: followers."
+  - name: "Koloniewelten"
+    none_found: [reddit]
+    communities:
+      - channel: facebook
+        name: Koloniewelten
+        url: https://www.facebook.com/Koloniewelten/
+        members: 131
+        kind: "page, German, main"
+        note: "Count: followers. Series page"
+      - channel: facebook
+        name: "Galax Acheronian"
+        url: https://www.facebook.com/Galax.Acheronian.Autor/
+        members: 481
+        kind: "page, author, German"
+        note: "Count: followers."
+  - name: "Halo"
+    communities:
+      - channel: reddit
+        name: r/HaloStory
+        members: 138673
+        kind: "lore, text only"
+      - channel: reddit
+        name: r/halo
+        members: 2030410
+        kind: "main"
+      - channel: reddit
+        name: r/HaloLore
+        members: 1008
+        kind: "lore, restricted"
+        note: "newest post seen January 2025"
+      - channel: facebook
+        name: HALO
+        url: https://www.facebook.com/groups/1558281081069231/
+        members: 279181
+        posts_month: 1578
+        kind: "group, lore"
+        note: "Many lore posts (Covenant colony count, Halo: Warfleet). Founded 2014"
+      - channel: facebook
+        name: Halo
+        url: https://www.facebook.com/groups/theoriginalhalocommunity/
+        members: 117907
+        posts_month: 693
+        kind: "group"
+        note: "Has lore-question threads. Founded 2007"
+      - channel: facebook
+        name: "Halo Evolved"
+        url: https://www.facebook.com/groups/PodcastEvolved/
+        members: 750
+        posts_month: 5
+        kind: "group, lore, private"
+        note: "Hub of a Halo lore podcast. Founded 2014"
+  - name: "Hitchhiker's Guide"
+    communities:
+      - channel: reddit
+        name: r/DontPanic
+        members: 45424
+        kind: "main"
+      - channel: reddit
+        name: r/HitchHikersGuide
+        members: 26152
+        kind: "main"
+      - channel: reddit
+        name: r/HHGTTG
+        members: 6489
+        kind: "restricted"
+      - channel: facebook
+        name: "The Hitchhiker's Guide To The Galaxy"
+        url: https://www.facebook.com/groups/h2g2da42/
+        members: 165086
+        posts_month: 158
+        kind: "group, main"
+        note: "Calls itself the biggest, most active community. Founded 2004"
+      - channel: facebook
+        name: "Douglas Adams Appreciation Society"
+        url: https://www.facebook.com/groups/2200541449/
+        members: 653
+        posts_month: 17
+        kind: "group, author"
+        note: "Founded 2006"
+      - channel: facebook
+        name: "DON'T PANIC - The Hitchhiker's Guide To The Galaxy"
+        url: https://www.facebook.com/groups/404919186537494/
+        members: 2663
+        posts_month: 2
+        kind: "group"
+        note: "Founded 2017"
+  - name: "Doctor Who"
+    communities:
+      - channel: reddit
+        name: r/gallifrey
+        members: 160449
+        kind: "news and in-depth discussion"
+      - channel: reddit
+        name: r/doctorwho
+        members: 1027565
+        kind: "main"
+      - channel: facebook
+        name: "Doctor Who 24/7"
+        url: https://www.facebook.com/groups/DrWho247/
+        members: 11683
+        posts_month: 36
+        kind: "group, private"
+        note: "Worldwide fan group, spoiler rule. Founded 2012"
+      - channel: facebook
+        name: "Doctor Who Fans"
+        url: https://www.facebook.com/doctorwhofans/
+        members: 14172
+        kind: "page"
+        note: "Count: followers."
+      - channel: facebook
+        name: "Gallifrey Stands - A Doctor Who group"
+        url: https://www.facebook.com/groups/1481026762176392/
+        members: 433
+        posts_month: 0
+        kind: "group"
+        note: "Linked to a podcast. Founded 2014"
+      - channel: threads
+        name: "Doctor Who"
+        url: https://www.threads.com/search?q=Doctor%20Who&serp_type=tags&tag_id=18313624606117404
+        kind: "topic tag"
+  - name: "Children of Time"
+    communities:
+      - channel: reddit
+        name: r/AdrianTchaikovsky
+        members: 8121
+        kind: "author"
+      - channel: reddit
+        name: r/ChildrenOfTime
+        members: 152
+        kind: "restricted"
+      - channel: facebook
+        name: "Adrian Tchaikovsky Forum"
+        url: https://www.facebook.com/groups/1799343157425217/
+        members: 70
+        posts_month: 7
+        kind: "group, author, private"
+        note: "Readers of all his works. Founded 2026"
+  - name: "Eclipse Phase"
+    communities:
+      - channel: reddit
+        name: r/eclipsephase
+        members: 4468
+        kind: "game"
+      - channel: facebook
+        name: "Eclipse Phase - Transhuman Conspiracy and Horror"
+        url: https://www.facebook.com/groups/transhumanhorror/
+        members: 1574
+        posts_month: 0
+        kind: "group, game"
+        note: "5K (post snippet from 2017). discussion of the RPG and its setting. Founded 2013"
+      - channel: facebook
+        name: "Eclipse Phase"
+        url: https://www.facebook.com/EclipsePhase/
+        members: 3609
+        kind: "page, game, main"
+        note: "Count: followers. Official"
+      - channel: facebook
+        name: "Posthuman Studios"
+        url: https://www.facebook.com/posthumanstudios/
+        members: 1510
+        kind: "page, game"
+        note: "Count: followers. Publisher"
+  - name: "Transhuman Space"
+    none_found: [facebook]
+    communities:
+      - channel: reddit
+        name: r/gurps
+        members: 19497
+        kind: "the game system, not this setting"
+  - name: "Killjoys"
+    communities:
+      - channel: reddit
+        name: r/Killjoys
+        members: 4117
+        kind: "main"
+      - channel: reddit
+        name: r/KilljoysTV
+        members: 158
+        kind: "tiny"
+      - channel: facebook
+        name: "Killjoys Junkies"
+        url: https://www.facebook.com/groups/KilljoysGeeks/
+        members: 1500
+        posts_month: 0
+        kind: "group, private"
+        note: "Founded 2014"
+      - channel: facebook
+        name: "Everything Killjoys and Dark Matter"
+        url: https://www.facebook.com/groups/969292436579887/
+        members: 823
+        posts_month: 1
+        kind: "group, private"
+        note: "Discussion of both series. Founded 2018"
+      - channel: facebook
+        name: Killjoys
+        url: https://www.facebook.com/KilljoysSeries/
+        members: 31793
+        kind: "page, main"
+        note: "Count: followers. Official"
+  - name: "The Orville"
+    communities:
+      - channel: reddit
+        name: r/TheOrville
+        members: 105900
+        kind: "main"
+      - channel: facebook
+        name: "The Orville"
+        url: https://www.facebook.com/groups/TheOrvilleFG/
+        members: 85893
+        posts_month: 43
+        kind: "group, main"
+        note: "Calls itself the largest, most active Orville group. Founded 2017"
+      - channel: facebook
+        name: "The Orville (Hulu)"
+        url: https://www.facebook.com/groups/TheOrville/
+        members: 47877
+        posts_month: 17
+        kind: "group"
+        note: "Many off-topic posts. Founded 2017"
+      - channel: facebook
+        name: "The Planetary Union"
+        url: https://www.facebook.com/ThePlanetaryUnion/
+        members: 1919
+        kind: "page"
+        note: "Count: followers. Links to TheOrvilleFG"
+  - name: "Andromeda"
+    communities:
+      - channel: reddit
+        name: r/Andromeda
+        members: 3373
+        kind: "main"
+      - channel: facebook
+        name: "Fans of Gene Roddenberry's Andromeda"
+        url: https://www.facebook.com/groups/FansofAndromedaTVSeries/
+        members: 378
+        posts_month: 0
+        kind: "group, private"
+        note: "Founded 2015"
+      - channel: facebook
+        name: "Gene Roddenberry's Andromeda"
+        url: https://www.facebook.com/groups/allthingsandromedaascendant/
+        members: 11214
+        posts_month: 23
+        kind: "group, private"
+        note: "Founded 2020"
+      - channel: facebook
+        name: "Andromeda Fans"
+        url: https://www.facebook.com/groups/andromedafangroup/
+        members: 1434
+        posts_month: 2
+        kind: "group, private"
+        note: "Founded 2014"
+  - name: "Jupiter Ascending"
+    communities:
+      - channel: reddit
+        name: r/JupiterAscending
+        members: 126
+        kind: "tiny"
+      - channel: facebook
+        name: "Jupiter Ascending"
+        url: https://www.facebook.com/JupiterAscending/
+        members: 300086
+        kind: "page, main"
+        note: "Count: followers. Official film page"
+  - name: "Imperial Radch"
+    communities:
+      - channel: reddit
+        name: r/ImperialRadch
+        members: 892
+        kind: "main"
+      - channel: facebook
+        name: "Imperial Radch Trilogy"
+        url: https://www.facebook.com/ImperialRadchTrilogy/
+        members: 19
+        kind: "page"
+        note: "Count: followers. Fan-run"
+  - name: "Uplift"
+    none_found: [facebook]
+    communities:
+      - channel: reddit
+        name: r/Uplift
+        kind: "private"
+  - name: "The Expanse"
+    communities:
+      - channel: reddit
+        name: r/TheExpanse
+        members: 264614
+        kind: "main"
+      - channel: reddit
+        name: r/TheExpanseBooks
+        members: 5441
+        kind: "books"
+      - channel: reddit
+        name: r/LangBelta
+        members: 9881
+        kind: "language"
+        note: "the Belter language"
+      - channel: reddit
+        name: r/expanserpg
+        members: 2824
+        kind: "game"
+      - channel: facebook
+        name: "The Expanse Geeks"
+        url: https://www.facebook.com/groups/ExpanseGeeks/
+        members: 17395
+        posts_month: 58
+        kind: "group, private"
+        note: "Founded 2015"
+      - channel: facebook
+        name: "The Expanse Lives"
+        url: https://www.facebook.com/TheExpanseLives
+        members: 9121
+        kind: "page"
+        note: "Count: followers. 2K followers (search snippet). fan campaign page plus review site"
+      - channel: facebook
+        name: "The Expanse Fans"
+        url: https://www.facebook.com/TheExpanseFans/
+        members: 1536
+        kind: "page"
+        note: "Count: followers. 5K followers (search snippet). show, books, music"
+      - channel: threads
+        name: "The Expanse"
+        url: https://www.threads.com/search?q=The%20Expanse&serp_type=tags&tag_id=18327428062097872
+        kind: "topic tag"
+      - channel: threads
+        name: "The Expanse Fans"
+        url: https://www.threads.com/search?q=The%20Expanse%20Fans&serp_type=tags&tag_id=18466332856006875
+        kind: "topic tag"
+        note: "fan-made"
+  - name: "Warhammer 40,000"
+    communities:
+      - channel: reddit
+        name: r/40kLore
+        members: 429257
+        kind: "lore, text only"
+      - channel: reddit
+        name: r/40k
+        members: 115241
+        kind: "general"
+      - channel: reddit
+        name: r/Warhammer40k
+        members: 1654845
+        kind: "main, mostly miniatures"
+      - channel: facebook
+        name: "The Imperium of Man"
+        url: https://www.facebook.com/groups/The.Imperium.of.Man/
+        members: 589030
+        posts_month: 1793
+        kind: "group, lore"
+        note: "Active lore and versus debates. Founded 2010"
+      - channel: facebook
+        name: "The 40k Lorecast"
+        url: https://www.facebook.com/groups/296527933271383/
+        members: 5345
+        posts_month: 34
+        kind: "group, lore"
+        note: "Group of a lore podcast. Founded 2023"
+      - channel: instagram
+        name: "#warhammer40k"
+        url: https://www.instagram.com/popular/warhammer40k/
+        members: 1800000
+        kind: "hashtag"
+        note: "Count: ~1.8M posts (third-party tool). mostly miniature painting. Tag page opened logged in on 2026-12-21: it exists, Instagram shows no post count"
+      - channel: instagram
+        name: "@warhammer40klore"
+        url: https://www.instagram.com/warhammer40klore/
+        members: 153000
+        kind: "fan account, lore"
+        note: "Count: followers on the profile, 1,120 posts. Emperor's Archive, also on YouTube and Discord"
+      - channel: threads
+        name: "Warhammer 40K"
+        url: https://www.threads.com/search?q=Warhammer%2040K&serp_type=tags&tag_id=18404047933043321
+        kind: "topic tag"
+        note: "actively used"
+      - channel: pinterest
+        name: "Warhammer 40k (@alexgarrison108)"
+        url: https://www.pinterest.com/alexgarrison108/warhammer-40k/
+        kind: "board"
+        note: "3.8k pins"
+      - channel: pinterest
+        name: "Warhammer 40K (@oscarpatsegu)"
+        url: https://www.pinterest.com/oscarpatsegu/warhammer-40k/
+        kind: "board"
+        note: "3.8k pins"
+  - name: "Stellaris"
+    note: "Not on our list and not suited: every game is another galaxy."
+    communities:
+      - channel: reddit
+        name: r/Stellaris
+        members: 530221
+        kind: "game. Not suited: every game is another galaxy"
+        rules: 2026-12-21
+  - name: "Battletech"
+    note: "Not on our list."
+    communities:
+      - channel: reddit
+        name: r/battletech
+        members: 89402
+        kind: "main"
+      - channel: reddit
+        name: r/TheNagelring
+        members: 3339
+        kind: "lore"
+        note: "purpose not checked"
+
+general:
+  - channel: reddit
+    name: r/AskScienceFiction
+    topic: general
+    members: 897239
+    kind: "questions answered from inside the universe, text only"
+  - channel: reddit
+    name: r/HardSciFi
+    topic: general
+    members: 16081
+    kind: "hard science fiction in all media"
+  - channel: reddit
+    name: r/printSF
+    topic: general
+    members: 367625
+    kind: "books"
+  - channel: reddit
+    name: r/ScienceFictionBooks
+    topic: general
+    members: 36114
+    kind: "book club, text only"
+  - channel: reddit
+    name: r/scifi
+    topic: general
+    members: 4515105
+    kind: "everything"
+  - channel: reddit
+    name: r/sciencefiction
+    topic: general
+    members: 323667
+    kind: "everything"
+  - channel: reddit
+    name: r/spaceopera
+    topic: general
+    members: 3140
+    kind: "space opera"
+  - channel: reddit
+    name: r/whowouldwin
+    topic: general
+    members: 617657
+    kind: "battles between universes, text only. Against our rule 4"
+  - channel: reddit
+    name: r/scifiwriting
+    topic: general
+    members: 111361
+    kind: "writers"
+  - channel: reddit
+    name: r/buecher
+    topic: general
+    members: 193273
+    kind: "German, all books"
+  - channel: reddit
+    name: r/SciFi_Buch_DE
+    topic: general
+    members: 982
+    kind: "German science fiction books, restricted"
+    note: "Named by r/de_SciFi. Its own description says: Die Gruppe wird geschlossen (the group is being closed)"
+  - channel: reddit
+    name: r/SF_Book_Club
+    topic: general
+    members: 10465
+    kind: "book club, restricted"
+  - channel: reddit
+    name: r/RetroFuturism
+    topic: general
+    members: 1383851
+    kind: "art"
+    note: "vintage SF art, no generated pictures"
+  - channel: reddit
+    name: r/SciFiConcepts
+    topic: worldbuilding
+    members: 31944
+    kind: "ideas and concepts, text only"
+  - channel: reddit
+    name: r/IsaacArthur
+    topic: worldbuilding
+    members: 44571
+    kind: "megastructures, Kardashev scale, far future"
+  - channel: reddit
+    name: r/worldbuilding
+    topic: worldbuilding
+    members: 1945069
+    kind: "people's own worlds, not existing universes"
+  - channel: reddit
+    name: r/imaginarymaps
+    topic: worldbuilding
+    members: 574667
+    kind: "maps"
+  - channel: reddit
+    name: r/ImaginaryStarships
+    topic: worldbuilding
+    members: 113666
+    kind: "art"
+    note: "spaceship art, no generated pictures"
+  - channel: reddit
+    name: r/ImaginaryFuturism
+    topic: worldbuilding
+    members: 106322
+    kind: "art"
+  - channel: reddit
+    name: r/ImaginaryWarships
+    topic: worldbuilding
+    members: 46137
+    kind: "art"
+    note: "Mostly naval ships. No AI artwork"
+  - channel: facebook
+    name: "Science Fiction Book Club"
+    url: https://www.facebook.com/groups/sciencefictionbookclub/
+    topic: general
+    members: 15875
+    posts_month: 131
+    kind: "group, private"
+    note: "SF and fantasy books. Founded 2010"
+  - channel: facebook
+    name: "Science Fiction Book Club (page)"
+    url: https://www.facebook.com/ScienceFictionBookClub/
+    topic: general
+    members: 40112
+    kind: "page"
+    note: "Count: followers. Book news page, not a discussion group"
+  - channel: facebook
+    name: "Science Fiction and Fantasy Books Fans"
+    url: https://www.facebook.com/groups/scififan/
+    topic: general
+    members: 49987
+    posts_month: 908
+    kind: "group"
+    note: "Calls itself a virtual book club. Founded 2011"
+  - channel: facebook
+    name: "Fantasy-Faction - Fantasy and Science Fiction Book Discussion"
+    url: https://www.facebook.com/groups/FantasyFaction/
+    topic: general
+    members: 350950
+    posts_month: 2020
+    kind: "group"
+    note: "Posts include Culture, Perry Rhodan, Starship Troopers, Bobiverse and worldbuilding threads. Founded 2015"
+  - channel: facebook
+    name: "Science Fiction"
+    url: https://www.facebook.com/groups/324897304599197/
+    topic: general
+    members: 65260
+    posts_month: 131
+    kind: "group"
+    note: "Calls itself a high quality, in depth discussion group. Founded 2017"
+  - channel: facebook
+    name: "International Sci fi and Fantasy Book Club"
+    url: https://www.facebook.com/groups/scifiandfantasybookclub/
+    topic: general
+    members: 37008
+    posts_month: 164
+    kind: "group, private"
+    note: "Founded 2017"
+  - channel: facebook
+    name: "Star Trek & Sci-fi discussion group"
+    url: https://www.facebook.com/groups/813103219199661/
+    topic: general
+    members: 27
+    posts_month: 3
+    kind: "group"
+    note: "Trek plus other SF series. Founded 2020"
+  - channel: facebook
+    name: "Classic Science Fiction & Fantasy Gruppe"
+    url: https://www.facebook.com/groups/classic.scifiandfantasy/
+    topic: general
+    members: 3364
+    posts_month: 66
+    kind: "group, German, private"
+    note: "Rules in English and German. Founded 2015"
+  - channel: facebook
+    name: "Science Fiction Gruppe Wien"
+    url: https://www.facebook.com/groups/1715862565349555/
+    topic: general
+    members: 122
+    posts_month: 16
+    kind: "group, German"
+    note: "Local club, active since 1955. Founded 2016"
+  - channel: facebook
+    name: "SFGH - Science Fiction Gruppe Hannover"
+    url: https://www.facebook.com/groups/147781298607632/
+    topic: general
+    members: 124
+    posts_month: 4
+    kind: "group, German"
+    note: "Local club. Founded 2010"
+  - channel: facebook
+    name: "Science Fiction Fans"
+    url: https://www.facebook.com/groups/1499249638263567/
+    topic: general
+    members: 16
+    posts_month: 0
+    kind: "group, German"
+    note: "SF films and series. Founded 2026"
+  - channel: facebook
+    name: "Science Fiction Club Deutschland e.V."
+    url: https://www.facebook.com/sfcdev/
+    topic: general
+    members: 10330
+    kind: "page, German"
+    note: "Count: followers. SFCD, founded 1955"
+  - channel: facebook
+    name: "Science & Futurism with Isaac Arthur"
+    url: https://www.facebook.com/groups/isaacarthur/
+    topic: worldbuilding
+    members: 27070
+    posts_month: 15
+    kind: "group"
+    note: "Megastructures, Kardashev and future history. Probably the best fit. Founded 2016"
+  - channel: facebook
+    name: "Worldbuilders and Sci-Fi Writers"
+    url: https://www.facebook.com/groups/100707663311321/
+    topic: worldbuilding
+    members: 6310
+    posts_month: 119
+    kind: "group"
+    note: "Founded 2011"
+  - channel: facebook
+    name: "The Worldbuilding Group"
+    url: https://www.facebook.com/groups/theworldbuilding/
+    topic: worldbuilding
+    members: 1988
+    posts_month: 0
+    kind: "group, private"
+    note: "Founded 2017"
+  - channel: facebook
+    name: "Writers of SciFi Group"
+    url: https://www.facebook.com/groups/WritersofSciFi/
+    topic: worldbuilding
+    members: 11078
+    posts_month: 594
+    kind: "group"
+    note: "Posts on factions and lore of space opera universes. Founded 2017"
+  - channel: facebook
+    name: "Sci Fi writers group"
+    url: https://www.facebook.com/groups/30011735728/
+    topic: worldbuilding
+    members: 24875
+    posts_month: 201
+    kind: "group"
+    note: "Its rules discourage pure book ads. Founded 2008"
+  - channel: facebook
+    name: Artifexian
+    url: https://www.facebook.com/Artifexian/
+    topic: worldbuilding
+    members: 1445
+    kind: "page"
+    note: "Count: followers. Science-based worldbuilding, linked to a YouTube channel"
+  - channel: facebook
+    name: "Amateur World Architects"
+    url: https://www.facebook.com/AmatuerWorldArchitects/
+    topic: worldbuilding
+    members: 74
+    kind: "page"
+    note: "Count: followers."
+  - channel: facebook
+    name: "WorldCraft Club"
+    url: https://www.facebook.com/WorldCraftClub/
+    topic: worldbuilding
+    members: 894
+    kind: "page"
+    note: "Count: followers. Has a podcast"
+  - channel: instagram
+    name: "#scifi"
+    url: https://www.instagram.com/popular/scifi/
+    topic: general
+    members: 52000000
+    kind: "hashtag"
+    note: "Count: 52M reels (page title)"
+  - channel: instagram
+    name: "#scifiart"
+    url: https://www.instagram.com/popular/scifiart/
+    topic: general
+    members: 890000
+    kind: "hashtag"
+    note: "Count: ~890K posts (third-party tool). art-heavy. Tag page opened logged in on 2026-12-21: it exists, Instagram shows no post count"
+  - channel: instagram
+    name: "#spaceopera"
+    url: https://www.instagram.com/popular/spaceopera/
+    topic: general
+    kind: "hashtag"
+    note: "Tag page opened logged in on 2026-12-21: it exists, Instagram shows no post count"
+  - channel: instagram
+    name: "@sci.fi.chronicles"
+    url: https://www.instagram.com/sci.fi.chronicles/
+    topic: general
+    kind: "fan account"
+    note: "top creator on the #scifi page, content not checked"
+  - channel: instagram
+    name: "#worldbuilding"
+    url: https://www.instagram.com/popular/worldbuilding/
+    topic: worldbuilding
+    members: 3400000
+    kind: "hashtag"
+    note: "Count: 3.4M reels (page title). mixes fantasy, maps and writing"
+  - channel: instagram
+    name: "#worldbuilder"
+    url: https://www.instagram.com/popular/worldbuilder/
+    topic: worldbuilding
+    kind: "hashtag"
+    note: "Tag page opened logged in on 2026-12-21: it exists, Instagram shows no post count"
+  - channel: threads
+    name: "Sci-Fi Threads"
+    url: https://www.threads.com/search?q=Sci-Fi%20Threads&serp_type=tags&tag_id=18277490911084003
+    topic: general
+    kind: "topic tag"
+    note: "not clear whether it is a full community"
+  - channel: threads
+    name: "Sci Fi Threads"
+    url: https://www.threads.com/search?q=Sci%20Fi%20Threads&serp_type=tags&tag_id=18360826618098528
+    topic: general
+    kind: "topic tag"
+    note: "second spelling of the same"
+  - channel: threads
+    name: "Film Threads"
+    url: https://www.threads.com/search?q=Film%20Threads&serp_type=tags&tag_id=18405591673048323
+    topic: general
+    kind: "topic tag"
+    note: "much SF film discussion lands here"
+  - channel: threads
+    name: "TV Threads"
+    url: https://www.threads.com/search?q=TV%20Threads&serp_type=tags&tag_id=18400469158055074
+    topic: general
+    kind: "community"
+    note: "BSG, Expanse and Stargate posts land here"
+  - channel: threads
+    name: "Book Threads"
+    url: https://www.threads.com/search?q=Book%20Threads&serp_type=tags&tag_id=18325582843102244
+    topic: general
+    kind: "community"
+    note: "SF book posts"
+  - channel: threads
+    name: "Gaming Threads"
+    url: https://www.threads.com/search?q=Gaming%20Threads&serp_type=tags&tag_id=18397525702020968
+    topic: general
+    kind: "topic tag"
+    note: "Mass Effect posts land here"
+  - channel: threads
+    name: "@scifimuseum"
+    url: https://www.threads.com/@scifimuseum
+    topic: general
+    kind: "fan account"
+  - channel: pinterest
+    name: "Sci Fi Sparks Fly (Group Board) (@mireillemck)"
+    url: https://www.pinterest.com/mireillemck/sci-fi-sparks-fly-group-board/
+    topic: general
+    kind: "group board"
+    note: "owner + 8 collaborators, 12.8k pins, active"
+  - channel: pinterest
+    name: "Group sci-fi board (@wilianpa)"
+    url: https://www.pinterest.com/wilianpa/group-sci-fi-board/
+    topic: general
+    kind: "group board"
+    note: "2 collaborators, 77 pins, last activity a year ago"
+  - channel: pinterest
+    name: "Science fiction (@fnadaud)"
+    url: https://www.pinterest.com/fnadaud/science-fiction/
+    topic: general
+    kind: "board"
+    note: "28.9k pins, active"
+  - channel: pinterest
+    name: "Science Fiction Art (@davidthibaut)"
+    url: https://www.pinterest.com/davidthibaut/science-fiction-art/
+    topic: general
+    kind: "board"
+    note: "6k pins, active"
+  - channel: pinterest
+    name: "Science Fiction Movies (@davidthibaut)"
+    url: https://www.pinterest.com/davidthibaut/science-fiction-movies/
+    topic: general
+    kind: "board"
+    note: "3.9k pins"
+  - channel: pinterest
+    name: "Movies: Science Fiction (@Swakman5000)"
+    url: https://www.pinterest.com/Swakman5000/movies-science-fiction/
+    topic: general
+    kind: "board"
+    note: "4.8k pins"
+  - channel: pinterest
+    name: "Science Fiction Books (@kaylmoodybooks)"
+    url: https://www.pinterest.com/kaylmoodybooks/science-fiction-books/
+    topic: general
+    kind: "group board"
+    note: "7 collaborators, 125 pins, last activity 3 years ago"
+  - channel: pinterest
+    name: "Sci-fi Worldbuilding (@GargoylesandGoodies)"
+    url: https://www.pinterest.com/GargoylesandGoodies/sci-fi-worldbuilding/
+    topic: worldbuilding
+    kind: "board"
+    note: "575 pins"
+  - channel: pinterest
+    name: "Worldbuilding/Fantasy/Sci-fi Stuff (@TurtleKite17)"
+    url: https://www.pinterest.com/TurtleKite17/worldbuildingfantasysci-fi-stuff/
+    topic: worldbuilding
+    kind: "board"
+    note: "1.2k pins"
+  - channel: pinterest
+    name: "Sci-Fi Worldbuilding (@freddiewingfieldblake)"
+    url: https://www.pinterest.com/freddiewingfieldblake/sci-fi-worldbuilding/
+    topic: worldbuilding
+    kind: "board"
+    note: "209 pins"
+  - channel: pinterest
+    name: "Sci-Fi Spaceships (@aebrown345)"
+    url: https://www.pinterest.com/aebrown345/sci-fi-spaceships/
+    topic: worldbuilding
+    kind: "board, spaceships"
+    note: "3.6k pins, active"
+  - channel: pinterest
+    name: "Sci-fi/Spaceships/Mechs (@s_bloo)"
+    url: https://www.pinterest.com/s_bloo/sci-fispaceshipsmechs/
+    topic: worldbuilding
+    kind: "board, spaceships"
+    note: "2.4k pins"
+  - channel: pinterest
+    name: "Sci-Fi Spaceships and Starships (@virtuimagery)"
+    url: https://www.pinterest.com/virtuimagery/sci-fi-spaceships-and-starships/
+    topic: worldbuilding
+    kind: "board, spaceships"
+    note: "1.3k pins"
+
+posts:
+  - id: 1
+    date: 2026-12-20
+    channel: reddit
+    community: r/Stellaris
+    universe: "all"
+    title: "Welcome! We count things in fictional universes ... (crosspost from r/FUTRspace)"
+    result: "removed by the moderators, rule 1: not about Stellaris"
+    link: https://www.reddit.com/r/Stellaris/comments/1ypqj5g/
+  - id: 2
+    date: 2026-12-21
+    channel: reddit
+    community: r/masseffectlore
+    universe: "Mass Effect"
+    title: "How many warships does the Systems Alliance have in 2183? The Codex only counts the dreadnoughts"
+    result: "online"
+    link: https://www.reddit.com/r/masseffectlore/comments/1yqa0vh/how_many_warships_does_the_systems_alliance_have/

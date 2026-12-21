@@ -1,0 +1,138 @@
+# The question of a social media post, written by looking at the picture or at the values.
+# Rules for writing them: questions.md
+# Key: file name of the artwork, or the id of a statistic as in posts.json. The first question is used,
+# the others are alternatives to choose from. Language as in the post. Without an entry a post has no question.
+
+# Perry Rhodan, Großes Imperium 2040
+"Perry Rhodan Großes Imperium 2040/Profile: Population, Techlevel, Domain, Government":
+  - "50 Billionen Einwohner, und ein einziger Computer entscheidet. Immer noch besser als ein unfähiger Imperator?"
+kugelraumer-k-224-33.jpg:
+  - "Wie groß ist die K-224-33? Schau dir die Fenster an und schätz mal den Durchmesser."
+"Perry Rhodan Großes Imperium 2040/Size: Population, Planets, Star Systems, Territory":
+  - "Macht im Schnitt eine Milliarde pro Welt, weniger als heute in Indien. Ist das Große Imperium halb leer?"
+grosses-imperium-2040-typical-02-blick-in-den-kelch.webp:
+  - "Draußen zerfällt das Imperium, hier plätschert der Wasserfall. Würdest du aufstehen?"
+"Perry Rhodan Großes Imperium 2040/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "One sphere of 1,500 m or a hundred small cruisers: what would you send against the Druuf?"
+grosses-imperium-2040-typical-03-raumhafen-arkon-2.webp:
+  - "Die Arkoniden spielen, die Naats machen die Arbeit. Wem gehört das Imperium eigentlich?"
+
+# Star Wars, Galactic Empire 19 BBY
+"Star Wars Galactic Empire 19 BBY/Profile: Population, Techlevel, Domain, Government":
+  - "The Senate applauds while the Republic ends. Would you have applauded as well?"
+kessel-run-complete-11-9-parsecs.jpg:
+  - "Rey says 14 parsecs, Han says 12, and we went with 11.9. Which number do you go by?"
+galactic-empire-19-bby-typical-01-coruscant-skylanes.webp:
+  - "No railing, and a very long way down. Who signed off on this platform?"
+"Star Wars Galactic Empire 19 BBY/Size: Population, Planets, Star Systems, Territory":
+  - "Coruscant alone has about 3 trillion people. Is our 64 trillion for the whole Empire far too low?"
+"Star Wars Galactic Empire 19 BBY/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "Our guess ranges from 10,000 to 500,000 warships. What number would you put there, and why?"
+
+# Warhammer 40,000, Imperium of Man M41
+"Warhammer 40,000 Imperium of Man M41/Profile: Population, Techlevel, Domain, Government":
+  - "They own teleporters and barely understand them. Does that still count as Techlevel 10?"
+emperor-on-terras-golden-throne.jpg:
+  - "Ten thousand years without a word. Who decides what he wants?"
+"Warhammer 40,000 Imperium of Man M41/Size: Population, Planets, Species in Domain, Domain":
+  - "Ten billion people per world on average. Cozy or crowded, by hive city standards?"
+mars-ecumenopolis-ring-of-iron.jpg:
+  - "No source says how big the Ring of Iron is. We assume a cross-section of 3 by 3 km. What would you say?"
+"Warhammer 40,000 Imperium of Man M41/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "Half a million warships, a million worlds. Which half do you leave without protection?"
+
+# Posts 21 to 40
+
+# Warhammer 40,000, Imperium of Man M41
+iom-high-society.jpg:
+  - "50 billion to 2 trillion people live on a hive world. What share of them lives up here, and how many down in the smoke?"
+
+# Perry Rhodan, Großes Imperium 2040
+"Perry Rhodan Großes Imperium 2040/Technology: Techlevel, Kardashev, FTL Method, Tech Summary":
+  - "The Great Empire has 100,000 industrial planets and moons. We counted only 10,000 of them as fully developed. Too strict?"
+grosses-imperium-2040-typical-05-naatral.webp:
+  - "Wer hält 2040 das Große Imperium am Laufen: der Robotregent oder die Naats?"
+grosses-imperium-2040-typical-06-bruecke-robotschiff-naat.webp:
+  - "Die Positronik fliegt das Schiff, der Naat ist der Kommandant. Wer hat an Bord das letzte Wort?"
+"Perry Rhodan Großes Imperium 2040/History: Founding Date, FTL Date, Civilization Age, Years of Peace":
+  - "Wir zählen ab Gwalon I. und kommen auf über 20.000 Jahre. Oder hat das Imperium schon mit der Besiedlung von M13 angefangen?"
+grosses-imperium-2040-typical-11-rekruten-fuer-arkon.webp:
+  - "Die Zaliter stammen von Arkoniden ab, deshalb zählen wir sie nicht als eigenes Volk. Siehst du das auch so?"
+"Perry Rhodan Großes Imperium 2040/State: Government, Domain, Reach, Species in Domain":
+  - "Our guess ranges from 100 to 4,000 species in the Great Empire. What number would you put there, and why?"
+grosses-imperium-2040-typical-10-anprobe-beim-robotschneider.webp:
+  - "So ein Kragen, so eine Schleppe: großer Auftritt am Hof oder ganz normaler Dienstag auf Arkon I?"
+
+# Star Wars, Galactic Empire 19 BBY
+"Star Wars Galactic Empire 19 BBY/Technology: Techlevel, Kardashev, FTL Method, Tech Summary":
+  - "Sentient droids, hyperdrives, whole armies of clones, and we say Techlevel 9 of 15. Too low?"
+galactic-empire-19-bby-typical-03-venator-docks-coruscant.webp:
+  - "Two Venators still wear Republic red, the third one is already grey. Which one would you serve on?"
+galactic-empire-19-bby-typical-05-imperial-senate-pod.webp:
+  - "1,024 pods in the Senate, and we count 300,000 worlds in the Empire. Who gets to sit in one?"
+"Star Wars Galactic Empire 19 BBY/History: Founding Date, FTL Date, Civilization Age, Years of Peace":
+  - "25,025 BBY or 30,000 BBY: when would you date the first hyperdrive, and who built it?"
+galactic-empire-19-bby-typical-06-tipoca-city-corridor.webp:
+  - "The Kaminoans don't even look up at the storm. How long would you need to get used to this view?"
+"Star Wars Galactic Empire 19 BBY/State: Government, Reach, Species in Domain, Location":
+  - "We say 3 million species live in the Empire, but it could be 1 million or 20 million. Do you know a source that settles it?"
+galactic-empire-19-bby-typical-07-pau-city-spaceport.webp:
+  - "Utapau was neutral, then occupied by the Separatists, then by the Empire. Would you count it as an Imperial world in 19 BBY?"
+
+# Babylon 5, Earth Alliance 2245
+"Babylon 5 Earth Alliance 2245/Profile: Population, Techlevel, Domain, Government":
+  - "Jump gates and jump engines under Centauri licence. Does the Earth Alliance still deserve Techlevel 9?"
+eas-prometheus.jpg:
+  - "Open gun ports are a sign of respect among the Minbari. Was the whole war a misunderstanding, or would it have come anyway?"
+eas-prometheus-above-earth.jpg:
+  - "The Prometheus is one of about 500 warships we count for Earth in 2245. It could also be 200 or 1,000. What would you say?"
+"Babylon 5 Earth Alliance 2245/Size: Population, Planets, Star Systems, Territory":
+  - "14 star systems is the number for 2259, after the war. We use it for 2245 too. Did Earth have more before the Minbari came?"
+starfury-fighters-in-earth-orbit.jpg:
+  - "Someone is on your tail and you're in a Starfury. What can you do now that no jet could?"
+
+# The 18 posts that moved up when emblems were left out
+
+# Warhammer 40,000, Imperium of Man M41
+iom-business-district.jpg:
+  - "We count half a million warships for the Imperium, but no freighters. How many merchant ships does it take to supply a million worlds?"
+iom-highrise.jpg:
+  - "About 32,000 of the million worlds are hive worlds. In our numbers they hold 80 percent of all humans. Too much?"
+iom-street-level.jpg:
+  - "Nobody has a complete census of the Imperium. We say 10 quadrillion people, but it could be 5 or 20. What would you say?"
+
+# Perry Rhodan, Großes Imperium 2040
+grosses-imperium-2040-iconic-03-tor-der-zoltral.webp:
+  - "Thora und Crest, beide aus dem Haus Zoltral: Wem von den beiden hat die Menschheit mehr zu verdanken?"
+grosses-imperium-2040-iconic-04-robotregent.webp:
+  - "Der Robotregent bedeckt rund 10.000 Quadratkilometer. Als größtes Kriegsbauwerk zählen wir ihn trotzdem nicht, weil er so flach ist. Richtig so?"
+grosses-imperium-2040-iconic-01-kristallpalast.webp:
+  - "Der Kristallpalast steht auf Arkon I, entschieden wird 2040 auf Arkon III. Welche der beiden Welten ist für dich die Hauptstadt des Imperiums?"
+grosses-imperium-2040-iconic-02-der-leere-kristallthron.webp:
+  - "Der Thron ist leer, eine Positronik regiert. Wir nennen das eine KI-Autokratie. Oder ist das Große Imperium 2040 auf dem Papier noch eine Monarchie?"
+grosses-imperium-2040-iconic-06-alarmstart-der-veastark.webp:
+  - "Rhodan startet mit der VEAST'ARK und macht sie zur TITAN. Diebstahl oder Notwehr?"
+
+# Star Wars, Galactic Empire 19 BBY
+galactic-empire-19-bby-typical-08-kachirho-occupation.webp:
+  - "The Wookiees had a seat in the Senate of the Republic. With stormtroopers in Kachirho, is that seat still worth anything in 19 BBY?"
+galactic-empire-19-bby-typical-09-occupied-separatist-world.webp:
+  - "The droids are switched off, the Clone Wars are over. We still give the Empire 0 years of peace in 19 BBY. Too strict?"
+galactic-empire-19-bby-iconic-01-proclamation-new-order.webp:
+  - "We date the Empire to this speech in 19 BBY. Did the Republic end here, or was it already gone before?"
+galactic-empire-19-bby-iconic-03-death-star-frame.webp:
+  - "In 19 BBY the Death Star is only a frame, so we took the shipyard ring of Kuat as the Empire's largest war structure. Right call?"
+galactic-empire-19-bby-iconic-02-jedi-temple-smoke.webp:
+  - "The temple burns, but some Jedi got away. Would you say the Jedi Order ended in 19 BBY?"
+galactic-empire-19-bby-industry-05-kamino-clone-halls.webp:
+  - "We don't list the clones as a people of their own, for us they are humans. Would you count them separately?"
+
+# Babylon 5, Earth Alliance 2245
+earthforce-cruiser-bridge.jpg:
+  - "We take a crew of 400 per ship to work out the size of Earth's fleet. A Hyperion has about 350, a Nova more. Does 400 sound right?"
+mars-colony-at-golden-hour.jpg:
+  - "We put Mars at a few million people in 2245. Do you know a better number?"
+psi-corps-civil-duty.jpg:
+  - "We call the Earth Alliance of 2245 a democratic federal republic. Does that still fit with the Psi Corps around?"
+"Babylon 5 Earth Alliance 2245/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "The war with the Minbari starts in July 2245. We still give Earth 13 years of peace for that year. Would you put 0?"

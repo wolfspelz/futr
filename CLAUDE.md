@@ -4,7 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-FUTR (Fictional Universe Taxonomy Research) collects and analyzes statistical data about civilizations from fictional universes (Star Trek, Orion's Arm, etc.) and real-world history. Website: https://www.futr.space/
+FUTR (Fictional Universe Taxonomy Research) collects and analyzes statistical data about civilizations from fictional universes (Star Trek, Orion's Arm, etc.). Website: https://www.futr.space/
+
+The data also holds civilizations from real-world history (universe Reality). That is true and wanted, but it is not part of how we describe the project.
+
+## Describing FUTR
+
+- The short description of FUTR is: "Numbers and facts about civilizations from fictional universes." Use it, or stay close to it, wherever the project is described: website, profile and page descriptions on social media, bios, readmes.
+- Do not add "and real history" or similar to a description.
+- Do not put a call to action into a description ("Tell us where we are wrong" and similar). Invitations belong in posts and welcome texts, not in the description of the project.
 
 ## Perspective
 
