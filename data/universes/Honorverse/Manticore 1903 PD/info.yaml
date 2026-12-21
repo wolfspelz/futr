@@ -1,6 +1,6 @@
 title: Manticore 1903 PD
 created: 2026-02-04
-changed: 2026-12-15
+changed: 2026-12-22
 order: 0
 date: 1903
 power: Star Kingdom of Manticore
@@ -8,6 +8,12 @@ tags: [index, new]
 images:
   - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships
+    description: |
+      Captain Honor Harrington of the Royal Manticoran Navy carries Nimitz, the treecat who adopted her in her youth on Sphinx, on her shoulder. Her white beret marks her as the commanding officer of a hyper-capable warship.
+
+      In 1903 PD she commands the heavy cruiser HMS Fearless and leads the small Manticoran squadron that supports Admiral Raoul Courvosier's diplomatic mission to Grayson. There she beats back the Masadan attack backed by the People's Republic of Haven and saves Protector Benjamin IX from assassins.
+
+      For the Star Kingdom the mission wins Grayson as an ally on Haven's flank, two years before the war begins.
     link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -15,6 +21,12 @@ images:
     tags: [main]
   - src: /universes/honorverse/artwork/manticore-1903-landing.jpg
     text: "Mount Royal overlooks Landing, where glass towers, floating buildings and holographic displays rise above the river"
+    description: |
+      Landing is the capital of the Star Kingdom of Manticore and grew up where the first shuttle of the colony ship Jason touched down in 1416 PD. It lies on the northern shore of Jason Bay on the planet Manticore, and Mount Royal Palace is the seat of the monarch.
+
+      Mount Royal overlooks the old town of Landing, which was built in the years before and after the plague. The founding families, royals and hereditary aristocrats live there. On the opposite side of Jason Bay rises the new city with glass towers, the business district, floating buildings and holographic displays, some even above the river.
+
+      In 1903 PD the Star Kingdom stands on the eve of war with the People's Republic of Haven, which threatens the Manticoran Wormhole Junction.
     link: /universes/honorverse/artwork/manticore-1903-landing.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -22,6 +34,12 @@ images:
     prompt: "Edit this exact panoramic daylight photograph of Landing. Preserve the left-side historic palace hill entirely, the foreground old town, river, framing and photographic exposure. Major replacement of the city across the river on the right, removing the two classical floating strips and mushroom tower. Build a rich, densely inhabited HIGH TECHNOLOGY ANTI-GRAVITY metropolis occupying the right half from quayside all the way up near the upper edge of the frame. Dozens of distinct modern buildings in overlapping layers at river level, midair and high in sky; evoke the earlier city of slender futuristic spires and flowing arched waterfront infrastructure, now extended vertically. Brushed stainless steel exoskeletons, smoked and clear glass curtain walls reflecting sky, curved glass towers, forked needles, stacked colorful volumes, upward-flaring inhabited towers, separate asymmetrical glass-and-steel floating buildings with unmistakable daylight gaps underneath, high skybridges and a few tiny grav taxis. Distinct architecture for each district; organic irregular skyline with depth and negative spaces. Several huge luminous translucent HOLOGRAPHIC DISPLAYS, legible as holograms in a daylight photograph: a monumental coral-orange projected koi in mid-air above a shopping terrace, a cyan transit diagram floating in front of one facade with architecture visible through it, a large vertical magenta fashion portrait. Color accents in glass, enameled fins, sky gardens and the displays. Visually sumptuous and bustling, still plausible understated natural daylight illumination, haze softening distant buildings, correct shadows and reflections, fine scale details. Keep clear sightline to the palace; right side unmistakably ultra-modern, not classical villas. Full-bleed 16:9 photoreal editorial landscape photograph, no overlays on photograph."
   - src: /universes/honorverse/artwork/manticore-1903-shipyard-assembly.jpg
     text: "Autonomous assembly units align three concentric hull sections in orbit above Manticore"
+    description: |
+      In orbit above the planet Manticore, assembly units fit the sections of a new hull together in a building slip of the Royal Manticoran Navy. The slips lie open to vacuum next to HMSS Hephaestus, the main space station of the Star Kingdom and the navy's main shipyard.
+
+      The station supplies what a slip lacks: pressurized fabrication space, quarters for the workers and the heavy building equipment. The ships under construction lie close enough to the station to be enclosed in the circular sidewall bubble it can raise to protect them.
+
+      In 1903 PD the Star Kingdom prepares for war with the People's Republic of Haven, which attacks in 1905 PD.
     link: /universes/honorverse/artwork/manticore-1903-shipyard-assembly.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -29,6 +47,12 @@ images:
     prompt: "Single standalone wide 16:9 edge-to-edge RAW documentary photograph, Honorverse, Star Kingdom of Manticore 1903 PD, affluent advanced human gravitic civilization, understated British naval traditions. Real optical depth, honest skin texture and anatomy, physically plausible material wear, shadows and reflections. No wheeled or tracked vehicles anywhere even far edges, no cranes or hooks, no decorative institutional names, logos, flags, watermark, captions, montage or render aesthetic. B – Kräftige Reportage. Rich clearly separated warm and cool surfaces across the entire frame, natural bright midtones, detailed shadows, no HDR. Outside Hephaestus shipyard, an orbital inspection camera peers diagonally down the shared axis of three immense partly nested hollow cylindrical ship hull sections, differing diameters, deep double skins and interior decks, filling much of frame. A silver inner barrel is being inserted into a wider open outer sleeve. A clear narrow offset gap still visible between mating collars. Bright orange autonomous assembly pods clamp directly around the rims at intervals, other small matching free-flying units guide them in zero g. Fitted interlocking sockets and deployed dark radiator wings. Blue-white planet seen through open bore and below, black space between sections. Crisp sunlight, large areas of ultramarine, copper and ivory. No roof or floor, no terrestrial factory, sparks, crane, cables, scaffolding or people. Small alignment ticks only."
   - src: /universes/honorverse/artwork/manticore-1903-hephaestus.jpg
     text: "Hephaestus Station and its shipyard berths above Manticore"
+    description: |
+      HMSS Hephaestus orbits the planet Manticore as the main space station of the Star Kingdom. It holds the production lines and fabrication centers of the system's mining industry and the main shipyard and refit facilities of the Royal Manticoran Navy.
+
+      Its construction began in the 1640s PD on a bare orbital platform. Strict traffic rules apply around the station: inbound ships switch from impellers to thrusters 10,000 kilometers out, and outbound ships may light their impellers only 500 kilometers clear of it. Only the tugs of the Astro-Control Service are exempt.
+
+      Here the Star Kingdom builds and refits the warships it needs on the eve of the war with the People's Republic of Haven.
     link: /universes/honorverse/artwork/manticore-1903-hephaestus.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -36,6 +60,12 @@ images:
     prompt: "Exterior orbital industrial station Hephaestus in full spatial context above blue-white curvature of Manticore; immense elongated constructed spine with symmetrical dock extensions, closed production modules, sparsely illuminated windows; single nearby small tender, clear hard sun, no fantasy sky. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
   - src: /universes/honorverse/artwork/manticore-1903-junction-transit.jpg
     text: "A merchant ship deploys its Warshawski sails for a wormhole transit"
+    description: |
+      A merchant ship sets its Warshawski sails for a transit of the Manticoran Wormhole Junction. The sails are force fields at bow and stern, perpendicular to the hull and several hundred kilometers across. In the moment of transit they bleed off the transit energy, and for an instant the ship ceases to exist in normal space.
+
+      In 1903 PD the Junction links the Manticore system with six known termini: Basilisk, Beowulf, Gregor, Hennesy, Matapan and Trevor's Star, which Haven has held since 1883 PD. Ships pass from the central nexus to a terminus or back, never from one terminus to another.
+
+      The traffic through the Junction makes the Star Kingdom rich: by 1900 PD its economy reaches about 78 percent of the gross system product of Sol.
     link: /universes/honorverse/artwork/manticore-1903-junction-transit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -43,6 +73,12 @@ images:
     prompt: "Isolated immense long merchant spindle in three-quarter side view at wormhole transit; two enormous very thin translucent circular gravitational sail discs perpendicular to hull axis centered near fore and aft, briefly catching pale light, absolutely empty deep black background. No built gate, no vortex. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
   - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
     text: "Hammerhead warships in a broadside duel"
+    description: |
+      Two warships trade fire side to side, the only way a warship of the Honorverse brings its full weight to bear. Above and below each ship lies its impeller wedge, two bands of stressed gravity that no known weapon can pierce. The flanks stay open, and there gravitic sidewalls bend and weaken the incoming beams.
+
+      So the missile tubes, lasers and grasers line the broadside, and the energy mounts run out through hatches like the guns of old sailing ships. The flared hammerheads at bow and stern lie beyond the impeller rings and carry only a lighter chase armament.
+
+      On the eve of the war with Haven, the Royal Manticoran Navy has about 1,600 warships, from destroyers to superdreadnoughts of more than eight million tons.
     link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

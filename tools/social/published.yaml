@@ -1,0 +1,51 @@
+# What has been published, and where. Read by social.py: the preview marks these posts per network,
+# and they take no day of the plan any more. Write an entry right after posting, before anything else.
+#
+# Key: what the post is. For a picture the file name of the artwork, for a statistic or a poll its id
+# (as "key" in output/social-preview/posts.json).
+# Below it one entry per network (instagram, facebook, pinterest, threads, reddit) with
+#   date: day of the post
+#   url:  link to the post
+#   by:   who pressed the button (a human, or the agent with model and version, and on whose request)
+#   note: optional, e.g. the board, the subreddit, labels set, text that differs from the plan
+# facebook means the page, not the group.
+
+grosses-imperium-2040-iconic-03-tor-der-zoltral.webp:
+  facebook:
+    date: 2026-12-21
+    url: https://www.facebook.com/photo/?fbid=122105062683585530
+    by: Claude Fable 5.2 in the browser of a human, on the request of a human who chose picture and text
+    note: AI label set. Posted with the older description text from the site, not the one in the info.yaml now.
+  pinterest:
+    date: 2026-12-21
+    url: https://www.pinterest.com/pin/284289795225696738/
+    by: Claude Fable 5.2 in the browser of a human, on the request of a human who chose picture and text
+    note: Board "Perry Rhodan". AI labels set. Posted with the older description text from the site.
+
+"Warhammer 40,000 Imperium of Man M41/Warships: poll":
+  reddit:
+    date: 2026-12-20
+    url: https://www.reddit.com/r/FUTRspace/comments/1yppzjs/
+    by: "a human, by hand. Options list changed later by an agent (Claude Opus 5.5) on the request of a human"
+    note: "r/FUTRspace, flair Poll. Text of first-posts.md, no. 1"
+
+"Star Wars Galactic Empire 19 BBY/Planets: poll":
+  reddit:
+    date: 2026-12-20
+    url: https://www.reddit.com/r/FUTRspace/comments/1yppzuo/
+    by: "a human, by hand. Options list changed later by an agent (Claude Opus 5.5) on the request of a human"
+    note: "r/FUTRspace, flair Poll. Text of first-posts.md, no. 2"
+
+"The Expanse Sol System 2350/Warships: poll":
+  reddit:
+    date: 2026-12-20
+    url: https://www.reddit.com/r/FUTRspace/comments/1ypq0qn/
+    by: "a human, by hand. Options list changed later by an agent (Claude Opus 5.5) on the request of a human"
+    note: "r/FUTRspace, flair Poll. Text of first-posts.md, no. 11"
+
+"Babylon 5 Earth Alliance 2245/Territory: poll":
+  reddit:
+    date: 2026-12-20
+    url: https://www.reddit.com/r/FUTRspace/comments/1yprctl/babylon_5_proxima_is_4_lightyears_from_earth_vega/
+    by: "Claude Opus 5.5 in the T3 Code browser, on the request of a human"
+    note: "r/FUTRspace, flair Poll"

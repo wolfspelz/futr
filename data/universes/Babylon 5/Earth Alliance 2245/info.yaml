@@ -1,6 +1,6 @@
 title: Earth Alliance 2245
 created: 2026-12-12
-changed: 2026-12-15
+changed: 2026-12-21
 order: 0
 date: 2245
 power: Earth Alliance
@@ -8,6 +8,10 @@ tags: [index, new, featured]
 images:
   - src: /universes/babylon-5/artwork/eas-prometheus.jpg
     text: "EAS Prometheus before the Minbari encounter, 2245"
+    description: |
+      The EAS Prometheus is a Hyperion-class heavy cruiser of Earthforce. In July 2245 she leads an expedition to the edge of Minbari space. Captain Jankowski, known as a loose cannon to those who served under him, has orders to watch the Minbari and to avoid first contact.
+
+      Minbari cruisers approach with their gun ports open, a sign of respect in their warrior caste. Their scanners knock out the jump engines of the Prometheus, and Jankowski takes the gesture for an attack and orders his ships to fire. The shots kill Dukhat, leader of the Grey Council, and the Earth-Minbari War begins: a war that brings humanity to the edge of extinction.
     link: /universes/babylon-5/artwork/eas-prometheus.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -16,6 +20,10 @@ images:
     tags: [main]
   - src: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
     text: "EAS Prometheus above Earth, 2245"
+    description: |
+      The EAS Prometheus orbits Earth in 2245, a Hyperion-class heavy cruiser of the kind that forms the front line of Earthforce. Licensed guides give the class a length of about a kilometre and a crew of 350. It carries plasma and particle cannons, nuclear torpedoes and Starfury fighters, has its own jump engines, and has no artificial gravity.
+
+      In the novel of "In the Beginning", Londo Mollari calls the ship a shining symbol of what mankind can accomplish, and at the same time a ship about to bring a terrible cost on humanity. In July 2245 the Prometheus fires on the Minbari, and the war that follows nearly ends the human race.
     link: /universes/babylon-5/artwork/eas-prometheus-above-earth.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -23,6 +31,10 @@ images:
     prompt: "Hyperion-Kreuzer EAS Prometheus vor der Erde, seitliche Sonnenbeleuchtung, graue Metallplatten, blaue Markierungen, Friedenszeit 2245, 16:9."
   - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
     text: "Starfury fighters in Earth orbit"
+    description: |
+      The SA-23E Starfury, built by Mitchell-Hyundyne, is Earthforce's one-seat fighter for combat in space, with four engine pods that let it turn around in under a second. The Earthforce Sourcebook of the roleplaying game says this Mk2 model, called Aurora, entered service in 2244, so in 2245 it is still new.
+
+      Three years later, Starfuries in near-Earth orbit fight the Battle of the Line, Earth's last stand against the Minbari.
     link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -30,6 +42,12 @@ images:
     prompt: "Starfury-Formation vor blauem Erdhorizont, X-förmige Triebwerksarme, natürliche Sonnenreflexe, graue Metalloberflächen und rote Akzente, 16:9."
   - src: /universes/babylon-5/artwork/earthforce-cruiser-bridge.jpg
     text: "EarthForce crew at the tactical consoles of a cruiser, 2245"
+    description: |
+      Earthforce crew work the tactical stations of a cruiser in 2245. The fleet is confident: thirteen years ago it broke the Dilgar invasion, and no neighbour seems a match for it.
+
+      In July 2245 such a crew aboard the EAS Prometheus picks up Minbari cruisers on the edge of sensor range. Captain Jankowski ignores his order to avoid first contact and moves closer. "We handled the Dilgar, we can handle a few stray ships," he says. Then the jump engines fail, and he orders fire.
+
+      Within three years the Minbari destroy most of Earthforce, and the ships that are left make their last stand at the Battle of the Line above Earth.
     link: /universes/babylon-5/artwork/earthforce-cruiser-bridge.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -37,6 +55,12 @@ images:
     prompt: "Arbeit an Bord eines EarthForce-Kreuzers; Grüne Anzeigen und uniformierte Besatzung; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
   - src: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
     text: "Domed colonial city on Mars, 2245"
+    description: |
+      Domes and towers of a colonial city stand on the red plains of Mars in 2245. Mars is the largest colony of the Earth Alliance. The licensed timeline of the series has its first settlers land in 2169 and build Mars Dome One, the capital on Solis Planum.
+
+      Since 2198 Centauri technology thickens the air. By 2222 people can step outside the domes with a breather and a thermal parka instead of a pressure suit.
+
+      Many Mars-born resent rule from Earth. After the Minbari War, Earth cuts off food shipments, and Mars rises in the food riots of 2251, the start of a long road to independence.
     link: /universes/babylon-5/artwork/mars-colony-at-golden-hour.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -44,6 +68,10 @@ images:
     prompt: "Weite Marskolonie nach Feld B07 der Infografik, druckdichte Glasdomes mit Pflanzen, hohe Türme, rote Felsen, Rover, warmes seitliches Sonnenlicht, ohne künstliche institutionelle Beschriftung, maximale native Auflösung, 16:9."
   - src: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
     text: "Psi Corps telepaths on civil duty in a citizen centre, 2245"
+    description: |
+      Two Psi Corps telepaths, in black with the Psi badge, attend to a citizen in an Earth Alliance service hall in 2245. Every human telepath must register with the Corps, and the law leaves three choices: join it, take sleeper drugs that suppress the gift and often bring deep depression, or go to prison. Most join.
+
+      The Corps trains its members and hires them out. Commercial telepaths, most of them rated P5, sit in on business negotiations and scan the surface thoughts of both sides so that no one lies. In public the Corps shows a friendly face, in the words of its own slogan: "The Psi Corps is your friend. Trust the Corps."
     link: /universes/babylon-5/artwork/psi-corps-civil-duty.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -51,6 +79,10 @@ images:
     prompt: "Ziviler Einsatz des Psi Corps; Schwarz gekleidete Telepathen im Bürgerzentrum; 2245 vor dem Minbari-Krieg, kräftige Reportage, physikalisch plausible Beleuchtung, 16:9."
   - src: /universes/babylon-5/artwork/orbital-shipyard.jpg
     text: "Orbital shipyard with yellow cranes above Earth, 2245"
+    description: |
+      An Earthforce hull takes shape in an orbital shipyard above Earth in 2245, between cranes, gantries and work platforms. Earth builds its warships in orbit: according to the licensed Official Guide to Babylon 5, KarmaTech builds the Hyperion heavy cruisers at the Neue Hanse Orbital Shipyard, and Mitchell-Hyundyne builds its Starfury fighters at New Kobe.
+
+      The yards work for a fleet that has beaten the Dilgar and believes no neighbour can match it. Three years later, after the war with the Minbari, most of that fleet is gone.
     link: /universes/babylon-5/artwork/orbital-shipyard.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

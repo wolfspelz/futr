@@ -1,11 +1,17 @@
 title: Honorverse
 created: 2026-02-04
-changed: 2026-12-16
+changed: 2026-12-22
 order: 0
 tags: [featured, index, new]
 images:
   - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships
+    description: |
+      Captain Honor Harrington of the Royal Manticoran Navy carries Nimitz, the treecat who adopted her in her youth on Sphinx, on her shoulder. Her white beret marks her as the commanding officer of a hyper-capable warship.
+
+      In 1903 PD she commands the heavy cruiser HMS Fearless and leads the small Manticoran squadron that supports Admiral Raoul Courvosier's diplomatic mission to Grayson. There she beats back the Masadan attack backed by the People's Republic of Haven and saves Protector Benjamin IX from assassins.
+
+      For the Star Kingdom the mission wins Grayson as an ally on Haven's flank, two years before the war begins.
     link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -13,12 +19,24 @@ images:
     tags: [main]
   - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
     text: "Hammerhead warships in a broadside duel"
+    description: |
+      Two warships trade fire side to side, the only way a warship of the Honorverse brings its full weight to bear. Above and below each ship lies its impeller wedge, two bands of stressed gravity that no known weapon can pierce. The flanks stay open, and there gravitic sidewalls bend and weaken the incoming beams.
+
+      So the missile tubes, lasers and grasers line the broadside, and the energy mounts run out through hatches like the guns of old sailing ships. The flared hammerheads at bow and stern lie beyond the impeller rings and carry only a lighter chase armament.
+
+      On the eve of the war with Haven, the Royal Manticoran Navy has about 1,600 warships, from destroyers to superdreadnoughts of more than eight million tons.
     link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /universes/honorverse/artwork/manticore-1903-landing.jpg
     text: "Mount Royal overlooks Landing, where glass towers, floating buildings and holographic displays rise above the river"
+    description: |
+      Landing is the capital of the Star Kingdom of Manticore and grew up where the first shuttle of the colony ship Jason touched down in 1416 PD. It lies on the northern shore of Jason Bay on the planet Manticore, and Mount Royal Palace is the seat of the monarch.
+
+      Mount Royal overlooks the old town of Landing, which was built in the years before and after the plague. The founding families, royals and hereditary aristocrats live there. On the opposite side of Jason Bay rises the new city with glass towers, the business district, floating buildings and holographic displays, some even above the river.
+
+      In 1903 PD the Star Kingdom stands on the eve of war with the People's Republic of Haven, which threatens the Manticoran Wormhole Junction.
     link: /universes/honorverse/artwork/manticore-1903-landing.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -38,6 +56,12 @@ images:
     legal: "https://creativecommons.org/licenses/by-sa/3.0/"
   - src: /universes/honorverse/artwork/manticore-1903-junction-transit.jpg
     text: "A merchant ship deploys its Warshawski sails for a wormhole transit"
+    description: |
+      A merchant ship sets its Warshawski sails for a transit of the Manticoran Wormhole Junction. The sails are force fields at bow and stern, perpendicular to the hull and several hundred kilometers across. In the moment of transit they bleed off the transit energy, and for an instant the ship ceases to exist in normal space.
+
+      In 1903 PD the Junction links the Manticore system with six known termini: Basilisk, Beowulf, Gregor, Hennesy, Matapan and Trevor's Star, which Haven has held since 1883 PD. Ships pass from the central nexus to a terminus or back, never from one terminus to another.
+
+      The traffic through the Junction makes the Star Kingdom rich: by 1900 PD its economy reaches about 78 percent of the gross system product of Sol.
     link: /universes/honorverse/artwork/manticore-1903-junction-transit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

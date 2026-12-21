@@ -1,6 +1,6 @@
 title: Haven 1903 PD
 created: 2026-02-22
-changed: 2026-12-11
+changed: 2026-12-22
 order: 10
 date: 1903
 power: People's Republic of Haven
@@ -15,12 +15,24 @@ images:
     tags: [main]
   - src: /universes/honorverse/artwork/hammerhead-broadside.jpg
     text: "Hammerhead warships in a broadside duel"
+    description: |
+      Two warships trade fire side to side, the only way a warship of the Honorverse brings its full weight to bear. Above and below each ship lies its impeller wedge, two bands of stressed gravity that no known weapon can pierce. The flanks stay open, and there gravitic sidewalls bend and weaken the incoming beams.
+
+      So the missile tubes, lasers and grasers line the broadside, and the energy mounts run out through hatches like the guns of old sailing ships. The flared hammerheads at bow and stern lie beyond the impeller rings and carry only a lighter chase armament.
+
+      On the eve of the war with Haven, the Royal Manticoran Navy has about 1,600 warships, from destroyers to superdreadnoughts of more than eight million tons.
     link: /universes/honorverse/artwork/hammerhead-broadside.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships
+    description: |
+      Captain Honor Harrington of the Royal Manticoran Navy carries Nimitz, the treecat who adopted her in her youth on Sphinx, on her shoulder. Her white beret marks her as the commanding officer of a hyper-capable warship.
+
+      In 1903 PD she commands the heavy cruiser HMS Fearless and leads the small Manticoran squadron that supports Admiral Raoul Courvosier's diplomatic mission to Grayson. There she beats back the Masadan attack backed by the People's Republic of Haven and saves Protector Benjamin IX from assassins.
+
+      For the Star Kingdom the mission wins Grayson as an ally on Haven's flank, two years before the war begins.
     link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

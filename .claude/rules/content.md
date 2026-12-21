@@ -92,7 +92,9 @@ order: 0.0                     # Sort order (lower = earlier)
 icons: [https://...]           # Icon URLs
 images:
   - src: https://...           # Direct image URL
-    text: "Caption"            # Image description
+    text: "Caption"            # Caption, one line
+    description: |             # What the picture shows, more than the caption (see Image Descriptions)
+      One or more paragraphs.
     link: https://source       # Source page URL (required)
     author: "Artist Name"      # Creator/artist (required if known)
     license: "CC BY-SA 4.0"    # Short license identifier
@@ -124,7 +126,9 @@ calendar: { before: BBY, after: ABY, zero: true }  # Optional, see Calendar belo
 icons: [https://...]
 images:
   - src: https://...           # Direct image URL
-    text: "Caption"            # Image description
+    text: "Caption"            # Caption, one line
+    description: |             # What the picture shows, more than the caption (see Image Descriptions)
+      One or more paragraphs.
     link: https://source       # Source page URL (required)
     author: "Artist Name"      # Creator/artist (required if known)
     license: "CC BY-SA 4.0"    # Short license identifier
@@ -158,7 +162,9 @@ tags: [index]
 order: 0.0
 images:
   - src: https://...           # Direct image URL
-    text: "Caption"            # Image description
+    text: "Caption"            # Caption, one line
+    description: |             # What the picture shows, more than the caption (see Image Descriptions)
+      One or more paragraphs.
     link: https://source       # Source page URL (required)
     author: "Artist Name"      # Creator/artist (required if known)
     license: "CC BY-SA 4.0"    # Short license identifier
@@ -184,7 +190,9 @@ tags: [index, featured]
 order: 100.0
 images:
   - src: https://...           # Direct image URL
-    text: "Caption"            # Image description
+    text: "Caption"            # Caption, one line
+    description: |             # What the picture shows, more than the caption (see Image Descriptions)
+      One or more paragraphs.
     link: https://source       # Source page URL (required)
     author: "Artist Name"      # Creator/artist (required if known)
     license: "CC BY-SA 4.0"    # Short license identifier
@@ -216,7 +224,9 @@ references:                    # REQUIRED: must cite sources
     text: "Memory Alpha"
 images:
   - src: https://...           # Direct image URL
-    text: "Supporting image"   # Image description
+    text: "Supporting image"   # Caption, one line
+    description: |             # What the picture shows, more than the caption (see Image Descriptions)
+      One or more paragraphs.
     link: https://source       # Source page URL (required)
     author: "Artist Name"      # Creator/artist (required if known)
     license: "CC BY-SA 4.0"    # Short license identifier
@@ -260,6 +270,16 @@ Ordered from most to least reliable:
 - Verify the image can be embedded (test from different origin)
 - All images MUST have complete attribution: `src`, `link`, `author`, `license`, `legal`
 - Never write "Fair Use" in `legal`. For copyrighted images use the Bildzitat (§ 51 UrhG) wording from CLAUDE.md, section Image Rights
+
+**Image Descriptions:**
+- Every image has a caption (`text`, one line). Every own image (artwork) also gets a `description`: a text block of one or more paragraphs about the scene, in the language of the caption.
+- The description says what the caption has no room for: where and when the scene is, who and what is in the picture, what happens, and what it means in the lore of the universe. It describes the scene, not the picture as a picture: no notes on style, light, camera, generation or reconstruction (those stay in the prompt and in the catalog of the gallery).
+- Present tense: what happens in the scene and what follows from it is told in the present ("the ship lifts off", "In 2161 the Andorian Empire joins ..."). Past tense only for what lies before the scene. It ties what one sees to the lore and, where there is one, ends with what the scene means for the civilization. More in `tools/social/descriptions.md`.
+- It is written when the picture is generated, by whoever writes the prompt, and shown to the user together with the picture for approval. `image-mgmt.py add` refuses an image without a description.
+- Older images have no description yet. An image gets one at the latest when it is planned for publication (social media, see `tools/social/descriptions.md`): `image-mgmt.py describe` writes it into every file that uses the image.
+- Facts in a description are checked like facts in a readme: against the entity's page and its sources, and by new research (web, the browser if a site blocks) where the page does not cover the scene. Nothing is invented to fill the text.
+- A description written by an agent is a draft until a human has read it. Posts are reviewed by a human before they are published.
+- YAML form: a literal block (`description: |`), indented two spaces deeper than the key. Line breaks and blank lines between paragraphs stay. Never write the block by hand, use `image-mgmt.py add` or `describe`.
 
 **Adding images to existing entities:**
 - When adding images to an already existing universe, power, or civilization, include ALL existing images together with the new candidates in the image selector
@@ -309,10 +329,12 @@ The proxy folder is only for copies of external URLs and keeps their path.
 
 All own images of a universe live in its `_artwork` folder. Their metadata is either in the info.yaml of the universe, power or civilization that uses them, or, for images that no entity of the universe uses, in `data/universes/{UniverseName}/_artwork/unused.yaml` (same block format, sorted by src, no `main` tag), so captions and prompts survive without git history. The Image Sorter (localhost, `/ImageSorter`) shows these in its "Unbenutzt" area: images moved there are written to unused.yaml, images used again leave it. Dragging an image from "Unbenutzt" into the trash can below it deletes it for good after a confirmation dialog: the file (own artwork or proxy copy) and its entry in unused.yaml; if an info.yaml, readme or other yaml/markdown file in `data/` still mentions the image, only the entry in unused.yaml goes and the file stays. `image-mgmt.py remove` moves the metadata of artwork that becomes unused there too. The site does not read the file.
 
-Generated images carry this attribution and the prompt used:
+Generated images carry a caption, a description of the scene, this attribution and the prompt used:
 ```yaml
   - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: "Honor beneath Manticoran warships - illustration"
+    description: |
+      What the picture shows, in one or more paragraphs (see Image Sources, Image Descriptions).
     link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

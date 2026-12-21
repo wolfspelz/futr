@@ -1,6 +1,6 @@
 title: Babylon 5
 created: 2026-12-12
-changed: 2026-12-15
+changed: 2026-12-21
 tags: [index, new, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
@@ -22,6 +22,10 @@ images:
     prompt: "Recreate this supplied Babylon 5 jumpgate reference as a high-resolution authentic photorealistic RAW spaceflight photograph, single 16:9 horizontal image. Keep the exact oblique camera angle, perspective, proportions, silhouette and composition of image(10).webp. Precisely FOUR independent slender silver-blue open truss pylons with repeated thin swept projecting blue fins and tiny warm rectangular lamps, in the same positions as reference at left, top, right and bottom. NO connecting ring, no spacecraft, no planets, no lettering. The huge blue luminous vortex dominates the middle as a broad oblique elliptical funnel of countless soft flowing striations of cyan and blue light spiraling inward to an almost black narrow oval throat OFFSET LOWER RIGHT at 67% width and 65% height as in the original. No white center. Black space dotted with fine stars, faint cobalt haze upper right. B – Kräftige Reportage: strong natural separation of ice blue luminous flow, dark navy shadows with preserved metal details, warm ivory practical lights, realistic blue reflections on worn metallic struts. Physically credible photographic exposure, fine material detail, no artificial sharpening, no CGI aesthetic or illustration. Retain the original gate's unmistakable design while resolving blurry details as real materials."
   - src: /universes/babylon-5/artwork/eas-prometheus.jpg
     text: "EAS Prometheus before the Minbari encounter, 2245"
+    description: |
+      The EAS Prometheus is a Hyperion-class heavy cruiser of Earthforce. In July 2245 she leads an expedition to the edge of Minbari space. Captain Jankowski, known as a loose cannon to those who served under him, has orders to watch the Minbari and to avoid first contact.
+
+      Minbari cruisers approach with their gun ports open, a sign of respect in their warrior caste. Their scanners knock out the jump engines of the Prometheus, and Jankowski takes the gesture for an attack and orders his ships to fire. The shots kill Dukhat, leader of the Grey Council, and the Earth-Minbari War begins: a war that brings humanity to the edge of extinction.
     link: /universes/babylon-5/artwork/eas-prometheus.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -29,6 +33,10 @@ images:
     prompt: "EAS Prometheus, grauer Hyperion-Kreuzer mit blaugrünen Markierungen, schräge Seitenansicht vor einem Planeten, 2245, 16:9."
   - src: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
     text: "Starfury fighters in Earth orbit"
+    description: |
+      The SA-23E Starfury, built by Mitchell-Hyundyne, is Earthforce's one-seat fighter for combat in space, with four engine pods that let it turn around in under a second. The Earthforce Sourcebook of the roleplaying game says this Mk2 model, called Aurora, entered service in 2244, so in 2245 it is still new.
+
+      Three years later, Starfuries in near-Earth orbit fight the Battle of the Line, Earth's last stand against the Minbari.
     link: /universes/babylon-5/artwork/starfury-fighters-in-earth-orbit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

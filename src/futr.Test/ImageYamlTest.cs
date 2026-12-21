@@ -176,4 +176,22 @@ public class ImageYamlTest
         Assert.AreEqual("plain value", ImageYaml.ReadField(blocks[0], "link"));
         Assert.AreEqual("", ImageYaml.ReadField(blocks[0], "prompt"));
     }
+
+    [TestMethod]
+    [TestCategory("futr.ImageYaml")]
+    public void Description_Block_SurvivesReorderAndReindent()
+    {
+        var text = "title: T\ncreated: 2026-01-01\nchanged: 2026-01-01\nimages:\n"
+            + "  - src: /universes/u/artwork/a.jpg\n    text: A\n    tags: [main]\n"
+            + "  - src: /universes/u/artwork/b.jpg\n    text: B\n    description: |\n      First line.\n\n      - a line that starts with a dash\n      Second paragraph.\n    prompt: \"draw b\"\n"
+            + "links:\n  - link: https://example.com\n";
+        var blocks = Blocks(text);
+        Assert.AreEqual(2, blocks.Count, "The lines of the description do not start a new image");
+
+        var result = ImageYaml.SetImages(text, new[] { blocks[1], blocks[0] }, Today);
+        StringAssert.Contains(result, "    description: |\n      First line.\n\n      - a line that starts with a dash\n      Second paragraph.\n    prompt: \"draw b\"\n    tags: [main]\n");
+
+        var deeper = ImageYaml.Reindent(blocks[1], 4);
+        StringAssert.Contains(string.Join("\n", deeper.Lines), "      description: |\n        First line.\n\n        - a line that starts with a dash");
+    }
 }

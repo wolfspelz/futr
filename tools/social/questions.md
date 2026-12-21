@@ -1,6 +1,6 @@
 # Rules for the questions of social media posts
 
-The questions are in `questions.yaml`. They are the first line of a post and should make people answer.
+The questions are in `questions.yaml`. They stand at the end of the text of a post, after the description and before image credit, link and tags, and should make people answer.
 The rules come from the reviews of the first 54 posts in December 2026.
 
 ## What to ask
@@ -69,12 +69,14 @@ Civilizations with few pictures get more datapoint posts and more polls instead 
   Threads takes four options but no picture, the text is title, intro and note as far as 500 characters allow.
 - Options are not numbered, neither in the picture nor in the text. People answer with the value itself.
 - Facebook and Pinterest have no polls: five options in the picture and in the text, answered in the comments.
-  Reddit has no native polls any more (December 2026): five options in the text, no picture.
+  Reddit has no native polls any more (December 2026): five options in the text, as a text post.
 - YouTube posts are not available in Germany (YouTube help, checked 2026-12-20), so there are none.
 
 ## Reddit
 
-- No pictures, only statistics and polls, as text, where the subreddit allows them. Many fan communities refuse generated pictures, r/StarWars reportedly also polls.
-- The question is the title. Say openly that we work on futr.space.
+- On `r/FUTRspace` pictures are posted like on the other channels, as image posts with the text below (decided 2026-12-22).
+  Statistics and polls are text posts.
+- In other communities: no pictures, only statistics and polls, as text, where the subreddit allows them. Many fan communities refuse generated pictures, r/StarWars reportedly also polls.
+- The question is the title, on r/FUTRspace with the universe in front ("Perry Rhodan: ..."). Say openly that we work on futr.space.
 - Read the rules of each subreddit before the first post there. A human posts and answers.
 - Our own subreddit `r/FUTRspace` comes first, its draft is in `subreddit.md`. Posts in fan communities are the exception.

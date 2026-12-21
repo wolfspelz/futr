@@ -18,8 +18,12 @@ What the Facebook page has: name, bio, category Science Website, page type Busin
 What the Facebook group has: name, description, public, cover, address, the six rules.
 What the Pinterest account has: name, user name, about, website, link to our imprint (futr.space/Imprint), profile picture, cover, the empty public board "Civilizations compared".
 The website futr.space is claimed (2026-12-21, by the tag `p:domain_verify` in `_Layout.cshtml`, which has to stay there). The Pinterest tracking tag that Pinterest offers after that is not installed.
-Not done on Pinterest: no pin yet.
-Not done on Facebook: no post yet, nobody invited, no imprint under "Privacy and legal info" of the page.
+Not done on Facebook: nobody invited, no post in the group, no imprint under "Privacy and legal info" of the page. The page is still called "FUTR: Civilizations measured" online (small m), the rename to "Measured" is postponed.
+
+## Posts
+
+What has been published, and where, is in `published.yaml` (one entry per post and network, with date, link and who posted). `social.py` reads it and marks these posts in the preview.
+Since 2026-12-22 an agent posts three times a day on Reddit, the Facebook page and Pinterest, see `posting.md`.
 
 ## Name
 
@@ -117,6 +121,9 @@ Name, user name, picture and link come from Instagram.
 > How many warships does the Galactic Empire have? How many people live in the Imperium of Man? We collect numbers and facts about
 > civilizations from fictional universes, and we argue about them. Home of futr.space.
 
+- State online on 2026-12-21 (read on the group and its About page): name, description and the six rules as written here. Public and visible.
+  1 member, the page "FUTR: Civilizations measured" is admin. Facebook counts 5 posts: they are the entries Facebook wrote into the
+  feed by itself when cover and description were set. Nobody has written a post in the group yet, the first post of the plan went to the page only.
 - Rules: those of `subreddit.md`. Facebook allows ten rules, each with a title and a text.
 
 | Title | Text |
@@ -128,7 +135,7 @@ Name, user name, picture and link come from Instagram.
 | No ads | Links only as source for facts. |
 | Mark spoilers | Say which book or episode before you give it away. |
 
-"No pictures" of the subreddit is left out: Facebook shows posts with a picture more often than posts without.
+The subreddit had a rule "No pictures" until 2026-12-22. The group never had it.
 
 ## Pinterest
 

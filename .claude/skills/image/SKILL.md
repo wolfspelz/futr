@@ -6,7 +6,7 @@ argument-hint: [entity and image idea]
 
 # Generate Images with Codex
 
-Generate one or more images for an existing universe, power or civilization. The user gives the image prompt and the reference images, a Codex child agent generates, the user approves, `image-mgmt.py add` stores the result as artwork.
+Generate one or more images for an existing universe, power or civilization. The user gives the image prompt and the reference images, a Codex child agent generates, the user approves, `image-mgmt.py add` stores the result as artwork. Every image gets a caption and a description of the scene, written while it is generated.
 
 The sections Job Folder, Generate, Check and Add are also used by the `civgallery` skill.
 
@@ -17,6 +17,7 @@ The sections Job Folder, Generate, Check and Add are also used by the `civgaller
 - Reference images reach the image tool as image files, never as a text description only.
 - Nothing is written under `data/` before the user approves an image.
 - Never write image blocks by hand, use `tools/image-mgmt/image-mgmt.py add`.
+- **No image without caption and description.** The caption (`text`) is one line. The description is a text of one or more paragraphs about the scene. Both are written in the same step as the image, not later. Rules: `.claude/rules/content.md`, section Image Sources, Image Descriptions.
 - Do NOT commit (see CLAUDE.md).
 
 ## Step 1: Brief (ask the user)
@@ -25,6 +26,7 @@ Identify the entity (universe, power or civilization folder under `data/universe
 - **template images** (Vorlagenbilder): local files that set style and composition
 - **research images**: pictures that show how a ship, city, species or object looks. Research them if the user asks, offer them as links and let the user choose.
 - caption (`text`) and tags (`[main]` for the tile image)
+- what the scene is in the lore (place, time, who and what, what happens), if the prompt does not say it. This is the material for the description.
 
 Ask only for what is missing.
 
@@ -42,6 +44,7 @@ Ask only for what is missing.
   - the output path
   - format (landscape 4:3 unless the user or a workflow says otherwise)
   - constraints: no copy of a reference image, no watermarks, no borders, no collage, and text or logos only where the prompt asks for them
+- Per image write `{slug}-description.md` next to the job file: the caption in its first line, a blank line, then the description. Write it from the prompt, the references and the page of the entity, and check its facts (the entity's page and sources, new research where they do not cover the scene). Language: that of the caption. No notes on style, light, generation or reconstruction.
 - File names: `{slug}.png` for the first version, `{slug}-v02.png`, `{slug}-v03.png` for later ones. Never overwrite a version.
 
 ## Step 3: Generate
@@ -57,14 +60,17 @@ For a change to an existing version, the previous version is reference 1 and the
 ## Step 4: Check
 - Verify that the output file is new and readable.
 - Look at it together with the references and the job: does it follow the prompt, and does each reference show in its role?
+- Read `{slug}-description.md` against the image: the description must say what is actually in this version. Correct the text if the image differs from the plan (other figures, another place, something missing), and after every change to the image.
 - If not, start a correction run that names the concrete deviation. At most two corrections, then show the user what you have and name the open points.
 
 ## Step 5: Approval (HARD STOP)
-Show the image to the user (embedded, with its absolute path) and wait. The user approves, asks for changes (new run from the chosen version) or drops it.
+Show the image to the user (embedded, with its absolute path) together with its caption and its description, and wait. The description is a draft of the agent until the user has read it; the user may change both texts. The user approves, asks for changes (new run from the chosen version) or drops it.
 
 ## Step 6: Add
 For an approved image, make sure the entity's info.yaml has an `images:` key (add an empty `images:` line if not), then
 
-`python tools/image-mgmt/image-mgmt.py add --entity "<entity folder>" --file "<png>" --text "<caption>" --prompt "<content of the prompt file>" [--tags "[main]"] [--index N]`
+`python tools/image-mgmt/image-mgmt.py add --entity "<entity folder>" --file "<png>" --text "<caption>" --description-file "<file with the description only>" --prompt "<content of the prompt file>" [--tags "[main]"] [--index N]`
 
-The tool stores the file in `_artwork/` as WebP (the PNG from Codex is converted, an 8-bit alpha channel stays; JPEG and WebP files are stored unchanged), writes attribution and prompt and updates `changed`.
+The tool stores the file in `_artwork/` as WebP (the PNG from Codex is converted, an 8-bit alpha channel stays; JPEG and WebP files are stored unchanged), writes caption, description, attribution and prompt and updates `changed`. It refuses an image without a description. `--description-file` takes a UTF-8 text file with the description alone (the text of `{slug}-description.md` without its caption line).
+
+To give an image that is already there a description, or to change it: `python tools/image-mgmt/image-mgmt.py describe --src "<file name of the artwork>" --description-file "<file>"`. It writes the text into every info.yaml and unused.yaml that has the image.

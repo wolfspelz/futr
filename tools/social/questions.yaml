@@ -136,3 +136,13 @@ psi-corps-civil-duty.jpg:
   - "We call the Earth Alliance of 2245 a democratic federal republic. Does that still fit with the Psi Corps around?"
 "Babylon 5 Earth Alliance 2245/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
   - "The war with the Minbari starts in July 2245. We still give Earth 13 years of peace for that year. Would you put 0?"
+
+# Opening pictures (order.yaml, first)
+manticore-1903-landing.jpg:
+  - "We count 3.2 billion people in the Star Kingdom, on three planets. How many of them live in Landing?"
+climate-controlled-stalls-and-autonomous-delivery-pods-serve-the-market-on-golus-iii.jpg:
+  - "The Golians of Golus III are the only other people we count in the Centauri Republic. Protectorate or occupied world, what would you call it?"
+andorian-ice-city-beneath-the-glacier.jpg:
+  - "We count 8 billion people on 14 worlds in the Andorian Empire of 2161. How many of them live under the ice of Andoria?"
+galactic-empire-19-bby-typical-02-coruscant-underworld-market.webp:
+  - "About 3 trillion people live on Coruscant. How many of them ever see the sun?"

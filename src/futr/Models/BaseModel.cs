@@ -76,6 +76,7 @@ public class BaseModel
                 if (imageNode.IsDictionary) {
                     image.Src = imageNode["src"].AsString;
                     image.Text = imageNode["text"].AsString;
+                    image.Description = imageNode["description"].AsString.Trim();
                     image.Link = imageNode["link"].AsString;
                     image.Author = imageNode["author"].AsString;
                     image.License = imageNode["license"].AsString;

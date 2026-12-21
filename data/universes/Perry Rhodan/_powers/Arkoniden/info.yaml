@@ -1,6 +1,6 @@
 title: Arkoniden
 created: 2026-02-05
-changed: 2026-12-19
+changed: 2026-12-21
 tags: [index]
 order: 0
 images:
@@ -21,6 +21,10 @@ images:
     prompt: ""
   - src: /universes/perry-rhodan/artwork/kugelraumer-gefecht-in-orbit.jpg
     text: "Kugelraumer Gefecht in Orbit"
+    description: |
+      Kugelraumer beschießen sich im Orbit eines Planeten. Die Terraner haben die Kugelform mit der Technik der Arkoniden übernommen: Bei gleichem Volumen hat eine Kugel die kleinste Oberfläche und ist von allen Seiten gleich belastbar. Im Gefecht dreht sich ein Kugelraumer um seine Hochachse und richtet so immer neue Geschütze auf das Ziel, während die überhitzten abkühlen.
+
+      Die Größen folgen festen Stufen, vom Leichten Kreuzer mit etwa 100 Metern bis zum Superschlachtschiff mit 1.500 Metern. Die Solare Flotte ist noch klein: Anfang 2044 zählt sie etwa 4.000 Einheiten, der Robotregent von Arkon gebietet noch 2105 über rund 100.000.
     link: /universes/perry-rhodan/artwork/kugelraumer-gefecht-in-orbit.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -35,6 +39,10 @@ images:
     prompt: "Precise local photo edit. First input is reference 0, the full daylight arrival photograph. Second input is image 1, workmanship only. Lock all pixels outside the white yacht hull at left. No fantasy or medieval styling. Edit reference 0. Rework the surface of the sphere ships and change nothing else. SHIPS CONCERNED: the luxury yacht at the left on its landing legs. Each keeps its place, size in the picture, viewing angle and outline. THIS IS A BLEND. At first sight one recognizes the ship of reference 0; at second sight one sees that it was built with the same craftsmanship as image 1. KEEP from reference 0 (binding): THE CHARACTER OF THE SHIP: a pure white sphere, and around its equator NO ring bulge but a belt made only of big engines standing side by side, each a squat drum of polished silver metal with collar, rings and cooling fins, showing above and below the equator. Keep this engine belt exactly as it is, also the white colour, the lit lock with ramp, the legs, the fine antennas. TAKE OVER from image 1, translated to this ship: the craftsmanship only: very fine tiers and plate joints in the white hull, two or three elegant recessed belts with warm windows, an equipment bay with beautifully made mechanics, an observation dome on the pole; and EMBLEMS on the white hull: a large, fine gold emblem (an equilateral triangle, point up, with a small blue-green sphere on each corner and a spiral in the middle) once on the upper hemisphere, beside it narrow gold ornament bands. No checkerboard, no warning stripes, no blue fields, no conical turrets, no gun. STRENGTH of the influence of image 1: restrained. DO NOT COPY image 1: no white-and-navy segmented ring unless named above, no large checkerboard, no row of big conical turrets on the ring, no lettering, no wreath emblem, no pointed lower pole. SHAPE: the hull is a true sphere; its outline is a circle, tiers are only fine steps in it, never a pinched pole, bell or cone. Upper and lower half equally high. The ring lies level at mid-height with the ellipse that fits the camera. SIZE (binding): 60 m diameter, a small ship: single windows and hatches are readable, few elements. A large ship must never look like an enlarged small one. SITUATION: Landed, engines off, immaculate, noble. The emblem is the only insignia in the picture. Light, haze, grain and colour mood on the ships are those of reference 0. Add no ships. Everything else in the picture stays exactly as in reference 0: figures, faces, clothes, buildings, vehicles, landscape, sky, framing. No letters or numbers on the ships. ## Background Universe: Perry Rhodan. Civilization: the Great Empire of the Arkonides, 2040. Motif: Der Hohe Inspekteur trifft ein. Style: B – Kräftige Reportage. Keep the photographic look of reference 0: a photorealistic reportage photograph, no painting, no 1960s look. Landscape 16:9, same frame as reference 0, no crop, no zoom, no border, no watermark."
   - src: /universes/perry-rhodan/artwork/solares-imperium-2040-iconic-02-atlans-erwachen-tiefseekuppel.webp
     text: "18. Februar 2040: Atlan erwacht in seiner Tiefseekuppel im Azorengraben"
+    description: |
+      In seiner Unterwasserkuppel im Azorengraben erwacht der Arkonide Atlan 2040 aus 69 Jahren Tiefschlaf. Neben ihm steht Rico, der arkonidische Roboter, der ihm seit dem Untergang von Atlantis um 8000 v. Chr. dient, die Kuppel wartet, über Atlans Schlaf wacht und die Erdoberfläche beobachtet.
+
+      Atlan hat sich 1971 zurückgezogen, als die ersten Atomraketen starteten, und hält die Erde für eine verstrahlte Wüste. Doch den Atomkrieg hat es nie gegeben: Unter Perry Rhodan ist die Menschheit geeint und zu den Sternen aufgebrochen. Der unsterbliche Arkonide begegnet Rhodan erst als Gegner, dann als Freund, und 2044 wird er als Gonozal VIII. Imperator von Arkon.
     link: /universes/perry-rhodan/artwork/solares-imperium-2040-iconic-02-atlans-erwachen-tiefseekuppel.webp
     author: Heiner Wolf (generated with Codex gpt-6.3-astra)
     license: CC BY-SA 4.0

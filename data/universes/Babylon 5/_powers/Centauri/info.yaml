@@ -1,6 +1,6 @@
 title: Centauri Republic
 created: 2026-12-14
-changed: 2026-12-15
+changed: 2026-12-21
 tags: [index]
 order: 0
 images:
@@ -112,6 +112,10 @@ images:
     prompt: "Localized photographic edit of this exact wide 16:9 Babylon 5 Centauri Republic still. Fix male at left with an upright gray fan behind his bald pate, the lady facing us beside him with shaven head and a narrow bound crown tail. Retain braided woman. Give the teal attendant a shaved head with a single thin bound tail. Male on far right a small fan. Keep the three floating luggage pods, spacecraft and terminal. Male Centauri hair is one thin continuous upright flaring sheet of straight combed strands across the REAR of the head, spreading upward and sideways behind a bald front and top like a peacock fan, with visible individual hair fibers. No side buns, afro, mohawk, feathers or hats. Preserve humanlike anatomy, original faces and blocking, exact existing technology and architecture. Natural RAW live action photography, true skin pores, fine fabric grain, same lighting, focus, exposure and palette. No illustration, CGI sheen, text or added objects."
   - src: /universes/babylon-5/artwork/climate-controlled-stalls-and-autonomous-delivery-pods-serve-the-market-on-golus-iii.jpg
     text: "Climate-controlled stalls and autonomous delivery pods serve the market on Golus III."
+    description: |
+      Golus III is the homeworld of the Golians, a humanoid people that the Centauri Republic conquered and now rules as a protectorate. The lore tells little more about the planet.
+
+      The only Golian known by name is Trakis, once a slave of the Centauri, who in 2258 forces Adira Tyree to steal Londo Mollari's Purple Files on Babylon 5.
     link: /universes/babylon-5/artwork/climate-controlled-stalls-and-autonomous-delivery-pods-serve-the-market-on-golus-iii.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

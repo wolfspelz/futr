@@ -1,11 +1,17 @@
 title: Star Kingdom of Manticore
 created: 2026-02-04
-changed: 2026-12-15
+changed: 2026-12-21
 order: 0
 tags: [index]
 images:
   - src: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     text: Honor beneath Manticoran warships
+    description: |
+      Captain Honor Harrington of the Royal Manticoran Navy carries Nimitz, the treecat who adopted her in her youth on Sphinx, on her shoulder. Her white beret marks her as the commanding officer of a hyper-capable warship.
+
+      In 1903 PD she commands the heavy cruiser HMS Fearless and leads the small Manticoran squadron that supports Admiral Raoul Courvosier's diplomatic mission to Grayson. There she beats back the Masadan attack backed by the People's Republic of Haven and saves Protector Benjamin IX from assassins.
+
+      For the Star Kingdom the mission wins Grayson as an ally on Haven's flank, two years before the war begins.
     link: /universes/honorverse/artwork/honor-beneath-manticoran-warships.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

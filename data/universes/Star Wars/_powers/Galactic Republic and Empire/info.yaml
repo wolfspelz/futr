@@ -1,11 +1,15 @@
 title: Galactic Republic and Empire
 created: 2026-12-15
-changed: 2026-12-18
+changed: 2026-12-21
 tags: [index]
 order: 0
 images:
   - src: /universes/star-wars/artwork/galactic-empire-19-bby-typical-02-coruscant-underworld-market.webp
     text: "Market in the Coruscant underworld: a Twi'lek merchant sells fruit at the edge of a city shaft"
+    description: |
+      Coruscant's underworld lies in the deep levels of the galactic capital, far below the towers of the city.
+
+      Level 1313, named for being 1,313 levels from the planet's core, is a haven for bounty hunters and gangsters, where the strong prey on those who struggle to make a living. The Coruscant Underworld Police keep some order down here. Since 19 BBY the planet has been the capital of Palpatine's Galactic Empire.
     link: /universes/star-wars/artwork/galactic-empire-19-bby-typical-02-coruscant-underworld-market.webp
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

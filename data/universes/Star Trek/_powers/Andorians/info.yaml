@@ -1,6 +1,6 @@
 title: Andorians
 created: 2026-01-26
-changed: 2026-12-08
+changed: 2026-12-21
 order: 0
 tags: [index]
 images:
@@ -14,6 +14,10 @@ images:
     tags: [main]
   - src: /universes/star-trek/artwork/andorian-ice-city-beneath-the-glacier.jpg
     text: "Andorian Ice City Beneath the Glacier"
+    description: |
+      Andoria is an icy moon of a ringed gas giant, and the Andorians build their cities underground to use its geothermal heat. On the surface it is 28 below in the middle of summer, and Shran told Captain Archer that he did not see the sun until he was fifteen.
+
+      In 2161 the Andorian Empire joins Earth, Vulcan and Tellar in founding the United Federation of Planets.
     link: /universes/star-trek/artwork/andorian-ice-city-beneath-the-glacier.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

@@ -2,7 +2,9 @@
 FUTR social media preview
 
 Picks content from data/ for social media posts, renders the pictures and writes the texts
-for Instagram, Facebook, Pinterest, Threads and Reddit. Dry run only: nothing is sent to any network.
+for Instagram, Facebook, Pinterest, Threads and Reddit. It sends nothing itself: posting.py hands the next
+post of each network to the run that posts it (posting.md).
+What was published is in published.yaml: those posts are marked in the preview and take no day of the plan.
 
     python tools/social/social.py [--count 20] [--series 9] [--per-day 1] [--start YYYY-MM-DD]
 
@@ -11,13 +13,18 @@ Result in output/social-preview/ (ignored by git): index.html, posts.json, image
 Rules
 - A series is one universe, power or civilization. The series with the newest content comes first,
   the same universe does not come back within the next two series if there is another one.
+  order.yaml names the pictures that open the plan, before the first series (first), universes whose posts
+  come after all others (last) and pictures of them that stay in the normal order (keep), each as a post of its own.
 - A series opens with two pictures, then comes the poll, then statistics and pictures mixed, see PATTERN.
   Two pictures per statistic are the ideal. Where pictures are missing there are more statistics and polls instead.
 - A statistic always shows four datapoints of one civilization (GROUP), one upright tile each, as 2 x 2.
   The first one is the profile of the civilization. The others are put together by
   topic, see THEMES. Every datapoint is shown at least once, some repeat so that each topic has four.
   A network that prefers wide pictures can get them side by side, e.g. (1600, 840, 0) in FORMATS.
-- A picture comes with its caption and a paragraph of the site about the same thing (see describe).
+- A picture comes with its caption and its description (description in the image block of the info.yaml, written
+  when the picture is made). Older pictures have none: they get a paragraph of the site about the same thing, one
+  that shares a name with the caption that no other paragraph has (see describe), or nothing.
+  descriptions.yaml overrules both for single pictures: another text, or none.
 - Every post opens with a question of its own from questions.yaml. Questions are written by looking at the
   picture or the values, never generated from a pattern. A post without an entry there has no question.
 - A poll from polls.yaml stands before the first statistic of a series of the same civilization, at most every
@@ -25,8 +32,9 @@ Rules
   our own values and does not say which one is ours, the statistics after it may show it. Format as refined for
   r/FUTRspace (compose_poll). Instagram and Threads have polls of their own (four options), the others get five
   options in the picture or text, without numbers, and are answered in the comments.
-- Threads gets the picture of Instagram with a short text, its polls have no picture. Reddit gets statistics and
-  polls only, as text, because fan communities often refuse generated pictures.
+- Threads gets the picture of Instagram with a short text, its polls have no picture. Reddit (r/FUTRspace) gets the
+  pictures like the other networks, as image posts with the text below. Its statistics and polls are text posts.
+  Every Reddit post has a flair (REDDIT_FLAIR) and the universe in front of the title.
 - Emblems, flags and seals are never posted (EMBLEM).
 - Only own artwork is used (license CC BY-SA, author Heiner Wolf). Images of others never are.
 - Texts are taken in the language they have on the site. Nothing is translated or rewritten, only
@@ -57,12 +65,17 @@ DATA = ROOT / "data"
 UNIVERSES = DATA / "universes"
 QUESTIONS = Path(__file__).with_name("questions.yaml")
 POLLS = Path(__file__).with_name("polls.yaml")
+ORDER = Path(__file__).with_name("order.yaml")
+DESCRIPTIONS = Path(__file__).with_name("descriptions.yaml")
+PUBLISHED = Path(__file__).with_name("published.yaml")
+NETWORKS = ("instagram", "facebook", "pinterest", "threads", "reddit")
 OUT = ROOT / "output" / "social-preview"
 FONTS = ROOT / "src" / "futr" / "wwwroot" / "fonts"
 SITE = "https://www.futr.space"
 
 PATTERN = "IISIISIIS"  # I = image, S = statistic (a group of datapoints), the poll comes before the first S
 EMBLEM = re.compile(r"emblem|\b(seal|flag|flagge|wappen|logo|glyph|aquila)\b", re.I)  # in file name or caption
+REDDIT_FLAIR = {"image": "Picture", "statistic": "Datapoint", "poll": "Poll"}  # flairs of r/FUTRspace (subreddit.md)
 POLL_EVERY = 10  # posts from one poll to the next, over all series
 POLL_EVERY_FEW_PICTURES = 5  # the same in a series with less than two pictures per statistic
 # texts about the number instead of the thing
@@ -86,7 +99,7 @@ FORMATS = {  # network: width, height, columns of tiles (0 = all side by side)
     "pinterest": (1000, 1500, 2),  # 2:3
     "facebook": (1080, 1350, 2),   # 4:5, large on phones
 }
-REPEAT_AFTER = 4  # pictures of a page between two uses of the same description
+MONTHS = set("January February March April May June July August September October November December Januar Februar März Mai Juni Juli Oktober Dezember".split())
 MAX_WIDTH = 1440
 RATIO = (0.8, 1.91)  # what the Instagram feed accepts
 
@@ -350,7 +363,7 @@ def collect():
             parent = folder / "_powers" / str(data.get("power")) / "info.yaml"
             if kind == "Civilization" and data.get("power") and parent.exists():
                 texts = paragraphs(load(parent).get("readme")) + texts
-            describe(images, prose(data.get("readme")), texts, prose(universe.get("readme")))
+            describe(images, prose(data.get("readme")), texts)
             if images or stats:
                 series.append({**base, "images": images, "stats": stats})
     return series, problems
@@ -413,32 +426,31 @@ def pieces(texts, limit=300):
     return [shorten(p, limit) for p in result if len(p) >= 50 and not FOLLOWS.match(p)]
 
 
-def describe(images, own_texts, other_texts, universe_texts):
-    """Gives each picture a piece of text: one that shares a rare name with the caption, else the next one of the
-    page itself or of its universe. The same text comes back after REPEAT_AFTER pictures at the earliest."""
-    own = pieces(own_texts)
-    texts = list(dict.fromkeys(own + [p for p in pieces(other_texts) if not ABOUT_VALUE.search(p)]))
+def describe(images, own_texts, other_texts):
+    """Gives a picture a piece of text of the site if one is clearly about the same thing: it shares a name with the
+    caption that no other piece has, or two names that only one other piece has. Every piece is used once.
+    All other pictures get none. descriptions.yaml overrules this for single pictures (text, or empty for none)."""
+    by_hand = (load(DESCRIPTIONS) if DESCRIPTIONS.exists() else {}) or {}
+    texts = list(dict.fromkeys(pieces(own_texts) + [p for p in pieces(other_texts) if not ABOUT_VALUE.search(p)]))
     shared = {}
     for text in texts:
         for name in names(text):
             shared[name] = shared.get(name, 0) + 1
-    last = {}
-    for n, image in enumerate(images):
+    taken = set()
+    for image in images:
         caption = image["image"]["text"]
+        if image["file"].name in by_hand:
+            image["about_image"] = str(by_hand[image["file"].name] or "").strip()
+            continue
+        if str(image["image"].get("description") or "").strip():
+            image["about_image"] = str(image["image"]["description"]).strip()
+            continue
         title = {w[:5].lower() for w in re.findall(r"\w+", image["title"] + " " + image["universe"])}
-        known = {w for w in names(caption) | set(caption.split()[:1]) if w[:5].lower() not in title and shared.get(w, 9) <= 4}
-        match = [t for t in texts if t not in last and known & names(t)]
-        if match:
-            best = max(match, key=lambda t: sum(1 / shared[w] for w in known & names(t)))
-        else:
-            # the page before its universe, the language of the caption before the other one
-            lang = language(caption)
-            pool = list(dict.fromkeys(own + pieces(universe_texts)))
-            pool = [t for t in pool if n - last.get(t, -99) >= REPEAT_AFTER]
-            best = min(pool, key=lambda t: (language(t) != lang, last.get(t, -1)), default="")
-        if best:
-            last[best] = n
-        image["about_image"] = best
+        known = {w for w in names(caption) | set(caption.split()[:1]) if w[:5].lower() not in title and w not in MONTHS and w in shared}
+        score = lambda t: sum(1 / shared[w] for w in known & names(t))
+        best = max((t for t in texts if t not in taken), key=score, default="")
+        image["about_image"] = best if best and score(best) >= 1 else ""
+        taken.add(image["about_image"])
 
 
 def has_range(dp):
@@ -449,6 +461,27 @@ def has_range(dp):
 def plan(series, count, length):
     """Newest series first, then the next one from another universe. An image used by several pages is posted once."""
     posts, used, recent = [], set(), []
+    order = load(ORDER) if ORDER.exists() else {}
+    last, keep, skip = set(order.get("last") or []), set(order.get("keep") or []), set(order.get("skip") or [])
+    missing = skip - {i["file"].name for s in series for i in s["images"]}
+    if missing:
+        sys.exit(f"error: {ORDER.name}: skip: no own picture {', '.join(sorted(missing))}")
+    for s in series:  # pictures that are not posted; their day still counts for the place of the series in the plan
+        s["skipped"] = [i for i in s["images"] if i["file"].name in skip]
+        s["images"] = [i for i in s["images"] if i["file"].name not in skip]
+    for s in [s for s in series if s["universe"] in last]:
+        s["late"] = True
+        for image in [i for i in s["images"] if i["file"].name in keep]:
+            s["images"].remove(image)
+            series.append({**s, "late": False, "images": [image], "stats": [], "skipped": []})
+    opening = []
+    for name in order.get("first") or []:  # the pictures that open the plan, in the order of the file
+        found = [i for s in sorted(series, key=lambda s: s["kind"] != "Civilization") for i in s["images"] if i["file"].name == name]
+        if not found:
+            sys.exit(f"error: {ORDER.name}: first: no own picture {name}")
+        used.add(found[0]["id"])
+        opening.append(found[0])
+    posts += [{**item, "series": 0, "part": n, "parts": len(opening)} for n, item in enumerate(opening, 1)]
     while len(posts) < count:
         for s in series:
             s["images"] = [i for i in s["images"] if i["id"] not in used]
@@ -458,7 +491,7 @@ def plan(series, count, length):
         fresh = [s for s in open_ if s["universe"] not in recent[-2:]] or open_
         # a series needs pictures, the day decides, then the more concrete page
         rank = {"Civilization": 2, "Power": 1, "Universe": 0}
-        s = max(fresh, key=lambda s: (len(s["images"]) >= 3, max(i["day"] for i in s["images"] + s["stats"]), rank[s["kind"]], len(s["images"])))
+        s = max(fresh, key=lambda s: (not s.get("late"), len(s["images"]) >= 3 or s.get("late") is False, max(i["day"] for i in s["images"] + s["stats"] + s.get("skipped", [])), rank[s["kind"]], len(s["images"]) + len(s.get("skipped", []))))
         recent.append(s["universe"])
         size = min(length, len(s["images"]) + len(s["stats"]))
         batch = []
@@ -558,7 +591,7 @@ def compose_poll(post):
     return {
         "lang": lang, "alt": f"{post['metric']['id']}: {post['question']} " + ", ".join(o["label"] for o in post["options"]),
         "threads": {"text": threads(), "poll": [o["label"] for o in post["options"]]},
-        "reddit": {"title": title, "text": join(intro, reasons(post["five"], "-"), note, vote)},
+        "reddit": {"title": title, "flair": REDDIT_FLAIR["poll"], "text": join(intro, reasons(post["five"], "-"), note, vote)},
         "instagram": {"text": join(title, intro, reasons(post["options"], "▪"), note, f"{t['more']}: futr.space ({t['bio']})", " ".join(tags)),
                       "poll": [o["label"] for o in post["options"]]},
         "facebook": {"text": join(title, intro, reasons(post["five"], "▪"), note, vote, " ".join(tags[:3]))},
@@ -620,18 +653,28 @@ def compose(post, question=""):
 
     body = [head, de_title, *middle] if post["type"] == "image" else [head, *middle]
     pin_body = [de_title, *middle] if post["type"] == "image" else [head, "\n".join(short)]
-    reddit = None
+    # Reddit: the question is the title, with the universe in front like all titles on r/FUTRspace
+    asked = question or pin_title
+    reddit = {"title": shorten(asked if asked.startswith(post["universe"]) else f"{post['universe']}: {asked}", 300), "flair": REDDIT_FLAIR[post["type"]]}
     if post["type"] == "statistic":
         points = [re.sub(r"^▪ (.*)", r"**\1**", text).replace("\n", "  \n") for text in middle]
-        reddit = {"title": question or pin_title, "text": join(f"**{de_title}, {post['theme'][lang]}**", *points, credit, t["about"].format(url=post["url"]))}
+        reddit["text"] = join(f"**{de_title}, {post['theme'][lang]}**", *points, credit, t["about"].format(url=post["url"]))
+    else:  # an image post with the text below the picture
+        reddit["text"] = join(f"**{head}**", de_title, *middle, credit, f"{t['more']}: {post['url']}")
     short_end = join(credit if post["type"] == "image" else "", post["url"])
+
+    def fitted(limit):
+        """The text shortened to the limit, the question kept whole behind it."""
+        return join(shorten(join(*pin_body), max(limit - len(question) - 2, 40)), question)
+
+    # order: caption, civilization and universe, description, then the question, then credit, link and tags
     return {
         "lang": lang, "alt": alt, "reddit": reddit,
-        "threads": {"text": join(shorten(join(question, *pin_body), 496 - len(short_end)), short_end)},
-        "instagram": {"text": join(question, *body, credit, f"{t['more']}: futr.space ({t['bio']})", " ".join(tags))},
-        "facebook": {"text": join(question, *body, credit, f"{t['more']}: {post['url']}", " ".join(tags[:3]))},
+        "threads": {"text": join(fitted(496 - len(short_end)), short_end)},
+        "instagram": {"text": join(*body, question, credit, f"{t['more']}: futr.space ({t['bio']})", " ".join(tags))},
+        "facebook": {"text": join(*body, question, credit, f"{t['more']}: {post['url']}", " ".join(tags[:3]))},
         "pinterest": {"board": post["universe"], "title": shorten(pin_title, 100), "url": post["url"],
-                      "text": join(shorten(join(question, *pin_body), 480 - len(credit)), credit)},
+                      "text": join(fitted(480 - len(credit)), credit)},
     }
 
 
@@ -825,19 +868,24 @@ def preview_html(posts):
     for p in posts:
         if p["series"] != last:
             last = p["series"]
-            cards.append(f'<h2>Serie {last}: {esc(p["title"])} <small>{esc(p["universe"])} · {p["parts"]} Beiträge</small></h2>')
+            cards.append(f'<h2>Start: Bilder <small>{p["parts"]} Beiträge</small></h2>' if last == 0 else
+                         f'<h2>Serie {last}: {esc(p["title"])} <small>{esc(p["universe"])} · {p["parts"]} Beiträge</small></h2>')
         tabs = ""
-        for n, net in enumerate(("instagram", "facebook", "pinterest", "threads", "reddit")):
+        for n, net in enumerate(NETWORKS):
             d = p[net]
             if not d:
                 continue
+            out = p["published"].get(net)
+            mark = (f' <a class="out" href="{esc(out["url"])}">veröffentlicht {esc(out["date"])}</a>' if out
+                    else ' <span class="open">offen</span>' if p["published"] else "")
+            note = f'<p class="note">{esc(out.get("by") or "")}{" · " if out.get("by") and out.get("note") else ""}{esc(out.get("note") or "")}</p>' if out else ""
             extra = ('<div class="vote">' + "".join(f"<span>{esc(o)}</span>" for o in d["poll"]) + "</div>") if d.get("poll") else ""
-            extra += f'<dl><dt>Titel</dt><dd>{esc(d["title"])}</dd></dl>' if net == "reddit" else ""
+            extra += f'<dl><dt>Titel</dt><dd>{esc(d["title"])}</dd><dt>Flair</dt><dd>{esc(d["flair"])}</dd></dl>' if net == "reddit" else ""
             extra += f'<dl><dt>Board</dt><dd>{esc(d["board"])}</dd><dt>Titel</dt><dd>{esc(d["title"])}</dd><dt>Link</dt><dd>{esc(d["url"])}</dd></dl>' if net == "pinterest" else ""
-            tabs += (f'<details name="{p["type"]}{p["number"]}" {"open" if n == 0 else ""}><summary>{net.capitalize()} <small>{len(d["text"])} Zeichen</small></summary>'
-                     f'{extra}<pre>{esc(d["text"])}</pre></details>')
+            tabs += (f'<details name="{p["type"]}{p["number"]}" {"open" if n == 0 else ""}><summary>{net.capitalize()} <small>{len(d["text"])} Zeichen</small>{mark}</summary>'
+                     f'{note}{extra}<pre>{esc(d["text"])}</pre></details>')
         pictures = {}
-        for net in ("instagram", "pinterest", "facebook", "threads"):
+        for net in ("instagram", "pinterest", "facebook", "threads", "reddit"):
             if "picture" not in p[net]:
                 continue
             pictures.setdefault(p[net]["picture"], []).append(net.capitalize())
@@ -847,8 +895,9 @@ def preview_html(posts):
         kind = {"image": "Bild", "statistic": "Statistic", "poll": "Umfrage"}[p["type"]]
         part = "Umfrage der Serie" if p["type"] == "poll" else f"Teil {p['part']}/{p['parts']}"
         name = f"{kind} {p['number']}" if p["type"] == "poll" else f"{p['number']}. {kind}"
-        cards.append(f'<article><div class="pics">{shown}</div><div>'
-                     f'<h3>{name} <small>{p["date"]} · {part} · {p["lang"].upper()}</small></h3>{asked}{tabs}</div></article>')
+        state = (f'veröffentlicht {p["date"]} auf ' + ", ".join(n.capitalize() for n in NETWORKS if n in p["published"])) if p["published"] else f'geplant {p["date"]}'
+        cards.append(f'<article{" class=done" if p["published"] else ""}><div class="pics">{shown}</div><div>'
+                     f'<h3>{name} <small>{state} · {part} · {p["lang"].upper()}</small></h3>{asked}{tabs}</div></article>')
     return """<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FUTR Social Preview</title>
 <style>body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:1060px;padding:24px 16px;background:#f3f6fb;color:#0d2f63}h1{margin:0}h2{margin:44px 0 12px}small{font-weight:400;opacity:.7}
 article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:22px;background:#fff;border:1px solid #c7d3e6;border-radius:8px;padding:18px;margin:14px 0}
@@ -856,12 +905,29 @@ article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:22px;
 .vote{display:grid;gap:6px;margin:6px 0 10px}.vote span{border:1px solid #9db3d3;border-radius:20px;padding:5px 14px}
 .pics{display:flex;flex-wrap:wrap;gap:12px;align-content:start}.pics a{flex:1 1 40%;color:inherit;text-decoration:none}.pics a:nth-child(3){flex-basis:100%}img{width:100%;border-radius:4px;display:block}h3{margin:0 0 8px}summary{cursor:pointer;font-weight:600;padding:6px 0}details{border-top:1px solid #dde5f1}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:4px 0 12px}dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:4px 0}dt{opacity:.7}dd{margin:0;overflow-wrap:anywhere}
+article.done{border-color:#2e8b57;border-left-width:6px}.out{color:#1d6b40;font-weight:600;margin-left:8px}.open{color:#a4610a;margin-left:8px}.note{font-size:.85em;opacity:.75;margin:0 0 6px}
 @media(max-width:720px){article{grid-template-columns:minmax(0,1fr)}}</style>
-<h1>FUTR Social Preview</h1><p>Probelauf, nichts wurde veröffentlicht. """ + f"{sum(p['type'] != 'poll' for p in posts)} Beiträge und {sum(p['type'] == 'poll' for p in posts)} Umfragen.</p>" + "".join(cards) + "</html>"
+<h1>FUTR Social Preview</h1><p>Vorschau des Plans. Was veröffentlicht ist, steht in published.yaml und ist hier grün markiert. """ + f"{sum(p['type'] != 'poll' for p in posts)} Beiträge und {sum(p['type'] == 'poll' for p in posts)} Umfragen, {sum(bool(p['published']) for p in posts)} davon veröffentlicht.</p>" + "".join(cards) + "</html>"
+
+
+def post_key(p):
+    """Name of a post in questions.yaml and published.yaml: the artwork file name of a picture, else the id."""
+    return p["id"].rsplit("/", 1)[-1] if p["type"] == "image" else p["id"]
+
+
+def load_published():
+    """published.yaml as {key: {network: {date, url, by, note}}}, dates as ISO strings."""
+    data = (yaml.safe_load(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.exists() else None) or {}
+    for key, nets in data.items():
+        for net, entry in (nets or {}).items():
+            if net not in NETWORKS or not isinstance(entry, dict) or not entry.get("date") or not entry.get("url"):
+                sys.exit(f"{PUBLISHED.name}: {key}, {net}: needs a network of {', '.join(NETWORKS)} with date and url")
+            entry["date"] = str(entry["date"])
+    return {str(k): v or {} for k, v in data.items()}
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Preview of social media posts, nothing is sent.")
+    ap = argparse.ArgumentParser(description="Preview of social media posts. Sends nothing, see posting.py.")
     ap.add_argument("--count", type=int, default=20)
     ap.add_argument("--series", type=int, default=9, help="posts per series")
     ap.add_argument("--per-day", type=int, default=1)
@@ -880,8 +946,16 @@ def main():
     sheets = []
     questions = yaml.safe_load(QUESTIONS.read_text(encoding="utf-8"))
     numbers = {"poll": 0, "post": 0}
-    for n, p in enumerate(posts, 1):
-        p["date"] = (args.start + dt.timedelta(days=(n - 1) // args.per_day)).isoformat()
+    published = load_published()
+    planned = 0  # posts that still need a day
+    for p in posts:
+        p["key"] = post_key(p) if p["type"] != "poll" else str(p.get("id") or "")
+        p["published"] = published.get(p["key"], {})
+        if p["published"]:
+            p["date"] = min(e["date"] for e in p["published"].values())  # the first day it went out
+        else:
+            p["date"] = (args.start + dt.timedelta(days=planned // args.per_day)).isoformat()
+            planned += 1
         kind = "poll" if p["type"] == "poll" else "post"
         numbers[kind] += 1
         p["number"] = numbers[kind]  # polls are counted on their own
@@ -892,12 +966,12 @@ def main():
                 sheets.append((p, net, target))
                 p[net]["picture"] = f"images/{target.name}"
             continue
-        p["questions"] = questions.get(p["id"].rsplit("/", 1)[-1] if p["type"] == "image" else p["id"]) or []
+        p["questions"] = questions.get(p["key"]) or []
         p.update(compose(p, *p["questions"][:1]))
         if p["type"] == "image":
             target = pictures / f"{p['number']:03d}-image.jpg"
             save_artwork(p["file"], target)
-            for net in FORMATS:
+            for net in (*FORMATS, "reddit"):
                 p[net]["picture"] = f"images/{target.name}"
         else:
             done = {}  # networks with the same format share the picture
@@ -909,15 +983,26 @@ def main():
         p["threads"]["picture"] = p["instagram"]["picture"]
     render_statistics(sheets)
 
-    keys = ("number", "date", "series", "part", "parts", "type", "id", "universe", "kind", "title", "url", "day",
+    keys = ("number", "key", "date", "published", "series", "part", "parts", "type", "id", "universe", "kind", "title", "url", "day",
             "lang", "questions", "alt", "instagram", "facebook", "pinterest", "threads", "reddit")
     (OUT / "posts.json").write_text(json.dumps([{k: p[k] for k in keys} for p in posts], ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "index.html").write_text(preview_html(posts), encoding="utf-8")
     for problem in problems:
         print("warning:", problem, file=sys.stderr)
-    missing = sum(not p["questions"] for p in posts)
+    bare = [p["file"].name for p in posts if p["type"] == "image" and not str(p["image"].get("description") or "").strip()]
+    (OUT / "missing-descriptions.txt").unlink(missing_ok=True)
+    if bare:
+        (OUT / "missing-descriptions.txt").write_text("\n".join(bare) + "\n", encoding="utf-8")
+        print(f"warning: {len(bare)} planned pictures without a description, write them (descriptions.md), "
+              f"list in {OUT / 'missing-descriptions.txt'}", file=sys.stderr)
+    gone = sorted(set(published) - {p["key"] for p in posts})
+    if gone:
+        print(f"warning: {len(gone)} entries of {PUBLISHED.name} are not in this plan (later post, or renamed): {', '.join(gone)}", file=sys.stderr)
+    missing = sum(not p["questions"] and not p["published"] for p in posts)
     if missing:
         print(f"warning: {missing} posts without a question, add them to {QUESTIONS.name}", file=sys.stderr)
+    out = sum(bool(p["published"]) for p in posts)
+    print(f"{out} of them published, next open day {args.start}" if out else "nothing published yet")
     print(f"{numbers['post']} posts ({sum(p["type"] == "statistic" for p in posts)} statistics), {numbers['poll']} polls -> {OUT / 'index.html'}")
 
 

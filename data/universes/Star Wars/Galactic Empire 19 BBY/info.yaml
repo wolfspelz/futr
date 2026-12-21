@@ -1,6 +1,6 @@
 title: Galactic Empire 19 BBY
 created: 2026-12-15
-changed: 2026-12-18
+changed: 2026-12-21
 order: 0
 date: -19
 power: Galactic Republic and Empire
@@ -8,6 +8,12 @@ tags: [index, new, featured]
 images:
   - src: /universes/star-wars/artwork/kessel-run-complete-11-9-parsecs.jpg
     text: "Kessel Run complete in 11.9 parsecs"
+    description: |
+      The Millennium Falcon breaks out of the Akkadese Maelstrom at the end of the Kessel Run, the hyperspace route on which smugglers carry cargo from the mines of Kessel for the Pyke Syndicate. In Solo: A Star Wars Story it carries stolen unrefined coaxium, which explodes if it gets too hot, and has to reach the refinery on Savareen in time.
+
+      The usual route through the Maelstrom is 20 parsecs long. A parsec is a distance, so the record lies in the shortcut: Han Solo flies the Falcon straight through the most dangerous part, along the gravity well of the Maw, and cuts the run to about twelve parsecs.
+
+      The run breaks a long-held record and makes the Falcon a legend among smugglers.
     link: /universes/star-wars/artwork/kessel-run-complete-11-9-parsecs.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0

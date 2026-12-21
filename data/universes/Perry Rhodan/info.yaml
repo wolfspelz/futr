@@ -1,6 +1,6 @@
 title: Perry Rhodan
 created: 2026-02-04
-changed: 2026-12-19
+changed: 2026-12-22
 tags: [featured, index, new]
 order: 500
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Warships, Government, Civilization Age, Techlevel, Domain, Reach]
@@ -36,6 +36,10 @@ images:
     prompt: ""
   - src: /universes/perry-rhodan/artwork/kugelraumer-k-224-33.jpg
     text: "Kugelraumer K-224-33 in einem Nebel"
+    description: |
+      Ein Kugelraumer der Solaren Flotte. Um den Äquator läuft der Ringwulst: Unter seiner Hülle liegen Teile der Unterlichttriebwerke, seine Öffnungen sind die Auslässe der Impulstriebwerke.
+
+      Die Terraner haben die Kugelform mit der Technik der Arkoniden übernommen, ihre ersten Kugelraumer sind Nachbauten arkonidischer Modelle. Die Bauform selbst geht auf die Lemurer zurück. Anfang 2044 zählt die Solare Flotte etwa 4.000 Einheiten.
     link: /universes/perry-rhodan/artwork/kugelraumer-k-224-33.jpg
     author: Heiner Wolf (generated with Codex gpt-6.3-astra)
     license: CC BY-SA 4.0
@@ -50,6 +54,10 @@ images:
     prompt: ""
   - src: /universes/perry-rhodan/artwork/solares-imperium-2040-iconic-05-wanderer-die-kunstwelt.webp
     text: "Wanderer, die Kunstwelt der Superintelligenz ES (1975)"
+    description: |
+      Wanderer ist die Kunstwelt der Superintelligenz ES: eine runde Scheibe von 8.000 Kilometern Durchmesser und etwa 600 Kilometern Dicke, wie ein Planet, der am Äquator durchgeschnitten ist. Ein Energiefeld wölbt sich über Meeren, Wäldern und bis zu sieben Kilometer hohen Bergen, in seinem Zenit schwebt eine Kunstsonne.
+
+      Ohne eigene Sonne zieht Wanderer auf einer elliptischen Bahn von etwa 7.600 Lichtjahren durch die Milchstraße, ein Brennpunkt ist das Solsystem. Finden kann ihn nur, wen ES lässt. Perry Rhodan gelangt nach dem Galaktischen Rätsel hierher. In der Maschinenstadt Ambur-Karbush steht das Physiotron, das ihm die relative Unsterblichkeit gibt.
     link: /universes/perry-rhodan/artwork/solares-imperium-2040-iconic-05-wanderer-die-kunstwelt.webp
     author: Heiner Wolf (generated with Codex gpt-6.3-astra)
     license: CC BY-SA 4.0

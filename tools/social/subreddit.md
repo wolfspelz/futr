@@ -35,9 +35,12 @@ Approved 2026-12-20.
 2. Sources: A book, an episode, a wiki page or your own calculation. A guess is fine, just call it a guess.
 3. Argue about numbers, not about people: No insults, no gatekeeping. 
 4. Stay inside a universe: This is not a competition between universes.
-5. No pictures: Only facts and arguments.
-6. No ads: Links only as source for facts.
-7. Mark spoilers.
+5. No ads: Links only as source for facts.
+6. Mark spoilers.
+
+Until 2026-12-22 there was a rule "No pictures: Only facts and arguments." It was taken out, here and on Reddit,
+when we started to post our pictures there. On Reddit the six points are the text of rule 3 "Facts and Sources",
+after "Respect others and be civil" and "No spam".
 
 ## Flairs
 
@@ -47,14 +50,15 @@ Approved 2026-12-20.
 - `Metric`: something we should count or rate, but do not yet.
 - `Civilization`: what is missing?
 - `Meta`: about FUTR and this subreddit
+- `Picture`: a scene from a universe (added 2026-12-22)
 
 One flair per universe would be easier to filter, but a post has only one flair. The universe is in the title instead.
 
 ## Settings
 
 - Public, everybody may post and comment
-- Text posts, links and polls allowed, image and video posts off
-- Flair required
+- Text posts, links, images, videos, AMAs, polls and reposts allowed, galleries off (images switched on 2026-12-22)
+- Flair is not required by Reddit (read 2026-12-22), our own posts always have one
 
 ## Pinned welcome post
 

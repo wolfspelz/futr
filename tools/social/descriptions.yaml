@@ -1,0 +1,18 @@
+# The description of a picture in a social media post, where the automatic choice of social.py (describe) is wrong.
+# Key: file name of the artwork. Value: the text to use, or empty for no description.
+# The pictures below got a paragraph that only shares a word with the caption and is about something else.
+
+a-steam-train-leaves-a-british-station.jpg:
+an-elevated-train-connects-residential-terraces-on-the-edge-of-an-old-mine-in-g-kamazad.jpg:
+federation-voyager-passes-icy-planetary-rings.jpg:
+galactic-empire-19-bby-iconic-04-venator-fleet-over-coruscant.webp:
+galactic-empire-19-bby-iconic-08-emperors-shuttle-arrival.webp:
+galactic-empire-19-bby-typical-01-coruscant-skylanes.webp:
+galactic-empire-19-bby-typical-06-tipoca-city-corridor.webp:
+grosses-imperium-2040-industry-06-springerwalze-beim-entladen.webp:
+haven-modern.jpg:
+inside-the-byzantine-hagia-sophia-around-ad-1000.jpg:
+neanderthals-by-a-fire-in-a-rock-shelter.jpg:
+rice-planting-in-southern-song-china.jpg:
+solares-imperium-2040-industry-05-orbitaldock-ueber-terra-stil-c.webp:
+the-mir-core-module-above-earth-1986.jpg:

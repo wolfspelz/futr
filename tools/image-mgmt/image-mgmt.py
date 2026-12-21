@@ -12,11 +12,19 @@ Usage (run from the repo root):
 
     python tools/image-mgmt/image-mgmt.py inventory [--policy remove|keep|ask|all] [--universe NAME]
     python tools/image-mgmt/image-mgmt.py source --host HOST --policy keep|remove|ask [--reason TEXT]
-    python tools/image-mgmt/image-mgmt.py add --entity PATH --file FILE --text CAPTION --prompt TEXT
+    python tools/image-mgmt/image-mgmt.py add --entity PATH --file FILE --text CAPTION
+                                      (--description TEXT | --description-file FILE) --prompt TEXT
                                       [--index N] [--slug NAME] [--tags "[main]"]
+    python tools/image-mgmt/image-mgmt.py describe --src NAME (--description TEXT | --description-file FILE)
     python tools/image-mgmt/image-mgmt.py remove --entity PATH --index N [--everywhere]
 
+  describe  sets or replaces the description of an own image that is already there, in every info.yaml
+            and unused.yaml that has it. --src is the file name of the artwork or its whole src.
+
   --entity  folder of a universe, power or civilization (the one with info.yaml)
+  --description  what the picture shows, more than the caption: the scene, the place, who and what is in it.
+            Written when the picture is made. Several paragraphs are fine, a blank line separates them.
+            Stored as a YAML block (description: |) in the image block.
   --index   1-based position of the image in that entity's images list (see inventory);
             for add the position of the new image, default: after the last one
 
@@ -273,11 +281,18 @@ def yaml_quote(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def render_block(indent, src, text, tags, prompt):
+def description_lines(pad, description):
+    """The description as a YAML literal block: line breaks and paragraphs stay."""
+    body = [ln.rstrip() for ln in str(description).replace("\r\n", "\n").strip().split("\n")]
+    return [f"{pad}description: |"] + [(f"{pad}  {ln.lstrip()}" if ln else "") for ln in body]
+
+
+def render_block(indent, src, text, tags, prompt, description):
     pad = indent + "  "
     lines = [
         f"{indent}- src: {src}",
         f"{pad}text: {yaml_quote(text)}",
+        *description_lines(pad, description),
         f"{pad}link: {src}",
         f"{pad}author: {AUTHOR}",
         f"{pad}license: {LICENSE}",
@@ -464,9 +479,69 @@ def cmd_remove(args):
         print(f"deleted: data{removed}")
 
 
+def read_description(args, caption):
+    description = args.description or ""
+    if args.description_file:
+        description = Path(args.description_file).read_text(encoding="utf-8-sig")
+    if not description.strip():
+        die("the description is empty: every picture gets a caption and a description of the scene")
+    if " ".join(description.split()) == " ".join(caption.split()):
+        die("the description repeats the caption: describe the scene in more than the caption says")
+    return description
+
+
+def set_description(block, description):
+    """An image block with the description set: replaces the one it has, else puts it after the caption."""
+    lines = block.rstrip("\n").split("\n")
+    first = lines[0]
+    pad = " " * (len(first) - len(first.lstrip(" ")) + 2)
+    key = next((i for i, ln in enumerate(lines) if re.match(rf"^{pad}description:", ln)), None)
+    if key is not None:
+        end = key + 1
+        while end < len(lines) and (not lines[end].strip() or len(lines[end]) - len(lines[end].lstrip(" ")) > len(pad)):
+            end += 1
+        while end > key + 1 and not lines[end - 1].strip():
+            end -= 1
+        del lines[key:end]
+    else:
+        key = next((i + 1 for i, ln in enumerate(lines) if re.match(r"^\s*(?:- )?text:", ln)), 1)
+    lines[key:key] = description_lines(pad, description)
+    return "\n".join(lines) + "\n"
+
+
+def cmd_describe(args):
+    """Set the description of an own image in every file of its universe that has it."""
+    name = args.src.replace("\\", "/").split("/")[-1]
+    done = 0
+    for folder in sorted(p for p in UNIVERSES.iterdir() if p.is_dir()):
+        files = [f for f in folder.rglob("info.yaml")] + [f for f in [folder / "_artwork" / "unused.yaml"] if f.exists()]
+        for f in sorted(files):
+            text = read_text(f)
+            if name not in text:
+                continue
+            blocks, _indent = image_blocks(text)
+            changed = False
+            for s, e in reversed(blocks):
+                block = text[s:e]
+                src = block_field(block, "src")
+                if not is_artwork(src) or src.split("/")[-1] != name:
+                    continue
+                new = set_description(block, read_description(args, block_field(block, "text")))
+                if new != block:
+                    text, changed = text[:s] + new + text[e:], True
+                done += 1
+            if changed:
+                write_text(f, bump_changed(text) if f.name == "info.yaml" else text)
+                print(f"updated: {f.relative_to(ROOT).as_posix()}")
+    if not done:
+        die(f"no own image {name} in any info.yaml or unused.yaml")
+    print(f"description set in {done} image block(s)")
+
+
 def cmd_add(args):
     """Store a file as artwork of the universe and insert its image block into the entity."""
     info, universe = resolve_entity(args.entity)
+    description = read_description(args, args.text)
     text = read_text(info)
     blocks, indent = image_blocks(text)
     index = args.index if args.index is not None else len(blocks) + 1
@@ -509,7 +584,7 @@ def cmd_add(args):
                 dest, "WEBP", quality=WEBP_QUALITY, alpha_quality=100, method=6)
     src = artwork_url(universe) + dest.name
 
-    text = text[:pos] + render_block(indent, src, args.text, args.tags or "", args.prompt) + text[pos:]
+    text = text[:pos] + render_block(indent, src, args.text, args.tags or "", args.prompt, description) + text[pos:]
     write_text(info, bump_changed(text))
 
     print(f"artwork: {dest.relative_to(ROOT).as_posix()}")
@@ -542,10 +617,20 @@ def main():
     p.add_argument("--index", type=int, help="position of the new image, 1 = first (default: after the last one)")
     p.add_argument("--file", required=True)
     p.add_argument("--text", required=True, help="caption")
+    d = p.add_mutually_exclusive_group(required=True)
+    d.add_argument("--description", help="what the picture shows, more than the caption; paragraphs separated by a blank line")
+    d.add_argument("--description-file", help="text file (UTF-8) with the description")
     p.add_argument("--prompt", required=True, help="final prompt, stored in the yaml")
     p.add_argument("--slug", help="file name without extension (default: from caption)")
     p.add_argument("--tags", help="tags for the block, e.g. '[main]'")
     p.set_defaults(fn=cmd_add)
+
+    p = sub.add_parser("describe", help="set or replace the description of an own image, wherever it is used")
+    p.add_argument("--src", required=True, help="file name of the artwork, or its src")
+    d = p.add_mutually_exclusive_group(required=True)
+    d.add_argument("--description", help="what the picture shows, more than the caption; paragraphs separated by a blank line")
+    d.add_argument("--description-file", help="text file (UTF-8) with the description")
+    p.set_defaults(fn=cmd_describe)
 
     p = sub.add_parser("remove", help="drop an image block")
     p.add_argument("--entity", required=True)

@@ -1,0 +1,25 @@
+# Order of the social media posts, read by social.py (plan).
+
+# Pictures that open the plan, one post each, before the first series (file name of the artwork).
+first:
+  - grosses-imperium-2040-iconic-03-tor-der-zoltral.webp
+  - grosses-imperium-2040-iconic-06-alarmstart-der-veastark.webp
+  - manticore-1903-landing.jpg
+  - starfury-fighters-in-earth-orbit.jpg
+  - climate-controlled-stalls-and-autonomous-delivery-pods-serve-the-market-on-golus-iii.jpg
+  - andorian-ice-city-beneath-the-glacier.jpg
+  - galactic-empire-19-bby-typical-02-coruscant-underworld-market.webp
+
+# Universes whose posts come after the posts of all other universes.
+last:
+  - Star Wars
+  - "Warhammer 40,000"
+
+# Pictures of these universes that stay in the normal order, each as a post of its own (file name of the artwork).
+keep:
+  - kessel-run-complete-11-9-parsecs.jpg
+
+# Pictures that are not posted (file name of the artwork). The series takes its next picture instead.
+skip:
+  # the Warshawski sails are solid discs, in the lore they are invisible (data/tasks.md)
+  - manticore-1903-junction-transit.jpg

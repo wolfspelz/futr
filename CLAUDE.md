@@ -45,6 +45,11 @@ The data also holds civilizations from real-world history (universe Reality). Th
 - The takedown contact lives on `/Imprint` (`src/futr/Pages/Imprint.cshtml`).
 - Images are not replaced. Copyrighted images are removed from the proxy or from hotlinking, own images are added to `data/universes/<universe>/_artwork/` (served at `/universes/<universe-slug>/artwork/`) and moved with the Image Sorter; tool `tools/image-mgmt/image-mgmt.py` (`inventory`, `source`, `add`, `remove`), host policies (`keep`, `remove`, `ask`) in `data/image-sources.yaml`; all own images of a universe live in `data/universes/<universe>/_artwork/`; their metadata is in the info.yaml of the universe, power or civilization that uses them, or in `data/universes/<universe>/_artwork/unused.yaml` if none does (Image Sorter and image-mgmt keep it). `data/proxy/` holds only copies of external URLs.
 
+## Open Tasks
+
+- Open tasks for the content are in `data/tasks.md`: pictures that differ from the lore and have to be corrected, pictures that have to be made new. A human does them.
+- When you find such a point (while researching, describing or checking a picture or an entry), add it there instead of only reporting it. Remove an entry when it is done.
+
 ## Tools
 
 Do not ask for these commands in this folder: ls, grep, find, tree
