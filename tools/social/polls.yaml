@@ -9,16 +9,16 @@
 
 - page: Perry Rhodan/Großes Imperium 2040
   metric: Domain
-  question: "The Great Empire governs 150,000 star systems. How big is its domain?"
-  intro: "What we have to work with: about 150,000 star systems with 50,000 inhabited worlds in 2040. The Empire controls mostly the north and about half of the west of the Milky Way. Its core is the globular cluster M13, Thantur-Lok."
-  note: "Domain counts what the Empire governs, not where its ships fly."
-  ask: "What counts more for you, the number of systems or the area?"
+  question: "Das Große Imperium regiert 150.000 Sonnensysteme. Wie groß ist sein Herrschaftsgebiet?"
+  intro: "Was wir haben: 2040 sind es rund 150.000 Sonnensysteme mit 50.000 bewohnten Welten. Das Imperium beherrscht vor allem den Norden und etwa die Hälfte des Westens der Milchstraße. Sein Kern ist der Kugelsternhaufen M13, Thantur-Lok."
+  note: "Domain zählt, was das Imperium regiert, und nicht, wo seine Schiffe fliegen."
+  ask: "Was zählt für dich mehr, die Zahl der Systeme oder die Fläche?"
   options:
-    - { value: 11, label: "11 Interstellar Dominion", only: five, reason: "hundreds of systems, a region of a few thousand light-years." }
-    - { value: 12, label: "12 Interstellar Empire", reason: "thousands of systems. Fits if you only count the core territory around the globular cluster M13." }
-    - { value: 13, label: "13 Galactic Power", reason: "tens to hundreds of thousands of systems. Fits the 150,000 systems." }
-    - { value: 14, label: "14 Galactic Sector", reason: "a substantial part of a galaxy. Fits the area the Empire covers, even if it does not reach millions of systems." }
-    - { value: 15, label: "15 Galactic", reason: "the whole galaxy or most of it. Fits if you see Arkon as the power that decides everywhere." }
+    - { value: 11, label: "11 Interstellar Dominion", only: five, reason: "Hunderte Systeme, ein Gebiet von einigen Tausend Lichtjahren." }
+    - { value: 12, label: "12 Interstellar Empire", reason: "Tausende Systeme. Passt, wenn du nur das Kerngebiet um den Kugelsternhaufen M13 zählst." }
+    - { value: 13, label: "13 Galactic Power", reason: "Zehntausende bis Hunderttausende Systeme. Passt zu den 150.000 Systemen." }
+    - { value: 14, label: "14 Galactic Sector", reason: "ein beträchtlicher Teil einer Galaxis. Passt zu der Fläche, die das Imperium abdeckt, auch wenn es nicht auf Millionen Systeme kommt." }
+    - { value: 15, label: "15 Galactic", reason: "die ganze Galaxis oder der größte Teil davon. Passt, wenn für dich Arkon die Macht ist, die überall entscheidet." }
 
 - page: Star Wars/Galactic Empire 19 BBY
   metric: Planets
@@ -47,16 +47,16 @@
 
 - page: Perry Rhodan/Großes Imperium 2040
   metric: Techlevel
-  question: "The Arkonides know the matter transmitter, but in 2040 it is banned. Which Techlevel does the Great Empire get?"
-  intro: "What we have to work with: the Arkonides fly with the transition drive, the jump through hyperspace, and use structural fields, impulse weapons and energy screens. The matter transmitter is of Lemurian origin. Nardonn XX banned it because of the Ferm disease, and Atlan lifts the ban only in 2043."
-  note: "Techlevel counts how hard a technology is, not how big or powerful the Empire is."
-  ask: "Does a banned technology count?"
+  question: "Die Arkoniden kennen den Materietransmitter, aber 2040 ist er verboten. Welchen Techlevel bekommt das Große Imperium?"
+  intro: "Was wir haben: Die Arkoniden fliegen mit dem Transitionstriebwerk, dem Sprung durch den Hyperraum, und nutzen Strukturfelder, Impulswaffen und Energieschirme. Der Materietransmitter ist lemurischer Herkunft. Nardonn XX. hat ihn wegen der Ferm-Krankheit verboten, und Atlan hebt das Verbot erst 2043 auf."
+  note: "Techlevel zählt, wie schwierig eine Technik ist, und nicht, wie groß oder mächtig das Imperium ist."
+  ask: "Zählt eine verbotene Technik?"
   options:
-    - { value: 7, label: "7 Fusion", reason: "the level of the Robot Regent alone, a giant positronic brain." }
-    - { value: 8, label: "8 Nanotech", reason: "one step down. Fits if you only count what the Arkonides of 2040 still develop themselves." }
-    - { value: 9, label: "9 FTL", reason: "transition drive, structural fields, impulse weapons and energy screens are in general use." }
-    - { value: 10, label: "10 Matter Mastery", reason: "the transmitter takes matter apart and puts it back together. Fits if knowing it is enough." }
-    - { value: 11, label: "11 Exotic Matter", only: five, reason: "creating and engineering exotic matter." }
+    - { value: 7, label: "7 Fusion", reason: "die Stufe des Robotregenten allein, eines riesigen Positronengehirns." }
+    - { value: 8, label: "8 Nanotech", reason: "eine Stufe tiefer. Passt, wenn du nur zählst, was die Arkoniden von 2040 noch selbst entwickeln." }
+    - { value: 9, label: "9 FTL", reason: "Transitionstriebwerk, Strukturfelder, Impulswaffen und Energieschirme sind allgemein im Gebrauch." }
+    - { value: 10, label: "10 Matter Mastery", reason: "der Transmitter zerlegt Materie und setzt sie wieder zusammen. Passt, wenn es reicht, ihn zu kennen." }
+    - { value: 11, label: "11 Exotic Matter", only: five, reason: "exotische Materie erzeugen und gezielt nutzen." }
 
 - page: Star Wars/Galactic Empire 19 BBY
   metric: Warships

@@ -1,5 +1,5 @@
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2026-12-22
 value: 1.5
 confidence: canon
 tags: [index]
@@ -10,7 +10,8 @@ references:
   - link: https://www.perrypedia.de/wiki/Robotregent
     text: "Perrypedia - Robotregent"
 editors: [wolfspelz]
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Fallback: the Largest Warship, the 1,500 m Universum class.
+  Rückfall auf das größte Kriegsschiff, die UNIVERSUM-Klasse mit 1500 m Durchmesser.
 
-  The Robotregent on Arkon III covers about 10,000 km², but it is a flat complex a few kilometers high, a built surface rather than a compact 3D object, so it does not count.
+  Der Robotregent auf Arkon III bedeckt rund 10.000 km². Er ist aber eine flache Anlage von wenigen Kilometern Höhe, eine bebaute Fläche und kein kompaktes dreidimensionales Objekt, deshalb zählt er nicht.

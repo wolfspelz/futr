@@ -39,6 +39,7 @@ Rules
 - Only own artwork is used (license CC BY-SA, author Heiner Wolf). Images of others never are.
 - Texts are taken in the language they have on the site. Nothing is translated or rewritten, only
   shortened at the end of a sentence. Labels and questions follow the language of the text (en, de).
+  A universe with `language` in its info.yaml has all its posts in that language.
 
 Needs Pillow, PyYAML and Chrome or Edge (renders the datapoint tiles).
 """
@@ -339,7 +340,7 @@ def collect():
                 continue
             name = f.parent.name
             page_id = name if kind == "Universe" else f"{folder.name} {name}"
-            base = {"universe": str(universe.get("title") or folder.name), "kind": kind, "title": str(data.get("title") or name),
+            base = {"universe": str(universe.get("title") or folder.name), "kind": kind, "title": str(data.get("title") or name), "language": universe.get("language"),
                     "url": f"{SITE}/{kind}/{quote(page_id)}", "about": explanation(data.get("readme"), 320)}
             images, stats, texts = [], [], []
             for image in data.get("images") or []:
@@ -526,7 +527,7 @@ def load_polls():
             sys.exit(f"error: {where}: two to four options, lowest first")
         if not needed <= set(values):
             sys.exit(f"error: {where}: options are missing {sorted(needed - set(values))}")
-        lang = language(" ".join(paragraphs(dp.get("readme"))))
+        lang = info.get("language") or language(" ".join(paragraphs(dp.get("readme"))))
         if {language(poll["question"]), language(" ".join(o["reason"] for o in poll["options"]))} != {lang}:
             sys.exit(f"error: {where}: question and options must be in the language of the datapoint ({lang})")
         if len(five) > 6 or [o["value"] for o in five] != sorted({o["value"] for o in five}):
@@ -536,7 +537,7 @@ def load_polls():
         polls.append({**poll, "five": five, "type": "poll", "id": f"{universe} {name}/{poll['metric']}: poll", "universe": str(info.get("title") or universe),
                       "kind": "Civilization", "title": str(load(civ / "info.yaml").get("title") or name), "day": str(dp.get("created") or ""),
                       "url": f"{SITE}/Civilization/{quote(f'{universe} {name}')}", "dp": dp, "metric": metric,
-                      "calendar": info.get("calendar") or {}, "questions": [poll["question"]]})
+                      "calendar": info.get("calendar") or {}, "language": info.get("language"), "questions": [poll["question"]]})
     return polls
 
 
@@ -562,7 +563,7 @@ def compose_poll(post):
     """Format of the polls refined for r/FUTRspace (first-posts.md): title with the universe, what we have to work with,
     the options with their reasons, what counts and "Vote and explain in the comments."
     No link to the civilization and no sources, both would show which value is ours."""
-    lang = language(post["question"])
+    lang = post.get("language") or language(post["question"])
     t = LABELS[lang]
     title = f"{post['universe']}: {post['question']}"
     intro, note = post.get("intro", ""), post.get("note", "")
@@ -610,7 +611,7 @@ def compose(post, question=""):
 
     if post["type"] == "image":
         image = post["image"]
-        lang = language(image["text"])
+        lang = post.get("language") or language(image["text"])
         t = LABELS[lang]
         head, middle = image["text"].strip(), [post.get("about_image", "")]
         credit = f"{t['image']}: {image['author']}, {image['license']}"
@@ -620,7 +621,7 @@ def compose(post, question=""):
     else:
         points = post["points"]
         about = language(post["about"])  # decides if both languages are equally frequent
-        lang = max((about, "de" if about == "en" else "en"), key=[p["lang"] for p in points].count)
+        lang = post.get("language") or max((about, "de" if about == "en" else "en"), key=[p["lang"] for p in points].count)
         t = LABELS[lang]
         head = f"{de_title}\n{t['theme']}: {post['theme'][lang]}"
         short, long, sources = [], [], []
@@ -1001,6 +1002,9 @@ def main():
     missing = sum(not p["questions"] and not p["published"] for p in posts)
     if missing:
         print(f"warning: {missing} posts without a question, add them to {QUESTIONS.name}", file=sys.stderr)
+    wrong = [p["key"] for p in posts if not p["published"] and p["questions"] and language(p["questions"][0]) != p["lang"]]
+    if wrong:
+        print(f"warning: {len(wrong)} questions are not in the language of their post: {', '.join(wrong)}", file=sys.stderr)
     out = sum(bool(p["published"]) for p in posts)
     print(f"{out} of them published, next open day {args.start}" if out else "nothing published yet")
     print(f"{numbers['post']} posts ({sum(p["type"] == "statistic" for p in posts)} statistics), {numbers['poll']} polls -> {OUT / 'index.html'}")

@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 1
 confidence: informedGuess
 tags: [index]
@@ -7,5 +7,6 @@ order: 0
 references:
   - link: https://www.perrypedia.de/wiki/Solares_Imperium
     text: "Perrypedia - Solares Imperium"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  The Solar Empire is the state of the Terrans. In 2040 it consists of Earth, Mars, Venus and a few moons, plus young colonies. The colonists are humans. No alien people is a member.
+  Das Solare Imperium ist der Staat der Terraner. 2040 besteht es aus Erde, Mars, Venus und einigen Monden, dazu kommen junge Kolonien. Die Kolonisten sind Menschen. Kein fremdes Volk ist Mitglied.

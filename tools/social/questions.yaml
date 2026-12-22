@@ -13,7 +13,7 @@ kugelraumer-k-224-33.jpg:
 grosses-imperium-2040-typical-02-blick-in-den-kelch.webp:
   - "Draußen zerfällt das Imperium, hier plätschert der Wasserfall. Würdest du aufstehen?"
 "Perry Rhodan Großes Imperium 2040/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
-  - "One sphere of 1,500 m or a hundred small cruisers: what would you send against the Druuf?"
+  - "Eine Kugel von 1500 m oder hundert kleine Kreuzer: Was würdest du gegen die Druuf schicken?"
 grosses-imperium-2040-typical-03-raumhafen-arkon-2.webp:
   - "Die Arkoniden spielen, die Naats machen die Arbeit. Wem gehört das Imperium eigentlich?"
 
@@ -49,7 +49,7 @@ iom-high-society.jpg:
 
 # Perry Rhodan, Großes Imperium 2040
 "Perry Rhodan Großes Imperium 2040/Technology: Techlevel, Kardashev, FTL Method, Tech Summary":
-  - "The Great Empire has 100,000 industrial planets and moons. We counted only 10,000 of them as fully developed. Too strict?"
+  - "Das Große Imperium hat 100.000 Industrieplaneten und -monde. Wir haben nur 10.000 davon als voll ausgebaut gezählt. Zu streng?"
 grosses-imperium-2040-typical-05-naatral.webp:
   - "Wer hält 2040 das Große Imperium am Laufen: der Robotregent oder die Naats?"
 grosses-imperium-2040-typical-06-bruecke-robotschiff-naat.webp:
@@ -59,7 +59,7 @@ grosses-imperium-2040-typical-06-bruecke-robotschiff-naat.webp:
 grosses-imperium-2040-typical-11-rekruten-fuer-arkon.webp:
   - "Die Zaliter stammen von Arkoniden ab, deshalb zählen wir sie nicht als eigenes Volk. Siehst du das auch so?"
 "Perry Rhodan Großes Imperium 2040/State: Government, Domain, Reach, Species in Domain":
-  - "Our guess ranges from 100 to 4,000 species in the Great Empire. What number would you put there, and why?"
+  - "Wir schätzen zwischen 100 und 4000 Völker im Großen Imperium. Welche Zahl würdest du nehmen, und warum?"
 grosses-imperium-2040-typical-10-anprobe-beim-robotschneider.webp:
   - "So ein Kragen, so eine Schleppe: großer Auftritt am Hof oder ganz normaler Dienstag auf Arkon I?"
 
@@ -146,3 +146,35 @@ andorian-ice-city-beneath-the-glacier.jpg:
   - "We count 8 billion people on 14 worlds in the Andorian Empire of 2161. How many of them live under the ice of Andoria?"
 galactic-empire-19-bby-typical-02-coruscant-underworld-market.webp:
   - "About 3 trillion people live on Coruscant. How many of them ever see the sun?"
+
+# Babylon 5, Earth Alliance 2245
+orbital-shipyard.jpg:
+  - "We count capital ships only and leave out the Starfuries. Should the fighters count as warships?"
+
+# Perry Rhodan, Solares Imperium 2040
+solares-imperium-2040-iconic-03-energiekuppel-in-der-gobi-1971.webp:
+  - "Wir lassen das Solare Imperium 1990 anfangen. Oder schon 1971 mit der Dritten Macht in der Gobi?"
+"Perry Rhodan Solares Imperium 2040/Profile: Population, Techlevel, Domain, Government":
+  - "Rhodan wird alle sechs Jahre gewählt und ist seit 1990 im Amt. Parlamentarische Demokratie, passt das?"
+solares-imperium-2040-typical-07-junge-kolonie-plophos.webp:
+  - "Wir zählen Plophos seit 2028 als Kolonie. Gibt es ein genaueres Jahr für die Landung?"
+kugelraumer-gefecht-in-orbit.jpg:
+  - "Wir zählen jedes Schiff gleich, vom 100-Meter-Kreuzer bis zum Superschlachtschiff. Sollten wir nach Größe trennen?"
+"Perry Rhodan Solares Imperium 2040/Size: Population, Planets, Star Systems, Species in Domain":
+  - "Vier Systeme: Sol, Siga, Ertrus und Plophos. Haben wir für 2040 eins vergessen?"
+solares-imperium-2040-iconic-02-atlans-erwachen-tiefseekuppel.webp:
+  - "Wir zählen den ersten Kontakt ab 1971, mit Crest und Thora auf dem Mond. Oder zählt Atlan, der seit 8000 v. Chr. hier ist?"
+solares-imperium-2040-iconic-05-wanderer-die-kunstwelt.webp:
+  - "Eine Scheibe von 8.000 Kilometern, gebaut von einer Superintelligenz. Welchen Techlevel würdest du ES geben?"
+"Perry Rhodan Solares Imperium 2040/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "Unser größtes Kriegsbauwerk ist die Venusfestung mit 7 km. Gibt es ein größeres, das uns fehlt? Oder sollten wir die Venusfestung weglassen und die TITAN zählen?"
+
+# Honorverse, Manticore 1903 PD
+honor-beneath-manticoran-warships.jpg:
+  - "We count three peoples in the Star Kingdom: humans, treecats and Medusans. Do the Medusans belong, if Medusa is only a protectorate?"
+manticore-1903-shipyard-assembly.jpg:
+  - "We count 1,621 warships for 1903 PD. How many more does the Star Kingdom build in a year?"
+"Honorverse Manticore 1903 PD/Profile: Population, Techlevel, Domain, Government":
+  - "We put Manticore at Domain 10, Multi-System, with just two systems: home and Basilisk. Fair?"
+hammerhead-broadside.jpg:
+  - "We count 151 years of peace before Haven, since the San Martin War of 1752 PD. Does a war that brief break the peace?"

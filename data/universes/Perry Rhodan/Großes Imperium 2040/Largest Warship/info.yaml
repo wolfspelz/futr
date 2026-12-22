@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 1500
 confidence: canon
 tags: [index]
@@ -7,5 +7,6 @@ order: 0
 references:
   - link: https://www.perrypedia.de/wiki/UNIVERSUM-Klasse_(Arkon)
     text: "Perrypedia - UNIVERSUM-Klasse (Arkon)"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  UNIVERSUM class Superschlachtschiff, a sphere of 1,500 m diameter, built by the Robotregent. They are the first battleships of this size. The first unit is finished in 1984.
+  Superschlachtschiff der UNIVERSUM-Klasse, eine Kugel von 1500 m Durchmesser, gebaut vom Robotregenten. Es sind die ersten Schlachtschiffe dieser Größe. Die erste Einheit wird 1984 fertig.

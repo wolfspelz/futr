@@ -1,5 +1,5 @@
 created: 2026-02-09
-changed: 2026-02-09
+changed: 2026-12-22
 tags: [index]
 value: 10
 confidence: informedGuess
@@ -11,8 +11,8 @@ references:
     text: "Perrypedia - Transformkanone"
   - link: https://www.perrypedia.de/wiki/Transmitter
     text: "Perrypedia - Transmitter"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  TL 10 Matter Mastery. Transmitter technology (matter teleportation), Transformkanone.
-  Hardest tech: transmitter-based matter teleportation and the Transformkanone
-  (transformation cannon, a matter conversion weapon). Bio-positronic hybrid AI.
-  Hundertsonnenwelt megastructure is impressive in scale but uses fusion-level tech (TL 7).
+  TL 10 Matter Mastery. Die schwierigste Technik sind der Transmitter, also die Teleportation von Materie, und die Transformkanone, eine Waffe, die Materie umwandelt. Dazu kommt die biopositronische KI aus Plasma und Positronik.
+
+  Die Hundertsonnenwelt ist als Megastruktur eindrucksvoll groß, kommt aber mit Fusionstechnik aus (TL 7).

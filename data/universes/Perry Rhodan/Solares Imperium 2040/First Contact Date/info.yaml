@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 1971
 confidence: canon
 tags: [index]
@@ -7,7 +7,8 @@ order: 0
 references:
   - link: https://www.perrypedia.de/wiki/1971
     text: "Perrypedia - 1971"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  On 28 June 1971 Perry Rhodan and Reginald Bull meet the Arkonides Crest and Thora at their stranded research ship on the Moon.
+  Am 28. Juni 1971 treffen Perry Rhodan und Reginald Bull an dem gestrandeten Forschungskreuzer auf dem Mond die Arkoniden Crest und Thora.
 
-  Arkonides have been on Earth long before (Atlan, Atlantis), but the Terrans do not know this at the time.
+  Arkoniden sind schon lange vorher auf der Erde gewesen (Atlan, Atlantis), aber das wissen die Terraner zu dieser Zeit nicht.

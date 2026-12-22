@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 1961
 max: 1971
 confidence: informedGuess
@@ -10,7 +10,8 @@ references:
     text: "Perrypedia - 1971"
   - link: https://en.wikipedia.org/wiki/Vostok_1
     text: "Wikipedia - Vostok 1"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  The series gives no date for the first crewed flight. The first human in space is Yuri Gagarin, who orbits the Earth in Vostok 1 on 12 April 1961. The series does not contradict this.
+  Die Serie nennt kein Datum für den ersten bemannten Flug. Der erste Mensch im All ist Juri Gagarin, der am 12. April 1961 mit Wostok 1 die Erde umkreist. Die Serie widerspricht dem nicht.
 
-  It does show crewed spaceflight before 1971: the crewed space station FREEDOM I exists, and Rhodan has flown around the Moon before. The STARDUST launches on 19 June 1971 and makes the first crewed Moon landing a day later. That is the latest possible date (max).
+  Sie zeigt aber bemannte Raumfahrt vor 1971: Es gibt die bemannte Raumstation FREEDOM I, und Rhodan hat den Mond schon einmal umflogen. Die STARDUST startet am 19. Juni 1971 und schafft einen Tag später die erste bemannte Mondlandung. Das ist das späteste mögliche Datum (max).

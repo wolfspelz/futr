@@ -2,9 +2,9 @@
 
 Three times a day a run posts the next post of the plan on every active network. A human asked for this on 2026-12-22.
 For now the run is an agent in a T3 Code thread that works in the internal browser (`preview_*` tools), where a human
-has logged in on Reddit, Facebook and Pinterest. It only runs while that thread is open. A server comes later.
+has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while that thread is open. A server comes later.
 
-- Networks and slots: `posting.yaml` (active: Reddit, Facebook page, Pinterest; slots 9, 12 and 18 o'clock, each at a random minute).
+- Networks and slots: `posting.yaml` (active: Reddit, Facebook page, Pinterest, Instagram; slots 9, 12 and 18 o'clock, each at a random minute).
 - What goes out: `posting.py next`. What went out: `published.yaml`, written by `posting.py done`.
 - Three scheduled tasks of T3 Code start the runs ("FUTR posting: morning", "noon", "evening"). A fourth one
   ("FUTR posting: times for tomorrow") moves them every evening to new random minutes from `posting.py times`.
@@ -17,7 +17,7 @@ has logged in on Reddit, Facebook and Pinterest. It only runs while that thread 
    - `held_back`: the post has no question or its picture has no description. Do not post it and nothing after it
      on that network. Say so in the report: a human has to write and approve them.
    - `nothing`: the plan is used up for this network.
-3. Post on one network after the other: Reddit, Facebook, Pinterest. Use exactly the texts, title, flair, board,
+3. Post on one network after the other: Reddit, Facebook, Pinterest, Instagram. Use exactly the texts, title, flair, board,
    link and picture that `next` gives. Change nothing, shorten nothing, add nothing.
 4. Right after each post: read it back on the site, take its link, and write it down with
    `python -B tools/social/posting.py done "<key>" <network> <url> --by "<model and version> in the T3 Code browser, scheduled run on the request of a human" --note "<board or subreddit and flair, labels set, anything that differs>"`.
@@ -31,10 +31,17 @@ has logged in on Reddit, Facebook and Pinterest. It only runs while that thread 
 - **Never post twice.** If it is unclear whether a post went out (timeout, error after the click on Post), look at
   the subreddit, the page or the board first. If it is there, write it down. Only if it is not there, try once more.
 - **At most two tries per network and run.** Then leave this network for this run and report. The next slot takes the same post again.
-- **A human does logins.** If a site asks for a login, a password, a code or a captcha, or shows a warning about the
-  account, stop on that network and report. Never type credentials.
+- **A human does logins**, with one exception (decided by a human on 2026-12-22): the accounts whose entry in the
+  accounts file says that automatic posting runs may log in with it (Facebook second account, which exists only to
+  post on the page, Pinterest, Instagram, Reddit). If one of these sites asks for a login, the run may log the account in, with the credentials
+  from `C:\Google Drive\Live\futr-accounts.md` (outside the repository; for the time being there, later on
+  `S:\futr-accounts.md`). At most one login try per network and run.
+  Read the file only when a login is asked, never print, quote or store its content anywhere (report, memory,
+  `published.yaml`, this file), and never log in with another account than the ones the file allows for the run.
+  If the file or the entry is missing or empty, or the site asks for a code, a captcha or a confirmation of the device, or
+  shows a warning about the account: stop on that network and report. For all other accounts a human logs in.
 - **Only our own accounts:** r/FUTRspace, the Facebook page (not the group, not the personal profile) and the Pinterest
-  account `futrspace`. Nothing else is posted, edited or answered. Comments of people are answered by a human.
+  account `futrspace` and the Instagram account `futrspace`. Nothing else is posted, edited or answered. Comments of people are answered by a human.
 - Open the browser visibly (`preview_open` with `open: true`, `reuseExistingTab: false`) and pass the `tabId` of the run's own tab.
 - Clicks with `preview_act`, not with JavaScript: menus of Reddit do not open on a JavaScript click.
   Wait inside `preview_evaluate` (`new Promise(r => setTimeout(...))`), at most 10 seconds per call.
@@ -48,11 +55,14 @@ Account u/NordenEsstisch. Pictures are image posts with the text below, statisti
 Every post needs its flair (`Picture`, `Datapoint`, `Poll`).
 
 1. Open `https://www.reddit.com/r/FUTRspace/submit/?type=IMAGE` for a picture, `?type=TEXT` otherwise.
-2. Type the title into the textbox "Title".
-3. Picture: `preview_act` upload with locator `r-post-media-input input[type=file] >> nth=0` and the path of the picture.
-   The preview needs some seconds to appear. Wait for it (an `img` with a `blob:` source) and **upload only once**:
-   a second upload makes a gallery of two pictures.
-4. Body: "..." (More options) of the editor, "Switch to Markdown", click the textarea, type the text.
+2. Type the title into the textbox "Title". Right after the page opened the typing can get lost without an error:
+   check the title on the form before Post and type it again if it is empty.
+3. Picture: `preview_act` upload with locator `xpath=//input[@type='file']` (the file input outside the shadow DOM) and the
+   path of the picture. The picture must be visible in the form some seconds later. **Upload only once**: a second upload
+   makes a gallery of two pictures. Do not use the file input inside `r-post-media-input`: it takes the file but the form
+   stays empty.
+4. Body: click `role=button[name="More options"]`, then "Switch to Markdown" (by a screenshot and its position, the text
+   matches two elements), click `role=textbox[name="Body text (optional)"]`, type the text.
    The text is Markdown and keeps its blank lines when typed into the Markdown editor.
 5. "Add flair and tags", select the flair ("View all" shows the ones that are hidden), "Add".
 6. Check title, picture, text and flair on the form, then "Post".
@@ -61,13 +71,19 @@ Every post needs its flair (`Picture`, `Datapoint`, `Poll`).
 
 Reddit's JSON addresses are blocked, read the DOM (`shreddit-post`, `[slot="text-body"]`). Much of the page is in
 shadow DOM: `document.body.innerText` misses it, walk the `shadowRoot`s or use a screenshot.
-Tested on 2026-12-22 up to step 3 for a picture (not posted) and on 2026-12-20 in full for a text post.
+The flair is `role=radio[name="<flair>"]` after `role=button[name="View all"]`, then `role=button[name="Add"]`.
+Worked in full on 2026-12-22 for a picture and on 2026-12-20 for a text post.
 
 ## Facebook (page FUTR: Civilizations Measured)
 
 Worked once, on 2026-12-21.
 
 1. Open `https://www.facebook.com/futrspace`. The heading "Manage Page" shows that the browser acts as the page.
+   - Logged out (the page shows "Log In"): open `https://www.facebook.com/login`. If it offers a remembered profile,
+     click "Use another profile". Type into `input[name=email]` and `input[name=pass]`, press Enter (see the rule on logins).
+     Worked on 2026-12-22 with the second account.
+   - Logged in as a person (a bar "Switch into FUTR: Civilizations measured's Page", no "What's on your mind?"):
+     click "Switch Now". The button "What's on your mind?" is further down, scroll.
 2. Click `role=button[name="What's on your mind?"]` (not "Photo/video", that opens something else).
    The composer is `[role=dialog][aria-label="Create post"]`. A dialog "Notifications" is always in the DOM as well,
    so every locator needs the `aria-label`, and `>> nth=0` because the composer exists twice.
@@ -94,7 +110,8 @@ Worked once, on 2026-12-21.
 
 Worked once, on 2026-12-21. The `id` and `data-test-id` attributes are the reliable handles.
 
-1. Open `https://de.pinterest.com/pin-creation-tool/`.
+1. Open `https://de.pinterest.com/pin-creation-tool/`. The page needs up to 20 seconds until the form is there:
+   wait for `#storyboard-upload-input` before the upload, and check for "Pin drafts (1)" after it.
 2. Picture: `preview_act` upload with locator `#storyboard-upload-input`.
 3. Title: `preview_act` type into `#storyboard-selector-title` with `clear: true`.
 4. Description: click `[aria-label="Describe your Pin"]`, then paste by an event as on Facebook, with this selector.
@@ -112,3 +129,17 @@ Worked once, on 2026-12-21. The `id` and `data-test-id` attributes are the relia
 
 Statistics and polls go to the board of their universe, too. The alt text of a pin has not been set so far
 (the field is under "More options", not tried).
+
+## Instagram (futrspace)
+
+In the automatic runs since 2026-12-22, on the request of a human. Worked twice by hand on 2026-12-22, for pictures. Statistics and polls are posted the same way, with the picture that `next` gives: Instagram has no polls in posts, the options are in the picture and the text. Not tried yet for them.
+
+1. Open `https://www.instagram.com/futrspace/`. The profile must show "Edit profile" (then the browser is logged in as `futrspace`, not as a person).
+2. Click `svg[aria-label="Post"] >> nth=0`. The dialog "Create new post" opens.
+3. Picture: `preview_act` upload with locator `[role=dialog] input[type=file]`. The dialog is called "Crop" then.
+4. Click `[role=dialog] svg[aria-label="Select crop"]`, then the text "Original", so that the picture is not cut square. Then "Next" twice (crop, filters).
+5. Text: click `[role=dialog] [role=textbox][aria-label="Add a caption..."]`, then paste by an event as on Facebook, with this selector. The counter ("935/2,200") must show the length of the text.
+6. AI label, for pictures whose credit says "generated": `document.querySelector('[role=dialog] input[aria-label="Add AI label"]').click()` in `preview_evaluate` (a click with `preview_act` times out, something covers the switch), then check `.checked`.
+7. Alt text: click the text "Accessibility", type the caption into `[role=dialog] input[placeholder="Alt text"]`.
+8. Click the text "Share" in the dialog. Some seconds later a dialog "Post shared" says "Your post has been shared."
+9. The link: open the profile again and take the first `a[href*="/p/"]`. Write it down as `https://www.instagram.com/p/<id>/`.

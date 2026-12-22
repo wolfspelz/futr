@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 1990
 confidence: canon
 tags: [index]
@@ -9,7 +9,8 @@ references:
     text: "Perrypedia - Solares Imperium"
   - link: https://www.perrypedia.de/wiki/Terranische_Weltregierung
     text: "Perrypedia - Terranische Weltregierung"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  The Solar Empire is officially founded on 1 January 1990. It replaces the Terran World Government of 1982. The old power blocs become federal states, and Perry Rhodan is elected First Administrator.
+  Das Solare Imperium wird am 1. Januar 1990 offiziell gegründet. Es löst die Terranische Weltregierung von 1982 ab. Die alten Machtblöcke werden Bundesstaaten, und Perry Rhodan wird zum Ersten Administrator gewählt.
 
-  Its forerunner, the Third Power, dates from 1971.
+  Sein Vorläufer, die Dritte Macht, besteht seit 1971.

@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 2000
 min: 2000
 max: 3000
@@ -9,5 +9,6 @@ order: 0
 references:
   - link: https://www.perrypedia.de/wiki/Fragmentraumschiff
     text: "Perrypedia - Fragmentraumschiff"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Fragment ships are irregular cubes. Perrypedia gives edge lengths of mostly 2,000 to 3,000 m, without saying for which time. The value is the lower figure, the max the upper.
+  Fragmentraumer sind unregelmäßige Würfel. Perrypedia nennt Kantenlängen von meist 2000 bis 3000 m, ohne zu sagen, für welche Zeit. Der Wert ist die untere Zahl, das Maximum die obere.

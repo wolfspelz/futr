@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 56
 confidence: informedGuess
 tags: [index]
@@ -9,11 +9,12 @@ references:
     text: "Perrypedia - 1984"
   - link: https://www.perrypedia.de/wiki/2040
     text: "Perrypedia - 2040"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  2040 - 1984 = 56 years.
+  2040 - 1984 = 56 Jahre.
 
-  The last major conflict ends in November 1984: the Springers destroy a planet they take for Terra, Rhodan lets the galaxy believe that he and Earth are gone, and the Solar System is left alone for decades.
+  Der letzte große Konflikt endet im November 1984: Die Springer vernichten einen Planeten, den sie für Terra halten. Rhodan lässt die Galaxis glauben, dass er und die Erde nicht mehr existieren, und das Sonnensystem bleibt jahrzehntelang in Ruhe.
 
-  Up to 2040 there are only secret operations and small incidents. Open fighting with the Druuf starts in 2043.
+  Bis 2040 gibt es nur geheime Einsätze und kleine Zwischenfälle. Die offenen Kämpfe mit den Druuf beginnen 2043.
 
-  No source names a last war, so the value is derived.
+  Keine Quelle nennt einen letzten Krieg, der Wert ist deshalb abgeleitet.

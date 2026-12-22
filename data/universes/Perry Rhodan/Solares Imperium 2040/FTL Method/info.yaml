@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: "Transition drive"
 confidence: canon
 tags: [index]
@@ -9,7 +9,8 @@ references:
     text: "Perrypedia - Transitionstriebwerk"
   - link: https://www.perrypedia.de/wiki/Lineartriebwerk
     text: "Perrypedia - Lineartriebwerk"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Terran ships jump through five-dimensional hyperspace with the transition drive, taken over from the Arkonides in 1971. Since 1983 the Strukturkompensator hides the shock wave of a jump.
+  Terranische Schiffe springen mit dem Transitionstriebwerk durch den fünfdimensionalen Hyperraum. Die Technik ist 1971 von den Arkoniden übernommen. Seit 1983 verbirgt der Strukturkompensator die Erschütterung eines Sprungs.
 
-  The linear drive comes later. The first Terran ship with a linear drive is the research cruiser FANTASY in 2102. A Druuf ship with linear drive is captured in 2043, but the technology is not used then.
+  Das Lineartriebwerk kommt später. Das erste terranische Schiff mit Lineartriebwerk ist 2102 der Forschungskreuzer FANTASY. 2043 wird ein Druuf-Schiff mit Lineartriebwerk erbeutet, aber die Technik wird damals nicht genutzt.

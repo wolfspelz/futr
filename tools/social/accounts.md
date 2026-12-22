@@ -10,12 +10,13 @@ Set up so far: r/FUTRspace, the Facebook page and the Facebook group (see Status
 | Reddit | [r/FUTRspace](https://www.reddit.com/r/FUTRspace/) | 2026-12-20, by a human |
 | Facebook page | [facebook.com/futrspace](https://www.facebook.com/futrspace/) (id 61597565924729) | 2026-12-21, by an agent (Claude Fable 5.2) in the browser of a human |
 | Facebook group | [facebook.com/groups/futrspace](https://www.facebook.com/groups/futrspace/) (id 42020024034263439) | 2026-12-21, same way. The page is its admin |
-| Instagram | `futrspace` | Signed up by a human on 2026-12-21. Instagram suspended the account right away, an appeal is sent. Wait for the answer, do not sign up again |
+| Instagram | [instagram.com/futrspace](https://www.instagram.com/futrspace/) | Signed up by a human on 2026-12-21. Instagram suspended the account right away, the appeal was granted on 2026-12-22. Filled in on 2026-12-22 by an agent (Claude Fable 5.2) in the browser of a human |
 | Threads | | not yet, needs the Instagram account |
 | Pinterest | [pinterest.com/futrspace](https://www.pinterest.com/futrspace/) | 2026-12-21, business account signed up by a human, filled in by an agent (Claude Fable 5.2) in the browser of a human |
 
 What the Facebook page has: name, bio, category Science Website, page type Business, website, profile picture, cover, user name.
 What the Facebook group has: name, description, public, cover, address, the six rules.
+What the Instagram account has: name `FUTR`, bio, profile picture, creator account (chosen by a human), category Science Website, shown on the profile. Not yet: the link to futr.space (Instagram lets you edit links only in the mobile app). The first two posts of the plan went out on 2026-12-22 (`published.yaml`); Instagram is in the automatic posting since 2026-12-22 (`posting.yaml`). Not connected to the Facebook page, on purpose (decided by a human on 2026-12-22).
 What the Pinterest account has: name, user name, about, website, link to our imprint (futr.space/Imprint), profile picture, cover, the empty public board "Civilizations compared".
 The website futr.space is claimed (2026-12-21, by the tag `p:domain_verify` in `_Layout.cshtml`, which has to stay there). The Pinterest tracking tag that Pinterest offers after that is not installed.
 Not done on Facebook: nobody invited, no post in the group, no imprint under "Privacy and legal info" of the page. The page is still called "FUTR: Civilizations measured" online (small m), the rename to "Measured" is postponed.
@@ -23,7 +24,7 @@ Not done on Facebook: nobody invited, no post in the group, no imprint under "Pr
 ## Posts
 
 What has been published, and where, is in `published.yaml` (one entry per post and network, with date, link and who posted). `social.py` reads it and marks these posts in the preview.
-Since 2026-12-22 an agent posts three times a day on Reddit, the Facebook page and Pinterest, see `posting.md`.
+Since 2026-12-22 an agent posts three times a day on Reddit, the Facebook page, Pinterest and Instagram, see `posting.md`.
 
 ## Name
 

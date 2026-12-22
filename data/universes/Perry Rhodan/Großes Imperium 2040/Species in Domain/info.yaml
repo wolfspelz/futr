@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-18
+changed: 2026-12-22
 value: 1500
 min: 100
 max: 4000
@@ -12,11 +12,12 @@ references:
   - link: https://www.perrypedia.de/wiki/Kristallimperium
     text: "Perrypedia - Kristallimperium"
 editors: [wolfspelz]
+assessed: anthropic-claude-fable-5-2
 readme: |
-  No source gives a total. Perrypedia names 26 subject peoples besides the Arkonides: Andooz, Dron, Elloanty, Froghs, Gefirnen, Gijahthrakos, Hasproner, Ishkhorer, Laurelianer, Longhoner, Manoler, Miir, Mispaner, Mooff, Morannii, Motuner, Naats, Orbeki, Scü, Swoon, Taa, Therborer, Topsider, Trebolaner, Unither and Volater. It says the list is far from complete.
+  Keine Quelle nennt eine Gesamtzahl. Perrypedia führt neben den Arkoniden 26 Hilfsvölker auf: Andooz, Dron, Elloanty, Froghs, Gefirnen, Gijahthrakos, Hasproner, Ishkhorer, Laurelianer, Longhoner, Manoler, Miir, Mispaner, Mooff, Morannii, Motuner, Naats, Orbeki, Scü, Swoon, Taa, Therborer, Topsider, Trebolaner, Unither und Volater. Die Liste sei bei weitem nicht vollständig.
 
-  Estimate: the 50,000 inhabited worlds are colonies or integrated worlds with foreign peoples. If every 25th of them is the home of a people of its own, that gives 2,000 peoples, the value used for the Empire of 8000 BCE.
+  Schätzung: Die 50.000 bewohnten Welten sind Kolonien oder eingegliederte Welten fremder Völker. Wenn jede 25. davon die Heimat eines eigenen Volkes ist, ergibt das 2000 Völker. Das ist der Wert für das Imperium von 8000 v. u. Z.
 
-  For 2040 the value is lower, 1,500. Some peoples that were part of the Empire in earlier times have their own domains by now, for example the Unither, the Topsider and the Naats.
+  Für 2040 liegt der Wert niedriger, bei 1500. Manche Völker, die früher zum Imperium gehörten, haben inzwischen eigene Herrschaftsgebiete, zum Beispiel die Unither, die Topsider und die Naats.
 
-  The minimum of 100 stands for the peoples known by name. Peoples descended from Arkonides, such as Springer, Aras and Zaliter, are not counted separately.
+  Das Minimum von 100 steht für die namentlich bekannten Völker. Völker, die von Arkoniden abstammen, wie Springer, Aras und Zaliter, werden nicht eigens gezählt.

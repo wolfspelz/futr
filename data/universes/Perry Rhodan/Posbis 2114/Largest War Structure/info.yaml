@@ -1,5 +1,5 @@
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2026-12-22
 value: 2
 min: 2
 max: 3
@@ -10,5 +10,6 @@ references:
   - link: https://www.perrypedia.de/wiki/Fragmentraumschiff
     text: "Perrypedia - Fragmentraumschiff"
 editors: [wolfspelz]
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Fallback: no war structure is known, so this is the Largest Warship, the fragment ship.
+  Rückfall auf das größte Kriegsschiff, den Fragmentraumer, weil kein Kriegsbauwerk bekannt ist.

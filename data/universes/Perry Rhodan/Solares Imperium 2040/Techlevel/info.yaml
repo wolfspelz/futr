@@ -1,5 +1,5 @@
 created: 2026-02-09
-changed: 2026-02-09
+changed: 2026-12-22
 tags: [index]
 value: 9
 confidence: informedGuess
@@ -9,10 +9,10 @@ references:
     text: "Perrypedia - Transitionstriebwerk"
   - link: https://www.perrypedia.de/wiki/Solares_Imperium
     text: "Perrypedia - Solares Imperium"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  TL 9 FTL. Transition drive (Transitionstriebwerk) derived from Arkonide technology.
-  First Terran transition flight 1975 (Perry Rhodan in the GOOD HOPE to Vega).
-  Strukturkompensator acquired 1983 from Goszuls Planet, improving transition capability.
-  Hardest tech: FTL transition drive (1,000-5,000 ly range per jump), impulse weapons,
-  structural field generators. Terrans encountered transmitters in 1975 (Vega system)
-  but do not yet have widespread transmitter technology at this stage.
+  TL 9 FTL. Die schwierigste Technik ist das Transitionstriebwerk mit 1000 bis 5000 Lichtjahren Reichweite pro Sprung, übernommen von den Arkoniden. Dazu kommen Impulswaffen und Strukturfeldgeneratoren.
+
+  Der erste terranische Transitionsflug ist 1975, Perry Rhodan fliegt mit der GOOD HOPE zur Wega. 1983 kommt von Goszuls Planet der Strukturkompensator dazu, der die Transition verbessert.
+
+  Transmitter haben die Terraner 1975 im Wega-System kennengelernt, aber sie sind in dieser Zeit noch nicht allgemein im Gebrauch.

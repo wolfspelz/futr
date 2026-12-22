@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 3
 min: 2
 max: 3
@@ -11,9 +11,10 @@ references:
     text: "Perrypedia - Matten-Willys"
   - link: https://www.perrypedia.de/wiki/Posbis
     text: "Perrypedia - Posbis"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Posbis, the Zentralplasma and the Matten-Willys.
+  Posbis, das Zentralplasma und die Matten-Willys.
 
-  The Posbis are robots with a share of living plasma. The Zentralplasma on the Hundertsonnenwelt is an offshoot of a collective being from Andromeda. The Matten-Willys are an intelligent species that has served the plasma for thousands of years.
+  Die Posbis sind Roboter mit einem Anteil lebenden Plasmas. Das Zentralplasma auf der Hundertsonnenwelt ist ein Ableger eines Kollektivwesens aus Andromeda. Die Matten-Willys sind ein intelligentes Volk, das dem Plasma seit Jahrtausenden dient.
 
-  Min 2 if Posbis and Zentralplasma count as one.
+  Minimum 2, wenn Posbis und Zentralplasma als eines zählen.

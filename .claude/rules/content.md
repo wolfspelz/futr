@@ -56,6 +56,16 @@ Starfleet is the exploratory and defensive arm of the Federation.
 
 Note: no top-level heading (the page already has one), `#` for sections, `##` only if really needed.
 
+## Language
+
+One universe, one language.
+
+- A universe folder has exactly one language. It is set with `language` in the info.yaml of the universe (`en` or `de`), without it the universe is English.
+- The language fixes all content of the universe: readmes of the universe, its powers, civilizations and datapoints, image captions and descriptions, and its social media posts with their questions and polls (`tools/social`). No mixing of languages inside a universe.
+- If a universe is to be shown in another language, it gets a universe folder of its own. It is not a translation layer over the first one: the two are separate universes and are handled separately, so a presentation in another language can also differ in content (other lore, other values).
+- Perry Rhodan exists in German only (`language: de`), because it is a German series.
+- Not translated: names of metrics, the level names of scales in a readme ("Domain 13 Galactic Power", "TL 9 FTL"), values (`value`), tags and file names.
+
 ## Timestamps
 All info.yaml files MUST have `created` and `changed` date fields (format: `YYYY-MM-DD`):
 - **New files**: Set both `created` and `changed` to today's date
@@ -123,6 +133,7 @@ tags: [index, featured]
 order: -1000                   # Negative = sort earlier
 showcaseMetrics: [Population, Planets, Kardashev]  # Metrics shown in tables
 calendar: { before: BBY, after: ABY, zero: true }  # Optional, see Calendar below
+language: de                                      # Optional, see Language below
 icons: [https://...]
 images:
   - src: https://...           # Direct image URL

@@ -21,6 +21,16 @@ grosses-imperium-2040-iconic-03-tor-der-zoltral.webp:
     url: https://www.pinterest.com/pin/284289795225696738/
     by: Claude Fable 5.2 in the browser of a human, on the request of a human who chose picture and text
     note: Board "Perry Rhodan". AI labels set. Posted with the older description text from the site.
+  reddit:
+    date: 2026-12-22
+    url: https://www.reddit.com/r/FUTRspace/comments/1yqv2x3/perry_rhodan_thora_und_crest_beide_aus_dem_haus/
+    by: "Claude Fable 5.2 in the T3 Code browser, scheduled run on the request of a human"
+    note: "r/FUTRspace, image post, flair Picture"
+  instagram:
+    date: 2026-12-22
+    url: https://www.instagram.com/p/DhPxVCnBke0/
+    by: "Claude Fable 5.2 in the T3 Code browser, on the request of a human"
+    note: "AI label and alt text set. The text says \"Link im Profil\", the profile has no link yet."
 
 "Warhammer 40,000 Imperium of Man M41/Warships: poll":
   reddit:
@@ -49,3 +59,47 @@ grosses-imperium-2040-iconic-03-tor-der-zoltral.webp:
     url: https://www.reddit.com/r/FUTRspace/comments/1yprctl/babylon_5_proxima_is_4_lightyears_from_earth_vega/
     by: "Claude Opus 5.5 in the T3 Code browser, on the request of a human"
     note: "r/FUTRspace, flair Poll"
+
+grosses-imperium-2040-iconic-06-alarmstart-der-veastark.webp:
+  facebook:
+    date: 2026-12-22
+    url: https://www.facebook.com/photo/?fbid=122105513859585530
+    by: "Claude Fable 5.2 in the T3 Code browser, scheduled run on the request of a human"
+    note: "Page. AI label switched on before posting."
+  pinterest:
+    date: 2026-12-22
+    url: https://www.pinterest.com/pin/284289795225714095/
+    by: "Claude Fable 5.2 in the T3 Code browser, scheduled run on the request of a human"
+    note: "Board \"Perry Rhodan\". Label AI-Modified set, not the one for an AI-generated person: the picture shows robots only."
+  instagram:
+    date: 2026-12-22
+    url: https://www.instagram.com/p/DhPxb_ABw1K/
+    by: "Claude Fable 5.2 in the T3 Code browser, on the request of a human"
+    note: "AI label and alt text set. The text says \"Link im Profil\", the profile has no link yet."
+  reddit:
+    date: 2026-12-22
+    url: https://www.reddit.com/r/FUTRspace/comments/1yqyf9k/perry_rhodan_rhodan_startet_mit_der_veastark_und/
+    by: "Claude Fable 5.2 in the T3 Code browser, scheduled run on the request of a human"
+    note: "r/FUTRspace, image post, flair Picture"
+
+manticore-1903-landing.jpg:
+  pinterest:
+    date: 2026-12-22
+    url: https://www.pinterest.com/pin/284289795225720374/
+    by: "Claude Fable 5.2 in the T3 Code browser, scheduled run on the request of a human"
+    note: "new board Honorverse (public), labels AI-modified and AI-generated person set (hologram of a woman in the picture), no alt text"
+  instagram:
+    date: 2026-12-22
+    url: https://www.instagram.com/p/DhP_XO_hB9s/
+    by: "Claude Fable 5.2 in the T3 Code browser, scheduled run on the request of a human"
+    note: "futrspace, original format, AI label on, alt text set"
+  facebook:
+    date: 2026-12-22
+    url: https://www.facebook.com/photo/?fbid=122105919621585530
+    by: "Claude Fable 5.2 in the T3 Code browser, on the request of a human"
+    note: "page FUTR: Civilizations measured, posted with the second Facebook account, AI label on, public; catch-up for the noon slot"
+  reddit:
+    date: 2026-12-22
+    url: https://www.reddit.com/r/FUTRspace/comments/1yr3wpx/honorverse_we_count_32_billion_people_in_the_star/
+    by: "Claude Fable 5.2 in the T3 Code browser, on the request of a human"
+    note: "r/FUTRspace, image post, flair Picture; extra post outside the slots, so that Reddit is level with the other channels"

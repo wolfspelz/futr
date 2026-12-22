@@ -1,5 +1,5 @@
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2026-12-22
 value: 7
 confidence: canon
 tags: [index]
@@ -8,5 +8,6 @@ references:
   - link: https://www.perrypedia.de/wiki/Venusbasis
     text: "Perrypedia - Venusbasis"
 editors: [wolfspelz]
+assessed: anthropic-claude-fable-5-2
 readme: |
-  The Venus fortress (Venusbasis), the positronic fortress of the Solar Empire on Venus.
+  Die Venusfestung (Venusbasis), die positronische Festung des Solaren Imperiums auf der Venus.

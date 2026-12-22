@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: -38000
 min: -38000
 max: -28000
@@ -11,9 +11,10 @@ references:
     text: "Perrypedia - Posbis"
   - link: https://www.perrypedia.de/wiki/Laurins
     text: "Perrypedia - Laurins"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  The Posbis are in contact with other species from the day they are made: they are built by the Robotiker von Mechanica for the Laurins. First contact is their creation, around 38,000 BCE.
+  Die Posbis haben vom Tag ihrer Entstehung an Kontakt mit anderen Völkern: Die Robotiker von Mechanica bauen sie für die Laurins. Der erste Kontakt ist ihre Erschaffung, um 38.000 v. u. Z.
 
-  The date has the same contradiction as the Civilization Age: the report of the Zentralplasma leads to about 38,000 BCE, the Laurin account to about 28,000 BCE (max).
+  Das Datum hat denselben Widerspruch wie das Civilization Age: Der Bericht des Zentralplasmas führt auf etwa 38.000 v. u. Z., die Darstellung der Laurins auf etwa 28.000 v. u. Z. (max).
 
-  First contact with the Terrans is on 2 May 2112.
+  Der erste Kontakt mit den Terranern ist am 2. Mai 2112.

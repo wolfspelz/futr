@@ -4,6 +4,7 @@ changed: 2026-12-22
 tags: [featured, index, new]
 order: 500
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Warships, Government, Civilization Age, Techlevel, Domain, Reach]
+language: de                                                     # texts, captions and posts of this universe are German
 calendar: { before: "v. u. Z.", zero: false }                  # vor unserer Zeitrechnung; years after 0 stay plain
 images:
   - src: https://bilder.deutschlandfunk.de/FI/LE/_6/95/FILE_6956b8ec0aa62e22df94fb3c00647812/perry-rhodan-jpg-100-1920x1080.jpg

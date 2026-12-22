@@ -1,5 +1,5 @@
 created: 2026-12-13
-changed: 2026-12-13
+changed: 2026-12-22
 value: 1500
 confidence: canon
 tags: [index]
@@ -9,7 +9,8 @@ references:
     text: "Perrypedia - DRUSUS"
   - link: https://www.perrypedia.de/wiki/TITAN
     text: "Perrypedia - TITAN"
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Superschlachtschiff, a sphere of 1,500 m diameter. The DRUSUS of the IMPERIUMS class is commissioned in 2040 and becomes the flagship. The TITAN, captured from the Arkonides in 1984, has the same size.
+  Superschlachtschiff, eine Kugel von 1500 m Durchmesser. Die DRUSUS der IMPERIUMS-Klasse wird 2040 in Dienst gestellt und wird das Flaggschiff. Die TITAN, 1984 von den Arkoniden erbeutet, ist genauso groß.
 
-  The 2,500 m classes come later.
+  Die Klassen mit 2500 m kommen später.

@@ -1,10 +1,11 @@
 # Automatic posting, read by posting.py. How a run works is in posting.md.
 
-# Networks that get posts. Instagram is suspended and Threads needs the Instagram account (accounts.md).
+# Networks that get posts. Threads has no account yet (accounts.md).
 active:
   - reddit
   - facebook
   - pinterest
+  - instagram
 
 # Slots of a day: name and hour (local time). Each slot posts once, at a random minute of its hour.
 slots:
