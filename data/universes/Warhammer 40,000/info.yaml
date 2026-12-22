@@ -1,8 +1,8 @@
 title: Warhammer 40,000
 created: 2026-01-27
-changed: 2026-12-17
+changed: 2026-12-22
 order: 0
-tags: [featured, index, new]
+tags: [featured, index]
 showcaseMetrics: [Population, Planets, Government, Techlevel, Domain, Reach]
 images:
   - src: /universes/warhammer-40-000/artwork/warhammer-40000-title.jpg
