@@ -10,7 +10,7 @@
 - page: Perry Rhodan/Großes Imperium 2040
   metric: Domain
   question: "Das Große Imperium regiert 150.000 Sonnensysteme. Wie groß ist sein Herrschaftsgebiet?"
-  intro: "Was wir haben: 2040 sind es rund 150.000 Sonnensysteme mit 50.000 bewohnten Welten. Das Imperium beherrscht vor allem den Norden und etwa die Hälfte des Westens der Milchstraße. Sein Kern ist der Kugelsternhaufen M13, Thantur-Lok."
+  intro: "2040 sind es rund 150.000 Sonnensysteme mit 50.000 bewohnten Welten. Das Imperium beherrscht vor allem den Norden und etwa die Hälfte des Westens der Milchstraße. Sein Kern ist der Kugelsternhaufen M13, Thantur-Lok."
   note: "Domain zählt, was das Imperium regiert, und nicht, wo seine Schiffe fliegen."
   ask: "Was zählt für dich mehr, die Zahl der Systeme oder die Fläche?"
   options:
@@ -48,7 +48,7 @@
 - page: Perry Rhodan/Großes Imperium 2040
   metric: Techlevel
   question: "Die Arkoniden kennen den Materietransmitter, aber 2040 ist er verboten. Welchen Techlevel bekommt das Große Imperium?"
-  intro: "Was wir haben: Die Arkoniden fliegen mit dem Transitionstriebwerk, dem Sprung durch den Hyperraum, und nutzen Strukturfelder, Impulswaffen und Energieschirme. Der Materietransmitter ist lemurischer Herkunft. Nardonn XX. hat ihn wegen der Ferm-Krankheit verboten, und Atlan hebt das Verbot erst 2043 auf."
+  intro: "Die Arkoniden fliegen mit dem Transitionstriebwerk, dem Sprung durch den Hyperraum, und nutzen Strukturfelder, Impulswaffen und Energieschirme. Der Materietransmitter ist lemurischer Herkunft. Nardonn XX. hat ihn wegen der Ferm-Krankheit verboten, und Atlan hebt das Verbot erst 2043 auf."
   note: "Techlevel zählt, wie schwierig eine Technik ist, und nicht, wie groß oder mächtig das Imperium ist."
   ask: "Zählt eine verbotene Technik?"
   options:
