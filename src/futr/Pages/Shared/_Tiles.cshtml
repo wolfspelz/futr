@@ -21,7 +21,7 @@
             <div class="fig"><span class="fig-no">Fig. @(no++)</span><img src="@(universe.Tile?.Src ?? Ui.DefaultTile)" alt="@(universe.Tile?.Text ?? universe.Title)" loading="lazy" title="@Ui.ImageTitle(universe.Tile)"></div>
             <div class="tile-body">
                 <h3>@universe.Title</h3>
-                <span class="label">@Ui.Plural(universe.Civilizations.Count, "civilization") · @Ui.Plural(datapoints, "datapoint")</span>
+                <span class="label">@Ui.Plural(universe.Civilizations.Count, "civilization") · @Ui.Plural(datapoints, "datapoint") · @universe.Language.ToUpperInvariant()</span>
                 @if (universe.Tags.Contains(Ui.NewTag)) {
                     <span class="tag new">new</span>
                 }

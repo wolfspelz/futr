@@ -496,7 +496,7 @@ p { margin: 0 0 1em; }
 /* the symbol reaches into the padding, so the rows stay as high as before */
 .revlist li .symbol { width: 30px; height: 30px; margin: -6px 0; }
 /* new universes: the symbols of all civilizations of the universe in a row */
-.revlist.unis li { grid-template-columns: 92px minmax(0, 200px) 1fr auto; }
+.revlist.unis li { grid-template-columns: 92px minmax(0, 200px) auto 1fr auto; }
 .revlist .syms { display: flex; flex-wrap: wrap; gap: 2px; min-width: 0; }
 .revlist .syms .symbol { width: 24px; height: 24px; margin: -3px 0; }
 .revlist li.hidden { display: none; }
@@ -709,7 +709,7 @@ a.symbol:hover { background: var(--cyan); }
   /* one line per entry: date, name, then the secondary label, which gives way first */
   .revlist li { grid-template-columns: auto 26px minmax(0, max-content) minmax(0, 1fr); gap: 8px; font-size: 0.72rem; }
   .revlist li .symbol { width: 26px; height: 26px; margin: -5px 0; }
-  .revlist.unis li { grid-template-columns: auto minmax(0, 1fr) auto; row-gap: 6px; }
+  .revlist.unis li { grid-template-columns: auto minmax(0, 1fr) auto auto; row-gap: 6px; }
   .revlist.unis .syms { grid-column: 2 / -1; grid-row: 2; }
   .revlist .syms .symbol { width: 22px; height: 22px; margin: 0; }
   .revlist li .civ { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
