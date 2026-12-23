@@ -31,6 +31,12 @@ grosses-imperium-2040-iconic-03-tor-der-zoltral.webp:
     url: https://www.instagram.com/p/DhPxVCnBke0/
     by: "Claude Fable 5.2 in the T3 Code browser, on the request of a human"
     note: "AI label and alt text set. The text says \"Link im Profil\", the profile has no link yet."
+  facebook-perry-rhodan-visuell:
+    date: 2026-12-24
+    url: https://www.facebook.com/groups/1530105853956113/posts/4225377937762211/
+    by: "Claude Fable 5.2 in the T3 Code browser, on the request of a human in that turn"
+    note: "Facebook group Perry Rhodan Visuell, posted as the page, AI label set. Test post ordered by a human, outside the scheduled runs; since in posting.yaml left empty on purpose"
+    extra: true
 
 "Warhammer 40,000 Imperium of Man M41/Warships: poll":
   reddit:

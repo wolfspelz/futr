@@ -5,7 +5,7 @@ Sends nothing itself. A run that posts (a human, or an agent in the browser, see
 of each active network and writes back what it published.
 
     python tools/social/posting.py next [--slot morning|noon|evening]   the next post of each active network, as JSON
-    python tools/social/posting.py done KEY NETWORK URL --by WHO [--note TEXT] [--date YYYY-MM-DD]
+    python tools/social/posting.py done KEY NETWORK URL --by WHO [--note TEXT] [--date YYYY-MM-DD] [--extra]
     python tools/social/posting.py finish --slot SLOT                   this slot is done for today
     python tools/social/posting.py times                                a random time in each slot of posting.yaml
 
@@ -82,7 +82,7 @@ def group_post(key, group, posts, out, page):
     if not group.get("since"):
         return {**result, "pending": "look whether the group let us in (posting.md, Facebook groups)"}
     net, today = result["network"], dt.date.today().isoformat()
-    if any(str(nets[net]["date"]) == today for nets in out.values() if net in nets):
+    if any(str(nets[net]["date"]) == today and not nets[net].get("extra") for nets in out.values() if net in nets):
         return {**result, "nothing": "the group has its post of today"}
     for p in posts:
         if not p.get("facebook") or p["universe"] not in group["universes"] or net in out.get(p["key"], {}):
@@ -109,6 +109,7 @@ def done(args):
     quoted = lambda s: json.dumps(str(s), ensure_ascii=False)
     entry = [f"  {args.network}:", f"    date: {args.date}", f"    url: {args.url}", f"    by: {quoted(args.by)}"]
     entry += [f"    note: {quoted(args.note)}"] if args.note else []
+    entry += ["    extra: true"] if args.extra else []  # a post a human asked for, it does not count as the post of the day of a group
     lines = PUBLISHED.read_text(encoding="utf-8").rstrip("\n").split("\n")
     heads = [n for n, line in enumerate(lines) if line[:1] not in ("", " ", "#")]  # the keys
     at = next((n for n in heads if str(next(iter(yaml.safe_load(lines[n])))) == args.key), None)
@@ -150,6 +151,7 @@ def main():
     a.add_argument("url")
     a.add_argument("--by", required=True)
     a.add_argument("--note", default="")
+    a.add_argument("--extra", action="store_true")
     a.add_argument("--date", type=dt.date.fromisoformat, default=dt.date.today())
     a.set_defaults(run=done)
     a = sub.add_parser("finish")

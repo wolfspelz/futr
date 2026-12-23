@@ -131,7 +131,7 @@ each with the universes whose posts go there and, with `types`, the types of pos
 A human names the groups and decides their rules, a run adds none. A post is made new in the group, never shared from the page.
 A group gets one post a day (decided by a human on 2026-12-23): the first post of its universes and types that the page gets on
 that day. Posts of earlier days are not made up for. More than one a day only when a human asks in that turn for a
-certain post in the group: post it as below and write it down with `done`.
+certain post in the group: post it as below and write it down with `done --extra`, so that it does not count as the post of the day.
 `next` gives for each group, under `groups`, one of these:
 
 - `pending`: our request to take part is not through yet (`since` is empty in `posting.yaml`). Open the `url` of the
@@ -147,19 +147,28 @@ certain post in the group: post it as below and write it down with `done`.
   Without `after` it is a post that went out on the page today and is missing in the group (a run failed there).
 - `nothing`: no post for this group in this run, or the group has its post of today.
 
-Posting in a group has not been done yet (as of 2026-12-23), so the steps are a first description: look at the page and write down here what works.
+Worked once, on 2026-12-24 (a test post a human asked for).
 
-1. Open the `url` of the group. Look again that the pending notice is not there.
-2. Click "Write something...". The composer should be the one of the page (steps 3 to 6 of the section Facebook):
-   it must show the name of the page, not a person. If it shows a person, stop.
-3. Picture, text by a paste event, AI label as on the page. Use exactly the `text` that `next` gives for the group.
-4. Post. If the group holds the post back for its admins ("pending", "will be reviewed"), that counts as posted:
-   do not post it again.
-5. Read it back in the group (its first words, exactly once) and take the link of the post. Write it down with
+1. Open the `url` of the group, wait 5 seconds. Look again that the pending notice is not there.
+2. Click `role=button[name="Write something..."]`. The composer is a `[role=dialog]` without an `aria-label` here
+   (the one labelled "Create post" is empty), so take the dialog that has the textbox: `[role=dialog]:has([role=textbox])`.
+   Its text must start with "Create post", the name of the page ("FUTR: Civilizations measured") and "Public group".
+   If it shows a person, stop.
+3. Picture: `preview_act` upload with locator `[role=dialog]:has([role=textbox]) input[type=file] >> nth=0`.
+4. Text: click `[role=dialog]:has([role=textbox]) [role=textbox] >> nth=0`, then paste by an event as on the page,
+   on the textbox of that dialog. Use exactly the `text` that `next` gives for the group. `innerText` shows five
+   newlines for a blank line here, so compare the number of `p` in the textbox (paragraphs plus blank lines) and look at a screenshot.
+5. AI label as on the page: `[aria-label="AI label off"] >> nth=0`, the switch, "Got it". The composer reads "AI label on".
+6. There is no "Next" and no view "Post settings": click `[role=dialog]:has([role=textbox]) [role=button][aria-label="Post"] >> nth=0`.
+   The post was online at once on 2026-12-24. If the group holds a post back for its admins ("pending", "will be reviewed"),
+   that counts as posted: do not post it again.
+7. Read it back: after 9 seconds the group shows the post on top, with the name of the page and "AI content"; its first
+   words must be there exactly once. The link of the post is in the photo link, `set=gm.<id>`:
+   `https://www.facebook.com/groups/<group>/posts/<id>/`. Open it and check the text. Write it down with
    `posting.py done "<key>" <network of the group> <url> --by ... --note ...`. `network` is given by `next`
    (`facebook-<key of the group>`). If the post waits for the admins and has no link yet, give the address of the group as the link
    and say so in the note.
-6. At most two tries per group and run, as for a network. If the group removed a post or shows a warning about our
+8. At most two tries per group and run, as for a network. If the group removed a post or shows a warning about our
    posts, post nothing more there and report: a human decides how to go on.
 
 ## Pinterest (futrspace)
