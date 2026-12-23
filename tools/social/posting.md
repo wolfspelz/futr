@@ -14,6 +14,7 @@ has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while t
 1. `python -B tools/social/social.py --count 60` builds the plan new (one to two minutes). Stop if it fails.
 2. `python -B tools/social/posting.py next --slot <slot>` gives the next post of each network.
    - `slot_done: true`: this slot has posted today. Stop, post nothing.
+   - `slot_skipped: true`: this slot is left out (`skip` in `posting.yaml`). Stop, post nothing, report it in one sentence.
    - `held_back`: the post has no question or its picture has no description. Do not post it and nothing after it
      on that network. Say so in the report: a human has to write and approve them.
    - `nothing`: the plan is used up for this network.

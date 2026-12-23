@@ -12,3 +12,9 @@ slots:
   morning: 9
   noon: 12
   evening: 18
+
+# Slots that are left out, as "YYYY-MM-DD slot". Nothing is posted then, the post moves to the next slot.
+skip:
+  - 2026-12-25 morning
+  - 2026-12-31 evening
+  - 2027-01-01 morning

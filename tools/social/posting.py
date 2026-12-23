@@ -46,7 +46,12 @@ def next_posts(args):
     bare = PREVIEW / "missing-descriptions.txt"
     bare = set(bare.read_text(encoding="utf-8").split("\n")) if bare.exists() else set()
     out, today = published(), dt.date.today().isoformat()
-    result = {"date": today, "slot": args.slot, "slot_done": bool(args.slot and args.slot in state().get(today, [])), "networks": {}}
+    skipped = bool(args.slot) and f"{today} {args.slot}" in [str(x) for x in config.get("skip") or []]
+    result = {"date": today, "slot": args.slot, "slot_done": bool(args.slot and args.slot in state().get(today, [])),
+              **({"slot_skipped": True} if skipped else {}), "networks": {}}
+    if skipped:  # left out in posting.yaml: no posts are given, so that nothing can go out
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
     for net in config["active"]:
         post = next((p for p in posts if p.get(net) and net not in out.get(p["key"], {})), None)
         if not post:
