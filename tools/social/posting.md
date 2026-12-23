@@ -5,6 +5,7 @@ For now the run is an agent in a T3 Code thread that works in the internal brows
 has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while that thread is open. A server comes later.
 
 - Networks and slots: `posting.yaml` (active: Reddit, Facebook page, Pinterest, Instagram; slots 9, 12 and 18 o'clock, each at a random minute).
+- Facebook groups of other people that get posts of one universe: `groups` in `posting.yaml` (section Facebook groups).
 - What goes out: `posting.py next`. What went out: `published.yaml`, written by `posting.py done`.
 - Three scheduled tasks of T3 Code start the runs ("FUTR posting: morning", "noon", "evening"). A fourth one
   ("FUTR posting: times for tomorrow") moves them every evening to new random minutes from `posting.py times`.
@@ -20,6 +21,8 @@ has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while t
    - `nothing`: the plan is used up for this network.
 3. Post on one network after the other: Reddit, Facebook, Pinterest, Instagram. Use exactly the texts, title, flair, board,
    link and picture that `next` gives. Change nothing, shorten nothing, add nothing.
+   Then the groups that `next` gives under `groups` (section Facebook groups): look whether a pending group let us in,
+   and post what is given for a group.
 4. Right after each post: read it back on the site, take its link, and write it down with
    `python -B tools/social/posting.py done "<key>" <network> <url> --by "<model and version> in the T3 Code browser, scheduled run on the request of a human" --note "<board or subreddit and flair, labels set, anything that differs>"`.
    Do this before the next network, so that nothing is posted twice.
@@ -41,14 +44,28 @@ has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while t
   `published.yaml`, this file), and never log in with another account than the ones the file allows for the run.
   If the file or the entry is missing or empty, or the site asks for a code, a captcha or a confirmation of the device, or
   shows a warning about the account: stop on that network and report. For all other accounts a human logs in.
-- **Only our own accounts:** r/FUTRspace, the Facebook page (not the group, not the personal profile) and the Pinterest
-  account `futrspace` and the Instagram account `futrspace`. Nothing else is posted, edited or answered. Comments of people are answered by a human.
+- **Only our own accounts:** r/FUTRspace, the Facebook page (not the personal profile) and the Pinterest
+  account `futrspace` and the Instagram account `futrspace`, and the Facebook groups under `groups` in `posting.yaml`,
+  which a human named. Nothing else is posted, edited or answered. Comments of people are answered by a human.
 - Open the browser visibly (`preview_open` with `open: true`, `reuseExistingTab: false`) and pass the `tabId` of the run's own tab.
 - Clicks with `preview_act`, not with JavaScript: menus of Reddit do not open on a JavaScript click.
   Wait inside `preview_evaluate` (`new Promise(r => setTimeout(...))`), at most 10 seconds per call.
   Do not rely on coordinates from an earlier run.
 - The sites change. If a step below does not fit any more, look at the page (screenshot, DOM), find the new way,
   and write it down here.
+
+## Other communities
+
+- **Perry Rhodan Visuell** (Facebook group, https://www.facebook.com/groups/1530105853956113/, entry in `communities.yaml`):
+  the picture posts of the universe Perry Rhodan from the plan, which are German, are also posted in this group.
+  Only picture posts, no statistics, polls or other formats, because it is a group about pictures.
+  A human decided this on 2026-12-23.
+- This holds for this group only. Every other group gets its own rules when it is added (`universes` and `types`
+  in `posting.yaml`), and may get other formats beside picture posts.
+- A post is made new in the group and is not shared from the page with "Share to a group": in the feed of
+  Perry Rhodan Visuell all posts seen on 2026-12-23 were picture posts of their own by members, and a shared post
+  is a card that points to our page. "Share to a group" exists on the posts of the page, it lists only groups the page is in.
+- It is part of the automatic run since 2026-12-23, on the request of a human: section Facebook groups.
 
 ## Reddit (r/FUTRspace)
 
@@ -106,6 +123,44 @@ Worked once, on 2026-12-21.
 8. `[role=button][aria-label="Post"]` in the composer. If a dialog offers a "Call Now" button some seconds later: "Not now".
 9. The link: open `https://www.facebook.com/futrspace` again, scroll a bit, find the post by its first words and take the
    photo link above it (`https://www.facebook.com/photo/?fbid=...`, without what follows `&`). The text must be there exactly once.
+
+## Facebook groups
+
+Groups of other people that also get posts of the plan, posted as the page. They are under `groups` in `posting.yaml`,
+each with the universes whose posts go there and, with `types`, the types of posts (Perry Rhodan Visuell: pictures only).
+A human names the groups and decides their rules, a run adds none. A post is made new in the group, never shared from the page.
+A group gets one post a day (decided by a human on 2026-12-23): the first post of its universes and types that the page gets on
+that day. Posts of earlier days are not made up for. More than one a day only when a human asks in that turn for a
+certain post in the group: post it as below and write it down with `done`.
+`next` gives for each group, under `groups`, one of these:
+
+- `pending`: our request to take part is not through yet (`since` is empty in `posting.yaml`). Open the `url` of the
+  group, wait 5 seconds and read the text of the page.
+  - "Your request to participate is pending approval": still pending. Post nothing there, say so in the report.
+  - The notice is gone and the page shows "Joined": the group let us in. Write today's date into `since` of the group in
+    `posting.yaml`, run `next --slot <slot>` again and go on with what it gives for the group. Say it in the report.
+  - Anything else (no "Joined", "Join group", a notice that the request was declined, a login page): post nothing, report what the page shows.
+
+  "Write something..." is no sign: the group shows it while the request is pending, too.
+- `key`, `text`, `picture`: post this in the group, after the page. With `after`, the post is the one the page gets in
+  this run: post it in the group only when `done` has written it for the page, otherwise leave it, the next run gives it again.
+  Without `after` it is a post that went out on the page today and is missing in the group (a run failed there).
+- `nothing`: no post for this group in this run, or the group has its post of today.
+
+Posting in a group has not been done yet (as of 2026-12-23), so the steps are a first description: look at the page and write down here what works.
+
+1. Open the `url` of the group. Look again that the pending notice is not there.
+2. Click "Write something...". The composer should be the one of the page (steps 3 to 6 of the section Facebook):
+   it must show the name of the page, not a person. If it shows a person, stop.
+3. Picture, text by a paste event, AI label as on the page. Use exactly the `text` that `next` gives for the group.
+4. Post. If the group holds the post back for its admins ("pending", "will be reviewed"), that counts as posted:
+   do not post it again.
+5. Read it back in the group (its first words, exactly once) and take the link of the post. Write it down with
+   `posting.py done "<key>" <network of the group> <url> --by ... --note ...`. `network` is given by `next`
+   (`facebook-<key of the group>`). If the post waits for the admins and has no link yet, give the address of the group as the link
+   and say so in the note.
+6. At most two tries per group and run, as for a network. If the group removed a post or shows a warning about our
+   posts, post nothing more there and report: a human decides how to go on.
 
 ## Pinterest (futrspace)
 

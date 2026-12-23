@@ -364,8 +364,11 @@ universes:
       - channel: facebook
         name: "Perry Rhodan Visuell"
         url: https://www.facebook.com/groups/1530105853956113/
+        members: 11622
+        posts_month: 205
         kind: "group, German, pictures"
-        note: "Added on 2026-12-23 by a human, not opened yet: members, posts per month and rules are not known"
+        rules: 2026-12-23
+        note: "As of 2026-12-23. Public, founded 2016. About pictures of the Perryversum, fan art welcome, many generated pictures. One rule: be polite, no spam, no selling. The page FUTR joined on 2026-12-23. Before the first post or comment the admins review every member: a request with an answer to their question (what connects you with us) and the agreement to the rules, sent by a human on 2026-12-23. The group shows 'Your request to participate is pending approval', the automatic run looks whether we are let in (posting.yaml, groups). Only the picture posts of the universe Perry Rhodan are posted here, no statistics or polls, made new and not shared from the page (posting.md, section Other communities)"
       - channel: facebook
         name: "PERRY RHODAN-Redaktion"
         url: https://www.facebook.com/Perryversum/

@@ -921,7 +921,8 @@ def load_published():
     data = (yaml.safe_load(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.exists() else None) or {}
     for key, nets in data.items():
         for net, entry in (nets or {}).items():
-            if net not in NETWORKS or not isinstance(entry, dict) or not entry.get("date") or not entry.get("url"):
+            known = net in NETWORKS or net.startswith("facebook-")  # facebook-<key>: a group of posting.yaml
+            if not known or not isinstance(entry, dict) or not entry.get("date") or not entry.get("url"):
                 sys.exit(f"{PUBLISHED.name}: {key}, {net}: needs a network of {', '.join(NETWORKS)} with date and url")
             entry["date"] = str(entry["date"])
     return {str(k): v or {} for k, v in data.items()}

@@ -18,3 +18,19 @@ skip:
   - 2026-12-25 morning
   - 2026-12-31 evening
   - 2027-01-01 morning
+
+# Facebook groups of other people that also get posts of the plan, posted as the page (posting.md, Facebook groups).
+# universes: only posts of these universes go there.
+# types:     only posts of these types go there (image, statistic, poll). Missing = any type. Decided per group.
+# since:     the day the group let us in. Empty = our request is still pending, every run looks whether it is through.
+# The post is made new in the group, with picture and text. It is not shared from the page ("Share to a group").
+# A group gets one post a day, the first of its universes and types that the page gets on that day. More only when a human
+# asks for a certain post there.
+# In published.yaml the network of a group is facebook-<key>.
+groups:
+  perry-rhodan-visuell:
+    name: Perry Rhodan Visuell
+    url: https://www.facebook.com/groups/1530105853956113/
+    universes: [Perry Rhodan]
+    types: [image]            # a group about pictures: no statistics, no polls (decided by a human on 2026-12-23)
+    since:

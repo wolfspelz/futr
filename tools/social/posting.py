@@ -67,12 +67,42 @@ def next_posts(args):
             "text": d["text"], "alt": post["alt"],
             "picture": str((PREVIEW / d["picture"]).resolve()) if "picture" in d else None,
         }
+    groups = config.get("groups") or {}
+    if groups:
+        result["groups"] = {key: group_post(key, g, posts, out, result["networks"].get("facebook", {})) for key, g in groups.items()}
     print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+def group_post(key, group, posts, out, page):
+    """What a run does in a Facebook group of other people: look whether we are let in, or post there.
+
+    The group gets one post a day: the first post of its universes and types that the page gets on that day. Posts of earlier
+    days are not made up for. A human can ask for more, such a post is written down with `done` as well."""
+    result = {"name": group["name"], "url": group["url"], "network": f"facebook-{key}"}
+    if not group.get("since"):
+        return {**result, "pending": "look whether the group let us in (posting.md, Facebook groups)"}
+    net, today = result["network"], dt.date.today().isoformat()
+    if any(str(nets[net]["date"]) == today for nets in out.values() if net in nets):
+        return {**result, "nothing": "the group has its post of today"}
+    for p in posts:
+        if not p.get("facebook") or p["universe"] not in group["universes"] or net in out.get(p["key"], {}):
+            continue
+        if group.get("types") and p["type"] not in group["types"]:
+            continue
+        on_page = out.get(p["key"], {}).get("facebook")
+        if (on_page and str(on_page["date"]) == today) or (p["key"] == page.get("key") and not page.get("held_back")):
+            d = p["facebook"]
+            return {**result, "key": p["key"], "number": p["number"], "type": p["type"], "lang": p["lang"],
+                    **({} if on_page else {"after": "the page: post there only when this post is on the page"}),
+                    **{k: d[k] for k in ("poll",) if k in d}, "text": d["text"], "alt": p["alt"],
+                    "picture": str((PREVIEW / d["picture"]).resolve()) if "picture" in d else None}
+    return {**result, "nothing": "no post of its universes and types in this run"}
 
 
 def done(args):
     """Adds the entry to published.yaml as text, so that the comments and the order of the file stay."""
-    if args.network not in ("instagram", "facebook", "pinterest", "threads", "reddit"):
+    groups = [f"facebook-{key}" for key in yaml.safe_load(CONFIG.read_text(encoding="utf-8")).get("groups") or {}]
+    if args.network not in ("instagram", "facebook", "pinterest", "threads", "reddit", *groups):
         sys.exit(f"unknown network {args.network}")
     if args.network in published().get(args.key, {}):
         sys.exit(f"{args.key} is already published on {args.network}, nothing written")

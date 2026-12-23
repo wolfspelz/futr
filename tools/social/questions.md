@@ -72,11 +72,21 @@ Civilizations with few pictures get more datapoint posts and more polls instead 
   Reddit has no native polls any more (December 2026): five options in the text, as a text post.
 - YouTube posts are not available in Germany (YouTube help, checked 2026-12-20), so there are none.
 
+## Communities of other people
+
+- Which formats (picture posts, statistics, polls) go into a community of other people is decided for each community
+  on its own, by a human. There is no general rule for it.
+- Decided so far: the Facebook group Perry Rhodan Visuell gets only the picture posts of the universe Perry Rhodan
+  (`posting.md`, section Other communities). Subreddits of other people: see Reddit.
+- Read the rules of a community before the first post there.
+
 ## Reddit
 
-- On `r/FUTRspace` pictures are posted like on the other channels, as image posts with the text below (decided 2026-12-22).
-  Statistics and polls are text posts.
-- In other communities: no pictures, only statistics and polls, as text, where the subreddit allows them. Many fan communities refuse generated pictures, r/StarWars reportedly also polls.
+- On our own subreddit `r/FUTRspace` everything is posted, all formats: pictures like on the other channels, as image
+  posts with the text below (decided 2026-12-22), statistics and polls as text posts.
+- In subreddits of other people: no pictures, only the other formats (statistics and polls), as text, where the
+  subreddit allows them. Many fan communities on Reddit do not like generated pictures, r/StarWars reportedly also no polls.
+  This holds only for Reddit and only for subreddits of other people (decided by a human on 2026-12-23).
 - The question is the title, on r/FUTRspace with the universe in front ("Perry Rhodan: ..."). Say openly that we work on futr.space.
 - Read the rules of each subreddit before the first post there. A human posts and answers.
 - Our own subreddit `r/FUTRspace` comes first, its draft is in `subreddit.md`. Posts in fan communities are the exception.
