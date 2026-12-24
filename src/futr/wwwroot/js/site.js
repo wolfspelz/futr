@@ -254,6 +254,23 @@
       // a click beside the image, on the dark ground, closes as well
       if (ev.target === gal || ev.target.classList.contains('gal-stage')) galClose();
     });
+    // Swipe on the image: left and right switch, down closes. Text and thumbnails keep their own scrolling.
+    var stage = gal.querySelector('.gal-stage'), swipe = null;
+    stage.addEventListener('touchstart', function (ev) {
+      swipe = ev.touches.length === 1 ? { x: ev.touches[0].clientX, y: ev.touches[0].clientY } : null;
+    }, { passive: true });
+    stage.addEventListener('touchcancel', function () { swipe = null; });
+    stage.addEventListener('touchend', function (ev) {
+      if (!swipe) return;
+      var t = ev.changedTouches[0], dx = t.clientX - swipe.x, dy = t.clientY - swipe.y;
+      swipe = null;
+      var done = true;
+      if (Math.abs(dx) >= 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { if (galItems.length > 1) galShow(galIndex + (dx < 0 ? 1 : -1)); }
+      else if (dy >= 70 && dy > Math.abs(dx) * 1.5) galClose();
+      else done = false;
+      // no click after a swipe, it would hit an arrow or the ground beside the image
+      if (done && ev.cancelable) ev.preventDefault();
+    });
   }
   function galShow(index) {
     var n = galItems.length;
