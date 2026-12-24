@@ -238,9 +238,9 @@
     gal.innerHTML =
       '<div class="gal-bar"><span class="gal-count"></span><button type="button" class="gal-close" aria-label="Close gallery">Close \u00d7</button></div>' +
       '<div class="gal-stage">' +
-        '<button type="button" class="gal-nav prev" aria-label="Previous image">\u2039</button>' +
+        '<button type="button" class="gal-nav prev" aria-label="Previous image"></button>' +
         '<img class="gal-img" alt="">' +
-        '<button type="button" class="gal-nav next" aria-label="Next image">\u203a</button>' +
+        '<button type="button" class="gal-nav next" aria-label="Next image"></button>' +
       '</div>' +
       '<div class="gal-cap"><b class="gal-text"></b><p class="gal-desc"></p><p class="gal-credits"></p><a class="gal-source" target="_blank" rel="noopener">Source</a></div>' +
       '<div class="gal-thumbs"></div>';
@@ -254,6 +254,20 @@
       // a click beside the image, on the dark ground, closes as well
       if (ev.target === gal || ev.target.classList.contains('gal-stage')) galClose();
     });
+    // the areas for previous and next lie over the left and right third of the image, whatever its size
+    var shown = gal.querySelector('.gal-img');
+    function placeNav() {
+      var w = Math.round(shown.offsetWidth / 3);
+      Array.prototype.forEach.call(gal.querySelectorAll('.gal-nav'), function (b) {
+        b.style.top = shown.offsetTop + 'px';
+        b.style.height = shown.offsetHeight + 'px';
+        b.style.width = w + 'px';
+        b.style.left = (b.classList.contains('prev') ? shown.offsetLeft : shown.offsetLeft + shown.offsetWidth - w) + 'px';
+      });
+    }
+    shown.addEventListener('load', placeNav);
+    window.addEventListener('resize', placeNav);
+    if (window.ResizeObserver) new ResizeObserver(placeNav).observe(shown);
     // Swipe on the image: left and right switch, down closes. Text and thumbnails keep their own scrolling.
     var stage = gal.querySelector('.gal-stage'), swipe = null;
     stage.addEventListener('touchstart', function (ev) {
