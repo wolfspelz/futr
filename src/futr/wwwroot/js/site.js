@@ -251,18 +251,24 @@
       if (nav) { galShow(galIndex + (nav.classList.contains('prev') ? -1 : 1)); return; }
       var thumb = ev.target.closest('.gal-thumbs button');
       if (thumb) { galShow(Array.prototype.indexOf.call(thumb.parentNode.children, thumb)); return; }
-      // a click beside the image, on the dark ground, closes as well
-      if (ev.target === gal || ev.target.classList.contains('gal-stage')) galClose();
+      // a click beside the image, on the dark ground, switches like the areas in the image: left half back, right half on
+      if ((ev.target === gal || ev.target.classList.contains('gal-stage')) && galItems.length > 1) {
+        galShow(galIndex + (ev.clientX < window.innerWidth / 2 ? -1 : 1));
+      }
     });
-    // the areas for previous and next lie over the left and right third of the image, whatever its size
+    // the areas for previous and next lie over the left and right third of the image, whatever its size,
+    // and reach from there over the ground beside the image to the edge
     var shown = gal.querySelector('.gal-img');
     function placeNav() {
-      var w = Math.round(shown.offsetWidth / 3);
+      var third = Math.round(shown.offsetWidth / 3), full = shown.parentNode.clientWidth;
       Array.prototype.forEach.call(gal.querySelectorAll('.gal-nav'), function (b) {
-        b.style.top = shown.offsetTop + 'px';
-        b.style.height = shown.offsetHeight + 'px';
-        b.style.width = w + 'px';
-        b.style.left = (b.classList.contains('prev') ? shown.offsetLeft : shown.offsetLeft + shown.offsetWidth - w) + 'px';
+        var prev = b.classList.contains('prev');
+        var from = prev ? 0 : shown.offsetLeft + shown.offsetWidth - third;
+        var to = prev ? shown.offsetLeft + third : full;
+        b.style.top = '0';
+        b.style.height = '100%';
+        b.style.left = from + 'px';
+        b.style.width = (to - from) + 'px';
       });
     }
     shown.addEventListener('load', placeNav);
