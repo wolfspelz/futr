@@ -33,6 +33,7 @@ The data also holds civilizations from real-world history (universe Reality). Th
 - Do NOT add "Co-Authored-By: Claude" to commit messages
 - Keep commit messages short: max 2 lines
 - NEVER commit automatically. Only commit when the user explicitly asks for it in that turn, even if an approved plan contains a commit step
+- One exception: the records of social media posts (`tools/social/published.yaml`, and `tools/social/posting.yaml` when a posting run changed it) are committed and pushed automatically after each post, as `tools/social/posting.md` says (section Commit and push). Only these files, nothing else
 - The user often dictates. "Komm mit", "Komm it", "Kommit", "Komet", "Comet" and similar are an incorrect transcription of "commit" and count as an explicit request to commit
 
 ## Image Rights

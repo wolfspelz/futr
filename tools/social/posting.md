@@ -27,8 +27,26 @@ has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while t
    `python -B tools/social/posting.py done "<key>" <network> <url> --by "<model and version> in the T3 Code browser, scheduled run on the request of a human" --note "<board or subreddit and flair, labels set, anything that differs>"`.
    Do this before the next network, so that nothing is posted twice.
 5. `python -B tools/social/posting.py finish --slot <slot>`, also when a network failed.
-6. Close the browser tabs that the run opened. Report in German, short: what was posted where, with links, what failed
-   and what a human has to do. Do not commit.
+6. Commit and push what the run wrote down (section Commit and push), also when a network failed, if anything changed.
+7. Close the browser tabs that the run opened. Report in German, short: what was posted where, with links, what failed
+   and what a human has to do, and the commit.
+
+## Commit and push
+
+A run commits and pushes its own records, without a human asking for it in that turn. A human decided this on 2026-12-24,
+as the one exception to the rule of the project that nothing is committed automatically. The same holds for a post that
+a human asks for outside a run (a test post, an extra post in a group).
+
+- Only these files, named by their path: `tools/social/published.yaml`, and `tools/social/posting.yaml` when the run
+  changed it (`since` of a group). `git add` with exactly these paths, never `git add -A` or `git commit -a`.
+  Everything else in the working tree stays as it is, also other changes in `tools/social/`.
+- Before the commit look at `git diff` of the two files: it must hold only what this run wrote. If it holds more
+  (the work of a human or of another thread), commit nothing and report.
+- Message, one line: `Social: post <number> published (<slot> of <date>)`, for an extra post
+  `Social: post <number> published in <group> (extra)`. No attribution lines.
+- `git push` to the branch that is checked out. Never force. If the push is rejected, or the branch is not `main`,
+  or other commits than this one are ahead of the remote: leave the commit local and report. A human pushes then.
+- Nothing to commit (slot done or skipped, nothing went out): no commit.
 
 ## Rules
 
