@@ -154,6 +154,76 @@
   window.addEventListener('resize', function () { clearTimeout(thinTimer); thinTimer = setTimeout(thinAxisLabels, 100); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(thinAxisLabels);
 
+  /* Hover text: our own box instead of the browser's tooltip, at most half the window wide and high.
+     The title attribute moves to data-tip on the first hover, so the browser shows nothing of its own. */
+  if (window.matchMedia && window.matchMedia('(hover: hover)').matches) {
+    var tip = null, tipOwner = null, tipTimer = null, tipX = 0, tipY = 0;
+
+    function tipElement(target) {
+      var owner = null;
+      for (var el = target; el && el.nodeType === 1; el = el.parentNode) {
+        var title = el.getAttribute('title');
+        if (title) { el.setAttribute('data-tip', title); el.removeAttribute('title'); }
+        // drawings carry their hover text as a <title> child element
+        if (el instanceof SVGElement) {
+          for (var i = 0; i < el.children.length; i++) {
+            var child = el.children[i];
+            if (child.tagName.toLowerCase() !== 'title') continue;
+            if (child.textContent.trim() && el.tagName.toLowerCase() !== 'svg') el.setAttribute('data-tip', child.textContent.trim());
+            if (el.tagName.toLowerCase() !== 'svg') el.removeChild(child);
+            break;
+          }
+        }
+        if (!owner && el.getAttribute('data-tip')) owner = el;
+      }
+      return owner;
+    }
+    function placeTip() {
+      if (!tip) return;
+      var gap = 14, w = tip.offsetWidth, h = tip.offsetHeight;
+      var x = tipX + gap, y = tipY + gap;
+      if (x + w > window.innerWidth - 4) x = tipX - gap - w;
+      if (y + h > window.innerHeight - 4) y = tipY - gap - h;
+      tip.style.left = Math.max(4, x) + 'px';
+      tip.style.top = Math.max(4, y) + 'px';
+    }
+    function hideTip() {
+      clearTimeout(tipTimer);
+      tipOwner = null;
+      if (tip) tip.hidden = true;
+    }
+    function showTip() {
+      if (!tipOwner || !document.contains(tipOwner)) return;
+      if (!tip) {
+        tip = document.createElement('div');
+        tip.className = 'tip';
+        tip.setAttribute('role', 'tooltip');
+        document.body.appendChild(tip);
+      }
+      tip.textContent = tipOwner.getAttribute('data-tip');
+      tip.hidden = false;
+      placeTip();
+    }
+    document.addEventListener('mouseover', function (ev) {
+      var owner = tipElement(ev.target);
+      if (owner === tipOwner) return;
+      hideTip();
+      if (!owner) return;
+      tipOwner = owner;
+      tipX = ev.clientX; tipY = ev.clientY;
+      tipTimer = setTimeout(showTip, 350);
+    });
+    document.addEventListener('mousemove', function (ev) {
+      tipX = ev.clientX; tipY = ev.clientY;
+      if (tip && !tip.hidden) placeTip();
+    });
+    document.addEventListener('mouseleave', hideTip);
+    document.addEventListener('mousedown', hideTip);
+    document.addEventListener('keydown', hideTip);
+    window.addEventListener('scroll', hideTip, true);
+    window.addEventListener('blur', hideTip);
+  }
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncToggle); else syncToggle();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', thinAxisLabels); else thinAxisLabels();
 })();

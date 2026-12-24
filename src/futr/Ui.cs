@@ -50,6 +50,10 @@ public static class Ui
             return "";
         }
         var lines = new List<string> { image.Text, "" };
+        if (!string.IsNullOrEmpty(image.Description)) {
+            lines.Add(image.Description);
+            lines.Add("");
+        }
         void Add(string label, string value)
         {
             if (!string.IsNullOrEmpty(value)) {

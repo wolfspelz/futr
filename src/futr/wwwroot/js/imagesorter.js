@@ -120,7 +120,7 @@
         };
         detailImg.onload = detailImg.onerror = place;
         detailImg.src = tile.querySelector('img').src;
-        detailCap.textContent = tile.title;
+        detailCap.textContent = tile.title || tile.getAttribute("data-tip") || "";
         detail.style.visibility = 'hidden';
         detail.hidden = false;
         if (detailImg.complete) place();
@@ -233,7 +233,7 @@
         const local = src.startsWith(root.dataset.artworkUrl) || src.startsWith('/proxy/');
         deleteTile = tile;
         document.getElementById('isort-delete-img').src = tile.querySelector('img').src;
-        document.getElementById('isort-delete-cap').textContent = tile.title;
+        document.getElementById('isort-delete-cap').textContent = tile.title || tile.getAttribute("data-tip") || "";
         document.getElementById('isort-delete-src').textContent = src;
         document.getElementById('isort-delete-title').textContent = usedIn ? 'Bild aus Unbenutzt entfernen?' : 'Bild wirklich löschen?';
         deleteOk.textContent = usedIn ? 'Entfernen' : 'Löschen';

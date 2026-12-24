@@ -684,6 +684,15 @@ a.symbol:hover { background: var(--cyan); }
 .cmp-bar.me .trk i { background-image: none; background: var(--cyan); border-color: var(--cyan); }
 .cmp-bar .num { color: var(--ink); white-space: nowrap; font-size: 0.7rem; }
 
+/* -------- Hover text: replaces the browser's tooltip, at most half the window wide and high -------- */
+.tip {
+  position: fixed; z-index: 1000; left: 0; top: 0; box-sizing: border-box; max-width: 50vw; max-height: 50vh; overflow: hidden;
+  padding: 10px 12px; border: 1px solid var(--line-strong); background: var(--paper-deep); color: var(--ink);
+  font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.5; text-transform: none; letter-spacing: 0;
+  white-space: pre-line; overflow-wrap: anywhere; pointer-events: none; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+.tip[hidden] { display: none; }
+
 /* -------- Responsive -------- */
 @media (max-width: 1100px) {
   .legend { columns: 2; }
