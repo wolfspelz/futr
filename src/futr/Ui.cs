@@ -54,18 +54,31 @@ public static class Ui
             lines.Add(image.Description);
             lines.Add("");
         }
+        if (image.Link != "") {
+            lines.Add("Source: " + image.Link);
+        }
+        lines.Add(ImageCredits(image));
+        return string.Join("\n", lines).Trim();
+    }
+
+    /// <summary>Author, license, legal note and permission of an image, one per line.</summary>
+    public static string ImageCredits(ImageModel? image)
+    {
+        if (image == null) {
+            return "";
+        }
+        var lines = new List<string>();
         void Add(string label, string value)
         {
             if (!string.IsNullOrEmpty(value)) {
                 lines.Add(label + ": " + value);
             }
         }
-        Add("Source", image.Link);
         Add("Author", image.Author);
         Add("License", image.License);
         Add("Legal", image.Legal);
         Add("Permission", image.Permission);
-        return string.Join("\n", lines).Trim();
+        return string.Join("\n", lines);
     }
 
     /// <summary>"en.wikipedia.org" for a link, empty for local or broken links.</summary>

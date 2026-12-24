@@ -5,7 +5,7 @@
 <figure>
     <div class="fig">
         <span class="fig-no">Fig. @Model.Number@(Model.Main ? " · Main" : "")</span>
-        <a href="@image.Link"><img src="@image.Src" alt="@image.Text" title="@Ui.ImageTitle(image)" loading="@(Model.Main ? "eager" : "lazy")" /></a>
+        <a href="@image.Link" data-gallery data-text="@image.Text" data-description="@image.Description" data-credits="@Ui.ImageCredits(image)"><img src="@image.Src" alt="@image.Text" title="@Ui.ImageTitle(image)" loading="@(Model.Main ? "eager" : "lazy")" /></a>
     </div>
     <figcaption class="figcap"><b>@image.Text</b></figcaption>
 </figure>

@@ -224,6 +224,123 @@
     window.addEventListener('blur', hideTip);
   }
 
+  /* Image gallery: a click on a figure opens an overlay with all figures of the page instead of following the link.
+     Arrows and thumbnails switch the image, Escape or the close button lead back. The page itself does not navigate. */
+  var gal = null, galItems = [], galIndex = 0, galReturn = null;
+
+  function galBuild() {
+    gal = document.createElement('div');
+    gal.className = 'gal';
+    gal.hidden = true;
+    gal.setAttribute('role', 'dialog');
+    gal.setAttribute('aria-modal', 'true');
+    gal.setAttribute('aria-label', 'Image gallery');
+    gal.innerHTML =
+      '<div class="gal-bar"><span class="gal-count"></span><button type="button" class="gal-close" aria-label="Close gallery">Close \u00d7</button></div>' +
+      '<div class="gal-stage">' +
+        '<button type="button" class="gal-nav prev" aria-label="Previous image">\u2039</button>' +
+        '<img class="gal-img" alt="">' +
+        '<button type="button" class="gal-nav next" aria-label="Next image">\u203a</button>' +
+      '</div>' +
+      '<div class="gal-cap"><b class="gal-text"></b><p class="gal-desc"></p><p class="gal-credits"></p><a class="gal-source" target="_blank" rel="noopener">Source</a></div>' +
+      '<div class="gal-thumbs"></div>';
+    document.body.appendChild(gal);
+    gal.addEventListener('click', function (ev) {
+      if (ev.target.closest('.gal-close')) { galClose(); return; }
+      var nav = ev.target.closest('.gal-nav');
+      if (nav) { galShow(galIndex + (nav.classList.contains('prev') ? -1 : 1)); return; }
+      var thumb = ev.target.closest('.gal-thumbs button');
+      if (thumb) { galShow(Array.prototype.indexOf.call(thumb.parentNode.children, thumb)); return; }
+      // a click beside the image, on the dark ground, closes as well
+      if (ev.target === gal || ev.target.classList.contains('gal-stage')) galClose();
+    });
+  }
+  function galShow(index) {
+    var n = galItems.length;
+    galIndex = ((index % n) + n) % n;
+    var item = galItems[galIndex];
+    var img = gal.querySelector('.gal-img');
+    img.src = item.src;
+    img.alt = item.text;
+    gal.querySelector('.gal-count').textContent = 'Fig. ' + (galIndex + 1) + ' / ' + n;
+    gal.querySelector('.gal-text').textContent = item.text;
+    gal.querySelector('.gal-desc').textContent = item.description;
+    gal.querySelector('.gal-credits').textContent = item.credits;
+    var source = gal.querySelector('.gal-source');
+    source.hidden = !item.link || item.link === item.src;
+    source.href = item.link || '#';
+    Array.prototype.forEach.call(gal.querySelector('.gal-thumbs').children, function (b, i) {
+      b.classList.toggle('on', i === galIndex);
+      if (i === galIndex) {
+        b.setAttribute('aria-current', 'true');
+        if (b.scrollIntoView) b.scrollIntoView({ block: 'nearest', inline: 'center' });
+      } else {
+        b.removeAttribute('aria-current');
+      }
+    });
+  }
+  function galOpen(link) {
+    var links = Array.prototype.slice.call(document.querySelectorAll('a[data-gallery]'));
+    galItems = links.map(function (a) {
+      var img = a.querySelector('img');
+      return {
+        src: img ? img.currentSrc || img.src : a.href,
+        link: a.getAttribute('href') || '',
+        text: a.getAttribute('data-text') || '',
+        description: a.getAttribute('data-description') || '',
+        credits: a.getAttribute('data-credits') || ''
+      };
+    });
+    if (!galItems.length) return;
+    if (!gal) galBuild();
+    var thumbs = gal.querySelector('.gal-thumbs');
+    thumbs.textContent = '';
+    galItems.forEach(function (item, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Image ' + (i + 1) + (item.text ? ': ' + item.text : ''));
+      var t = document.createElement('img');
+      t.src = item.src; t.alt = ''; t.loading = 'lazy';
+      b.appendChild(t);
+      thumbs.appendChild(b);
+    });
+    gal.classList.toggle('single', galItems.length < 2);
+    galReturn = link;
+    gal.hidden = false;
+    root.classList.add('gal-open');
+    galShow(links.indexOf(link));
+    gal.querySelector('.gal-close').focus();
+  }
+  function galClose() {
+    if (!gal || gal.hidden) return;
+    gal.hidden = true;
+    root.classList.remove('gal-open');
+    gal.querySelector('.gal-img').removeAttribute('src');
+    if (galReturn && galReturn.focus) galReturn.focus({ preventScroll: true });
+    galReturn = null;
+  }
+  document.addEventListener('click', function (ev) {
+    if (ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+    var a = ev.target.closest('a[data-gallery]');
+    if (!a) return;
+    ev.preventDefault();
+    galOpen(a);
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (!gal || gal.hidden) return;
+    if (ev.key === 'Escape') { ev.preventDefault(); galClose(); }
+    else if (ev.key === 'ArrowLeft') { ev.preventDefault(); galShow(galIndex - 1); }
+    else if (ev.key === 'ArrowRight') { ev.preventDefault(); galShow(galIndex + 1); }
+    else if (ev.key === 'Tab') {
+      // keep the focus inside the overlay
+      var stops = Array.prototype.filter.call(gal.querySelectorAll('button, a[href]'), function (el) { return el.offsetParent !== null; });
+      if (!stops.length) return;
+      var first = stops[0], last = stops[stops.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+    }
+  });
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', syncToggle); else syncToggle();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', thinAxisLabels); else thinAxisLabels();
 })();
