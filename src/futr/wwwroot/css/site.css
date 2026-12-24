@@ -597,6 +597,11 @@ a.symbol:hover { background: var(--cyan); }
 .components:has(.has-preview) { grid-template-columns: repeat(auto-fill, minmax(max(min(330px, 100%), calc((100% - 36px) / 3)), 1fr)); }
 .component.has-preview { grid-template-columns: 56px 1fr 104px; }
 .component .preview { position: relative; align-self: stretch; margin: -16px -18px -16px 0; border-left: 1px solid var(--line-strong); background: var(--paper-deep); overflow: hidden; }
+/* on a phone the text goes on top and the image below it over the full width, flush with the edges and the bottom of the tile */
+@media (max-width: 720px) {
+  .component.has-preview { grid-template-columns: 56px 1fr; grid-template-rows: 1fr auto; }
+  .component .preview { grid-column: 1 / -1; aspect-ratio: 16 / 9; margin: 0 -18px -16px; border-left: 0; border-top: 1px solid var(--line-strong); }
+}
 .component .preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* -------- Civilization page: overview -------- */
