@@ -246,7 +246,7 @@
       '<div class="gal-thumbs"></div>';
     document.body.appendChild(gal);
     gal.addEventListener('click', function (ev) {
-      if (ev.target.closest('.gal-close')) { galClose(); return; }
+      if (ev.target.closest('.gal-close')) { galClose(false); return; }
       var nav = ev.target.closest('.gal-nav');
       if (nav) { galShow(galIndex + (nav.classList.contains('prev') ? -1 : 1)); return; }
       var thumb = ev.target.closest('.gal-thumbs button');
@@ -310,7 +310,7 @@
       }
     });
   }
-  function galOpen(link) {
+  function galOpen(link, fromHistory) {
     var links = Array.prototype.slice.call(document.querySelectorAll('a[data-gallery]'));
     galItems = links.map(function (a) {
       var img = a.querySelector('img');
@@ -341,15 +341,29 @@
     root.classList.add('gal-open');
     galShow(links.indexOf(link));
     gal.querySelector('.gal-close').focus();
+    // the open gallery is a step in the browser history, so the back button closes it and stays on the page
+    if (!fromHistory) { try { history.pushState({ gallery: galIndex }, ''); } catch (e) {} }
   }
-  function galClose() {
+  function galClose(fromHistory) {
     if (!gal || gal.hidden) return;
+    // closing by hand takes the same way as the back button: one step back, which then closes here
+    if (!fromHistory && history.state && history.state.gallery !== undefined) { history.back(); return; }
     gal.hidden = true;
     root.classList.remove('gal-open');
     gal.querySelector('.gal-img').removeAttribute('src');
     if (galReturn && galReturn.focus) galReturn.focus({ preventScroll: true });
     galReturn = null;
   }
+  window.addEventListener('popstate', function (ev) {
+    var open = gal && !gal.hidden;
+    if (ev.state && ev.state.gallery !== undefined) {
+      // forward again after closing: the gallery comes back with the image it was opened with
+      var link = document.querySelectorAll('a[data-gallery]')[ev.state.gallery];
+      if (!open && link) galOpen(link, true);
+    } else if (open) {
+      galClose(true);
+    }
+  });
   document.addEventListener('click', function (ev) {
     if (ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
     var a = ev.target.closest('a[data-gallery]');
