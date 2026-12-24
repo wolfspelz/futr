@@ -109,6 +109,14 @@ images:
     prompt: "Precise local photo edit. Reference 0 is the sole edit target, the Crystal Palace on Arkon I in 2040. Preserve the entire 1672 × 941 landscape photograph at its original size and framing. Only replace the three small flying vehicles and their cyan underglow. Keep their respective centers and approximate projected lengths: left (366,288) 168 px, distant left (591,345) 39 px, right (1526,269) 60 px. Each is a slim nose-first antigravity glider seen sideways, a narrow three-dimensional spindle with a pointed nose, a long raised dark glass canopy toward the front and an extended slender tapering tail. Length at least four times both width and height. Show an asymmetric streamlined profile with a distinct nose and tail, smooth silver hull and naturally shaded unlit underside. No wings, fins, tailplane, discs, saucers, lens shapes, rims, underglow, exhaust or trails. Restore sky where glow was removed. Keep every other pixel unchanged including the crystal facets, funnel buildings, gardens, pools, mountains, sky, clouds, single sun, shadows, reflections and vivid reportage photography (style B). No reframing or color changes. No fantasy or medieval elements, no text, numbers, logos, insignia, border, watermark or collage."
   - src: /universes/perry-rhodan/artwork/grosses-imperium-2040-iconic-02-der-leere-kristallthron.webp
     text: "Der leere Kristallthron: Seit 2030 regiert kein Imperator mehr, sondern der Robotregent"
+    description: |
+      Der Kristallsaal im Kristallpalast auf Arkon I ist der Thronsaal der Imperatoren, doch 2040 sitzt niemand auf dem Kristallthron. Daneben steht das Zepter der Reichsinsignien, in dessen Kristallkugel die Milchstraße zu sehen ist.
+
+      493 Imperatoren zählt das Große Imperium, seit Gwalon I. es 18.334 v. Chr. gegründet hat. Am Palast auf dem Hügel der Weisen wird seit 17.528 v. Chr. gebaut.
+
+      1978 hat der Robotregent Zoltral XII. abgesetzt, weil die Arkoniden ihr Reich nicht mehr führen konnten. Zwei Imperatoren von seinen Gnaden folgten, seit 2030 regiert die Positronik auf Arkon III allein. Erst 2044 besteigt mit Atlan wieder ein Arkonide den Thron.
+
+      Ein einsamer Staubsaugerroboter reinigt unermüdlich die leere Halle des verwaisten Kristallthrons.
     link: /universes/perry-rhodan/artwork/grosses-imperium-2040-iconic-02-der-leere-kristallthron.webp
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
