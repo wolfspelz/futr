@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# stop the local FUTR dev server (dotnet watch, http://localhost:5000). See server.ps1
+exec powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(cd "$(dirname "$0")" && pwd -W)/server.ps1" stop

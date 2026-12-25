@@ -14,4 +14,4 @@ Trigger a data reload on the local FUTR server after making changes to data file
 curl -s http://localhost:5000/Reload
 ```
 
-2. If the reload request fails (connection refused), start the server with `./run` (repo root) and try again.
+2. If the reload request fails (connection refused), start the server with `tools/server/run` and try again.

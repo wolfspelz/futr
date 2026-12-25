@@ -397,7 +397,7 @@ FodyWeavers.xsd
 # JetBrains Rider
 *.sln.iml
 
-# Local dev server log (./run)
+# Local dev server log (tools/server/run)
 .run/
 
 # Image generation jobs (newciv Step 7)

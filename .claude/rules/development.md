@@ -36,19 +36,19 @@ docker run -p 80:80 futr
 
 ## Local Dev Server
 
-The user and Claude share one local server on http://localhost:5000, controlled from the repo root:
+The user and Claude share one local server on http://localhost:5000, controlled with the scripts in `tools/server/`:
 
 ```bash
-./run       # start dotnet watch detached (survives terminal and Claude session end), waits until it answers
-./stop      # stop watcher, app, MSBuild nodes and anything on port 5000; frees the port and bin/ locks
-./restart   # stop + run
-./status    # show processes and whether the server answers
+tools/server/run       # start dotnet watch detached (survives terminal and Claude session end), waits until it answers
+tools/server/stop      # stop watcher, app, MSBuild nodes and anything on port 5000; frees the port and bin/ locks
+tools/server/restart   # stop + run
+tools/server/status    # show processes and whether the server answers
 ```
 
 - Log: `.run/futr.log`. Logic: `tools/server/server.ps1` (PowerShell users: `tools\server\server.ps1 start|stop|restart|status`).
 - Code changes are applied automatically (hot reload or auto-restart). Data changes in `data/` need `/Reload`.
-- Claude: use `./run` instead of a background `dotnet run`/`dotnet watch` (those die with the session timeout). Run `./stop` before `dotnet build`/`dotnet test` if locked binaries get in the way, and `./run` afterwards.
-- F5 debugging in VS Code needs port 5000: `./stop` first.
+- Claude: use `tools/server/run` instead of a background `dotnet run`/`dotnet watch` (those die with the session timeout). Run `tools/server/stop` before `dotnet build`/`dotnet test` if locked binaries get in the way, and `tools/server/run` afterwards.
+- F5 debugging in VS Code needs port 5000: `tools/server/stop` first.
 
 ## Project Architecture
 

@@ -1,10 +1,10 @@
 # Local FUTR dev server: dotnet watch on http://localhost:5000
 # Usage: server.ps1 start|stop|restart|status
-# Called by ./run, ./stop, ./restart in the repo root.
+# Called by run, stop, restart, status in this folder.
 #
 # The server is started through WMI (Win32_Process.Create), so it is not a child
 # of the calling shell. It keeps running when the terminal, VS Code or a Claude
-# session ends, until ./stop.
+# session ends, until tools/server/stop.
 
 param([Parameter(Mandatory = $true)][ValidateSet('start', 'stop', 'restart', 'status')][string]$Action)
 
@@ -57,7 +57,7 @@ function Stop-Server {
 function Start-Server {
     if (@(Get-ServerProcesses).Count -gt 0) {
         if (Test-Up) { Write-Host "Already running: $Url  (log: $Log)"; return }
-        Write-Host "Server processes exist but $Url does not answer yet (starting or broken). Use ./restart if needed."
+        Write-Host "Server processes exist but $Url does not answer yet (starting or broken). Use tools/server/restart if needed."
         return
     }
     New-Item -ItemType Directory -Force $LogDir | Out-Null
