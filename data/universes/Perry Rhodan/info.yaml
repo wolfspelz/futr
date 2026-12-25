@@ -1,6 +1,6 @@
 title: Perry Rhodan
 created: 2026-02-04
-changed: 2026-12-22
+changed: 2026-12-25
 tags: [featured, index, new]
 order: 500
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Warships, Government, Civilization Age, Techlevel, Domain, Reach]
@@ -16,6 +16,10 @@ images:
     tags: [main]
   - src: /universes/perry-rhodan/artwork/grosses-imperium-2040-iconic-10-forschungskreuzer-auf-dem-mond-1971.webp
     text: "Juni 1971: Der gestrandete arkonidische Forschungskreuzer auf dem Mond, erste Begegnung mit den Terranern"
+    description: |
+      Im Februar 1971 muss die AETRON, ein Forschungsschiff der Arkoniden, auf dem Mond der Erde notlanden. Eine Maschine ist ausgefallen, die Ersatzteile hat man vergessen, und das Schiff kann nicht mehr in den Hyperraum springen. An Bord sind fünfzig Arkoniden unter der Kommandantin Thora da Zoltral und dem Wissenschaftler Crest da Zoltral. Die meisten von ihnen verbringen ihre Zeit beim Fiktivspiel.
+
+      Am 28. Juni 1971 finden Perry Rhodan und Reginald Bull von der Mondrakete STARDUST das Schiff. Es ist die erste Begegnung von Menschen und Arkoniden. Zwei Monate später zerstören irdische Raketen die AETRON, nur Thora und Crest überleben. Mit der Technik der Arkoniden beginnt der Aufstieg der Terraner.
     link: /universes/perry-rhodan/artwork/grosses-imperium-2040-iconic-10-forschungskreuzer-auf-dem-mond-1971.webp
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -30,6 +34,10 @@ images:
     prompt: "Edit the FIRST image (reference 0) as a precise photographic surface re-render, one full-bleed 16:9 landscape photograph. Perry Rhodan, the Gobi near Goshun salt lake, summer 1971, founding of the Third Power. Reference 0 controls every silhouette, placement, scale, camera angle, crop, lighting and colour. Reference 1 (second image) is ONLY the idea of rounded Arkonide work robots on slim legs in the desert. Ignore its man, steel sphere, grey rectangle, tin design and painted 1960s style entirely. Preserve the exact scene from reference 0. Two rear-view men at left, identical hair, stances, collars and sand-brown suits. Same horizontal white STARDUST nose left, tail right on the same struts with same access steps in middle distance. Same three modern rounded work robots with identical limbs and poses assembling the same curved wall on the right, same boxes and platform. Keep every dune, mountain, lake strip, starry blue dusk and last warm horizon. Preserve the enormous transparent dome with delicate localized pale blue-white and orange impact ripples in precisely the same places and distant flashes. No new or removed objects, people or vehicles. Change ONLY surface condition to Variante C – Gebraucht. Convey years of service through specific visible wear. STARDUST has directional re-entry scorch streaks, chipped white heat coating, Gobi dust, blackened nozzle areas. Trampled camp sand with overlapping foot impressions. Sand-scoured satin robot housings, rubbed tool contacts and footpads, dust lodged in seams. Scuffed matte platform with wear paths, abrasion on exposed panel edges, slight heat tint, accumulated grit at wall bases, an occasional flush repair patch in a slightly different shade and a slightly misaligned cover. Dusty creased flight suits with faded folds, worn elbows, knees, small stains, rubbed belts and collars. Keep the same fabric colours and cut. Maintained, operational modern technology. No general grime filter, rust, dereliction, exposed pipes or retro industrial additions. Photorealistic professional RAW reportage, restrained natural colours, fine film grain, realistic depth, shadow detail and soft highlights. Matte surfaces without mirror reflections. Suppress decorative strip lighting, leave its fittings unlit, keep functional contact points faint. No bloom, halos, lens flare, HDR, painting or glossy CGI. No text, ship name, insignia, logos, border, watermark or collage."
   - src: /universes/perry-rhodan/artwork/arkonidische-trichterbauten.jpg
     text: "Arkonidische Trichterbauten über einem grünen Tal"
+    description: |
+      Drei Trichterbauten stehen über einem grünen Flusstal. Die Arkoniden nennen diese Bauform Khasurn, „Kelch“, nach dem arkonidischen Riesenlotos. Ein Trichterbau kann bis zu 1.000 Meter hoch sein.
+
+      Im Stiel und unter der Erde liegt die Versorgung. Gewohnt wird im Trichter, dessen Innenseite als Terrassen mit Gärten angelegt ist. Der Kelch ist das Kennzeichen arkonidischer Architektur, auf Arkon wie auf den Kolonialwelten.
     link: /universes/perry-rhodan/artwork/arkonidische-trichterbauten.jpg
     author: Heiner Wolf (generated with Codex gpt-6.3-astra)
     license: CC BY-SA 4.0

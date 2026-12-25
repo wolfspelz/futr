@@ -187,7 +187,7 @@ Für jede Figur gilt: Sie muss als Angehöriger ihres Volkes erkennbar sein, und
 ### Aras
 
 - **Kanon:** um 2 m, hager, helle Haut, rote Augen, kahl, spitz zulaufender Schädel, bunte Berufsumhänge. Sie meiden Sonnenlicht.
-- **Aussehen** (Vorgabe): der längliche, nach oben spitz zulaufende Kopf und die sehr dünne Gestalt wie in den bisherigen Bildern. **Keine spitzen Ohren.** Die Ohren sind klein, rund und anliegend. Aras sind keine Elfen und keine Vampire.
+- **Aussehen** (Vorgabe): Der Kopf ist ein langes, glattes Oval wie ein aufrechtes Ei, etwa anderthalbmal so hoch wie ein Menschenkopf. Oben schließt er in einer runden Kuppel, nicht in einer Spitze: kein Kegel, kein Grat. Diese Vorgabe geht hier dem „spitz zulaufenden Schädel“ des Kanons vor. Dazu die sehr dünne Gestalt wie in den bisherigen Bildern. **Keine spitzen Ohren.** Die Ohren sind klein, rund und anliegend. Aras sind keine Elfen und keine Vampire.
 
 ### Zaliter
 
@@ -282,3 +282,4 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 - 2026-12-19: dritte Fassung, Oberfläche der Kugelraumer neu gefasst: Vorbild K-224-33, geordnete Gürtel, Details nach Größe; ersetzt die Regel „Glatte Haut, keine Stahlplatten“ (aus der Serie k224b der Galerie Großes Imperium 2040, 18 Bilder). Der offene Punkt zu den noch nicht erprobten Regeln ist erledigt.
 - 2026-12-19: vierte Fassung, Aussehen der Naats neu gefasst: senkrechter Spitzbogenmund, drei Augen im flachen Bogen, geschuppte olivbraune Haut, wanstiger Rumpf auf kurzen Säulenbeinen, keine Nase und keine Öffnungen über dem Mund (Vorbild Titelbild NEO 34, ergänzt durch NEO 45), Kleidung je nach Anlass und Szene verschieden.
 - 2026-12-25: Naats: Augenreihe dreht bei gedrehtem Kopf nicht mit, Mund unten offen statt „endet gerundet“, Kopf im Profil (aus industry-06 und industry-03 der Galerie Großes Imperium 2040); Kugelraumer: flache untere Halbkugel bei Blick von unten nahe der Schleuse (aus industry-03 derselben Galerie).
+- 2026-12-25: Aras: Kopf als langes, oben rundes Oval statt spitz zulaufend (aus typical-08 der Galerie Großes Imperium 2040).
