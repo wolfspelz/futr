@@ -75,7 +75,7 @@
   question: "Proxima is 4 light-years from Earth, Vega 25. How wide is the Earth Alliance in 2245?"
   intro: "Measured straight across, in 2245, just before the war with the Minbari."
   note: "We left out Deneb IV. The real Deneb is about 2,600 light-years away, so we take the name to mean a much closer place."
-  ask: "Would you have left out Deneb as well?"
+  ask: "Was it right to leave out Deneb?"
   options:
     - { value: 30, label: "30 light-years", reason: "fits if Vega is an isolated outpost far outside the rest." }
     - { value: 40, label: "40 light-years", only: five }

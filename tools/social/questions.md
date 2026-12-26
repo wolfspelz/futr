@@ -40,9 +40,16 @@ Emblems, flags and seals are not posted at all.
 
 12. **Humor yes, sarcasm no.** A joke may play with the picture, not look down on the universe.
 13. **Spoken language**, short, not philosophical, not like a teacher ("Auf wie vielen sitzt wohl ...").
-    German: perfect or pluperfect instead of preterite ("hatte übernommen", not "übernahm"), address the reader with "du".
+    German: perfect or pluperfect instead of preterite ("hatte übernommen", not "übernahm"). Where the reader is
+    addressed at all, use "du", but see rule 16.
 14. **Check facts first.** Every number and every piece of lore in a question needs a source or our own data.
 15. **Just ask, do not beg for answers.** No "Tell us in the comments", "please post it here", "let us know". People find the comments on their own. Only exception: polls without native poll support end with "Vote and explain in the comments."
+16. **Ask about the matter, not the reader.** A question that addresses the reader directly comes across as pushy.
+    State the datapoint or our decision and put the question mark on it, without a second question to the reader behind it.
+    No "Siehst du das auch so?", "Was meinst du?", "Do you agree?", "What do you think?".
+    Not good: "Die Zaliter stammen von Arkoniden ab, deshalb zählen wir sie nicht als eigenes Volk. Siehst du das auch so?"
+    Good: "Die Zaliter stammen von Arkoniden ab, deshalb zählen wir sie nicht als eigenes Volk?"
+    The first part is what makes it good: it is a question about the datapoint (decided by a human on 2026-12-26).
 
 ## Polls
 
