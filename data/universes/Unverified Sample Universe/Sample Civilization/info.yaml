@@ -1,0 +1,16 @@
+created: 2026-12-26
+changed: 2026-12-26
+order: 0
+date: 2550
+power: Sample Power
+images:
+    - src: https://github.com/wolfspelz/galdev/blob/main/code/galdevweb/GaldevWeb/wwwroot/images/Index/woman-cockpit.jpg?raw=true
+      text: Sample civilization image
+      link: https://www.galactic-developments.de/
+      author: Sample Artist
+      license: CC BY-SA 4.0
+      legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+editors: [wolfspelz]
+verifiedBy: wolfspelz
+readme: |
+  A verified civilization with unverified datapoints. Every datapoint below carries `researchedBy` and no `verifiedBy`, so it is missing in the view Verified and marked in the view All.

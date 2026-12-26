@@ -1,0 +1,17 @@
+created: 2026-12-26
+changed: 2026-12-26
+order: 0
+showcaseMetrics: [Domain, Reach, Techlevel, Population]
+images:
+    - src: https://github.com/wolfspelz/galdev/blob/main/code/galdevweb/GaldevWeb/wwwroot/images/site/logo.jpg?raw=true
+      text: Unverified Sample Universe logo
+      link: https://www.galactic-developments.de/
+      author: Sample Artist
+      license: CC BY-SA 4.0
+      legal: "Licensed under Creative Commons Attribution-ShareAlike 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
+      tags: [main]
+links:
+    - link: https://www.galactic-developments.de/
+      text: Official website
+editors: [wolfspelz]
+verifiedBy: wolfspelz
