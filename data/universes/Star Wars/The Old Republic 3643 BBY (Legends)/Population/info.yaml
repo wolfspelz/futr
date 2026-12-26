@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Coruscant/Legends
     text: "Wookieepedia - Coruscant (Legends)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   No population is recorded for the Republic of this era. The value is scaled from the Empire of 19 BBY (Legends) with the same factor as the worlds, see the Planets datapoint.
 

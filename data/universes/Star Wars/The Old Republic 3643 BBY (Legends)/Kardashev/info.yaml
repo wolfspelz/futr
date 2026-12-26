@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
     text: "Wookieepedia - Galactic Empire (Legends)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Calculated from the population and an energy use of 50 kW per person, the figure used for all Star Wars civilizations here.
 

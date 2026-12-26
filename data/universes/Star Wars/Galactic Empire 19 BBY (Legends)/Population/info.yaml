@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
     text: "Wookieepedia - The galaxy (Legends)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   The value is calculated from the number of worlds, see the Planets datapoint.
 

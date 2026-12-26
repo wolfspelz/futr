@@ -53,6 +53,19 @@ public class Program
         //}
         app.UseStaticFiles();
 
+        // The view of the data for this request: ?view=verified|unverified|all, kept in a cookie until the browser closes.
+        // Without both it is Verified, so search engines and link previews always get the verified data.
+        app.Use(async (context, next) => {
+            var requested = FutrApp.ParseView(context.Request.Query[FutrApp.ViewParameter]);
+            if (requested == DataView.Verified) {
+                context.Response.Cookies.Delete(FutrApp.ViewCookie);
+            } else if (requested != null) {
+                context.Response.Cookies.Append(FutrApp.ViewCookie, FutrApp.ViewName(requested.Value), new CookieOptions { HttpOnly = true, SameSite = SameSiteMode.Lax, IsEssential = true });
+            }
+            FutrApp.CurrentView = requested ?? FutrApp.ParseView(context.Request.Cookies[FutrApp.ViewCookie]) ?? DataView.Verified;
+            await next();
+        });
+
         var supportedCultures = new[]{
                 new CultureInfo("en-US"),
                 new CultureInfo("de-DE"),

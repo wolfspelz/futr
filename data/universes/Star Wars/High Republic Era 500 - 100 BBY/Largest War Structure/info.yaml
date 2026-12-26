@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Republic_shipyards
     text: "Wookieepedia - Republic shipyards"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Fallback: no war structure of known size exists in 100 BBY, so this is the Largest Warship, the Emissary-class Republic Cruiser with an estimated 800 m. See the Largest Warship datapoint for the estimate and its range.
 

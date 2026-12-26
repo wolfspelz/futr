@@ -31,3 +31,4 @@ readme: |
   The war destroys nearly the whole fleet, and ships built during the war are part of the losses. The fleet at the start of the war is therefore somewhat smaller than the total lost, unless a good part of the dead are not ship crews, which pushes the other way. 500 is kept as the value.
 
   Min 200: larger crews per ship and more losses on the ground. Max 1000: many small ships with crews of 100 to 200.
+verifiedBy: wolfspelz

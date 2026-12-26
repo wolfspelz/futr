@@ -123,7 +123,7 @@
             <div class="strip" style="--strip-h:@(height)px" aria-label="All civilizations on the @metric.Title scale">
                 <div class="strip-dots">
                     @foreach (var dot in Model.Dots) {
-                        <a class="dot @(dot.Reality ? "acid" : null)" href="@Ui.CivilizationUrl(dot.Civilization)" style="left:@(dot.Left.ToString(CultureInfo.InvariantCulture))%;bottom:@(dot.Level * 13)px" title="@dot.Civilization.Title · @dot.Civilization.Universe.Title · @dot.Text"><span class="sr">@dot.Civilization.Title @dot.Text</span></a>
+                        <a class="dot @(dot.Reality ? "acid" : null) @Ui.UnverifiedCss(dot.Datapoint)" href="@Ui.CivilizationUrl(dot.Civilization)" style="left:@(dot.Left.ToString(CultureInfo.InvariantCulture))%;bottom:@(dot.Level * 13)px" title="@dot.Civilization.Title · @dot.Civilization.Universe.Title · @dot.Text"><span class="sr">@dot.Civilization.Title @dot.Text</span></a>
                     }
                 </div>
                 <div class="strip-axis">
@@ -180,13 +180,13 @@
                                 @if (numeric) {
                                     foreach (var (label, raw) in new[] { ("Value", dp.Value), ("Min", dp.Min), ("Max", dp.Max) }) {
                                         if (ValueFormat.TryParse(raw, out var number)) {
-                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(raw, metric)">@ValueFormat.Display(raw, metric, civ.Universe.Calendar)</td>
+                                            <td data-label="@label" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(raw, metric)">@ValueFormat.Display(raw, metric, civ.Universe.Calendar) @if (label == "Value") {@await Html.PartialAsync("_Editorial", new EditorialModel(dp, Compact: true))}</td>
                                         } else {
                                             <td class="na" data-label="@label">@(string.IsNullOrEmpty(raw) ? "—" : raw)</td>
                                         }
                                     }
                                 } else {
-                                    <td class="l txt wide" data-label="Value" title="@dp.Value">@dp.Value</td>
+                                    <td class="l txt wide" data-label="Value" title="@dp.Value">@dp.Value @await Html.PartialAsync("_Editorial", new EditorialModel(dp, Compact: true))</td>
                                 }
                                 <td class="l" data-label="Confidence" data-v="@conf.Meter"><span class="stamp flat @conf.Css">@conf.Label</span></td>
                                 <td class="l sub" data-label="Universe"><a href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></td>

@@ -16,6 +16,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Sector
     text: "Wookieepedia - Sector"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   No count of member worlds is recorded for the Republic of this era. The value is an estimate set against the later Empire, which rules "hundreds of thousands" of worlds, taken there as 300,000.
 

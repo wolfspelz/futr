@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
     text: "Wookieepedia - Galactic Empire (Legends)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   This counts the star systems inside the Empire's territory. The galaxy has 3.2 billion habitable star systems, and about one billion of them are settled. The Empire covers the Core and the rims but not the Unknown Regions, Wild Space or Hutt Space, so about half of the settled systems are taken to lie inside it: 5e8.
 

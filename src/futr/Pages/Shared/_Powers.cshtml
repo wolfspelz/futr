@@ -14,11 +14,11 @@
             }
             <div>
                 <span class="label">Power · @Ui.Plural(snapshots.Count, "snapshot")</span>
-                <h3><a href="@Ui.PowerUrl(power)">@power.Title</a></h3>
+                <h3><a href="@Ui.PowerUrl(power)">@power.Title</a> @await Html.PartialAsync("_Editorial", new EditorialModel(power))</h3>
                 @if (snapshots.Count > 0) {
                     <ul>
                         @foreach (var civ in snapshots) {
-                            <li><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a></li>
+                            <li><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a> @await Html.PartialAsync("_Editorial", new EditorialModel(civ, Compact: true))</li>
                         }
                     </ul>
                 }

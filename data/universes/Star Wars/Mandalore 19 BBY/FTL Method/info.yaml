@@ -10,5 +10,6 @@ references:
   - link: https://starwars.fandom.com/wiki/Mandalore
     text: "Wookieepedia - Mandalore, 4 million inhabitants before the Great Purge"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Mandalorian ships use the hyperdrive like the rest of the galaxy. The Kom'rk-class carries a class 1 hyperdrive.

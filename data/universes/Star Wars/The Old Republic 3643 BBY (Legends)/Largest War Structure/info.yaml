@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Carrick_Station
     text: "Wookieepedia - Carrick Station"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   No war structure with known dimensions is recorded for the Republic of this era. Following the rule of this metric, the largest warship is taken instead: the Valor-class cruiser with about 800 meters, see the Largest Warship datapoint.
 

@@ -10,6 +10,7 @@ references:
   - link: https://en.wikipedia.org/wiki/Kardashev_scale
     text: "Wikipedia: Kardashev scale"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Berechnung aus Bevölkerung, Industrie und Flotte, mit denselben Ansätzen wie für das Große Imperium 8000 v. u. Z.:
 

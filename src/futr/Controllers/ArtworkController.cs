@@ -21,7 +21,8 @@ namespace futr.Controllers
             if (!Images.Contains(Path.GetExtension(path ?? ""))) {
                 return NotFound();
             }
-            var universe = App.Data.GetUniverseBySlug(slug);
+            // images are files, not entries: the folder of a universe that is not verified yet is served in every view
+            var universe = App.Data.GetUniverseBySlug(slug) ?? App.View(DataView.All).GetUniverseBySlug(slug);
             if (universe?.Id == null) {
                 return NotFound();
             }

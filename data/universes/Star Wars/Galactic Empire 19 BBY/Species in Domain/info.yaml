@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire
     text: "Wookieepedia - Galactic Empire"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   The galaxy is home to "millions" of sentient species. No count exists for the Empire itself. Its territory covers most of the settled galaxy, so most of these species live inside it: 3 million is taken as the value.
 

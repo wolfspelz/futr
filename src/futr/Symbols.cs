@@ -52,18 +52,17 @@ public static class Symbols
         return symbol == null ? null : Url(metric!, symbol);
     }
 
-    /// <summary>The symbols of all civilizations of one state of the data. A reload creates new civilization objects,
-    /// so a civilization that is not in here means the data changed and the table is built again.</summary>
-    private static Dictionary<Civilization, Pick?> _assigned = new();
+    /// <summary>The symbols of all civilizations of one state of the data, one table per view of the data. A reload creates
+    /// new civilization objects, so a civilization that is not in the table means the data changed and the table is built again.</summary>
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<FutrData, Dictionary<Civilization, Pick?>> _assigned = new();
 
     /// <summary>The symbol of a civilization in table rows. It is the same for every visitor and on every page
     /// as long as the data stays the same.</summary>
     public static Pick? ForCivilization(FutrData data, Civilization civilization)
     {
-        var assigned = _assigned;
-        if (!assigned.TryGetValue(civilization, out var pick)) {
+        if (!_assigned.TryGetValue(data, out var assigned) || !assigned.TryGetValue(civilization, out var pick)) {
             assigned = Assign(data, data.Universes.Values.SelectMany(u => u.Civilizations.Values).Append(civilization).Distinct());
-            _assigned = assigned;
+            _assigned.AddOrUpdate(data, assigned);
             pick = assigned[civilization];
         }
         return pick;

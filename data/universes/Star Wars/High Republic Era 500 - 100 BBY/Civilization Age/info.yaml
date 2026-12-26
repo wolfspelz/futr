@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Timeline_of_galactic_history
     text: "Wookieepedia - Timeline of galactic history"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   The age is counted from the first founding of the Republic around 25,025 BBY by the Core Founders, not from the refounding of 1032 BBY, because the state on Coruscant continues through both.
 

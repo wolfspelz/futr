@@ -84,5 +84,6 @@ images:
       license: All rights reserved
       legal: © Orion's Arm Universe Project
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 showcaseMetrics: [Population, Techlevel]
 calendar: { after: AT }                                 # After Tranquility, 1 AT = 1969 CE; earlier years read "−8 AT"

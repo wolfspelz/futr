@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire
     text: "Wookieepedia - Galactic Empire"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   The galaxy is about 120,000 light-years across. Imperial territory reaches from the Core to the Outer Rim on most sides, but leaves out the Unknown Regions in the west and the fringe of Wild Space. That gives an extent of about 100,000 light-years.
 

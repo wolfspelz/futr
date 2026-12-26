@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Hyperspace
     text: "Wookieepedia - Hyperspace"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Reach 15, Galactic: the whole galaxy or most of it.
 

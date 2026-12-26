@@ -4,6 +4,8 @@ public class Civilization : BaseModel
 {
     public Universe Universe { get; set; }
 
+    public override BaseModel? Parent => Universe;
+
     public Power? Power { get; set; }
     public string PowerId { get; private set; } = "";
 

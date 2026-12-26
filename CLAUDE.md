@@ -23,10 +23,10 @@ The data also holds civilizations from real-world history (universe Reality). Th
 ## People, Opinions and Discussion
 
 - FUTR is not a documentation project. It is about finding things out together: discussions, opinions and decisions.
-- The goal is not volume or as much data as possible, but as much interaction between people as possible. Opinions of people count.
-- Automatic scraping and generating datapoints only for the sake of quantity is discouraged.
-- All data should be looked at and approved by a human. A human is always responsible and is named in `editors` (see `.claude/rules/content.md`, section Editors and Assessed).
-- If data is nevertheless entered automatically, without review and opinion forming by a human, this MUST be marked. Such data then MUST carry the attribute `assessed`, which says whether a human assessed the entry (`assessed: <human>`) or a crawler, agent or other automaton did (`assessed: <agent-model-and-version>`, on behalf of a human or on behalf of another agent). This is marked separately, not folded into `editors`. Details: `.claude/rules/content.md`, section Editors and Assessed.
+- The goal is not as much data as possible, but as much interaction between people as possible. Opinions of people count.
+- What the website stands for is data a human looked at and approved. A human is always responsible and is named in `editors`. The human who checked an entry is named in `verifiedBy`. Only entries with `verifiedBy` are in the default view of the website (see `.claude/rules/content.md`, section Editors, Researched and Verified).
+- Data may also be researched automatically and in quantity, by a model or crawler. Such data is raw material for the judgement of humans, not a result. It MUST carry `researchedBy: <agent-model-and-version>` and MUST NOT carry `verifiedBy`. The website shows it only in the views Unverified and All, where it is marked.
+- A human approves unverified entries one by one (editorial menu and `/Incoming` on localhost). Approving must not become rubber-stamping. A model writes `verifiedBy` only with the name of a human who reviewed that entry individually in the same session (e.g. the `newciv` skill), never for entries nobody looked at.
 
 ## Commits
 

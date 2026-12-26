@@ -14,6 +14,7 @@ references:
   - link: https://en.wikipedia.org/wiki/Kardashev_scale
     text: "Wikipedia - Kardashev scale"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Population for this calculation: 2.1e11 (see the Population datapoint). Estimated power: 30,000 W per person, 14 times Earth 2023 (2,200 W per person).
 

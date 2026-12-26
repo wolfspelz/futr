@@ -17,7 +17,8 @@
 <div class="tiles" id="@Model.Id">
     @foreach (var universe in universes) {
         var datapoints = universe.Civilizations.Values.Sum(c => c.Datapoints.Count);
-        <a class="tile" href="@Ui.UniverseUrl(universe)" data-name="@universe.Title" data-created="@Ui.Date(universe.Created)" data-count="@datapoints">
+        <div class="tile" data-name="@universe.Title" data-created="@Ui.Date(universe.Created)" data-count="@datapoints">
+        <a class="tile-link" href="@Ui.UniverseUrl(universe)">
             <div class="fig"><span class="fig-no">Fig. @(no++)</span><img src="@(universe.Tile?.Src ?? Ui.DefaultTile)" alt="@(universe.Tile?.Text ?? universe.Title)" loading="lazy" title="@Ui.ImageTitle(universe.Tile)"></div>
             <div class="tile-body">
                 <h3>@universe.Title</h3>
@@ -27,5 +28,7 @@
                 }
             </div>
         </a>
+        <span class="tile-ed">@await Html.PartialAsync("_Editorial", new EditorialModel(universe))</span>
+        </div>
     }
 </div>

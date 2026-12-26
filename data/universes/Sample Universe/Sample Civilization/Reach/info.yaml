@@ -4,5 +4,6 @@ tags: [index]
 value: 11
 confidence: wildGuess
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Reach 11 Interstellar Dominion. Sample value: ships range beyond its own colonies to hundreds of systems.

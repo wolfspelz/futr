@@ -6,6 +6,8 @@ public class Power : BaseModel
 
     //public string Type { get; set; } = "";
 
+    public override BaseModel? Parent => Universe;
+
     public Power(string id, Universe universe) : base(id)
     {
         Universe = universe;
@@ -17,9 +19,6 @@ public class Power : BaseModel
 
         if (Editors.Count == 0) {
             Editors = Universe.Editors;
-        }
-        if (Approvers.Count == 0) {
-            Approvers = Universe.Approvers;
         }
 
         //Type = node["type"].AsString.Trim();

@@ -47,7 +47,7 @@
                         <td class="item"></td>
                         @{ var pick = Symbols.ForCivilization(App.Data, civ); }
                         <td class="sym">@if (pick != null) {<a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@pick.Title" aria-label="@pick.Title"></a>}</td>
-                        <td class="l name"><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a></td>
+                        <td class="l name"><a href="@Ui.CivilizationUrl(civ)">@civ.Title</a> @await Html.PartialAsync("_Editorial", new EditorialModel(civ))</td>
                         @if (Model.ShowUniverse) {
                             <td class="l sub" data-label="Universe"><a href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></td>
                         }
@@ -68,9 +68,9 @@
                             if (datapoint == null || datapoint.Value == "") {
                                 <td class="na @(ValueFormat.IsNumeric(metric) ? null : "l")" data-label="@id">—</td>
                             } else if (ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(datapoint.Value, out var number)) {
-                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(datapoint.Value, metric)">@ValueFormat.Display(datapoint.Value, metric, civ.Universe.Calendar)</td>
+                                <td data-label="@id" data-v="@ValueFormat.Raw(number)" title="@ValueFormat.Hover(datapoint.Value, metric)">@ValueFormat.Display(datapoint.Value, metric, civ.Universe.Calendar) @await Html.PartialAsync("_Editorial", new EditorialModel(datapoint, Compact: true))</td>
                             } else {
-                                <td class="l txt" data-label="@id" title="@datapoint.Value">@datapoint.Value</td>
+                                <td class="l txt" data-label="@id" title="@datapoint.Value">@datapoint.Value @await Html.PartialAsync("_Editorial", new EditorialModel(datapoint, Compact: true))</td>
                             }
                         }
                     </tr>

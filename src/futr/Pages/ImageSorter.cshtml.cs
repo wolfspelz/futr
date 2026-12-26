@@ -26,17 +26,17 @@ public class ImageSorterModel : FutrPageModel
         }
 
         if (string.IsNullOrEmpty(id)) {
-            List = App.Data.GetUniverses().OrderBy(u => u.Title).ToList();
+            List = App.Full.GetUniverses().OrderBy(u => u.Title).ToList();
             return Page();
         }
 
-        var universe = App.Data.GetUniverse(id);
+        var universe = App.Full.GetUniverse(id);
         if (universe == null) {
             return NotFound();
         }
         Id = id;
         Item = universe;
-        Sorter = new ImageSorter(App.Data, universe);
+        Sorter = new ImageSorter(App.Full, universe);
         Areas = Sorter.GetAreas();
         Unused = Sorter.GetUnusedArea();
         Version = Sorter.Version();
@@ -55,17 +55,17 @@ public class ImageSorterModel : FutrPageModel
         if (!ImageSorter.IsAllowed(HttpContext)) {
             return NotFound();
         }
-        var universe = string.IsNullOrEmpty(id) ? null : App.Data.GetUniverse(id);
+        var universe = string.IsNullOrEmpty(id) ? null : App.Full.GetUniverse(id);
         if (universe == null) {
             return NotFound();
         }
 
-        var result = new ImageSorter(App.Data, universe).Save(request.Version, request.Areas, DateTime.Now.ToString("yyyy-MM-dd"));
+        var result = new ImageSorter(App.Full, universe).Save(request.Version, request.Areas, DateTime.Now.ToString("yyyy-MM-dd"));
         if (result.Error != "") {
             return new JsonResult(new { ok = false, conflict = result.Conflict, error = result.Error }) { StatusCode = result.Conflict ? 409 : 400 };
         }
         if (result.Changed.Count > 0) {
-            App.Data.Reload();
+            App.Reload();
         }
         return new JsonResult(new { ok = true, changed = result.Changed, orphaned = result.Orphaned });
     }
@@ -82,11 +82,11 @@ public class ImageSorterModel : FutrPageModel
         if (!ImageSorter.IsAllowed(HttpContext)) {
             return NotFound();
         }
-        var universe = string.IsNullOrEmpty(id) ? null : App.Data.GetUniverse(id);
+        var universe = string.IsNullOrEmpty(id) ? null : App.Full.GetUniverse(id);
         if (universe == null || string.IsNullOrEmpty(src)) {
             return NotFound();
         }
-        return new JsonResult(new { ok = true, usedIn = new ImageSorter(App.Data, universe).FindReference(src) });
+        return new JsonResult(new { ok = true, usedIn = new ImageSorter(App.Full, universe).FindReference(src) });
     }
 
     /// <summary>Removes an image from Unbenutzt: metadata, and the file if nothing else uses it. The page calls it from the trash can.</summary>
@@ -95,12 +95,12 @@ public class ImageSorterModel : FutrPageModel
         if (!ImageSorter.IsAllowed(HttpContext)) {
             return NotFound();
         }
-        var universe = string.IsNullOrEmpty(id) ? null : App.Data.GetUniverse(id);
+        var universe = string.IsNullOrEmpty(id) ? null : App.Full.GetUniverse(id);
         if (universe == null) {
             return NotFound();
         }
 
-        var result = new ImageSorter(App.Data, universe).Delete(request.Version, request.Src, DateTime.Now.ToString("yyyy-MM-dd"));
+        var result = new ImageSorter(App.Full, universe).Delete(request.Version, request.Src, DateTime.Now.ToString("yyyy-MM-dd"));
         if (result.Error != "") {
             return new JsonResult(new { ok = false, conflict = result.Conflict, error = result.Error }) { StatusCode = result.Conflict ? 409 : 400 };
         }

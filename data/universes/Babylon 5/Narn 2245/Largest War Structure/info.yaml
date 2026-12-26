@@ -14,5 +14,6 @@ references:
   - link: https://www.b5tech.org/narn/narnships/narncapships/gquan.html
     text: "B5 Tech Manual - G'Quan class (1,400 m)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Fallback: no war structure is known, so this is the Largest Warship, 512 m.

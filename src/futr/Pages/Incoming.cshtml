@@ -1,0 +1,93 @@
+@page
+@using futr.Pages.Shared
+@model IncomingModel
+@{
+    ViewData["Title"] = "Eingang";
+    ViewData["MetaTitle"] = "Eingang";
+    ViewData["MetaDescription"] = "";
+    ViewData["MetaImage"] = "/images/preview.png";
+    ViewData["MetaImageAlt"] = "";
+}
+
+@await Html.PartialAsync("_Crumbs", new[] { new Crumb("FUTR", "/"), new Crumb("Eingang") })
+
+<section class="dwg-head solo">
+    <div>
+        <span class="label kicker">Redaktion · nur auf localhost</span>
+        <h1>Eingang</h1>
+        <div class="meta">
+            <span class="callout">@Model.OpenCount OFFEN · @Model.Rejected.Count ABGELEHNT</span>
+        </div>
+        <p class="lead dim-text">Einträge, die recherchiert, aber noch nicht von einem Menschen geprüft sind. Freigeben schreibt <code>verifiedBy</code> in die info.yaml, Ablehnen <code>rejectedBy</code>. Die Dateien danach committen.</p>
+    </div>
+</section>
+
+<section class="zone incoming" id="open">
+    <div class="zone-head">
+        <h2><span class="zone-no">A</span> Offen</h2>
+        <span class="label">Ein Eintrag gilt erst als geprüft, wenn auch seine Zivilisation und sein Universum geprüft sind</span>
+    </div>
+    @if (Model.Groups.Count == 0) {
+        <p class="dim-text">Nichts offen.</p>
+    }
+    @foreach (var group in Model.Groups) {
+        <details open="@(Model.Groups.Count <= 3)">
+            <summary>@group.Universe.Title <span class="label">@group.Open.Count offen</span></summary>
+            <div class="table-wrap">
+                <table class="parts">
+                    <thead>
+                        <tr><th class="l">Art</th><th class="l">Eintrag</th><th class="l">Wert</th><th class="l">Recherchiert von</th><th class="l">Angelegt</th><th></th></tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in group.Open) {
+                            var name = IncomingModel.Name(item);
+                            <tr>
+                                <td class="l">@Review.KindName(item)</td>
+                                <td class="l name"><a href="@IncomingModel.PageUrl(item)">@name</a></td>
+                                <td class="l val">@((item as Datapoint)?.Value)</td>
+                                <td class="l">@(item.ResearchedBy != "" ? item.ResearchedBy : "—")</td>
+                                <td class="l">@Ui.Date(item.Created)</td>
+                                <td class="acts">
+                                    <button class="btn" type="button" data-review="approve" data-key="@Review.Key(item)" data-title="@Review.KindName(item) @name">Freigeben</button>
+                                    <button class="btn" type="button" data-review="reject" data-key="@Review.Key(item)" data-title="@Review.KindName(item) @name">Ablehnen</button>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </details>
+    }
+</section>
+
+<section class="zone incoming" id="rejected">
+    <div class="zone-head">
+        <h2><span class="zone-no">B</span> Abgelehnt</h2>
+        <span class="label">In keiner Ansicht zu sehen · mit allem, was darunter liegt</span>
+    </div>
+    @if (Model.Rejected.Count == 0) {
+        <p class="dim-text">Nichts abgelehnt.</p>
+    } else {
+        <div class="table-wrap">
+            <table class="parts">
+                <thead>
+                    <tr><th class="l">Art</th><th class="l">Eintrag</th><th class="l">Universum</th><th class="l">Wert</th><th class="l">Abgelehnt von</th><th class="l">Grund</th><th></th></tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.Rejected) {
+                        var universe = item switch { Datapoint d => d.Civilization.Universe, Civilization c => c.Universe, Power p => p.Universe, _ => null };
+                        <tr>
+                            <td class="l">@Review.KindName(item)</td>
+                            <td class="l name">@IncomingModel.Name(item)</td>
+                            <td class="l">@(universe?.Title ?? "—")</td>
+                            <td class="l val">@((item as Datapoint)?.Value)</td>
+                            <td class="l">@item.RejectedBy</td>
+                            <td class="l val">@(item.RejectedReason != "" ? item.RejectedReason : "—")</td>
+                            <td class="acts"><button class="btn" type="button" data-review="restore" data-key="@Review.Key(item)">Zurückholen</button></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</section>

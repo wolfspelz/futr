@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire/Legends
     text: "Wookieepedia - Galactic Empire (Legends)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Scaled from the Empire of 19 BBY (Legends), which reaches about 500 million of the galaxy's one billion inhabited star systems. The factor 0.3 is explained in the Planets datapoint.
 

@@ -96,6 +96,7 @@ links:
     - link: https://en.wikipedia.org/wiki/Star_Trek
       text: Star Trek on Wikipedia
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 showcaseMetrics: [Population, Planets, Kardashev, Techlevel, Domain, Reach]
 sources:
   # Primary wiki

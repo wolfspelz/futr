@@ -91,6 +91,7 @@ links:
   - link: https://en.wikipedia.org/wiki/Universe_of_Star_Wars
     text: "Wikipedia - Universe of Star Wars"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 sources:
   # Continuity: civilizations without a suffix follow the current canon. Civilizations with "(Legends)" in the name follow the Legends continuity (Expanded Universe before 2014). The two are not mixed.
   # Wookieepedia, canon articles (read in the browser, the site blocks command line access)

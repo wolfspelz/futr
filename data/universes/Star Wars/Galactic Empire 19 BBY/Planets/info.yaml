@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/The_galaxy
     text: "Wookieepedia - The galaxy"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   No exact number of Imperial worlds is recorded. Novels and reference books stick to broad phrases like "hundreds of thousands" of worlds, next to "countless worlds" and "thousands of senators". The value takes this phrase at its lower middle: 300,000 inhabited worlds under Imperial rule.
 

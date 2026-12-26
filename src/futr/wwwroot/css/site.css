@@ -1008,3 +1008,76 @@ figure { margin: 0; min-width: 0; }
   .notfound { padding: 32px 0 24px; }
   .refs.facts li .no { width: 76px; }
 }
+
+/* -------- Views of the data (verified, unverified, all) and the editorial menu -------- */
+.seg a {
+  border-right: 1px solid var(--line); color: var(--ink-dim);
+  font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 7px 10px;
+}
+.seg a:last-child { border-right: 0; }
+.seg a:hover { color: var(--ink); }
+.seg a.on, .seg a.on:hover { background: var(--ink); color: var(--paper); }
+
+.viewnote {
+  border-bottom: 1px dashed var(--pencil); color: var(--ink-dim);
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; line-height: 1.6;
+  padding: 9px clamp(16px, 3vw, 44px);
+}
+.viewnote b { color: var(--pencil); letter-spacing: 0.12em; text-transform: uppercase; margin-right: 6px; }
+.viewnote a { color: var(--ink); border-bottom: 1px dotted var(--line); margin-left: 6px; white-space: nowrap; }
+.viewnote a:hover { color: var(--cyan); border-color: var(--cyan); }
+
+/* the mark of an entry that is not verified: pencil, dashed, like the guesses among the stamps */
+.tag.unv { color: var(--pencil); border: 1px dashed var(--pencil); white-space: nowrap; vertical-align: middle; font-weight: inherit; }
+.parts td .tag.unv, .component li .tag.unv { padding: 0 4px; margin-left: 2px; }
+.summary .row.unv .nm::after { content: "unverified"; margin-left: 8px; padding: 0 5px; border: 1px dashed var(--pencil); color: var(--pencil); font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.revlist li .civ.unv::after { content: "?"; margin-left: 6px; padding: 0 4px; border: 1px dashed var(--pencil); color: var(--pencil); font-family: var(--font-mono); font-size: 0.6rem; }
+.strip-dots .dot.unv { outline: 1px dashed var(--pencil); outline-offset: 1px; }
+.tile-link { display: block; color: inherit; }
+.tile-link:hover { color: inherit; }
+.tile-ed { position: absolute; top: 6px; right: 6px; display: flex; gap: 6px; align-items: center; }
+.tile-ed .tag.unv, .tile-ed .ed-btn { background: var(--paper); }
+
+.ed-btn {
+  font-family: var(--font-mono); font-size: 0.8rem; line-height: 1; letter-spacing: 0; vertical-align: middle;
+  width: 22px; height: 18px; padding: 0; margin-left: 2px; cursor: pointer;
+  background: transparent; color: var(--pencil); border: 1px solid var(--pencil); border-radius: var(--radius);
+}
+.ed-btn:hover, .ed-btn[aria-expanded="true"] { background: var(--pencil); color: var(--paper); }
+.ed-menu {
+  position: absolute; z-index: 900; min-width: 170px; padding: 4px 0;
+  background: var(--paper-deep); border: 1px solid var(--line-strong); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em;
+}
+.ed-menu .ed-title { padding: 5px 12px 6px; color: var(--ink-dim); font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 1px solid var(--line); max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ed-menu button {
+  display: block; width: 100%; text-align: left; padding: 7px 12px; cursor: pointer;
+  background: transparent; border: 0; color: var(--ink); font: inherit; letter-spacing: inherit;
+}
+.ed-menu button:hover:not(:disabled), .ed-menu button:focus-visible { background: var(--ink); color: var(--paper); outline: none; }
+.ed-menu button:disabled { color: var(--ink-faint); cursor: default; }
+.ed-menu .ed-who { border-top: 1px solid var(--line); color: var(--ink-dim); font-size: 0.64rem; }
+.ed-dialog {
+  background: var(--paper-deep); color: var(--ink); border: 1px solid var(--line-strong); padding: 18px 20px; width: min(440px, calc(100vw - 32px));
+  font-family: var(--font-mono); font-size: 0.76rem;
+}
+.ed-dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+.ed-dialog h2 { font-size: 0.9rem; margin: 0 0 4px; }
+.ed-dialog .ed-sub { color: var(--ink-dim); margin: 0 0 12px; overflow-wrap: anywhere; }
+.ed-dialog label { display: block; margin: 10px 0 4px; color: var(--ink-dim); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.ed-dialog input, .ed-dialog textarea {
+  width: 100%; box-sizing: border-box; background: var(--paper-raised); color: var(--ink); border: 1px solid var(--line); padding: 7px 9px; font: inherit;
+}
+.ed-dialog textarea { min-height: 70px; resize: vertical; }
+.ed-dialog .ed-error { color: var(--red-stamp); margin: 10px 0 0; min-height: 1.2em; }
+.ed-dialog .ed-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+
+/* Incoming: the queue of entries that wait for a decision */
+.incoming details { border: 1px solid var(--line-strong); background: var(--paper-raised); margin-bottom: 10px; }
+.incoming summary { cursor: pointer; padding: 10px 14px; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; }
+.incoming summary .label { margin-left: 10px; }
+.incoming .table-wrap { border: 0; border-top: 1px solid var(--line); }
+.incoming .parts td { white-space: normal; text-align: left; vertical-align: top; }
+.incoming .parts td.acts { white-space: nowrap; text-align: right; }
+.incoming .parts td.acts .btn { padding: 4px 8px; margin-left: 4px; }
+.incoming .parts td.val { max-width: 44ch; overflow-wrap: anywhere; }

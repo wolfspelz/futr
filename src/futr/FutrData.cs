@@ -22,8 +22,17 @@ public class FutrData
     public Dictionary<string, Power> Powers = new();
     public List<WantedUniverse> WantedUniverses = new();
 
+    /// <summary>Which part of the entries stays after loading. Without a view everything stays, rejected entries too
+    /// (tools like the Image Sorter and the Incoming page need every file).</summary>
+    public DataView? View;
+
     public FutrData()
     {
+    }
+
+    public FutrData(DataView? view)
+    {
+        View = view;
     }
 
     public void Load(string folderPath)
@@ -35,6 +44,7 @@ public class FutrData
         LoadUniverses(Path.Combine(folderPath, UniversesSubfolder));
         LoadWantedUniverses(Path.Combine(folderPath, UniversesSubfolder, WantedFileName));
 
+        ApplyView();
         ExtractCivilizations();
         ExtractPowers();
         LinkCivilizationsToPowers();
@@ -57,6 +67,39 @@ public class FutrData
     {
         Unload();
         Load(FolderPath);
+    }
+
+    /// <summary>Removes the entries that do not belong to the view. Rejected entries go in every view.
+    /// Verified keeps what is verified up to the universe. Unverified keeps the datapoints, civilizations, powers
+    /// and universes that are not verified, and verified ones above them only as the way to them.</summary>
+    private void ApplyView()
+    {
+        if (View == null) {
+            return;
+        }
+        var view = View.Value;
+
+        foreach (var (universeId, universe) in Universes.ToList()) {
+            foreach (var (civilizationId, civilization) in universe.Civilizations.ToList()) {
+                foreach (var (datapointId, datapoint) in civilization.Datapoints.ToList()) {
+                    if (datapoint.IsRejected || view == DataView.Verified && !datapoint.IsVerified || view == DataView.Unverified && datapoint.IsVerified) {
+                        civilization.Datapoints.Remove(datapointId);
+                    }
+                }
+                if (civilization.IsRejected || view == DataView.Verified && !civilization.IsVerified || view == DataView.Unverified && civilization.IsVerified && civilization.Datapoints.Count == 0) {
+                    universe.Civilizations.Remove(civilizationId);
+                }
+            }
+            foreach (var (powerId, power) in universe.Powers.ToList()) {
+                var hasCivilizations = universe.Civilizations.Values.Any(c => c.PowerId == powerId);
+                if (power.IsRejected || view == DataView.Verified && !power.IsVerified || view == DataView.Unverified && power.IsVerified && !hasCivilizations) {
+                    universe.Powers.Remove(powerId);
+                }
+            }
+            if (universe.IsRejected || view == DataView.Verified && !universe.IsVerified || view == DataView.Unverified && universe.IsVerified && universe.Civilizations.Count == 0 && universe.Powers.Count == 0) {
+                Universes.Remove(universeId);
+            }
+        }
     }
 
     private void CheckUsedMetrics()

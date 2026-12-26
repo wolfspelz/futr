@@ -50,6 +50,13 @@ tools/server/status    # show processes and whether the server answers
 - Claude: use `tools/server/run` instead of a background `dotnet run`/`dotnet watch` (those die with the session timeout). Run `tools/server/stop` before `dotnet build`/`dotnet test` if locked binaries get in the way, and `tools/server/run` afterwards.
 - F5 debugging in VS Code needs port 5000: `tools/server/stop` first.
 
+## Views of the Data
+
+- Entries of the universes are verified (`verifiedBy` in the info.yaml) or only researched. `FutrData` loads one view (`DataView.Verified`, `Unverified`, `All`) and drops the rest in `ApplyView`; without a view it keeps everything, rejected entries too.
+- `FutrApp.Data` is the data of the view of the current request (`?view=`, cookie `futr-view`, middleware in `Program.cs`), Verified by default. Pages keep using `App.Data`. Tools that work on the files (Image Sorter, Incoming, `Review`) use `App.Full`.
+- Each view is loaded when it is first used. `App.Reload()` (also `/Reload`) marks all of them stale.
+- Mark and editorial menu of an entry: partial `_Editorial`, `wwwroot/js/editorial.js`. The menu and `/Incoming` exist only on localhost (`Review.IsAllowed`), the decisions are written by `Review` as text edits of the info.yaml. The views Unverified and All are `noindex`.
+
 ## Project Architecture
 
 **ASP.NET Razor Pages web application** (.NET 8) serving civilization statistics from YAML files.

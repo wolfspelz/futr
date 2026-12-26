@@ -83,5 +83,6 @@ links:
     - link: https://en.wikipedia.org/wiki/Human
       text: Human (Wikipedia)
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 showcaseMetrics: [Population, Kardashev, Techlevel, Domain, Reach, Planets, Species in Domain]
 calendar: { before: BCE, zero: false }                 # years after 0 stay plain

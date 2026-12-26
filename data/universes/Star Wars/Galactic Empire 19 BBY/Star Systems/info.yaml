@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Galactic_Empire
     text: "Wookieepedia - Galactic Empire"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   This counts the star systems inside the Empire's territory. The galaxy has about one billion inhabited star systems. The Empire's territory covers the Core and the rims but not the Unknown Regions, Wild Space or Hutt Space, so about half of them are taken to lie inside it: 5e8.
 

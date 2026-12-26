@@ -16,6 +16,12 @@ public record TilesModel(IEnumerable<Universe> Universes, string Id = "tiles", b
 /// <summary>One datapoint card on the civilization page.</summary>
 public record DatapointModel(Datapoint Datapoint, Metric? Metric, int Number, YearCalendar? Calendar = null);
 
+/// <summary>Mark and editorial menu of one entry (universe, power, civilization, datapoint). Compact: a "?" instead of the word, for table cells.</summary>
+public record EditorialModel(BaseModel Item, bool Compact = false)
+{
+    public string Title => Item is Datapoint d ? d.Civilization.Title + " · " + d.Metric : Item.Title ?? "";
+}
+
 /// <summary>Table of civilizations with one column per metric.</summary>
 public class CivTableModel
 {

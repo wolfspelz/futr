@@ -3,6 +3,11 @@
 @{
     var path = Context.Request.Path.Value ?? "/";
     string Current(string prefix) => path.StartsWith(prefix, StringComparison.OrdinalIgnoreCase) ? "page" : null!;
+    var view = FutrApp.CurrentView;
+    var editorial = Review.IsAllowed(Context);
+    // the switch keeps the page; on the NotFound page that is the address that was asked for
+    var viewPath = Context.Features.Get<Microsoft.AspNetCore.Diagnostics.IStatusCodeReExecuteFeature>()?.OriginalPath ?? path;
+    string ViewUrl(DataView v) => viewPath + "?" + FutrApp.ViewParameter + "=" + FutrApp.ViewName(v);
 }
 <!DOCTYPE html>
 <html lang="en">
@@ -11,6 +16,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@App.Config.LongAppTitle - @ViewData["Title"]</title>
 
+    @if (view != DataView.Verified) {
+        @* only the verified data is what the site stands for and what search engines should list *@
+        <meta name="robots" content="noindex" />
+    }
     <meta name="description" content="@(ViewData["MetaDescription"])" />
     <meta property="og:title" content="@(ViewData["MetaTitle"])" />
     <meta property="og:description" content="@(ViewData["MetaDescription"])" />
@@ -51,11 +60,25 @@
                 <a href="/#contribute">Contribute</a>
                 <a href="@Ui.Discord">Discord</a>
                 <a href="@Ui.GitHubRepo">GitHub</a>
+                @if (editorial) {
+                    <a href="/Incoming" aria-current="@Current("/Incoming")">Eingang</a>
+                }
             </nav>
             <div class="hdr-tools">
+                <div class="seg" role="group" aria-label="Data shown">
+                    <a class="@(view == DataView.Verified ? "on" : null)" href="@ViewUrl(DataView.Verified)" rel="nofollow" title="Only data verified by a human">Verified</a>
+                    <a class="@(view == DataView.Unverified ? "on" : null)" href="@ViewUrl(DataView.Unverified)" rel="nofollow" title="Only data that is researched but not verified yet">Unverified</a>
+                    <a class="@(view == DataView.All ? "on" : null)" href="@ViewUrl(DataView.All)" rel="nofollow" title="Verified and unverified data">All</a>
+                </div>
                 <button class="btn" type="button" data-toggle-theme aria-pressed="false">Paper mode</button>
             </div>
         </header>
+
+        @if (view == DataView.Unverified) {
+            <div class="viewnote" role="note"><b>Unverified data.</b> Everything on this page is researched, mostly by AI, and not verified by a human yet. <a href="@ViewUrl(DataView.Verified)" rel="nofollow">Show verified data</a></div>
+        } else if (view == DataView.All) {
+            <div class="viewnote" role="note"><b>All data.</b> Entries marked <span class="tag unv">unverified</span> are researched, mostly by AI, and not verified by a human yet. <a href="@ViewUrl(DataView.Verified)" rel="nofollow">Show verified data only</a></div>
+        }
 
         <div class="inner">
             @RenderBody()
@@ -69,6 +92,10 @@
     </div>
 
     <script src="~/js/site.js" asp-append-version="true"></script>
+    @if (editorial) {
+        @Html.AntiForgeryToken()
+        <script src="~/js/editorial.js" asp-append-version="true"></script>
+    }
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>

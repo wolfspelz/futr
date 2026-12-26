@@ -12,6 +12,7 @@ references:
   - link: https://starwars.fandom.com/wiki/Hutt_Space
     text: "Wookieepedia - Hutt Space"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Current canon gives no count of Hutt worlds. The count is taken from the Legends continuity, where accounts differ but reasonable estimates range from a few hundred to a thousand inhabited worlds. The value takes the middle, 600.
 

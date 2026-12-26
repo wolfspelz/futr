@@ -16,6 +16,7 @@ references:
   - link: https://starwars.fandom.com/wiki/The_galaxy/Legends
     text: "Wookieepedia - The galaxy (Legends)"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   No count of worlds is recorded for the Republic of this era. The value is scaled down from the Empire of 19 BBY (Legends), which holds 69 million settled worlds: member worlds, colonies, protectorates and puppet states. The same kind of world is counted here.
 

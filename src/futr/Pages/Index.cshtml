@@ -83,7 +83,7 @@
         @for (var i = 0; i < newCivs.Count; i++) {
             var civ = newCivs[i];
             var pick = Symbols.ForCivilization(Model.App.Data, civ);
-            <li class="@(i >= visibleCivs ? "hidden" : null)"><time class="date" datetime="@Ui.Date(civ.Created)">@Ui.Date(civ.Created)</time>@if (pick != null) {<a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@pick.Title" aria-label="@pick.Title"></a>} else {<span></span>}<a class="civ" href="@Ui.CivilizationUrl(civ)">@civ.Title</a><a class="u" href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></li>
+            <li class="@(i >= visibleCivs ? "hidden" : null)"><time class="date" datetime="@Ui.Date(civ.Created)">@Ui.Date(civ.Created)</time>@if (pick != null) {<a class="symbol" href="@Ui.MetricUrl(pick.MetricId)" style="--symbol:url(@pick.Url)" title="@pick.Title" aria-label="@pick.Title"></a>} else {<span></span>}<a class="civ @Ui.UnverifiedCss(civ)" href="@Ui.CivilizationUrl(civ)">@civ.Title</a><a class="u" href="@Ui.UniverseUrl(civ.Universe)">@civ.Universe.Title</a></li>
         }
     </ol>
     <div class="table-foot">
@@ -102,7 +102,7 @@
     </div>
     <ol class="revlist unis" id="unilist">
         @foreach (var universe in newUniverses) {
-            <li><time class="date" datetime="@Ui.Date(universe.Created)">@Ui.Date(universe.Created)</time><a class="civ" href="@Ui.UniverseUrl(universe)">@universe.Title</a><span class="u lang">@universe.Language.ToUpperInvariant()</span><span class="syms">@foreach (var civ in universe.Civilizations.Values.OrderBy(c => c.Year).ThenBy(c => c.Title)) {var pick = Symbols.ForCivilization(Model.App.Data, civ); if (pick != null) {<a class="symbol" href="@Ui.CivilizationUrl(civ)" style="--symbol:url(@pick.Url)" title="@civ.Title · @pick.Title" aria-label="@civ.Title"></a>}}</span><span class="u">@Ui.Plural(universe.Civilizations.Count, "civilization")</span></li>
+            <li><time class="date" datetime="@Ui.Date(universe.Created)">@Ui.Date(universe.Created)</time><a class="civ @Ui.UnverifiedCss(universe)" href="@Ui.UniverseUrl(universe)">@universe.Title</a><span class="u lang">@universe.Language.ToUpperInvariant()</span><span class="syms">@foreach (var civ in universe.Civilizations.Values.OrderBy(c => c.Year).ThenBy(c => c.Title)) {var pick = Symbols.ForCivilization(Model.App.Data, civ); if (pick != null) {<a class="symbol" href="@Ui.CivilizationUrl(civ)" style="--symbol:url(@pick.Url)" title="@civ.Title · @pick.Title" aria-label="@civ.Title"></a>}}</span><span class="u">@Ui.Plural(universe.Civilizations.Count, "civilization")</span></li>
         }
     </ol>
     <div class="table-foot"><span>@Ui.Plural(newUniverses.Count, "universe") · list shows the @IndexModel.NewUniversesMax newest</span><a href="/Universe">All universes →</a></div>

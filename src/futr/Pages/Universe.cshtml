@@ -61,6 +61,7 @@
                 @foreach (var tag in universe.Tags) {
                     <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
                 }
+                @await Html.PartialAsync("_Editorial", new EditorialModel(universe))
                 <span class="callout">@Ui.Plural(powers.Count, "power").ToUpper() · @Ui.Plural(civs.Count, "civilization").ToUpper() · @Ui.Plural(civs.Sum(c => c.Datapoints.Count), "datapoint").ToUpper()</span>
             </div>
             <div class="readme md">

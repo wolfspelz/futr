@@ -1,0 +1,11 @@
+@model futr.Pages.Shared.EditorialModel
+@* The mark of an entry that is not verified (view All only) and the button of the editorial menu (localhost only, js/editorial.js). *@
+@{
+    var item = Model.Item;
+}
+@if (Ui.ShowUnverified(item)) {
+    <span class="tag unv" title="Researched@(item.ResearchedBy != "" ? " by " + item.ResearchedBy : null), not verified by a human yet">@(Model.Compact ? "?" : "unverified")</span>
+}
+@if (Review.IsAllowed(Context) && item.IsOpen && !item.IsRejected) {
+    <button class="ed-btn" type="button" data-editorial="@Review.Key(item)" data-editorial-title="@Review.KindName(item) @Model.Title" aria-haspopup="menu" aria-label="Redaktion: @Model.Title" title="Redaktion">&#8943;</button>
+}

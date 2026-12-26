@@ -60,6 +60,7 @@
                 @foreach (var tag in power.Tags) {
                     <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
                 }
+                @await Html.PartialAsync("_Editorial", new EditorialModel(power))
                 <span class="callout">@Ui.Plural(civs.Count, "snapshot").ToUpper()</span>
             </div>
 

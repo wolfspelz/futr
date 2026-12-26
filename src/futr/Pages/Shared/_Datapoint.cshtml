@@ -27,7 +27,7 @@
         } else {
             <span class="bal">@Model.Number</span>
         }
-        <div class="metric"><span class="label">Metric · @kind</span><h3><a href="@Ui.MetricUrl(dp.Metric)">@dp.Metric</a></h3></div>
+        <div class="metric"><span class="label">Metric · @kind</span><h3><a href="@Ui.MetricUrl(dp.Metric)">@dp.Metric</a> @await Html.PartialAsync("_Editorial", new EditorialModel(dp))</h3></div>
         <span class="stamp @conf.Css">@conf.Label<span class="meter">@for (var i = 1; i <= 6; i++) {<i class="@(i <= conf.Meter ? "on" : null)"></i>}</span></span>
     </div>
 

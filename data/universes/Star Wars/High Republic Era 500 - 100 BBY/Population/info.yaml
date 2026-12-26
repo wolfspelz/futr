@@ -14,6 +14,7 @@ references:
   - link: https://starwars.fandom.com/wiki/High_Republic_Era
     text: "Wookieepedia - High Republic Era"
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   No population is recorded for the Republic. The value is calculated from the number of worlds, see the Planets datapoint, in the same way as for the Empire of 19 BBY.
 

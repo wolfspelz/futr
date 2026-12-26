@@ -72,20 +72,24 @@ All info.yaml files MUST have `created` and `changed` date fields (format: `YYYY
 - **New files**: Set both `created` and `changed` to today's date
 - **Modified files**: Update only `changed` to today's date (never change `created`)
 
-## Editors and Assessed
-Applies to every info.yaml (metric, universe, power, civilization, datapoint).
+## Editors, Researched and Verified
+`editors` applies to every info.yaml. `researchedBy`, `verifiedBy` and `rejectedBy` apply to the entries of the universes (universe, power, civilization, datapoint), not to metrics.
 
 - `editors` names who is **responsible**. It always contains names of humans only, e.g. `[wolfspelz]` (GitHub username). A human is always responsible, also for content that a model or crawler produced on their behalf. Never write a model or agent into `editors`.
-- `assessed` names who **judged the correctness**: a human (`<human>`) or an agent (`<vendor>-<model-and-version>`, e.g. `anthropic-claude-opus-5-5`). It is a single value, not a list.
-- Default for `assessed` is the human in `editors`. If that human assessed the content, `assessed` is left out.
-- Content that no human reviewed and formed an opinion on MUST carry `assessed` with the agent (see CLAUDE.md, section People, Opinions and Discussion).
+- `researchedBy` names who **researched** the entry: a human (GitHub username) or an agent (`<vendor>-<model-and-version>`, e.g. `anthropic-claude-opus-5-5`, the actual model ID with its version). It is a single value.
+- `verifiedBy` names the human who **checked the entry and stands for it** (GitHub username). It is the gate for publication: only entries with `verifiedBy` are in the default view of the website. An entry without it is unverified, whatever else it says.
+- `verifiedBy` stands for a human who looked at this entry one by one. A model writes it only with the name of a human who reviewed that entry individually in the same session (e.g. the `newciv` skill), never for entries nobody looked at and never for many files at once. Approving must not become rubber-stamping.
+- An entry counts as verified only if its civilization and its universe are verified too. A new universe or civilization that is not verified keeps everything below it out of the default view.
+- `rejectedBy` (with optional `rejectedReason`) marks an entry a human turned down. The file stays, the entry is in no view. Only the Incoming page shows it and can bring it back.
+
+The website has three views (switch in the header, `?view=verified|unverified|all`): Verified (default), Unverified (only entries without `verifiedBy`) and All (both, the unverified ones marked). On localhost the unverified entries have an editorial menu (approve, reject) that writes `verifiedBy` or `rejectedBy` into the info.yaml, and `/Incoming` lists everything that is open or rejected. The public site only reads. Decisions are committed like every other change of the data, other people send them as a pull request.
 
 Examples:
-- Manually by a human, or by a model with an individual review by the human (e.g. the `newciv` skill): `editors: [wolfspelz]`, no `assessed`.
-- By a model without an individual review, in bulk (e.g. one metric for all civilizations in one go) or entered right after its research: `editors: [wolfspelz]` and `assessed: anthropic-claude-opus-5-5`.
+- By a human, or by a model with an individual review by the human (e.g. the `newciv` skill, where the user decides on every value): `editors: [wolfspelz]`, `verifiedBy: wolfspelz`.
+- Researched by a model without an individual review, in bulk or entered right after its research: `editors: [wolfspelz]`, `researchedBy: anthropic-claude-opus-5-5`, no `verifiedBy`. A human approves it later on the website.
 
-- `<model-and-version>` is the actual model with its version (the model ID, e.g. `claude-opus-5-5`). Historic entries whose exact model is not known use `assessed: anthropic-claude-opus`.
-- When a human reviews a file later, they become the assessor: remove `assessed`, or set it to that human if they are not the one in `editors`.
+- A model only fills gaps this way. It does not write new values over an entry that has `verifiedBy`. If research disagrees with a verified value, report it instead.
+- A decision (`verifiedBy`, `rejectedBy`) is not a change of the content, `changed` stays as it is.
 - When changing an existing file, keep the `editors` entries that are already there and add the new responsible human if they are not listed.
 
 ## YAML Schemas
@@ -118,7 +122,6 @@ references:
   - src: https://...
     text: "Reference text"
 editors: [github_username]
-assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -150,7 +153,8 @@ links:
   - link: https://official-site.com
     text: "Official Website"
 editors: [github_username]
-assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
+researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
+verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -186,7 +190,8 @@ links:
   - src: https://...
     text: "Wiki link"
 editors: [github_username]
-assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
+researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
+verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -214,7 +219,8 @@ links:
   - src: https://...
     text: "Link text"
 editors: [github_username]
-assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
+researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
+verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -245,7 +251,8 @@ images:
     legal: "Full license text or URL"
     tags: [main]               # "main" = primary/tile image for lists
 editors: [github_username]
-assessed: github_username      # Optional, who assessed the correctness (human name or agent model and version), default: same as editors
+researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
+verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
 readme: |                        # Optional, readme.md file prevails
   Explain HOW the value was derived.
   Include calculations if applicable.

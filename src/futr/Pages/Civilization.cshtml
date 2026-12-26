@@ -65,6 +65,7 @@
                 @foreach (var tag in civ.Tags) {
                     <span class="tag @(tag == Ui.NewTag ? "new" : null)">@tag</span>
                 }
+                @await Html.PartialAsync("_Editorial", new EditorialModel(civ))
                 <span class="callout">@Ui.Plural(datapoints.Count, "datapoint").ToUpper() · @withRange WITH RANGE</span>
             </div>
 
@@ -101,7 +102,7 @@
                     var numeric = ValueFormat.IsNumeric(metric) && ValueFormat.TryParse(dp.Value, out _);
                     var tolerance = numeric ? ValueFormat.Tolerance(dp.Value, dp.Min, dp.Max) : "";
                     var symbol = Symbols.ForValue(Model.App.Data, dp.Metric, dp.Value);
-                    <a class="row" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@ValueFormat.Hover(dp.Value, metric)">@ValueFormat.Display(dp.Value, metric, civ.Universe.Calendar) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
+                    <a class="row @Ui.UnverifiedCss(dp)" href="#p@(no)">@if (symbol != null) {<span class="symbol" style="--symbol:url(@symbol)" aria-hidden="true"></span>} else {<span class="bal">@no</span>}@{ no++; }<span class="nm">@dp.Metric</span><span class="val" title="@ValueFormat.Hover(dp.Value, metric)">@ValueFormat.Display(dp.Value, metric, civ.Universe.Calendar) @if (tolerance != "") {<span class="tol">@tolerance</span>}</span></a>
                 }
             </div>
         </section>

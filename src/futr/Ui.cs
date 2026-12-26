@@ -127,6 +127,13 @@ public static class Ui
     public static string DataUrl(Power power) => DataPath("universes", power.Universe.Id, "_powers", power.Id);
     public static string DataUrl(Metric metric) => DataPath("metrics", metric.Id);
 
+    /// <summary>Entries that are not verified are marked where both kinds stand side by side: in the view All.
+    /// In the view Unverified the note at the top of the page says it for all of them.</summary>
+    public static bool ShowUnverified(BaseModel item) => FutrApp.CurrentView == DataView.All && !item.IsVerified;
+
+    /// <summary>CSS class for elements that only get a mark, no menu.</summary>
+    public static string? UnverifiedCss(BaseModel item) => ShowUnverified(item) ? "unv" : null;
+
     /// <summary>Universes that are meant to be listed, alphabetically.</summary>
     public static List<Universe> ListedUniverses(FutrData data)
     {

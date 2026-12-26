@@ -8,6 +8,8 @@ public class Datapoint : BaseModel
 
     public Civilization Civilization { get; set; }
 
+    public override BaseModel? Parent => Civilization;
+
     public string Metric { get; set; }
     public string Value { get; set; } = "";
     public string Min { get; set; } = "";

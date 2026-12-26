@@ -4,5 +4,6 @@ tags: [index]
 value: "Biopositronische Roboter"
 confidence: informedGuess
 editors: [wolfspelz]
+verifiedBy: wolfspelz
 readme: |
   Biopositronische Roboter mit einer Megastruktur als Heimatwelt.

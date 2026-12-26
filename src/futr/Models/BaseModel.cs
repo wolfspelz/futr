@@ -19,11 +19,35 @@ public class BaseModel
     public List<LinkModel> Links = new();
     public List<ReferenceModel> References = new();
     public List<string> Editors = new();
-    public List<string> Approvers = new();
+    /// <summary>Who checked the entry. Only entries with it are published, see DataView.</summary>
+    public string VerifiedBy { get; set; } = "";
+    /// <summary>Who researched the entry, a human or an agent with model and version.</summary>
+    public string ResearchedBy { get; set; } = "";
+    /// <summary>Who turned the entry down. Rejected entries are in no view, only on the Incoming page.</summary>
+    public string RejectedBy { get; set; } = "";
+    public string RejectedReason { get; set; } = "";
     public string Error { get; set; } = "";
     public string SeoName { get; set; } = "";
 
     protected JsonPath.Node? node { get; set; }
+
+    /// <summary>The entry this one hangs under: the civilization of a datapoint, the universe of a civilization or power.</summary>
+    public virtual BaseModel? Parent => null;
+
+    /// <summary>Rejected itself or below something rejected.</summary>
+    public bool IsRejected => RejectedBy != "" || (Parent?.IsRejected ?? false);
+
+    /// <summary>Verified itself and everything above it. A datapoint of an unverified civilization is not verified.</summary>
+    public bool IsVerified => !IsRejected && VerifiedBy != "" && (Parent?.IsVerified ?? true);
+
+    /// <summary>The entry itself still waits for a decision, whatever the entries above it say.</summary>
+    public bool IsOpen => VerifiedBy == "" && RejectedBy == "";
+
+    // A name or a list of names
+    private static string Names(JsonPath.Node node)
+    {
+        return node.IsList ? string.Join(", ", node.AsList.Select(n => n.AsString.Trim()).Where(s => s != "")) : node.AsString.Trim();
+    }
 
     public BaseModel(string id)
     {
@@ -67,7 +91,10 @@ public class BaseModel
         Readme = node["readme"].AsString;
         Icons = node["icons"].AsList.Select(n => n.AsString).ToList();
         Editors = node["editors"].AsList.Select(n => n.AsString).ToList();
-        Approvers = node["approvers"].AsList.Select(n => n.AsString).ToList();
+        VerifiedBy = Names(node["verifiedby"]);
+        ResearchedBy = Names(node["researchedby"]);
+        RejectedBy = Names(node["rejectedby"]);
+        RejectedReason = node["rejectedreason"].AsString.Trim();
 
         {
             var imageList = node["images"].AsList;

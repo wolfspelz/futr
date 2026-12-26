@@ -9,7 +9,7 @@ namespace futr.Controllers
         [HttpGet]
         public IActionResult Index()
         {
-            App.Data.Reload();
+            App.Reload();
 
             return new ContentResult {
                 Content = $"{DateTime.UtcNow}"
