@@ -57,12 +57,6 @@
                 <a href="/Civilization" aria-current="@Current("/Civilization")">Civilizations</a>
                 <a href="/Power" aria-current="@Current("/Power")">Powers</a>
                 <a href="/Metric" aria-current="@Current("/Metric")">Metrics</a>
-                <a href="/#contribute">Contribute</a>
-                <a href="@Ui.Discord">Discord</a>
-                <a href="@Ui.GitHubRepo">GitHub</a>
-                @if (editorial) {
-                    <a href="/Incoming" aria-current="@Current("/Incoming")">Eingang</a>
-                }
             </nav>
             <div class="hdr-tools">
                 <div class="seg" role="group" aria-label="Data shown">
@@ -85,8 +79,14 @@
 
             <footer class="footer">
                 <span>&copy; 2023 - @App.Config.LongAppTitle</span>
+                <a href="/#contribute">Contribute</a>
+                <a href="@Ui.Discord">Discord</a>
+                <a href="@Ui.GitHubRepo">GitHub</a>
                 <a href="/Imprint">Imprint</a>
                 <a href="/Privacy">Privacy</a>
+                @if (editorial) {
+                    <a href="/Incoming">Eingang</a>
+                }
             </footer>
         </div>
     </div>
