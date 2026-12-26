@@ -246,7 +246,7 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 
 - **Trichterbau** (Kanon): Kelch auf schlankem Stiel, bis 1.000 m hoch, Technik im Stiel, Wohnräume und Terrassengärten innen im Kelch. Er ist das Erkennungszeichen arkonidischer Architektur, auch auf Kolonialwelten.
 - **Kristallpalast** (Vorgabe, kein Bild belegt): ein großartiger Palast, der sich deutlich von allen anderen Trichterbauten abhebt, als kristallin funkelnder Trichter auf dem Hügel der Weisen.
-- **Robotregent** (Vorgabe): kein Computer des 20. oder 21. Jahrhunderts, also keine Serverschränke, Bildschirmwände, Lämpchenfelder, Kabelbündel oder Platinenoptik. Eine gigantische Rechenmaschinerie, die unter einem deutlich sichtbaren roten Wabenschirm thront und das Imperium an Stelle der Arkoniden steuert. Die rote Farbe des Schirms ist nicht belegt, sondern gewählt.
+- **Robotregent** (Vorgabe): kein Computer des 20. oder 21. Jahrhunderts, also keine Serverschränke, Bildschirmwände, Lämpchenfelder, Kabelbündel oder Platinenoptik. Eine gigantische Rechenmaschinerie, die unter einem deutlich sichtbaren roten Wabenschirm thront und das Imperium an Stelle der Arkoniden steuert. Die rote Farbe des Schirms ist gewählt. Belegt ist etwas anderes (Blauband 14, nach Perrypedia): Aus der Ferne wirkt der Schirm wie eine riesige blaue Blase, bei Lichteinfall werden silbern schimmernde zwölfeckige Waben sichtbar. Die Bilder bleiben bei Rot: rot leuchtende Wabenkanten und ein gleichmäßiger, durchscheinender roter Film in jeder Wabe.
 - **Himmel über den Arkonwelten** (Vorgabe): ein normaler Himmel mit einer Sonne. Die Schwesterplaneten sind nur Lichtpunkte, keine Scheiben.
 - **Industrie des Großen Imperiums** (Vorgabe, Aussehen nicht belegt): freie Rekonstruktionen, sehr futuristisch, vollautomatisch, mit Robotern und fast ohne Arkoniden. Etwas heruntergekommen, weil niemand wartet und überwacht. Wo Personal nötig ist, sind es andere Völker des Imperiums, vor allem Naats.
 - **Terrania** (Vorgabe, Stadtbild 2040 kaum belegt): Hauptstadt in der ehemaligen Gobi am Goshun-See. Eine vertikale Stadt einer Antigrav-Zivilisation aus Stahl, Glas und Energiefeldern, mit Baumkronendächern und turmhohen Holo-Displays. Keine nach oben spitz zulaufenden Türme. Dazwischen schwebende Bauten in mehreren Formen (Kugel, Spindel, Kapseln, umgekehrte Kegel, Gartenblöcke), nicht viele gleich aussehende Plattformen.
@@ -254,6 +254,30 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 - **Weitere Schauplätze** (Kanon, Aussehen meist frei rekonstruiert): Venus als Dschungelwelt mit Sauriern, Stürmen und Sturzregen; Kolonien auf dem Mars und auf Jupitermonden; die junge Kolonie Plophos; Isan als Ruinenstadt nach dem Atomkrieg unter einem roten Riesenmond; Swoofon, die Welt der Swoon; die bewässerte Gobi um Terrania.
 - **Farbwelt des Solaren Imperiums** (Vorgabe): mattes Arkonstahl-Grau der Rümpfe, Gobi-Ocker, Venus-Dschungelgrün.
 - **Gebraucht heißt nicht rostig** (Erfahrung). Rost als Flächenfarbe macht aus einer Zukunftswelt heutige Schwerindustrie. Alter zeigt sich durch Abrieb, matte Stellen und verblasste Beschichtung.
+
+### Industrielandschaft von Arkon III
+
+Vorbild ist die Umgebung des Robotregenten im Bild „Der Robotregent unter dem Wabenschirm“ der Galerie Großes Imperium 2040 (Auftrag iconic-04d, ab Version 7). Belegt ist nur der Rahmen (Kanon, PR 39): kein natürlicher Fleck Oberfläche mehr, 25.000 Großwerften, Industrie, Werften und Raumhäfen reihen sich aneinander, der Untergrund ist kilometertief ausgehöhlt. Das Aussehen ist frei rekonstruiert (Vorgabe).
+
+- **Lückenlos bebaut** (Vorgabe). Die Bauten stehen Wand an Wand bis zum Horizont, überlappen sich, sind gestapelt und überbrückt. Es gibt keine freie Ebene, keinen Platz und keine Straße im heutigen Sinn. Zwischen den Blöcken liegen nur schmale Schluchten und tiefe Gruben.
+- **Gewachsen, ohne Plan** (Vorgabe). Bezirke mit verschiedenen Rastern und Richtungen stoßen aneinander: Ein Block läuft schräg, der nächste steht verdreht dagegen. Nichts ist in Ringen oder Strahlen um ein Zentrum geordnet, links und rechts sehen verschieden aus. Die Landschaft darf verwirren.
+- **Viele Bauformen** (Vorgabe). Kaum zwei Nachbarn sind gleich. Im Bild erprobt:
+  - Werftgruben, tief in den Boden geschnitten, mit senkrechten Wänden und Arbeitslichtern in der Tiefe. Darin Kugelrümpfe in verschiedenen Baustadien: nur das Rippengerüst aus Meridianen und Breitenkreisen, halb beplankt, fast fertig mit Ringwulst.
+  - kantige, flache Hallen mit Stufen, Aufsätzen und schweren Rahmen an den Kanten, dazwischen einzelne Tonnendächer
+  - Gruppen stehender Zylinder als Speicher, dicht an dicht
+  - Gießereien und Schmelzen als gestufte Blöcke, Pyramiden und Kegelstümpfe mit glühenden Öffnungen
+  - runde Kühlfelder mit strahlenförmigen Lamellen um eine Nabe
+  - breite Trichter als Luftaufbereiter
+  - Gitterkuppeln und geschlossene Kuppeln
+  - schlanke Türme und Pylone, nur in der Ferne und nur als Silhouette
+- **Höhe** (Vorgabe). Eine niedrige bis mittelhohe, bewegte Silhouette, in der einzelne Bauten ihre Nachbarn überragen. Kein Bau überragt das Hauptmotiv des Bildes.
+- **Farbe und Material** (Vorgabe). Stahlgrau, Graphit und Graubraun, dazu verblasster Lack in Ocker, Blaugrün und Oxidgrün und einzelne orange Flächen. Matt, staubig und fleckig, mit Abrieb und Schmutzfahnen. Neues steht neben Altem, einzelne Werften liegen dunkel und verlassen. Kein Rost als Flächenfarbe.
+- **Licht** (Vorgabe). Kleine warme Lichtpunkte und glühende Öffnungen der Schmelzen. Keine Leuchtreklame, keine Schrift, keine bemalten Markierungen.
+- **Luft** (Vorgabe). Die Luft ist verschmutzt. Der Vordergrund ist scharf und kontrastreich, nach hinten versinken die Bauten stufenweise in gelbbraunem Dunst, die fernen Bezirke sind nur blasse Silhouetten, und der Horizont löst sich im Smog auf. Aus Schmelzen und Schächten steigen dünne Dampffahnen. Der Himmel ist milchig und zum Horizont schmutzig gelbgrau.
+- **Zukunft, nicht heutige Industrie** (Erfahrung). Im ersten Entwurf geriet die Umgebung zu einer heutigen Raffinerie: Rohrbrücken, Fachwerkträger, gelbe Geländer, Treppen und Laufstege, kleine Fahrzeuge, Bodenmarkierungen, die wie Schrift aussehen. Das alles wird im Auftrag ausdrücklich ausgeschlossen.
+- **Nicht zu aufgeräumt** (Erfahrung). Wer nur „futuristisch“ und „flach“ verlangt, bekommt eine saubere, leere Modellstadt mit gleichen Hallen, symmetrisch um das Hauptmotiv gelegt. Geholfen hat, Dichte, Vielfalt, Unordnung und Abnutzung einzeln zu verlangen und ein früheres, reicheres Bild als Vorlage für den Detailgrad mitzugeben.
+- **Fotostil** (Erfahrung). Erst „realistisches Luftfoto“ mit Dunst, Tiefenstaffelung und Luftverschmutzung hat den Illustrationslook beseitigt.
+- **Der Robotregent in dieser Landschaft** (Vorgabe). Er wurde in die bestehende Werftwelt hineingebaut. Die Industrie hält keinen Abstand und richtet sich nicht nach ihm, sie läuft bis an die Fußlinie des Wabenschirms. Unter dem Schirm umgibt ein gepflasterter Stahlplatz die Rechenanlagen, die zum Rand hin in niedrigen Stufen auslaufen. Die Sonne steht nicht im Bild.
 
 ## Zeit und Motivwahl
 
@@ -283,3 +307,4 @@ Kampfroboter sind humanoid und zweibeinig mit Waffenarmen (Kanon). Größe, Farb
 - 2026-12-19: vierte Fassung, Aussehen der Naats neu gefasst: senkrechter Spitzbogenmund, drei Augen im flachen Bogen, geschuppte olivbraune Haut, wanstiger Rumpf auf kurzen Säulenbeinen, keine Nase und keine Öffnungen über dem Mund (Vorbild Titelbild NEO 34, ergänzt durch NEO 45), Kleidung je nach Anlass und Szene verschieden.
 - 2026-12-25: Naats: Augenreihe dreht bei gedrehtem Kopf nicht mit, Mund unten offen statt „endet gerundet“, Kopf im Profil (aus industry-06 und industry-03 der Galerie Großes Imperium 2040); Kugelraumer: flache untere Halbkugel bei Blick von unten nahe der Schleuse (aus industry-03 derselben Galerie).
 - 2026-12-25: Aras: Kopf als langes, oben rundes Oval statt spitz zulaufend (aus typical-08 der Galerie Großes Imperium 2040).
+- 2026-12-26: Industrielandschaft von Arkon III als eigener Abschnitt (aus iconic-04d „Der Robotregent unter dem Wabenschirm“ der Galerie Großes Imperium 2040); Robotregent: belegte Farbe des Wabenschirms nach Blauband 14 ergänzt, Rot bleibt Vorgabe.
