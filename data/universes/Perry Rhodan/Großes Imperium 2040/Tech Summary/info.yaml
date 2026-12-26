@@ -1,7 +1,26 @@
 created: 2026-02-09
-changed: 2026-12-22
+changed: 2026-12-26
 tags: [index]
-value: "Galactic Superpower"
+value: "Transitionstriebwerk, Energieschirme, Impulsgeschütze und Positroniken. Seit Jahrtausenden kaum weiterentwickelt."
 confidence: informedGuess
+references:
+  - link: https://www.perrypedia.de/wiki/Großes_Imperium
+    text: "Perrypedia - Großes Imperium"
+  - link: https://www.perrypedia.de/wiki/Transitionstriebwerk
+    text: "Perrypedia - Transitionstriebwerk"
+  - link: https://www.perrypedia.de/wiki/Robotregent
+    text: "Perrypedia - Robotregent"
+  - link: https://www.perrypedia.de/wiki/Transmitter
+    text: "Perrypedia - Transmitter"
+editors: [wolfspelz]
+assessed: anthropic-claude-fable-5-2
 readme: |
-  Dekadentes Imperium mit positronischer KI und 50.000 bewohnten Welten. Aber trotz des Niedergangs ist das Große Imperium noch sehr mächtig.
+  Arkonidische Standardtechnik, die sich seit Jahrtausenden kaum verändert hat. Das Imperium baut und benutzt sie weiter, entwickelt aber fast nichts Neues mehr.
+
+  Die Schiffe springen mit dem Transitionstriebwerk durch den Hyperraum und fliegen unter Licht mit Impulstriebwerken. Antigrav und Andruckabsorber machen die hohen Beschleunigungen erträglich. Gebaut wird aus Arkonstahl, Fusionsreaktoren liefern die Energie. Hyperfunk verbindet die Welten ohne Zeitverlust.
+
+  Energieschirme schützen Schiffe und Stützpunkte. Die Flotte kämpft mit Impulsgeschützen, Thermokanonen und Desintegratoren. Wissen wird per Hypnoschulung vermittelt.
+
+  Positroniken rechnen überall, Roboter arbeiten und kämpfen. An der Spitze steht der Robotregent, ein riesiges Positronengehirn, das das Imperium regiert und seine Flotte führt.
+
+  Materietransmitter sind bekannt, aber um 2040 durch ein Dekret des Imperators Nardonn XX. verboten. Atlan hebt das Verbot 2043 auf.

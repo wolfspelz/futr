@@ -61,10 +61,11 @@ Note: no top-level heading (the page already has one), `#` for sections, `##` on
 One universe, one language.
 
 - A universe folder has exactly one language. It is set with `language` in the info.yaml of the universe (`en` or `de`), without it the universe is English.
-- The language fixes all content of the universe: readmes of the universe, its powers, civilizations and datapoints, image captions and descriptions, and its social media posts with their questions and polls (`tools/social`). No mixing of languages inside a universe.
+- The language fixes all content of the universe: readmes of the universe, its powers, civilizations and datapoints, free-text values of datapoints (see below), image captions and descriptions, and its social media posts with their questions and polls (`tools/social`). No mixing of languages inside a universe.
 - If a universe is to be shown in another language, it gets a universe folder of its own. It is not a translation layer over the first one: the two are separate universes and are handled separately, so a presentation in another language can also differ in content (other lore, other values).
 - Perry Rhodan exists in German only (`language: de`), because it is a German series.
-- Not translated: names of metrics, the level names of scales in a readme ("Domain 13 Galactic Power", "TL 9 FTL"), values (`value`), tags and file names.
+- Free-text values (`value` of a metric with `type: text`, e.g. Tech Summary) are written in the language of the universe: "Transitionstriebwerk, Energieschirme, Impulsgeschütze und Positroniken." in Perry Rhodan.
+- Not translated: names of metrics, the level names of scales in a readme ("Domain 13 Galactic Power", "TL 9 FTL"), values that a metric defines itself (numbers, levels, fixed lists), tags and file names.
 
 ## Timestamps
 All info.yaml files MUST have `created` and `changed` date fields (format: `YYYY-MM-DD`):
