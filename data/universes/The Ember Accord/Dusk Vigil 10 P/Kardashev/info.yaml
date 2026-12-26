@@ -1,0 +1,24 @@
+created: 2026-12-26
+changed: 2026-12-26
+value: 1.04
+min: 1.01
+max: 1.07
+confidence: calculated
+tags: [index]
+order: 0
+editors: [wolfspelz]
+researchedBy: anthropic-claude-fable-5-2
+verifiedBy: wolfspelz
+readme: |
+  Population 2.6e11, estimated power 90,000 W per person.
+
+  Total: 2.6e11 x 90,000 W = 2.34e16 W.
+  Kardashev: log10(2.34e16) / 10 - 0.6 = 16.37 / 10 - 0.6 = 1.04.
+
+  # Why 90 kW per person
+
+  The peoples of the Vigil live frugally, but they live on worlds that have to be kept habitable by machines, and the gates cost power day and night. The gathered worlds are being rebuilt.
+
+  # Range
+
+  Min 1.01 corresponds to 45,000 W per person, max 1.07 to 180,000 W.

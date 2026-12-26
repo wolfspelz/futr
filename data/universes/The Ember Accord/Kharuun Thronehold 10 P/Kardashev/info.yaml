@@ -1,0 +1,24 @@
+created: 2026-12-26
+changed: 2026-12-26
+value: 1.08
+min: 1.05
+max: 1.11
+confidence: calculated
+tags: [index]
+order: 0
+editors: [wolfspelz]
+researchedBy: anthropic-claude-fable-5-2
+verifiedBy: wolfspelz
+readme: |
+  Population 2.4e11, estimated power 250,000 W per person.
+
+  Total: 2.4e11 x 250,000 W = 6e16 W.
+  Kardashev: log10(6e16) / 10 - 0.6 = 16.78 / 10 - 0.6 = 1.08.
+
+  # Why 250 kW per person
+
+  The foundries run at a third of their old output and many cold hearths are shut down. The people who are left are mostly Kharuun, who need more power per head than their former tenants.
+
+  # Range
+
+  Min 1.05 corresponds to 125,000 W per person, max 1.11 to 500,000 W.

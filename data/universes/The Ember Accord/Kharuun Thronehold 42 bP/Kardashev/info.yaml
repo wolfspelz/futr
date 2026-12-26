@@ -1,0 +1,24 @@
+created: 2026-12-26
+changed: 2026-12-26
+value: 1.16
+min: 1.13
+max: 1.19
+confidence: calculated
+tags: [index]
+order: 0
+editors: [wolfspelz]
+researchedBy: anthropic-claude-fable-5-2
+verifiedBy: wolfspelz
+readme: |
+  Population 1.0e12, estimated power 400,000 W per person.
+
+  Total: 1.0e12 x 400,000 W = 4e17 W.
+  Kardashev: log10(4e17) / 10 - 0.6 = 17.60 / 10 - 0.6 = 1.16.
+
+  # Why 400 kW per person
+
+  Kharuun are large, their worlds are cold and their industry is heavy. The foundries of the holds run without pause, and the tenants work for them.
+
+  # Range
+
+  Min 1.13 corresponds to 200,000 W per person, max 1.19 to 800,000 W.
