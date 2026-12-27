@@ -3,6 +3,14 @@
 The questions are in `questions.yaml`. They stand at the end of the text of a post, after the description and before image credit, link and tags, and should make people answer.
 The rules come from the reviews of the first 54 posts in December 2026.
 
+## The bar
+
+The bar is high (decided by a human on 2026-12-27). Every question starts with research and a brainstorming: read our datapoints
+with their min, max, confidence and readme, the description of the picture and the sources of the universe, look for what is open,
+estimated, contradictory or not counted yet, write several candidates and keep the best one. A question that could be written
+without looking at our data and the lore is not finished. Check that the question is not a repeat of one already in `questions.yaml`
+for the same civilization.
+
 ## What to ask
 
 1. **Ask real questions.** A real question is one whose answer we want to know: how to read the lore of this universe, or

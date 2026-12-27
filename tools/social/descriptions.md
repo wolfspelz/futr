@@ -18,6 +18,11 @@ New pictures get it when they are generated. Older pictures have none.
 4. **Research the scene.** The page of the civilization often does not cover what the picture shows (a place, a ship, a people, an event).
    Then research it again: the wikis of the universe and other sources, with web search, and with the browser where a site blocks.
    The goal is a description that tells a fan something true and specific about the scene.
+   **The bar is high** (decided by a human on 2026-12-27): every description starts with thorough research and a brainstorming,
+   never with what the page of the civilization or general knowledge already says. Read the primary sources where they can be
+   reached (novel chapters, sourcebooks, author infodumps, wiki pages and their sources), collect specific facts that a fan may not
+   know (a scene from a book that matches the picture, a number, a rule, a custom, a name, an event), then brainstorm several
+   angles and choose the one that makes the scene interesting. A text that only repeats well-known facts is not finished.
 5. **Describe the scene in the lore**: where and when it is, who and what is in the picture, what happens, why it matters in this universe.
    Not the picture as a picture: no style, light, camera, no "generated", "reconstruction" or "free interpretation".
 6. **Only what is true.** Every fact needs a source or our own data. Say nothing about details the picture shows but the lore does not
