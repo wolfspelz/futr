@@ -1,6 +1,6 @@
 title: Manticore 1903 PD
 created: 2026-02-04
-changed: 2026-12-22
+changed: 2026-12-27
 order: 0
 date: 1903
 power: Star Kingdom of Manticore
@@ -85,6 +85,12 @@ images:
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
   - src: /universes/honorverse/artwork/manticore-1903-cutter-docking.jpg
     text: "A naval cutter aligns with the docking collar while an inspection pod checks its underside"
+    description: |
+      The cutter is the most modest boat of the Royal Manticoran Navy. It is too small for an impeller drive or an inertial compensator and creeps through space on thrusters alone, so a captain who calls away the cutter instead of a pinnace does it to avoid any show.
+
+      Here it docks at HMSS Hephaestus, the great shipyard station of the Navy in orbit of Manticore. Close to the station even warships switch off their impellers. Tractors catch the boat, the hatch collars mate with a soft clang, and when the pressure light turns green, the boarding tube is open.
+
+      Two officers in the black and gold of the Navy watch from the gallery behind thick armorplast. From a gallery like this one Honor Harrington sees HMS Fearless for the first time in 1900 PD.
     link: /universes/honorverse/artwork/manticore-1903-cutter-docking.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -92,6 +98,10 @@ images:
     prompt: "Single standalone wide 16:9 edge-to-edge RAW documentary photograph, Honorverse, Star Kingdom of Manticore 1903 PD, affluent advanced human gravitic civilization, understated British naval traditions. Real optical depth, honest skin texture and anatomy, physically plausible material wear, shadows and reflections. No wheeled or tracked vehicles anywhere even far edges, no cranes or hooks, no decorative institutional names, logos, flags, watermark, captions, montage or render aesthetic. B – Kräftige Reportage. Rich clearly separated warm and cool surfaces across the entire frame, natural bright midtones, detailed shadows, no HDR. A single blunt angular white pressurized naval cutter, dark cockpit glazing and frontal round docking collar, fully suspended in the middle of a huge cylindrical spacecraft hangar, clean unbroken gap under hull. Seen through an observation window from sealed gallery where two crew in fitted black high-collar naval uniforms with gold cuff rings watch from the side. In the evacuated bay a segmented turquoise-blue radial docking socket is aligning with the cutter collar, one small autonomous inspection pod flies under its belly, copper-orange service cartridges slide laterally into fitted hull recesses. Bright neutral work lights, deep naval blue bulkheads, scuffed warm ochre service zones. No ground support, floor equipment, legs, suspension, hooks, exposed humans in vacuum or runway. Only practical alignment chevrons."
   - src: /universes/honorverse/artwork/manticore-1903-asteroid-freighter.jpg
     text: "A tug tows a netted boulder away from an anchored mining station. An ore carrier waits nearby with its cargo bay open"
+    description: |
+      The Unicorn Belt is the innermost and richest of the three asteroid belts of Manticore-B, the second star of the Star Kingdom's binary system. Here a mining station sits anchored on the rock, tugs pull a netted boulder clear, and an ore carrier waits for its load.
+
+      Most of the belt belongs to one company: Gryphon Minerals, a subsidiary of the Hauptman Cartel, owns about a third outright and holds long leases on another third, with huge extraction centers and smelters out here. Big freighters haul raw material and finished components sixteen light-hours across the binary system to Manticore-A, where the shipyards of the Navy build the fleet for the coming war with Haven.
     link: /universes/honorverse/artwork/manticore-1903-asteroid-freighter.jpg
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
