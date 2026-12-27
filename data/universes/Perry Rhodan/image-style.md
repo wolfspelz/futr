@@ -20,6 +20,36 @@ Der Leitfaden wird schrittweise entwickelt: zuerst aus der Bildrecherche, dann a
 - **Persönliche Fahrzeuge** (Vorgabe). Sie haben verschiedene, interessante Formen, etwa Tropfen, aufrechte Kapsel oder offener Schlitten.
 - **Maßstab** (Erfahrung). Große Figuren, große Fenster und große Roboter neben einem Schiff lassen ein 800-m-Schiff wie ein 60-m-Boot wirken. Neben einem Großraumschiff sind Personen kaum sichtbare Punkte, Schleusen und Geschütze klein im Verhältnis zum Rumpf.
 
+## Bildstil · Variante D – Fotografie im All
+
+Der allgemeine FUTR-Bildstil kennt die Varianten A, B und C (`.claude/skills/civgallery/style.md`). Alle drei sind Reportagefotos, gedacht für Szenen auf Planeten, in Städten, Hallen und Schiffen. Für Szenen im freien Weltraum (Raumschlachten, Flotten, Schiffe vor Sternen und Sonnen) gibt es hier zusätzlich die Variante D (Vorgabe). Sie zeigt die Szene wie eine echte Aufnahme aus dem All: wie Astronomiefotografie und wie die NASA-Fotos der ISS. Vorbild ist iconic-03 v10 der Galerie Großes Imperium 8000 v. u. Z. (Die 23. Auffangschlacht bei Khorsal). Die Vorlagen liegen in deren Auftragsordner unter `ref-astro/`: Sonnenbilder des Solar Dynamics Observatory, ISS-Fotos, die schwarze Kachelseite des Starship SN20.
+
+- **Sonnen** (Vorgabe). Sie sehen aus wie die Sonne in gefilterten Teleskopaufnahmen (SDO/AIA 304 Å rotorange oder 171 Å golden), nicht wie Feuerbälle:
+  - fein gekörnte, fleckige Oberfläche mit helleren aktiven Gebieten, dunklen Filamenten und einzelnen kleinen Sonnenflecken, zum Rand hin dunkler (Randverdunkelung)
+  - am Rand zarte Protuberanzen, Bögen und Schleifen entlang der Magnetfeldlinien, feine Spicules, über aktiven Gebieten schwache Koronabögen
+  - keine züngelnden Flammen, kein Feuer
+  - Materieströme zwischen Sternen sind verdrillte Plasmafilamente wie eine riesige Protuberanz, keine farbigen Nebel
+- **Himmel** (Vorgabe). Tiefschwarz. Bei einer Belichtung für sonnenbeschienene Schiffe sind kaum Sterne zu sehen, höchstens wenige schwache Punkte. Keine Sternwolken, keine Nebel, kein Dunst, kein Leuchten um irgendetwas.
+- **Licht auf Schiffen** (Vorgabe). Licht kommt nur von den Sonnen im oder außerhalb des Bildes, aus einer erkennbaren Richtung:
+  - die der Sonne zugewandte Seite hell und scharf, in der echten Farbe des Materials, mit kleinen, harten Glanzpunkten auf Metall
+  - eine klare Schattengrenze quer über jeden Rumpf, wie bei einem Mond
+  - der Ringwulst wirft einen Schatten auf die untere Halbkugel, Aufbauten werfen kurze harte Schatten
+  - die abgewandte Seite im tiefen Schatten, aber nicht ganz schwarz: eine sehr schwache, leicht kühle Aufhellung aus Kamerarichtung, etwa 5 bis 10 Prozent der Sonnenhelligkeit, hält Platten, Gürtel und Triebwerke gerade noch lesbar
+  - im Schatten treten Fenster- und Positionslichter hervor
+  - kein Rundumlicht, keine Lichtkanten, keine leuchtenden Umrisse
+- **Schwarze Rümpfe** (Vorgabe). Ein matt schwarzer Rumpf wie bei den Maahk-Walzen ist im Licht kein schwarzes Loch. Er wirkt anthrazit wie die Kachelseite von Starship: Platten und Fugen bleiben lesbar, die Platten unterscheiden sich leicht im Ton, wo das Licht streift, entsteht ein grauer Schimmer. Ganz schwarz ist nur die abgewandte Seite.
+- **Kampf im Vakuum** (Vorgabe):
+  - Strahlen sind dünne, scharfe, gerade Lichtlinien ohne Glühen
+  - Schutzschirme sind blasse, dünne, durchsichtige Hüllen, keine dicken leuchtenden Umrisse
+  - eine Explosion ist ein kurzer, weißglühender, kugelförmiger Gasblitz mit Splittern und Funken, die gerade nach außen fliegen, kein Feuer, kein Rauch, kein rollender Feuerball
+  - ein getroffenes Schiff zeigt ein Loch mit weißglühenden Rändern und austretendem Gas, keine Flammen
+  - Wracks liegen im selben Sonnenlicht wie die Schiffe, ihre Bruchkanten glühen dunkelrot, wo sie noch heiß sind
+- **Kamera** (Vorgabe). Langes Teleobjektiv von einem Schiff in der Nähe: alles scharf von vorn bis hinten, keine Unschärfe, kein Bokeh, keine Vignette, kein künstliches HDR, feines Sensorkorn.
+- **Belichtung** (Erfahrung). Eine echte Kamera kann gleißende Sonnen nicht zugleich mit Oberflächendetails und richtig belichtete Schiffe zeigen. Die Sonnen werden deshalb wie gefilterte Teleskopaufnahmen beschrieben, die Schiffe wie in normaler Belichtung.
+- **Gleichmäßig ausgeleuchtet** (Erfahrung). Auch mit Vorlagen leuchtet der Bildgenerator die Schiffe zuerst fast gleichmäßig von vorn aus, wie ein Studio-Rendering. Geholfen hat ein zweiter Durchgang nur für das Licht: Lage der Sonnen in Pixeln, Richtung je Schiff, Schattengrenze und Stärke der Aufhellung angeben.
+- **Alles wird dunkel** (Erfahrung). Beim Neubeleuchten färbt der Bildgenerator leicht das ganze Material dunkel, und aus hellem Arkonstahl wird Anthrazit. Geholfen hat, die sonnenbeschienenen Flächen ausdrücklich hell und hellgrau zu verlangen („mindestens so hell wie vorher“). Wo zwei Versuche je zur Hälfte stimmten, wurden sie gemischt: oben der helle, unten der dunkle.
+- **Vorlagen** (Erfahrung). Das Bildwerkzeug nimmt nur etwa fünf Vorlagen an. Wichtig sind eine Sonnenaufnahme, ein ISS-Foto mit harten Schatten und bei schwarzen Rümpfen das Starship-Foto.
+
 ## Raumschiffe
 
 ### Welche Schiffsform in welches Bild
@@ -351,3 +381,4 @@ Vorbild ist die Umgebung des Robotregenten im Bild „Der Robotregent unter dem 
 - 2026-12-26: neuer Abschnitt „Kleidung, Uniformen und Ausrüstung“ für alle Völker: futuristisch statt mittelalterlich, Titelbilder kein Maßstab für Modernität (im Zweifelsfall rückfragen), modische und technische Applikationen, Geräte an Anzug, Armband, Gürtel und Bauchgurt, kleine Hologramme, ein Stil in vielen Ausführungen, Tönung und Abnutzung, Arbeitskleidung technischer Leute (aus den Haluter-Proben A bis E, iconic-04, industry-02 und industry-09 der Galerie Großes Imperium 8000 v. u. Z., aus typical-08 der Galerie Großes Imperium 2040 und aus der Galerie Solares Imperium 2040).
 - 2026-12-26: Industrielandschaft von Arkon III als eigener Abschnitt (aus iconic-04d „Der Robotregent unter dem Wabenschirm“ der Galerie Großes Imperium 2040); Robotregent: belegte Farbe des Wabenschirms nach Blauband 14 ergänzt, Rot bleibt Vorgabe.
 - 2026-12-27: neuer Abschnitt „Haluter“: Körper, Kopf, sechsfingrige Hände, Kampfanzug, Halskrause, unsymmetrisch gesetzte Geräte, Gürtel und Licht nach Probe E (aus den Haluter-Proben und iconic-04 der Galerie Großes Imperium 8000 v. u. Z.).
+- 2026-12-27: neue Variante D „Fotografie im All“ für Szenen im freien Weltraum: Sonnen wie gefilterte SDO-Aufnahmen, schwarzer Himmel, Licht nur von den Sonnen mit schwacher Aufhellung aus Kamerarichtung, schwarze Rümpfe wie die Kachelseite von Starship, Strahlen, Schirme und Explosionen im Vakuum (aus iconic-03 v08 bis v10 der Galerie Großes Imperium 8000 v. u. Z.).
