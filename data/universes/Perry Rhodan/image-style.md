@@ -222,6 +222,24 @@ Dieser Abschnitt gilt für alle Völker, solange Heiner Wolf für ein Volk oder 
 - **Kanon:** etwa so breit wie hoch, 1,60 m, grünliche Haut, kahler Schädel, rötlicher Vollbart.
 - **Erfahrung:** geraten zu Orks oder zu gewöhnlichen dicken Menschen. Die grünliche Haut muss erkennbar sein.
 
+### Haluter
+
+- **Vorbild** (Vorgabe): der Haluter der Probe E aus der Galerie Großes Imperium 8000 v. u. Z. (Auftragsordner, `probe-haluter-e.png`) und die Haluter in iconic-04 derselben Galerie.
+- **Größe und Körper:** etwa 3,5 m groß, fast doppelt so groß wie ein Arkonide, massiger, breiter Rumpf. Zwei kurze, säulenartige Beine mit großen Füßen. Vier Arme: das obere, längere Paar sitzt an den Schultern, das untere, etwas kürzere Paar seitlich am Rumpf.
+- **Kopf:** halbkugelförmig, etwa einen Meter breit, ohne Hals direkt auf dem Rumpf. Die Haut ist grau bis graublau, ledrig und tief gefurcht. Drei große, rot leuchtende Augen: zwei nebeneinander und eines mittig darüber. Der Mund ist breit und voller kegelförmiger Zähne.
+- **Hände** (Vorgabe): sechs Finger an jeder der vier Hände, fünf nebeneinander und ein Daumen. Alle sechs sind zählbar.
+- **Kampfanzug** (Vorgabe): anthrazit, aus glatten, kantigen Hartschalen, die nahtlos ineinandergreifen, darunter ein gerippter Unteranzug. Keine Nieten, kein Leder, keine Schnallen, keine Schläuche oder losen Kabel, keine mittelalterlichen Platten.
+- **Halskrause** (Vorgabe): ein breiter Ring um den Kopfansatz mit eingelassenen Anzeigen, Tastfeldern und einer Lichtleiste.
+- **Geräte** (Vorgabe): Die Geräte sind dicht gesetzt und nie symmetrisch, Hightech im Stil des Cyberpunk.
+  - Auf einer Brustseite schwebt ein Holo-Display, auf der anderen sitzt ein eingelassenes Instrumentenfeld.
+  - Auf einer Schulter sitzt ein schwenkbarer Sensorkopf, auf dem Rücken das Flug- und Antigravaggregat.
+  - Jeder der vier Arme trägt ein anderes Gerät: ein breites digitales Armband mit kleiner Holo-Projektion, eine Datenmanschette, eine flache Scannerplatte, ein Medomodul.
+- **Gürtel** (Vorgabe): breit, mit Modulen von deutlich verschiedener Größe und Form, unregelmäßig verteilt.
+  - Links mehr Masse (Schirmprojektor, Gravitator), in der Mitte eine freie Strecke, rechts ein einzelnes großes Aggregat.
+  - Zwei Energiezellen von verschiedener Länge.
+  - Darüber ein schräger Bauchgurt, dessen Geräte zu einer Seite gedrängt sitzen.
+- **Licht** (Vorgabe): Anzeigen und Lichtleisten in Bernstein und Cyan, klein und zahlreich, damit der Anzug lebendig wirkt. Kein flutendes Leuchten.
+
 ### Terraner des Solaren Imperiums
 
 - **Kanon:** Menschen aller Volksgruppen der Erde. Die Uniform der Solaren Flotte ist eine lindgrüne Kombination aus Kunstfaser mit goldbesticktem Gürtel, Rangabzeichen sind Kometen auf den Schulterstücken.
@@ -332,3 +350,4 @@ Vorbild ist die Umgebung des Robotregenten im Bild „Der Robotregent unter dem 
 - 2026-12-25: Aras: Kopf als langes, oben rundes Oval statt spitz zulaufend (aus typical-08 der Galerie Großes Imperium 2040).
 - 2026-12-26: neuer Abschnitt „Kleidung, Uniformen und Ausrüstung“ für alle Völker: futuristisch statt mittelalterlich, Titelbilder kein Maßstab für Modernität (im Zweifelsfall rückfragen), modische und technische Applikationen, Geräte an Anzug, Armband, Gürtel und Bauchgurt, kleine Hologramme, ein Stil in vielen Ausführungen, Tönung und Abnutzung, Arbeitskleidung technischer Leute (aus den Haluter-Proben A bis E, iconic-04, industry-02 und industry-09 der Galerie Großes Imperium 8000 v. u. Z., aus typical-08 der Galerie Großes Imperium 2040 und aus der Galerie Solares Imperium 2040).
 - 2026-12-26: Industrielandschaft von Arkon III als eigener Abschnitt (aus iconic-04d „Der Robotregent unter dem Wabenschirm“ der Galerie Großes Imperium 2040); Robotregent: belegte Farbe des Wabenschirms nach Blauband 14 ergänzt, Rot bleibt Vorgabe.
+- 2026-12-27: neuer Abschnitt „Haluter“: Körper, Kopf, sechsfingrige Hände, Kampfanzug, Halskrause, unsymmetrisch gesetzte Geräte, Gürtel und Licht nach Probe E (aus den Haluter-Proben und iconic-04 der Galerie Großes Imperium 8000 v. u. Z.).
