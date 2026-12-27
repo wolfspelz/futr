@@ -181,3 +181,39 @@ manticore-1903-shipyard-assembly.jpg:
   - "We put Manticore at Domain 10, Multi-System, with just two systems: home and Basilisk. Fair?"
 hammerhead-broadside.jpg:
   - "We count 151 years of peace before Haven, since the San Martin War of 1752 PD. Does a war that brief break the peace?"
+manticore-1903-hephaestus.jpg:
+  - "We count Hephaestus as the Star Kingdom's largest war structure, 40 to 70 km. It is a shipyard station, not a fortress. Does it count as a war structure?"
+"Honorverse Manticore 1903 PD/Size: Population, Star Systems, Species in Domain, Domain":
+  - "Three inhabited planets and the asteroid belts, and we count 3.2 billion people, between 2.8 and 3.5 billion. Where in that range is the right number?"
+"Honorverse Manticore 1903 PD/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "The Gryphon class, 1,371 m and 8.3 million tons, is our largest warship for 1903 PD. Is a bigger Manticoran ship already in service by then?"
+
+# Perry Rhodan, Großes Imperium 2040 (second round)
+grosses-imperium-2040-iconic-12-der-letzte-imperator-2017.webp:
+  - "Mit dem letzten Imperator endet die Herrschaft der Arkoniden über ihr Reich. Wir zählen das Alter des Großen Imperiums trotzdem durch, über 20.000 Jahre. Oder beginnt mit dem Robotregenten ein neues Reich?"
+grosses-imperium-2040-iconic-07-roter-palast-des-zarlt.webp:
+  - "Zalit hat mit dem Zarlt einen eigenen Herrscher und gehört trotzdem zum Großen Imperium. Wir zählen solche Welten bei den 50.000 bewohnten Welten mit. Gehören Verbündete mit eigenem Herrscher dazu?"
+grosses-imperium-2040-iconic-10-forschungskreuzer-auf-dem-mond-1971.webp:
+  - "Ein Forschungskreuzer kommt 34.000 Lichtjahre weit bis zum Mond der Erde. Trotzdem geben wir dem Imperium nur Reach 14, einen Sektor der Milchstraße und nicht die ganze. Zu vorsichtig?"
+grosses-imperium-2040-iconic-11-kampfschule-naator.webp:
+  - "Naats bilden die Rekruten des Regenten aus. Bei den Völkern im Imperium haben wir die Naats für 2040 aber als eigenständig gezählt, mit eigenem Herrschaftsgebiet. Gehören sie 2040 noch zum Großen Imperium?"
+grosses-imperium-2040-industry-02-spezialwerft-1500-meter.webp:
+  - "Allein Arkon III hat 25.000 Werften, und wir zählen nur 100.000 Kriegsschiffe für das ganze Große Imperium. Vier Schiffe pro Werft, sind das zu wenige?"
+grosses-imperium-2040-industry-05-kampfroboter-fertigung.webp:
+  - "Der Regent baut Kampfroboter in Massen. In unseren 50 Billionen Einwohnern zählen sie nicht mit. Richtig so?"
+grosses-imperium-2040-industry-07-robotbergwerk-am-rand-von-thantur-lok.webp:
+  - "Thantur-Lok allein hat rund 100.000 Sonnen. Für das ganze Imperium zählen wir 150.000 Sonnensysteme. Ist das zu wenig für die Nordseite und die halbe Westseite der Milchstraße?"
+grosses-imperium-2040-industry-08-raumfestung-ueber-naator.webp:
+  - "Mehrere Dutzend Raumfestungen kreisen um Naator. Als größtes Kriegsbauwerk zählen wir trotzdem ein Schiff, die UNIVERSUM-Klasse mit 1,5 km. Ist eine dieser Festungen größer?"
+grosses-imperium-2040-industry-03-einschiffung-der-kampfroboter.webp:
+  - "5.000 Kampfroboter auf einem Schlachtschiff, und wir zählen bisher nur die Schiffe. Sollten wir auch Kampfroboter zählen?"
+grosses-imperium-2040-industry-06-springerwalze-beim-entladen.webp:
+  - "Wir zählen bisher nur Kriegsschiffe. Wie viele Walzen wie diese fliegen für die Springer-Sippen durch die Milchstraße?"
+
+# Babylon 5, Centauri Republic 2245
+"Babylon 5 Centauri Republic 2245/Profile: Population, Techlevel, Domain, Government":
+  - "Over forty billion Centauri, but only three billion on Centauri Prime. That puts 37 billion on eleven colonies, more than ten times the homeworld. Is our 40 billion too high?"
+"Babylon 5 Centauri Republic 2245/Size: Population, Planets, Star Systems, Territory":
+  - "No source gives the size of Centauri space in 2245. We guessed 80 light-years across, somewhere between 50 and 150. Where in that range is the right number?"
+"Babylon 5 Centauri Republic 2245/Military: Warships, Largest Warship, Largest War Structure, Years of Peace":
+  - "We count only 500 capital ships for the Centauri fleet in 2245, a wild guess between 500 and 1,500. Too few for a Republic of a dozen worlds?"
