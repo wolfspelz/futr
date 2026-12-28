@@ -138,7 +138,9 @@ Worked once, on 2026-12-21.
 6. AI label, for pictures whose credit says "generated": click `[aria-label="AI label off"]` in the composer,
    then the switch `[role=switch][aria-label="Add AI label"]`, then `role=button[name="Got it"]`. The button reads "AI label on" then.
 7. `[role=button][aria-label="Next"]` in the composer. The view "Post settings" must show the whole text, "Public" and "Publish now".
-8. `[role=button][aria-label="Post"]` in the composer. If a dialog offers a "Call Now" button some seconds later: "Not now".
+8. `[role=dialog]:has-text("Post settings") [role=button][aria-label="Post"] >> visible=true >> nth=0`. On 2026-12-27
+   `[role=dialog][aria-label="Create post"] [role=button][aria-label="Post"] >> nth=0` hit a hidden copy of the composer:
+   no error, but nothing was published. If a dialog offers a "Call Now" button some seconds later: "Not now".
 9. The link: open `https://www.facebook.com/futrspace` again, scroll a bit, find the post by its first words and take the
    photo link above it (`https://www.facebook.com/photo/?fbid=...`, without what follows `&`). The text must be there exactly once.
 
