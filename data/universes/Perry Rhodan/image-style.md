@@ -1,6 +1,6 @@
 # Bildstil Perry Rhodan
 
-Stand: 2026-12-19, vierte Fassung.
+Stand: 2026-12-28, fünfte Fassung.
 
 Dieser Leitfaden beschreibt, wie Bilder aus dem Perry-Rhodan-Universum aussehen sollen. Er ergänzt den allgemeinen FUTR-Bildstil (`.claude/skills/civgallery/style.md`) um alles, was nur für dieses Universum gilt. Wo beide sich widersprechen, gilt für Perry-Rhodan-Bilder dieser Leitfaden.
 
@@ -13,7 +13,7 @@ Der Leitfaden wird schrittweise entwickelt: zuerst aus der Bildrecherche, dann a
 ## Grundsätze
 
 - **Motiv aus der Vorlage, Stil nicht** (Vorgabe). Titelbilder und Innenillustrationen der Hefte liefern Motiv, Form und Farbe. Ihr gemalter Stil der 1960er wird nicht übernommen. Jedes Bild ist fotorealistisch.
-- **Titelbilder als Referenz** (Vorgabe). Ein Titelbild dient nur ohne Hefttitel, Preis, Nummer, Serienschriftzug und andere heftspezifische Teile als Referenzbild.
+- **Titelbilder nur zur Recherche** (Vorgabe). Titelbilder und Illustrationen dienen der Recherche: Was sie zeigen, wird in Worten in den Prompt übernommen. Als Vorlagebild für den Bildgenerator dienen nur Fotografien (siehe Variante E). Früher wurde ein Titelbild ohne Hefttitel, Preis, Nummer und Serienschriftzug als Referenzbild verwendet; das machte die Ergebnisse gemalt.
 - **Modernisierung** (Vorgabe). Keine Blechroboter mit Nieten und Schlauchgelenken, keine Raketenflossen, keine Glashelme, keine Raumanzüge wie Taucheranzüge, keine Zeigerinstrumente, Kippschalter und Bandspulen, keine Kettenpanzer, keine Autos und Uniformschnitte der Nachkriegszeit. Raumschiffe sind moderne Großraumschiffe im richtigen Maßstab. Technik zeigt sich durch Felder, Holoprojektionen, glatte Bedienflächen und Antigrav. „Sieht nach 60er Jahren aus“ ist ein Grund für eine Korrektur.
 - **Keine Fantasy, kein Mittelalter** (Erfahrung). Bildgeneratoren machen aus Händlern mit rotem Bart Fantasy-Zwerge, aus einem Hafenviertel einen mittelalterlichen Basar und aus einer Thronhalle eine Kathedrale. Jeder Prompt schließt das ausdrücklich aus.
 - **Keine fliegenden Untertassen** (Erfahrung). Kleine Schiffe, Beiboote, Gleiter und Roboter geraten leicht zu Untertassen. Gleiter sind schlanke Antigravfahrzeuge ohne Flügel und Flossen.
@@ -49,6 +49,60 @@ Der allgemeine FUTR-Bildstil kennt die Varianten A, B und C (`.claude/skills/civ
 - **Gleichmäßig ausgeleuchtet** (Erfahrung). Auch mit Vorlagen leuchtet der Bildgenerator die Schiffe zuerst fast gleichmäßig von vorn aus, wie ein Studio-Rendering. Geholfen hat ein zweiter Durchgang nur für das Licht: Lage der Sonnen in Pixeln, Richtung je Schiff, Schattengrenze und Stärke der Aufhellung angeben.
 - **Alles wird dunkel** (Erfahrung). Beim Neubeleuchten färbt der Bildgenerator leicht das ganze Material dunkel, und aus hellem Arkonstahl wird Anthrazit. Geholfen hat, die sonnenbeschienenen Flächen ausdrücklich hell und hellgrau zu verlangen („mindestens so hell wie vorher“). Wo zwei Versuche je zur Hälfte stimmten, wurden sie gemischt: oben der helle, unten der dunkle.
 - **Vorlagen** (Erfahrung). Das Bildwerkzeug nimmt nur etwa fünf Vorlagen an. Wichtig sind eine Sonnenaufnahme, ein ISS-Foto mit harten Schatten und bei schwarzen Rümpfen das Starship-Foto.
+
+## Bildstil · Variante E – Fotorealismus
+
+Variante E gilt für alle Bilder auf Planeten, in Städten, Hallen und Schiffen (Vorgabe). Sie verschärft die Reportagefotos der Varianten A bis C: Das Bild soll aussehen wie ein echtes Foto eines Fotografen, der dabei war, nicht wie ein Heftumschlag. Die Regeln zu Vorlagen, Spiegelungen und Kugelform gelten auch für Variante D im All. Vorbild ist iconic-02 v10 der Galerie Großes Imperium 8000 v. u. Z. (Atlan vor den Atlantern), dazu industry-04 v11 (Reparaturdock von Trantagossa) für Innenräume mit Fenster. Menschen, Landschaft, Raumschiff und Licht sollen künftig so aussehen wie in iconic-02 v10.
+
+### Vorlagen und Vorgehen
+
+- **Nur Fotografien als Vorlagen** (Vorgabe). Keine gezeichneten oder gemalten Vorlagen: keine Titelbilder, keine Innenillustrationen, keine eigenen früheren Bilder im gemalten Stil, keine Beispielbilder aus diesem Leitfaden. Die hier genannten Vorbilder (K-224-33, NEO 34, Haluter Probe E) werden in Worten beschrieben, nicht als Bild mitgegeben. Motiv, Form und Aussehen von Schiffen, Völkern und Uniformen kommen nur aus dem Text dieses Leitfadens. Erprobte Fotovorlagen im Auftragsordner der Galerie Großes Imperium 8000 v. u. Z.: `ref-photo/sts135-s-037.jpg` (Menschenmenge auf einer Wiese, riesiges Fahrzeug fern im Dunst), `ref-photo/AFRC2026-0071-05.jpg` (Menschen in hartem Sonnenlicht), `ref-astro/starship-sn20-black-tiles.jpg` (Metallkörper im Sonnenlicht, Menschen klein daneben), für Sonnen die SDO-Aufnahmen in `ref-astro/`.
+- **Gemalte Vorlagen färben ab** (Erfahrung). Eine einzige gemalte Vorlage macht das ganze Ergebnis gemalt, auch mit „fotorealistisch“ im Prompt. iconic-02 v07 und industry-04 v08 blieben gemalt, solange gemalte Bilder unter den Vorlagen waren.
+- **Neu erzeugen statt übermalen** (Erfahrung). Ein gemaltes Bild wird durch Bearbeiten nicht zum Foto. Geholfen hat ein neues Bild mit Fotovorlagen und einer genauen Kamerabeschreibung (iconic-02 v08, industry-04 v10). Danach werden Einzelheiten in Ausschnitten verbessert: Schiff, Personen, Gebäude je ein Ausschnitt, möglichst quadratisch, mit weichem Rand zurückgesetzt.
+- **Kamera im Prompt** (Erfahrung). Der Prompt beschreibt die Aufnahme wie ein Fotograf: Vollformat-Reportagekamera, 35 mm, aus der Hand in Augenhöhe, Standort mitten in der Menge, Abstand zur Hauptfigur in Metern, f/8, 1/500 s, ISO 100, eine einzige Belichtung, feines Sensorkorn. Dazu die Größe der Hauptfigur in Prozent der Bildhöhe (in iconic-02 etwa 22 Prozent), sonst rückt der Generator sie groß nach vorn.
+- **Ein Moment, keine Aufstellung** (Erfahrung). Ausdrücklich verlangen: ein zufälliger Augenblick, niemand posiert. Ausdrücklich ausschließen: Gemälde, Illustration, Heftumschlag, Buchcover, Concept Art, Spielgrafik, Matte Painting, Filmplakat, Heldenpose, symmetrischer Bildaufbau, Lichtkanten, Leuchten, HDR, übersättigte Farben, glatt retuschierte Haut.
+
+### Menschen
+
+Unterschiede zwischen iconic-02 v07 (gemalt) und v10 (Foto):
+
+| | v07, so nicht | v10, so ja |
+|---|---|---|
+| Anordnung | sechs Offiziere in einer Reihe, gleich groß, alle blicken in dieselbe Richtung | lose Gruppen, Blicke in verschiedene Richtungen, einer schaut auf das Gerät am Handgelenk, Personen überdecken sich |
+| Gesichter und Körper | gleiche Gesichter, glatte Haut, gleiche Statur | verschiedene Alter zwischen dreißig und sechzig, verschiedene Statur, wettergegerbte Haut mit Poren und Falten |
+| Haare | ordentlich, alle gleich frisiert, teils blond | Wind in Haaren und Kleidung, abstehende Strähnen |
+| Kleidung | sauber, neu, alle Uniformen gleich, Holster an derselben Stelle | ein Stil, viele Ausführungen: Ton, Abnutzung, Schnitt, Taschen und Geräte verschieden; Staub und Erde an Stiefeln und Waden |
+| Einheimische | stehen frontal zum Betrachter wie auf einer Bühne | stehen mit dem Rücken zur Kamera, im Vordergrund vom Bildrand angeschnitten und leicht unscharf, ein Kind halb hinter der Mutter |
+| Hauptfigur | in der Bildmitte, dramatisch beleuchtet, leuchtend roter Umhang | im linken Drittel, schräg von hinten, Umhang aus echtem, leicht verblichenem Stoff |
+
+- **Echte Menschen** (Vorgabe). Personen sehen aus wie echte Menschen dieses Volkes, nicht wie heutige Menschen im Kostüm und nicht wie Figuren aus einem Spiel. Keine zwei Gesichter gleich, natürliche Unregelmäßigkeiten, Schweiß, Falten, getragene Kleidung.
+- **Haare der Arkoniden** (Vorgabe). Alle Arkoniden haben weißes Haar, von schneeweiß über silberweiß bis sehr hellem Weißblond, nie golden, honigfarben, aschblond oder altersgrau. Die Frisuren sind gemischt: glatt und offen, wellig, zum Zopf gebunden, geflochten, hinten hochgesteckt. Auch die Augenbrauen sind hell. Der Generator macht sonst einen Teil der Gruppe blond.
+- **Uniformen** (Vorgabe). Leute desselben Schiffs tragen denselben Stil, aber nie gleiche Stücke: dunkler und heller, verwaschen und neu, abgewetzte Knie und Ellbogen, eine kurze Jacke über dem Anzug, ein anderer Kragen, Geräte und Taschen an verschiedenen Stellen (siehe „Kleidung, Uniformen und Ausrüstung“). Wer über ein Feld gegangen ist, hat Staub und Grasflecken an den Stiefeln.
+
+### Landschaft und Gebäude
+
+- **Farben** (Erfahrung). In v07 ist die Wiese gleichmäßig sattgrün, die Wolken sind gemalte Ballen, die Berge scharf bis zum Horizont. In v10 ist das Gras ungleich grün und strohfarben und dort niedergetreten, wo Menschen stehen. Die Wolken sind unregelmäßig, der Himmel ist am Horizont blass und oben tiefer blau.
+- **Dunst** (Vorgabe). Die Ferne wird blasser, bläulicher und kontrastärmer. Erst der Dunst macht Entfernung und Größe glaubhaft.
+- **Gebäude in Gebrauch** (Vorgabe). Gebäude der Zeit sind bewohnt und gepflegt, wie sie damals aussahen, nicht wie eine Ruine nach der Ausgrabung: Mauern verputzt und bemalt, Dach gedeckt, Rauch steigt auf, Menschen am Eingang. Der Generator macht aus alten Heiligtümern sonst Steinkreise und Ruinen.
+
+### Raumschiffe am Boden
+
+- **Fern und groß statt nah und klein** (Erfahrung). In v07 steht das Schiff direkt hinter den Personen, dunkel und gesättigt, mit Geschütztürmen so groß wie Häuser: Es wirkt wie ein Modell. In v10 steht es zwei Kilometer entfernt, blass und bläulich im Dunst, mit feinen, kleinen Einzelheiten, und ragt doch weit über Horizont und Hügel. Menschen bei den Landestützen wären Punkte.
+- **Oberfläche trotz Ferne** (Erfahrung). Ein fernes Schiff gerät dem Generator zur glatten, synthetisch wirkenden Kugel mit breiter Krempe. Die Gürtel, Fensterreihen, Geräte und Geschütze aus „Kugelraumer: Oberfläche und Geräte“ müssen auch klein und im Dunst lesbar bleiben. Der Ringwulst ragt nur etwa ein Zehntel des Durchmessers heraus.
+
+### Licht, Schatten und Spiegelungen
+
+- **Eine Sonne, eine Richtung** (Vorgabe). In v07 ist alles gleichmäßig von vorn beleuchtet, Figuren werfen kaum Schatten. In v10 steht eine Sonne tief am Nachmittag links: Jede Figur wirft einen langen, gerichteten Schatten über das Gras, Gesichter liegen halb im Schatten, Rücken sind dunkler, harte Schatten bleiben ohne Aufhellung. Die Sonnenseite des Schiffs ist heller, die andere Seite und die Unterseite des Ringwulstes liegen im Schatten, der Ringwulst wirft Schatten auf die untere Halbkugel.
+- **Metall spiegelt** (Vorgabe). Rümpfe aus Arkonstahl wirken wie Metall, nicht wie Beton: gerichtetes Licht, kleine harte Glanzpunkte, Spiegelungen der Sonne, von Explosionen, Strahlen und Nachbarschiffen auf der Hülle, Helligkeit, die über die Krümmung hin wechselt. Matte Flächen nur, wo das Material matt ist (schwarze Rümpfe, siehe Variante D).
+- **Sonne im Bild** (Vorgabe). Eine Sonne im Bild ist eine kleine, helle Scheibe in ihrer echten Farbe, für Arkon gelbweiß, nicht ein großer roter Feuerball. In industry-04 wurde sie auf ein Achtel ihres Durchmessers verkleinert und gelb.
+- **Rauch und Feuer** (Erfahrung). Der Generator setzt gern Rauch und Brände an beschädigte Schiffe, auch im Dock und im All. Statt Rauch austretendes Gas oder Dampf verlangen, wo die Szene das hergibt.
+
+### Kugelform vermessen und prüfen
+
+- **Der Generator hält keine Kugel** (Erfahrung). Kugelraumer geraten oval, als Ei oder mit flacher Ober- oder Unterseite, besonders groß im Vordergrund oder vom Bildrand angeschnitten. Auch eine geometrische Vorlage mit eingezeichneten Kreisen hilft nicht: In industry-07 v14 und v15 blieb das große Schiff bei Höhe zu Breite 1,47 bis 1,51. Eine gezeichnete Geometrievorlage zählt außerdem zu den gezeichneten Vorlagen.
+- **Messen** (Vorgabe). Jeder Kugelraumer im Bild wird vermessen. Die Silhouette wird auf dem aufgehellten Bild von außen nach innen bestimmt: je Zeile der erste helle Punkt vom linken und rechten Rand eines engen Rahmens um das Schiff, je Spalte vom oberen und unteren. Ringwulst, Geschütze, Strahlen und Stützen werden ausgenommen. Dann wird eine Ellipse eingepasst. Höhe zu Breite muss zwischen 0,95 und 1,05 liegen, also höchstens 5 Prozent Abweichung vom Kreis.
+- **Korrigieren** (Erfahrung). Was die Prüfung nicht besteht, wird nicht wieder und wieder neu erzeugt, sondern rechnerisch entzerrt: Die gemessene Silhouette wird radial auf den Zielkreis verzogen und nach außen weich in das unveränderte Bild übergeblendet. Eine Kugel, die der Bildrand anschneidet, wird zeilenweise vom sichtbaren Rand aus auf den Kreis gezogen, Reste außerhalb des Kreises werden mit dem Hintergrund übermalt. Danach wird neu gemessen. Ein Beispiel ist industry-07 v16: alle vier Kugeln mit Höhe zu Breite 0,98 bis 1,02. Die Skripte liegen im Auftragsordner der Galerie Großes Imperium 8000 v. u. Z. unter `geometry/` (`spheres.py` misst, `rwarp.py` und `rowwarp.py` entzerren, `circcheck.py` prüft gegen den Kreis).
+- **Ringwulst** (Erfahrung). Nach dem Entzerren prüfen, ob der Ringwulst noch auf halber Höhe der Kugel liegt.
 
 ## Raumschiffe
 
@@ -346,7 +400,7 @@ Vorbild ist die Umgebung des Robotregenten im Bild „Der Robotregent unter dem 
 - **Licht** (Vorgabe). Kleine warme Lichtpunkte und glühende Öffnungen der Schmelzen. Keine Leuchtreklame, keine Schrift, keine bemalten Markierungen.
 - **Luft** (Vorgabe). Die Luft ist verschmutzt. Der Vordergrund ist scharf und kontrastreich, nach hinten versinken die Bauten stufenweise in gelbbraunem Dunst, die fernen Bezirke sind nur blasse Silhouetten, und der Horizont löst sich im Smog auf. Aus Schmelzen und Schächten steigen dünne Dampffahnen. Der Himmel ist milchig und zum Horizont schmutzig gelbgrau.
 - **Zukunft, nicht heutige Industrie** (Erfahrung). Im ersten Entwurf geriet die Umgebung zu einer heutigen Raffinerie: Rohrbrücken, Fachwerkträger, gelbe Geländer, Treppen und Laufstege, kleine Fahrzeuge, Bodenmarkierungen, die wie Schrift aussehen. Das alles wird im Auftrag ausdrücklich ausgeschlossen.
-- **Nicht zu aufgeräumt** (Erfahrung). Wer nur „futuristisch“ und „flach“ verlangt, bekommt eine saubere, leere Modellstadt mit gleichen Hallen, symmetrisch um das Hauptmotiv gelegt. Geholfen hat, Dichte, Vielfalt, Unordnung und Abnutzung einzeln zu verlangen und ein früheres, reicheres Bild als Vorlage für den Detailgrad mitzugeben.
+- **Nicht zu aufgeräumt** (Erfahrung). Wer nur „futuristisch“ und „flach“ verlangt, bekommt eine saubere, leere Modellstadt mit gleichen Hallen, symmetrisch um das Hauptmotiv gelegt. Geholfen hat, Dichte, Vielfalt, Unordnung und Abnutzung einzeln zu verlangen und ein früheres, reicheres Bild als Vorlage für den Detailgrad mitzugeben. In Variante E ist das nur erlaubt, wenn dieses Bild selbst ein Foto im Sinne der Variante E ist.
 - **Fotostil** (Erfahrung). Erst „realistisches Luftfoto“ mit Dunst, Tiefenstaffelung und Luftverschmutzung hat den Illustrationslook beseitigt.
 - **Der Robotregent in dieser Landschaft** (Vorgabe). Er wurde in die bestehende Werftwelt hineingebaut. Die Industrie hält keinen Abstand und richtet sich nicht nach ihm, sie läuft bis an die Fußlinie des Wabenschirms. Unter dem Schirm umgibt ein gepflasterter Stahlplatz die Rechenanlagen, die zum Rand hin in niedrigen Stufen auslaufen. Die Sonne steht nicht im Bild.
 
@@ -382,3 +436,4 @@ Vorbild ist die Umgebung des Robotregenten im Bild „Der Robotregent unter dem 
 - 2026-12-26: Industrielandschaft von Arkon III als eigener Abschnitt (aus iconic-04d „Der Robotregent unter dem Wabenschirm“ der Galerie Großes Imperium 2040); Robotregent: belegte Farbe des Wabenschirms nach Blauband 14 ergänzt, Rot bleibt Vorgabe.
 - 2026-12-27: neuer Abschnitt „Haluter“: Körper, Kopf, sechsfingrige Hände, Kampfanzug, Halskrause, unsymmetrisch gesetzte Geräte, Gürtel und Licht nach Probe E (aus den Haluter-Proben und iconic-04 der Galerie Großes Imperium 8000 v. u. Z.).
 - 2026-12-27: neue Variante D „Fotografie im All“ für Szenen im freien Weltraum: Sonnen wie gefilterte SDO-Aufnahmen, schwarzer Himmel, Licht nur von den Sonnen mit schwacher Aufhellung aus Kamerarichtung, schwarze Rümpfe wie die Kachelseite von Starship, Strahlen, Schirme und Explosionen im Vakuum (aus iconic-03 v08 bis v10 der Galerie Großes Imperium 8000 v. u. Z.).
+- 2026-12-28: neue Variante E „Fotorealismus“ für Szenen am Boden und in Räumen: nur Fotografien als Vorlagen, neu erzeugen statt übermalen, Kamera im Prompt, echte Menschen, weißes Haar aller Arkoniden, Landschaft mit Dunst, Gebäude in Gebrauch, Schiff fern und groß, eine Lichtrichtung, Metall spiegelt, Kugelform vermessen und rechnerisch korrigieren (aus iconic-02 v07 bis v10, industry-04 v08 bis v11 und industry-07 v11 bis v16 der Galerie Großes Imperium 8000 v. u. Z.).
