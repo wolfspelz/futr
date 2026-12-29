@@ -537,3 +537,20 @@ eas-prometheus-above-earth.jpg:
     url: https://www.reddit.com/r/FUTRspace/comments/1ywdm0m/babylon_5_jump_gates_and_jump_engines_under/
     by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
     note: "r/FUTRspace, flair Datapoint, text post in Markdown"
+  facebook:
+    date: 2026-12-29
+    url: https://www.facebook.com/photo/?fbid=122109113907585530
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "page FUTR, public, statistic picture, no AI label; Facebook offered an event, chose Publish Original Post"
+  pinterest:
+    date: 2026-12-29
+    url: https://www.pinterest.com/pin/284289795226122175/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "board Babylon 5, statistic picture, no AI label"
+
+earthforce-cruiser-bridge.jpg:
+  reddit:
+    date: 2026-12-29
+    url: https://www.reddit.com/r/FUTRspace/comments/1ywm6o0/babylon_5_we_take_a_crew_of_400_per_ship_to_work/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "r/FUTRspace, flair Picture, image post with Markdown text"
