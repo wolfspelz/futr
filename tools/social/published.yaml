@@ -503,3 +503,20 @@ eas-prometheus.jpg:
     url: https://www.instagram.com/p/DhgB3H7B74z/
     by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
     note: "original format, AI label on, alt text set"
+
+eas-prometheus-above-earth.jpg:
+  reddit:
+    date: 2026-12-29
+    url: https://www.reddit.com/r/FUTRspace/comments/1ywb9pg/babylon_5_the_prometheus_is_one_of_about_500/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "r/FUTRspace, flair Picture, image post with Markdown text"
+  facebook:
+    date: 2026-12-29
+    url: https://www.facebook.com/photo/?fbid=122108995011585530
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "page FUTR, public, AI label on"
+  pinterest:
+    date: 2026-12-29
+    url: https://www.pinterest.com/pin/284289795226093992/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "board Babylon 5, AI label on"
