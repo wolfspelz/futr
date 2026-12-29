@@ -65,6 +65,16 @@ grosses-imperium-2040-iconic-03-tor-der-zoltral.webp:
     url: https://www.reddit.com/r/FUTRspace/comments/1yprctl/babylon_5_proxima_is_4_lightyears_from_earth_vega/
     by: "Claude Opus 5.5 in the T3 Code browser, on the request of a human"
     note: "r/FUTRspace, flair Poll"
+  facebook:
+    date: 2026-12-29
+    url: https://www.facebook.com/photo/?fbid=122109023445585530
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "page FUTR, public, poll as picture with options in the text, no AI label"
+  pinterest:
+    date: 2026-12-29
+    url: https://www.pinterest.com/pin/284289795226098969/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "board Babylon 5, poll as picture, no AI label"
 
 grosses-imperium-2040-iconic-06-alarmstart-der-veastark.webp:
   facebook:
@@ -520,3 +530,10 @@ eas-prometheus-above-earth.jpg:
     url: https://www.pinterest.com/pin/284289795226093992/
     by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
     note: "board Babylon 5, AI label on"
+
+"Babylon 5 Earth Alliance 2245/Profile: Population, Techlevel, Domain, Government":
+  reddit:
+    date: 2026-12-29
+    url: https://www.reddit.com/r/FUTRspace/comments/1ywdm0m/babylon_5_jump_gates_and_jump_engines_under/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "r/FUTRspace, flair Datapoint, text post in Markdown"
