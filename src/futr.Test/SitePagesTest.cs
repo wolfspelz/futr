@@ -56,6 +56,26 @@ public class SitePagesTest
 
     [TestMethod]
     [TestCategory("futr.Site")]
+    public async Task Robots_txt_points_to_the_sitemap_which_lists_the_pages()
+    {
+        var robots = await _client.GetStringAsync("/robots.txt");
+        StringAssert.Contains(robots, "Sitemap: https://");
+        StringAssert.Contains(robots, "/sitemap.xml");
+
+        var response = await _client.GetAsync("/sitemap.xml");
+        Assert.AreEqual(HttpStatusCode.OK, response.StatusCode);
+        Assert.AreEqual("application/xml", response.Content.Headers.ContentType?.MediaType);
+        var sitemap = System.Xml.Linq.XDocument.Parse(await response.Content.ReadAsStringAsync());
+        System.Xml.Linq.XNamespace ns = "http://www.sitemaps.org/schemas/sitemap/0.9";
+        var locs = sitemap.Descendants(ns + "loc").Select(l => l.Value).ToList();
+        Assert.IsTrue(locs.Any(l => l.Contains("/Universe/")));
+        Assert.IsTrue(locs.Any(l => l.Contains("/Civilization/")));
+        Assert.IsTrue(locs.Any(l => l.Contains("/Metric/")));
+        Assert.IsFalse(locs.Any(l => l.Contains("view=")));
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Site")]
     public async Task Metric_folders_serve_their_drawings_but_not_their_texts()
     {
         var svg = await _client.GetAsync("/metrics/Bio%20Population/05.svg");
