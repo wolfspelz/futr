@@ -571,3 +571,20 @@ mars-colony-at-golden-hour.jpg:
     url: https://www.reddit.com/r/FUTRspace/comments/1yx52jb/babylon_5_we_put_mars_at_a_few_million_people_in/
     by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
     note: "r/FUTRspace, flair Picture, image post with Markdown text"
+  facebook:
+    date: 2026-12-30
+    url: https://www.facebook.com/photo/?fbid=122109384855585530
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "page FUTR, AI label on, 'Call Now' dialog answered with Not now"
+  pinterest:
+    date: 2026-12-30
+    url: https://www.pinterest.com/pin/284289795226169688/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "board Babylon 5, AI label on (no people in the picture)"
+
+"Babylon 5 Earth Alliance 2245/Size: Population, Planets, Star Systems, Territory":
+  reddit:
+    date: 2026-12-30
+    url: https://www.reddit.com/r/FUTRspace/comments/1yx7mez/babylon_5_14_star_systems_is_the_number_for_2259/
+    by: "Claude Opus 5.5 in the T3 Code browser, scheduled run on the request of a human"
+    note: "r/FUTRspace, text post, flair Datapoint"
