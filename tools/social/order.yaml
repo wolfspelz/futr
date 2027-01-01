@@ -24,7 +24,7 @@ keep:
 
 # Pictures that are not posted (file name of the artwork). The series takes its next picture instead.
 skip:
-  # the Warshawski sails are solid discs, in the lore they are invisible (data/tasks.md)
+  # the Warshawski sails are solid discs, in the lore they are invisible
   - manticore-1903-junction-transit.jpg
   # the Robotregent was posted on 2026-12-27 with the older picture robotregent-wabenschirm (decided by a human on 2026-12-27)
   - grosses-imperium-2040-iconic-04-robotregent-massstab.webp

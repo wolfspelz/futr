@@ -50,7 +50,7 @@ The data also holds civilizations from real-world history (universe Reality). Th
 ## Open Tasks
 
 - Open tasks for the content are in `data/tasks.md`: pictures that differ from the lore and have to be corrected, pictures that have to be made new. A human does them.
-- When you find such a point (while researching, describing or checking a picture or an entry), add it there instead of only reporting it. Remove an entry when it is done.
+- Never add an entry on your own. When you find such a point (while researching, describing or checking a picture or an entry), report it in the chat. Add it only when the user explicitly confirms it as a task, in one or two short sentences. Deviations that are kept on purpose do not belong there. Remove an entry when it is done.
 
 ## Tools
 

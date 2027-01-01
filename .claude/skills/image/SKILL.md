@@ -20,6 +20,8 @@ The sections Job Folder, Generate, Check and Add are also used by the `civgaller
 - **No image without caption and description.** The caption (`text`) is one line. The description is a text of one or more paragraphs about the scene. Both are written in the same step as the image, not later. Rules: `.claude/rules/content.md`, section Image Sources, Image Descriptions.
 - Do NOT commit (see CLAUDE.md).
 
+**Orbital scenes are not planetary scenes.** For stations, orbital industry, shipyards and docks think of weightlessness and vacuum first, when writing the job and again when checking the image (Step 4). Go through the motifs, symbols, ideas, architecture, equipment, devices and vehicles one by one and ask whether each comes from a situation on a planet and does not fit in orbit. Typical errors: dry docks or basins with ships lying in them, gantry and harbour cranes, quays, ships with a deck or waterline, a flat ground plane with buildings that all point up, roads, stacked containers, refinery tank farms, people standing where there is no gravity. Name what fits instead: structure in all three dimensions without up and down, ships floating free and held by slender arms, clamps or tractors, open frames around a hull, modules drifting into place, work pods with thrusters.
+
 ## Step 1: Brief (ask the user)
 Identify the entity (universe, power or civilization folder under `data/universes/`). For each image the user gives:
 - the **image prompt** in their own words. Keep it verbatim, do not rewrite or shorten it.
@@ -60,6 +62,7 @@ For a change to an existing version, the previous version is reference 1 and the
 ## Step 4: Check
 - Verify that the output file is new and readable.
 - Look at it together with the references and the job: does it follow the prompt, and does each reference show in its role?
+- Orbital scene: check it for planetary motifs (see above, before Step 1). One that does not fit is a deviation.
 - Read `{slug}-description.md` against the image: the description must say what is actually in this version. Correct the text if the image differs from the plan (other figures, another place, something missing), and after every change to the image.
 - If not, start a correction run that names the concrete deviation. At most two corrections, then show the user what you have and name the open points.
 

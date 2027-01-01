@@ -21,3 +21,16 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Street reportage, one wheel-less passenger gravbus hovering 40cm above wet pavement with separate shadow, people boarding from level platform; dignified lived-in contemporary masonry mixed with advanced civic architecture, cool early morning. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
+  - src: /universes/honorverse/artwork/manticore-1903-hephaestus.jpg
+    text: "Hephaestus Station and its shipyard berths above Manticore"
+    description: |
+      HMSS Hephaestus orbits the planet Manticore as the main space station of the Star Kingdom. It holds the production lines and fabrication centers of the system's mining industry and the main shipyard and refit facilities of the Royal Manticoran Navy.
+
+      Its construction began in the 1640s PD on a bare orbital platform. Strict traffic rules apply around the station: inbound ships switch from impellers to thrusters 10,000 kilometers out, and outbound ships may light their impellers only 500 kilometers clear of it. Only the tugs of the Astro-Control Service are exempt.
+
+      Here the Star Kingdom builds and refits the warships it needs on the eve of the war with the People's Republic of Haven.
+    link: /universes/honorverse/artwork/manticore-1903-hephaestus.jpg
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Exterior orbital industrial station Hephaestus in full spatial context above blue-white curvature of Manticore; immense elongated constructed spine with symmetrical dock extensions, closed production modules, sparsely illuminated windows; single nearby small tender, clear hard sun, no fantasy sky. One standalone 16:9 horizontal edge-to-edge photograph. Extremely realistic RAW documentary photography. Physically credible shadow, material and exposure, neutral color, minimal processing. No captions, text overlays, borders or collage."
