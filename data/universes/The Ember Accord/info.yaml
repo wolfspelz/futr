@@ -1,7 +1,7 @@
 title: The Ember Accord
 created: 2026-12-26
 changed: 2027-01-01
-tags: [index]
+tags: [index, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Species in Domain, Years of Peace]
 calendar: { before: bP, after: P, zero: true }      # before Peace / Peace, year 0 = the Ember Accord
