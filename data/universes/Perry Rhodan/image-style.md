@@ -22,7 +22,7 @@ Der Leitfaden wird schrittweise entwickelt: zuerst aus der Bildrecherche, dann a
 
 ## Bildstil · Variante D – Fotografie im All
 
-Der allgemeine FUTR-Bildstil kennt die Varianten A, B und C (`.claude/skills/civgallery/style.md`). Alle drei sind Reportagefotos, gedacht für Szenen auf Planeten, in Städten, Hallen und Schiffen. Für Szenen im freien Weltraum (Raumschlachten, Flotten, Schiffe vor Sternen und Sonnen) gibt es hier zusätzlich die Variante D (Vorgabe). Sie zeigt die Szene wie eine echte Aufnahme aus dem All: wie Astronomiefotografie und wie die NASA-Fotos der ISS. Vorbild ist iconic-03 v10 der Galerie Großes Imperium 8000 v. u. Z. (Die 23. Auffangschlacht bei Khorsal). Die Vorlagen liegen in deren Auftragsordner unter `ref-astro/`: Sonnenbilder des Solar Dynamics Observatory, ISS-Fotos, die schwarze Kachelseite des Starship SN20.
+Der allgemeine FUTR-Bildstil kennt die Varianten A, B und C (`.claude/skills/civgallery/style.md`). Alle drei sind Reportagefotos, gedacht für Szenen auf Planeten, in Städten, Hallen und Schiffen. Für Szenen im freien Weltraum (Raumschlachten, Flotten, Schiffe vor Sternen und Sonnen) gibt es hier zusätzlich die Variante D (Vorgabe). Sie zeigt die Szene wie eine echte Aufnahme aus dem All: wie Astronomiefotografie und wie die NASA-Fotos der ISS. Variante D entsteht nur aus der Beschreibung in diesem Abschnitt, ohne ein früheres eigenes Bild als Vorbild oder Vorlage (Vorgabe). Als Vorlagen dienen nur echte Fotos, im Auftragsordner der Galerie Großes Imperium 8000 v. u. Z. unter `ref-astro/`: Sonnenbilder des Solar Dynamics Observatory, ISS-Fotos, die schwarze Kachelseite des Starship SN20.
 
 - **Sonnen** (Vorgabe). Sie sehen aus wie die Sonne in gefilterten Teleskopaufnahmen (SDO/AIA 304 Å rotorange oder 171 Å golden), nicht wie Feuerbälle:
   - fein gekörnte, fleckige Oberfläche mit helleren aktiven Gebieten, dunklen Filamenten und einzelnen kleinen Sonnenflecken, zum Rand hin dunkler (Randverdunkelung)
@@ -62,6 +62,40 @@ Variante E gilt für alle Bilder auf Planeten, in Städten, Hallen und Schiffen 
 - **Kamera im Prompt** (Erfahrung). Der Prompt beschreibt die Aufnahme wie ein Fotograf: Vollformat-Reportagekamera, 35 mm, aus der Hand in Augenhöhe, Standort mitten in der Menge, Abstand zur Hauptfigur in Metern, f/8, 1/500 s, ISO 100, eine einzige Belichtung, feines Sensorkorn. Dazu die Größe der Hauptfigur in Prozent der Bildhöhe (in iconic-02 etwa 22 Prozent), sonst rückt der Generator sie groß nach vorn.
 - **Ein Moment, keine Aufstellung** (Erfahrung). Ausdrücklich verlangen: ein zufälliger Augenblick, niemand posiert. Ausdrücklich ausschließen: Gemälde, Illustration, Heftumschlag, Buchcover, Concept Art, Spielgrafik, Matte Painting, Filmplakat, Heldenpose, symmetrischer Bildaufbau, Lichtkanten, Leuchten, HDR, übersättigte Farben, glatt retuschierte Haut.
 
+### Jede Eigenschaft benennen
+
+- **„Fotorealistisch“ allein reicht nicht** (Erfahrung). Der Generator zeigt nur, was im Prompt ausdrücklich steht. Wer „viele Menschen“, „fotorealistisches Gesicht“ oder „gealtertes Metall“ schreibt, bekommt einen Durchschnitt: geklonte Mengen, glatte Gesichter, Chrom. Deshalb wird jede Eigenschaft, die man sehen will, einzeln benannt.
+- **Erst überlegen, dann beschreiben** (Vorgabe). Vor dem Prompt kommt ein Schritt mit Recherche und Nachdenken: Was macht diese Eigenschaft in dieser Szene aus? Das Ergebnis wird im Prompt Punkt für Punkt ausgeschrieben.
+- **Mengen** (Vorgabe). Nicht „viele Menschen laufen durcheinander“, sondern zuerst klären, was Menschen an diesem Ort zu dieser Stunde tun, und dann diese Tätigkeiten einzeln an Personen und Gruppen verteilen. Zum Beispiel trägt einer eine Kiste, zwei streiten über ein Gerät, eine Frau zieht ein Kind weiter, einer wartet und schaut auf sein Armband, ein Techniker kniet an einer Luke. Dazu kommen Haltung, Blickrichtung, Abstand und Lücken zwischen den Gruppen sowie die Reihen weiter hinten. Was nicht beschrieben ist, wird geklont (iconic-09, industry-03).
+- **Gesichter** (Vorgabe). Nicht „fotorealistisches Gesicht“, sondern die Merkmale eines echten Gesichts ausschreiben:
+  - Alter, Hautton und Hautbild: Poren, Fältchen, Sonnenflecken, Rasur, Schweiß, gerötete Nase oder Wangen
+  - leichte Unsymmetrie
+  - Form und Stellung von Augen, Lidern und Brauen, Lachfalten, Augenringe
+  - Nase, Lippen, Zähne, Ohren
+  - Haaransatz, Strähnen, Wind
+  - Ausdruck des Augenblicks
+  - Licht auf dem Gesicht
+
+  Weil diese Merkmale den Typ und damit die Person festlegen, werden sie für jede Person im Bild eigens beschrieben, die fotorealistisch erkennbar sein soll. Zwei Personen bekommen nie dieselbe Beschreibung.
+- **Jedes Element einzeln durchgehen** (Vorgabe). Wird für ein Bild Variante E gewählt, wird jedes Element im Bild mit zwei Fragen durchgegangen. Welche Eigenschaften soll es haben? Welche Einzelheiten machen es echt? Echt machen es vor allem Gebrauchsspuren und kleine Fehler:
+  - bei Haut Unreinheiten, Pickel, Narben, Muttermale, Bartstoppeln
+  - bei Haaren einzelne abstehende und verirrte Haare, ungleich lange Strähnen, Wirbel
+  - bei Kleidung ein loser Faden, ein Fleck, eine schief sitzende Tasche
+  - bei Geräten ein abgegriffener Griff, eine fehlende Schraube, ein Aufkleber
+  - bei Wänden ein Riss, eine Ausbesserung in anderem Farbton
+
+  Diese Einzelheiten werden Element für Element im Prompt beschrieben.
+- **Auf alle Bereiche übertragen** (Vorgabe). Dasselbe gilt für alles, was echt aussehen soll:
+  - **Kleidung:** Stoff, Naht, Falten, Abnutzung, Schmutz
+  - **Hände:** Fingerzahl, Haltung, was sie greifen
+  - **Metall:** Legierung, Schweißnähte, Ruß, Schlieren, Kratzer, Glanzpunkte
+  - **Boden:** Gras, Staub, Spuren, Pfützen
+  - **Gebäude:** Material, Fenster, Leitungen, Reparaturen
+  - **Licht:** Quelle, Richtung, Farbe, harte oder weiche Schatten
+  - **Luft:** Dunst, Staub, Dampf
+
+  Was die Szene nicht braucht, bleibt weg. Was sie braucht, steht im Prompt.
+
 ### Menschen
 
 Unterschiede zwischen iconic-02 v07 (gemalt) und v10 (Foto):
@@ -76,24 +110,27 @@ Unterschiede zwischen iconic-02 v07 (gemalt) und v10 (Foto):
 | Hauptfigur | in der Bildmitte, dramatisch beleuchtet, leuchtend roter Umhang | im linken Drittel, schräg von hinten, Umhang aus echtem, leicht verblichenem Stoff |
 
 - **Echte Menschen** (Vorgabe). Personen sehen aus wie echte Menschen dieses Volkes, nicht wie heutige Menschen im Kostüm und nicht wie Figuren aus einem Spiel. Keine zwei Gesichter gleich, natürliche Unregelmäßigkeiten, Schweiß, Falten, getragene Kleidung.
-- **Haare der Arkoniden** (Vorgabe). Alle Arkoniden haben weißes Haar, von schneeweiß über silberweiß bis sehr hellem Weißblond, nie golden, honigfarben, aschblond oder altersgrau. Die Frisuren sind gemischt: glatt und offen, wellig, zum Zopf gebunden, geflochten, hinten hochgesteckt. Auch die Augenbrauen sind hell. Der Generator macht sonst einen Teil der Gruppe blond.
+- **Haare der Arkoniden** (Vorgabe). Alle Arkoniden haben weißes Haar, von schneeweiß über silberweiß bis sehr hellem Weißblond, nie golden, honigfarben, aschblond oder altersgrau. Auch die Augenbrauen sind hell. Der Generator macht sonst einen Teil der Gruppe blond. Die Frisuren stehen im Abschnitt „Arkoniden“.
 - **Uniformen** (Vorgabe). Leute desselben Schiffs tragen denselben Stil, aber nie gleiche Stücke: dunkler und heller, verwaschen und neu, abgewetzte Knie und Ellbogen, eine kurze Jacke über dem Anzug, ein anderer Kragen, Geräte und Taschen an verschiedenen Stellen (siehe „Kleidung, Uniformen und Ausrüstung“). Wer über ein Feld gegangen ist, hat Staub und Grasflecken an den Stiefeln.
 
 ### Landschaft und Gebäude
 
 - **Farben** (Erfahrung). In v07 ist die Wiese gleichmäßig sattgrün, die Wolken sind gemalte Ballen, die Berge scharf bis zum Horizont. In v10 ist das Gras ungleich grün und strohfarben und dort niedergetreten, wo Menschen stehen. Die Wolken sind unregelmäßig, der Himmel ist am Horizont blass und oben tiefer blau.
 - **Dunst** (Vorgabe). Die Ferne wird blasser, bläulicher und kontrastärmer. Erst der Dunst macht Entfernung und Größe glaubhaft.
+- **Auch klar und farbig** (Vorgabe). Nicht jedes Foto muss dunstig und matt sein. Klare Luft, gestochen scharfe Einzelheiten und kräftige, natürliche Farben sind erlaubt, wo Wetter und Ort sie hergeben, etwa ein sonniger Tag nach Regen (industry-06). Übersättigung und HDR bleiben ausgeschlossen.
 - **Gebäude in Gebrauch** (Vorgabe). Gebäude der Zeit sind bewohnt und gepflegt, wie sie damals aussahen, nicht wie eine Ruine nach der Ausgrabung: Mauern verputzt und bemalt, Dach gedeckt, Rauch steigt auf, Menschen am Eingang. Der Generator macht aus alten Heiligtümern sonst Steinkreise und Ruinen.
 
 ### Raumschiffe am Boden
 
 - **Fern und groß statt nah und klein** (Erfahrung). In v07 steht das Schiff direkt hinter den Personen, dunkel und gesättigt, mit Geschütztürmen so groß wie Häuser: Es wirkt wie ein Modell. In v10 steht es zwei Kilometer entfernt, blass und bläulich im Dunst, mit feinen, kleinen Einzelheiten, und ragt doch weit über Horizont und Hügel. Menschen bei den Landestützen wären Punkte.
 - **Oberfläche trotz Ferne** (Erfahrung). Ein fernes Schiff gerät dem Generator zur glatten, synthetisch wirkenden Kugel mit breiter Krempe. Die Gürtel, Fensterreihen, Geräte und Geschütze aus „Kugelraumer: Oberfläche und Geräte“ müssen auch klein und im Dunst lesbar bleiben. Der Ringwulst ragt nur etwa ein Zehntel des Durchmessers heraus.
+- **Maßstab über Personen** (Erfahrung). Sind Personen im Verhältnis zu bekannten Maßen zu groß, wirkt auch eine Luftaufnahme wie ein Diorama. In industry-10 waren die Maahks zehnmal zu groß für einen Schacht von 450 m. Deshalb wird aus Bildbreite und bekannter Größe ausgerechnet, wie viele Pixel eine Person haben darf: dort 4 bis 6 px. Das wird im Prompt genannt und am Ergebnis nachgemessen. Kleine Einzelheiten wie Fenster, Luken, Antennen, Wege und Fahrspuren geben zusätzlich Maßstab.
 
 ### Licht, Schatten und Spiegelungen
 
 - **Eine Sonne, eine Richtung** (Vorgabe). In v07 ist alles gleichmäßig von vorn beleuchtet, Figuren werfen kaum Schatten. In v10 steht eine Sonne tief am Nachmittag links: Jede Figur wirft einen langen, gerichteten Schatten über das Gras, Gesichter liegen halb im Schatten, Rücken sind dunkler, harte Schatten bleiben ohne Aufhellung. Die Sonnenseite des Schiffs ist heller, die andere Seite und die Unterseite des Ringwulstes liegen im Schatten, der Ringwulst wirft Schatten auf die untere Halbkugel.
 - **Metall spiegelt** (Vorgabe). Rümpfe aus Arkonstahl wirken wie Metall, nicht wie Beton: gerichtetes Licht, kleine harte Glanzpunkte, Spiegelungen der Sonne, von Explosionen, Strahlen und Nachbarschiffen auf der Hülle, Helligkeit, die über die Krümmung hin wechselt. Matte Flächen nur, wo das Material matt ist (schwarze Rümpfe, siehe Variante D).
+- **Metall, nicht Chrom** (Erfahrung). Kugelraumer und Geräte geraten dem Generator leicht zur polierten Chromkugel, die die Umgebung wie ein Spiegel zeigt. Geholfen hat, gealtertes, eher mattes Metall ausdrücklich zu verlangen: Ruß, Schlieren, Hitzeverfärbung, Kratzer, ausgebesserte Platten, verschieden getönte Segmente. Dazu nur wenige, kleine Glanzpunkte (industry-03, industry-08).
 - **Sonne im Bild** (Vorgabe). Eine Sonne im Bild ist eine kleine, helle Scheibe in ihrer echten Farbe, für Arkon gelbweiß, nicht ein großer roter Feuerball. In industry-04 wurde sie auf ein Achtel ihres Durchmessers verkleinert und gelb.
 - **Rauch und Feuer** (Erfahrung). Der Generator setzt gern Rauch und Brände an beschädigte Schiffe, auch im Dock und im All. Statt Rauch austretendes Gas oder Dampf verlangen, wo die Szene das hergibt.
 
@@ -259,6 +296,12 @@ Dieser Abschnitt gilt für alle Völker, solange Heiner Wolf für ein Volk oder 
 ### Arkoniden
 
 - **Kanon:** 1,70 bis 2,20 m, schlank und langgliedrig, schmaler langer Schädel, hohe Stirn, samtbraune Haut (kein Albino), weißes oder weißblondes Haar, rote oder rötliche Iris, kaum Bart. Der Adel trägt das Mehinda, eine bläulich-grünlich schimmernde Gesichtsbemalung.
+- **Hautton „hell samtbraun“** (Vorgabe): ein warmer, leicht samtiger hellbrauner Ton, etwas brauner als bei hellhäutigen Mitteleuropäern, aber deutlich heller als bei Menschen aus Ägypten oder dem Mittelmeerraum. Nicht blass, nicht rosig, kein Albino, nicht stark sonnengebräunt. Im Auftrag: „light velvet-tan skin: light, warm, velvety beige-brown skin, slightly browner than fair Central European skin but clearly lighter than Egyptian or Mediterranean skin; not pale, not pink, not albino, not deeply tanned“. Die Perrypedia nennt samtbraune Haut (PR 1), später sind Arkoniden in Romanen und auf Titelbildern mal blass, mal goldbraun. Der helle Ton ist der Mittelweg. Er gilt für alle Arkoniden, auch für Atlan, mit einer Ausnahme:
+  - **Zu dunkel geraten** (Erfahrung). Im Durchgang Variante E der Galerie Großes Imperium 8000 v. u. Z. stand im Auftrag nur „velvet-brown“. Die Arkoniden wurden dadurch zu dunkel. Deshalb wird immer der englische Wortlaut oben verwendet: etwas blasser, heller samtbraun.
+  - **Ausnahme Adel und Oberschicht** (Vorgabe): Der Imperator, die Leute im Thronsaal und andere Adlige haben eine Spur hellere Haut, sehr schön und ebenmäßig, makellos gepflegt, aber weiterhin warm und nicht blass. Im Auftrag: „a shade lighter than light velvet-tan, flawless, very even and beautifully groomed skin, still warm, not pale, not pink, not albino“. Belegt ist, dass in Atlans Jugend vom Adel Blässe erwartet wurde, die Unterschicht gebräunt war und es Bleichcremes gab (Blauband 31, S. 113, nach Perrypedia). Atlan bleibt beim normalen Ton.
+- **Frisuren** (Vorgabe). Die Farbe ist bei allen gleich: Weiß bis Weißblond. Die Frisuren sind verschieden. Für jede Gruppe werden sie passend zur Szene gemischt ausgesucht und im Auftrag je Person genannt.
+  - **Frauen:** glattes langes Haar; schulterlanges glattes Haar; gewelltes Haar; hinten zusammengebunden; ein Dutt
+  - **Männer:** kurzes Haar; schulterlanges Haar; alles dazwischen, glatt oder gewellt
 - **Vorgabe für die Zeit des Robotregenten (um 2040):** überheblich und reich, nicht gesellig, mit abwesendem Blick. Sie beteiligen sich nicht an Handel und Arbeit und kommen in Fertigung, Bergbau und Werft nicht vor.
 - **Mode (Vorgabe, zivile Kleidung ist nicht belegt):** eigene, mutige und extravagante Mode. Weite, vielschichtige Gewänder, skulpturale Kragen, Schleppen, schillernde Stoffe. Schlichte weiße Roben sind zu wenig.
 
@@ -267,7 +310,7 @@ Dieser Abschnitt gilt für alle Völker, solange Heiner Wolf für ein Volk oder 
 - **Kanon:** 3 m groß. Ein wanstiger Rumpf ruht auf zwei kurzen, säulenartigen Beinen. Lange kräftige Arme, großer haarloser Kugelkopf ohne Nase, drei Augen.
 - **Vorbild für Gesicht und Haut** (Vorgabe): der Naat im weißen Raumanzug auf dem Titelbild von PERRY RHODAN NEO 34 „Die Ehre der Naats“. Das Titelbild von NEO 45 „Mutanten in Not“ ergänzt nur, was dort nicht zu sehen ist: unteres Ende des Mundes, Haut an Armen und Beinen. Beides ersetzt die schwarze Lederhaut und den breiten, dünnlippigen Mund der älteren Beschreibungen.
   - **Mund:** eine hohe, schmale, senkrechte Öffnung wie ein Spitzbogen. Die Spitze sitzt in der Gesichtsmitte, knapp unter den Augen, nach unten wird die Öffnung breiter. Der Spitzbogen ist unten offen: Der Rand besteht aus zwei hellen, wulstigen Säumen aus schmalen Falten, die von der Spitze nach unten auseinanderlaufen und über dem Hals auslaufen, ohne sich zu schließen. Kein unterer Rand, kein geschlossenes Oval. Innen ist es dunkel. Falten und schmale Schuppen laufen strahlenförmig vom Mund weg. Kein waagerechter Mund, keine Lippen, keine Zähne.
-  - **Augen:** drei gleich große Augen in einem flachen Bogen über dem Mund, links, Mitte, rechts. Das mittlere steht nur wenig höher. Kein drittes Auge auf der Stirn, kein Dreieck. Mandelförmig, schmal, tief liegend, mit Augenweiß und blauvioletter Iris, darüber schwere, schuppige Brauenwülste. Der Blick ist streng.
+  - **Augen:** drei gleich große Augen in einem flachen Bogen über dem Mund, links, Mitte, rechts. Die beiden äußeren stehen auf gleicher Höhe, das mittlere genau eine Augenhöhe darüber, und die Augenvertiefung verläuft in einem leichten Bogen (Maß: Vorgabe). Keine schräge Linie, kein drittes Auge auf der Stirn, kein Dreieck. Mandelförmig, schmal, tief liegend, mit Augenweiß und blauvioletter Iris, darüber schwere, schuppige Brauenwülste. Der Blick ist streng.
   - **Keine Nase** und auch keine Nasenlöcher oder andere Öffnungen über dem Mund. Der Mund ist die einzige Öffnung im Gesicht. Keine Ohren, kein Kinn.
   - **Kopf im Profil:** Von der Seite sieht man ein ganzes Auge nahe der Kopfkante, das mittlere nur als schmalen Rest an der Stirnkante und das dritte gar nicht. Der Mund zeigt sich als zwei helle Wülste an der Gesichtsfront mit einem schmalen dunklen Spalt dazwischen, der über dem Hals ausläuft.
   - **Haut:** am ganzen Körper geschuppt, matt und hornig, mit dunklen Fugen. Am Kopf unregelmäßig, blattartig bis kieselförmig, an Armen und Beinen große, rissige Hornplatten, an Hals und Gelenken feiner und heller.
@@ -309,9 +352,9 @@ Dieser Abschnitt gilt für alle Völker, solange Heiner Wolf für ein Volk oder 
 ### Haluter
 
 - **Vorbild** (Vorgabe): der Haluter der Probe E aus der Galerie Großes Imperium 8000 v. u. Z. (Auftragsordner, `probe-haluter-e.png`) und die Haluter in iconic-04 derselben Galerie.
-- **Größe und Körper:** etwa 3,5 m groß, fast doppelt so groß wie ein Arkonide, massiger, breiter Rumpf. Zwei kurze, säulenartige Beine mit großen Füßen. Vier Arme: das obere, längere Paar sitzt an den Schultern, das untere, etwas kürzere Paar seitlich am Rumpf.
-- **Kopf:** halbkugelförmig, etwa einen Meter breit, ohne Hals direkt auf dem Rumpf. Die Haut ist grau bis graublau, ledrig und tief gefurcht. Drei große, rot leuchtende Augen: zwei nebeneinander und eines mittig darüber. Der Mund ist breit und voller kegelförmiger Zähne.
-- **Hände** (Vorgabe): sechs Finger an jeder der vier Hände, fünf nebeneinander und ein Daumen. Alle sechs sind zählbar.
+- **Größe und Körper:** etwa 3,5 m groß, fast doppelt so groß wie ein Arkonide, massiger, breiter Rumpf. Zwei kurze, säulenartige Beine mit großen Füßen. Vier Arme: Das obere Paar sitzt an den Schultern wie beim Menschen (Handlungsarme, Kanon). Das untere Paar setzt vorn an der Brust auf Herzhöhe an den Rippen an, nicht seitlich am Rumpf (Laufarme; Kanon ist der Ansatz an der Brust, die Herzhöhe ist Vorgabe).
+- **Kopf:** halbkugelförmig, etwa einen Meter breit, ohne Hals direkt auf dem Rumpf. Die Haut ist grau bis graublau, ledrig und tief gefurcht. Drei rötliche Augen von 20 cm Durchmesser, auf Stielen ausfahrbar, mit Lamellenlidern (Kanon). Die Anordnung ist nicht belegt. Sie bilden ein Augenband: links, Mitte und rechts auf einer Linie, kein Dreieck, das mittlere nicht erhöht (Vorgabe). Sie leuchten nur schwach und fallen wenig auf. Der Mund ist breit und voller kegelförmiger Zähne.
+- **Hände:** sechs Finger an jeder der vier Hände (Kanon), davon fünf Finger nebeneinander und ein Daumen (Vorgabe). Alle sechs sind zählbar. Die Hände sind im Verhältnis zum Arm normal groß.
 - **Kampfanzug** (Vorgabe): anthrazit, aus glatten, kantigen Hartschalen, die nahtlos ineinandergreifen, darunter ein gerippter Unteranzug. Keine Nieten, kein Leder, keine Schnallen, keine Schläuche oder losen Kabel, keine mittelalterlichen Platten.
 - **Halskrause** (Vorgabe): ein breiter Ring um den Kopfansatz mit eingelassenen Anzeigen, Tastfeldern und einer Lichtleiste.
 - **Geräte** (Vorgabe): Die Geräte sind dicht gesetzt und nie symmetrisch, Hightech im Stil des Cyberpunk.
@@ -437,3 +480,17 @@ Vorbild ist die Umgebung des Robotregenten im Bild „Der Robotregent unter dem 
 - 2026-12-27: neuer Abschnitt „Haluter“: Körper, Kopf, sechsfingrige Hände, Kampfanzug, Halskrause, unsymmetrisch gesetzte Geräte, Gürtel und Licht nach Probe E (aus den Haluter-Proben und iconic-04 der Galerie Großes Imperium 8000 v. u. Z.).
 - 2026-12-27: neue Variante D „Fotografie im All“ für Szenen im freien Weltraum: Sonnen wie gefilterte SDO-Aufnahmen, schwarzer Himmel, Licht nur von den Sonnen mit schwacher Aufhellung aus Kamerarichtung, schwarze Rümpfe wie die Kachelseite von Starship, Strahlen, Schirme und Explosionen im Vakuum (aus iconic-03 v08 bis v10 der Galerie Großes Imperium 8000 v. u. Z.).
 - 2026-12-28: neue Variante E „Fotorealismus“ für Szenen am Boden und in Räumen: nur Fotografien als Vorlagen, neu erzeugen statt übermalen, Kamera im Prompt, echte Menschen, weißes Haar aller Arkoniden, Landschaft mit Dunst, Gebäude in Gebrauch, Schiff fern und groß, eine Lichtrichtung, Metall spiegelt, Kugelform vermessen und rechnerisch korrigieren (aus iconic-02 v07 bis v10, industry-04 v08 bis v11 und industry-07 v11 bis v16 der Galerie Großes Imperium 8000 v. u. Z.).
+- 2026-12-28: Variante E ergänzt:
+  - jede Eigenschaft einzeln benennen, mit Recherche vorab, bei Mengen die Tätigkeiten jeder Gruppe, bei Gesichtern die Merkmale jeder Person, ebenso für alle anderen Bereiche
+  - jedes Element auf Gebrauchsspuren und kleine Fehler durchgehen
+  - klare, farbige Fotos erlaubt
+  - Metall statt Chrom
+  - Maßstab über die Pixelgröße von Personen
+
+  Aus dem Durchgang aller 26 Motive in Variante E der Galerie Großes Imperium 8000 v. u. Z.
+- 2026-12-28: Arkoniden: Hautton „hell samtbraun“ (light velvet-tan) als Vorgabe für alle Arkoniden, auch Atlan, heller als bisher, Mittelweg zwischen samtbraun (PR 1) und blass (nach Recherche in der Perrypedia).
+- 2026-12-28: Haluter: Augenband statt Dreieck, schwach leuchtend; unteres Armpaar vorn an der Brust auf Herzhöhe (nach Perrypedia, Haluter); Hände fünf Finger und Daumen in normaler Größe (aus iconic-04 v13 der Galerie Großes Imperium 8000 v. u. Z.).
+- 2026-12-28: Arkoniden: Frisuren für Frauen und Männer, je Gruppe gemischt ausgesucht; „velvet-brown“ gerät zu dunkel (aus der Nachbesserung der Galerie Großes Imperium 8000 v. u. Z.).
+- 2026-12-28: Arkoniden: Ausnahme für Adel und Oberschicht (Imperator, Thronsaal): eine Spur heller als hell samtbraun, sehr schön und ebenmäßig (Blauband 31, nach Perrypedia).
+- 2026-12-29: Naats: äußere Augen auf gleicher Höhe, das mittlere genau eine Augenhöhe darüber, Augenvertiefung in leichtem Bogen (aus life-10 der Galerie Großes Imperium 8000 v. u. Z.).
+- 2026-12-29: Variante D entsteht nur aus der Beschreibung, ohne eigenes Vorbildbild; iconic-03 v10 ist nicht mehr Vorbild, Vorlagen nur echte Fotos (ref-astro).
