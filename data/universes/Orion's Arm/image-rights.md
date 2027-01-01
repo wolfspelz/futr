@@ -19,4 +19,5 @@ Internal note. The website does not show this file, but the repository is public
       permission: Used with permission of the Orion's Arm Universe Project
 ```
 
-The permission covers the display on FUTR. It says nothing about other uses, such as social media posts or edited versions: ask first.
+The permission covers the display on FUTR. These images are never used in social media posts (Image Rights in `CLAUDE.md`).
+It says nothing about other uses, such as edited versions: ask first.

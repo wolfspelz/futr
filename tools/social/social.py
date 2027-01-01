@@ -36,7 +36,8 @@ Rules
   pictures like the other networks, as image posts with the text below. Its statistics and polls are text posts.
   Every Reddit post has a flair (REDDIT_FLAIR) and the universe in front of the title.
 - Emblems, flags and seals are never posted (EMBLEM).
-- Only own artwork is used (license CC BY-SA, author Heiner Wolf). Images of others never are.
+- Only own artwork is used (license CC BY-SA, author Heiner Wolf). Images of others never are,
+  not even when their use on the website is permitted (Image Rights in CLAUDE.md).
 - Texts are taken in the language they have on the site. Nothing is translated or rewritten, only
   shortened at the end of a sentence. Labels and questions follow the language of the text (en, de).
   A universe with `language` in its info.yaml has all its posts in that language.

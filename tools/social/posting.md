@@ -21,6 +21,8 @@ has logged in on Reddit, Facebook, Pinterest and Instagram. It only runs while t
    - `nothing`: the plan is used up for this network.
 3. Post on one network after the other: Reddit, Facebook, Pinterest, Instagram. Use exactly the texts, title, flair, board,
    link and picture that `next` gives. Change nothing, shorten nothing, add nothing.
+   Only our own generated images are posted, never external ones, not even with a permission for the website
+   (Image Rights in `CLAUDE.md`). `social.py` takes no others into the plan. This also holds for posts outside the plan.
    Then the groups that `next` gives under `groups` (section Facebook groups): look whether a pending group let us in,
    and post what is given for a group.
 4. Right after each post: read it back on the site, take its link, and write it down with

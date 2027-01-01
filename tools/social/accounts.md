@@ -150,4 +150,4 @@ The subreddit had a rule "No pictures" until 2026-12-22. The group never had it.
 
 - First boards:
   - `Civilizations compared`: our charts
-  - one board per universe when there are pictures we may show (see Image Rights in `CLAUDE.md`)
+  - one board per universe when there are own generated pictures, never external ones (see Image Rights in `CLAUDE.md`)
