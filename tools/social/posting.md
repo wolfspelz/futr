@@ -141,6 +141,7 @@ Worked once, on 2026-12-21.
 8. `[role=dialog]:has-text("Post settings") [role=button][aria-label="Post"] >> visible=true >> nth=0`. On 2026-12-27
    `[role=dialog][aria-label="Create post"] [role=button][aria-label="Post"] >> nth=0` hit a hidden copy of the composer:
    no error, but nothing was published. If a dialog offers a "Call Now" button some seconds later: "Not now".
+   If a dialog "Hosting an event?" comes up (seen on 2026-12-29 for a statistic): click "Publish Original Post", not "Continue".
 9. The link: open `https://www.facebook.com/futrspace` again, scroll a bit, find the post by its first words and take the
    photo link above it (`https://www.facebook.com/photo/?fbid=...`, without what follows `&`). The text must be there exactly once.
 
