@@ -15,10 +15,17 @@ A human corrects the pictures. Until then the descriptions say nothing about the
 | 36 | `honor-beneath-manticoran-warships.jpg` (Honorverse, Manticore 1903 PD) | The cat on Honor's shoulder has four legs like a cat of Earth. Treecats have six limbs. |
 | not posted | `manticore-1903-junction-transit.jpg` (Honorverse, Manticore 1903 PD) | The Warshawski sails are solid discs. In the lore the sails are invisible, only their energies can be seen. Taken out of the plan until it is corrected (`tools/social/order.yaml`, skip). |
 | 40 | `hammerhead-broadside.jpg` (Honorverse, Manticore 1903 PD) | The two ships are a few hull lengths apart and not parallel. In the lore wedges are hundreds of kilometers wide and energy weapons fight over hundreds of thousands of kilometers. The hulls are round cylinders with bulb ends, not flattened spindles that taper to the impeller rings and flare out again. No sidewalls, no missiles. |
+| - | `kharuun-thronehold-42-bp-uum-ketha-on-the-deep-throne.webp` (The Ember Accord, Kharuun Thronehold 42 bP) | Uum-Ketha is about twenty metres long. A Kharuun is about four metres long. Kept on purpose for its effect (decision of 2027-01-01). |
+| - | `kharuun-thronehold-10-p-first-clutch-on-kharu.webp` (The Ember Accord, Kharuun Thronehold 10 P) | A bright water surface is seen close above, but the vents lie deep under the ice. The barbels of the old Kharuun are pointed like teeth. |
+| - | `kharuun-thronehold-10-p-wreck-of-the-anvil-of-kharu.webp` (The Ember Accord, Kharuun Thronehold 10 P) | The two ships of the Warden class (3.1 km) are much too large against the wreck (310 km). Enlarged on purpose so that they can be seen. |
+| - | `freehold-league-10-p-common-fleet-at-linehold.webp` (The Ember Accord, Freehold League 10 P) | The moored ships are too large against the fortress: Linehold is 38 km long, the largest ships about 3 km. |
+| - | `dusk-vigil-sennar-city-on-the-dusk-line.webp` (The Ember Accord, Dusk Vigil) | The gates in the sky are small rings. A gate is 200 m wide and would be a point of light from the ground. The line of lamp towers runs left of the middle of the band. The landing field shows two aircraft with wings like those of Earth (kept on purpose). |
+| - | `dusk-vigil-10-p-two-hundredth-gate.webp` (The Ember Accord, Dusk Vigil 10 P) | The nearest ships in the sky are too large for ships in orbit. The wardens are too large against the lamp tower. |
+| - | `dusk-vigil-three-peoples-at-a-lamp.webp` (The Ember Accord, Dusk Vigil) | The Senn has a faint mouth line. Senn have no mouth in the face shell in the style of this universe. |
 
 ## Pictures to make new
 
 | Post | Picture | What is needed |
 |---|---|---|
 | 39 | `manticore-1903-hephaestus.jpg` (Honorverse, Manticore 1903 PD) | A new picture of HMSS Hephaestus. The station is much larger than in this picture and spreads much further. The new picture has to show its size, how far it sprawls, and far more detail. (Sources give more than 40 km for 1904 PD and 70 km at the start of the war.) |
-| - | The Ember Accord (universe, all five powers, all eight civilizations) | The universe has no pictures at all, also no tile picture and no emblems. Needed: a tile picture for the universe, emblems for the Kharuun Thronehold, the Ysilli, the Freehold League, the Dusk Vigil and the Sessu Passage, and pictures of the peoples (Kharuun: six-limbed ammonia breathers of four metres; Ysilli: choirs of small gliding motes; League: Oloi, Quorr, Hesk, Brine Courts, Tally; Vigil: Senn, Durmok, Ilveth; Sessu: five-lobed soft swimmers, their pearls and the sea ships). |
+| - | The Ember Accord (all five powers) | Emblems are missing for the Kharuun Thronehold, the Ysilli, the Freehold League, the Dusk Vigil and the Sessu Passage. |
