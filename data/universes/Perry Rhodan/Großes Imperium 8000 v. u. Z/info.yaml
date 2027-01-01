@@ -69,6 +69,17 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Photographic color reference for a precise local correction. Keep framing and registration. Lighten ONLY the bald elderly foreground commander Tarts on the right, his scalp, ear, face, neck and both hands braced on the console. Match the other crew's light velvet-tan skin: light, warm, velvety beige-brown skin, slightly browner than fair Central European skin but clearly lighter than Egyptian or Mediterranean skin; not pale, not pink, not albino, not deeply tanned. Keep deep wrinkles, liver spots, stubble, pores, sparse white hair and white eyebrows, dark red irises, stern expression, hard bridge light and deep shadows. Preserve all other people, worn navy uniform, golden insignia, robots, metal consoles and projection unchanged."
+  - src: /universes/perry-rhodan/artwork/grosses-imperium-8000-vuz-iconic-02-atlan-vor-den-atlantern.webp
+    text: "Atlantis, 8006 v. u. Z.: Admiral Atlan tritt im Ornat seines Hauses vor die Eingeborenen"
+    description: |
+      Ende 8006 v. u. Z. landet Atlan mit dem 132. Einsatzgeschwader auf Larsaf III, dem dritten Planeten einer unbedeutenden gelben Sonne am Rand des Reichs. Auf dem Inselkontinent tritt er im Ornat seines Hauses vor die Eingeborenen: roter Umhang, auf dem Rücken die Sonnenscheibe der Gonozal. Hinter ihm steht sein Flaggschiff TOSOMA.
+
+      Die Atlanter halten die Fremden für Götter, die von den Sternen kommen. Aus der Begegnung wird die Kolonie Atlantis, und aus der Erinnerung daran eine Sage, die zehntausend Jahre überdauert.
+    link: /universes/perry-rhodan/artwork/grosses-imperium-8000-vuz-iconic-02-atlan-vor-den-atlantern.webp
+    author: Heiner Wolf (generated with ChatGPT)
+    license: CC BY-SA 4.0
+    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+    prompt: "Edit this enlarged photo crop as a skin colour reference only. Preserve every pixel's position. Change only exposed skin of the five white-haired people to light velvet-tan skin: light, warm, velvety beige-brown skin, slightly browner than fair Central European skin but clearly lighter than Egyptian or Mediterranean skin; not pale, not pink, not albino, not deeply tanned. Visibly lighten faces, ears, necks and hands while retaining low left sun, hard shadows, pores, wrinkles, individual asymmetries and grain. Preserve exactly the ponytailed officer's downcast eyes, fine jaw, ear stud and both hands on her wrist device, the loose wavy-haired officer's right-facing profile, high forehead, closed lips and hand at belt, the braided officer's turned head, ear, nape and hanging fingers, the straight-haired older man's lined brow, long nose, downcast gaze and clasped fingers, and the red-cloaked admiral's narrow shadowed profile, jaw and raised open hand. Keep each white strand, blue-grey fitted suit, worn seams, black straps, equipment, folded red cloth and gold sun embroidery, matte dark robot, hazy ship legs and dry grass unchanged. Leave every dark-haired bystander entirely untouched. No new details, text, fantasy styling, smoothing or reframing."
   - src: /universes/perry-rhodan/artwork/grosses-imperium-8000-vuz-iconic-08-zellaktivator.webp
     text: "Ende 8002 v. u. Z.: In einem fremden Robotschiff erhält Atlan den Zellaktivator und die Pläne der Konverterkanone"
     description: |
@@ -91,17 +102,6 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Precise color correction of this exact photo crop. Only lift brown skin shadows and reduce orange saturation on the far left adult with swept white hair and indigo collar, the central loose white-haired mature woman in plum (profile face, neck, both hands), and the two braided white-haired walkers (ochre and plum, napes and hands). Match the short curly white-haired young man's light velvet-tan skin: light, warm, velvety beige-brown skin, slightly browner than fair Central European skin but clearly lighter than Egyptian or Mediterranean skin; not pale, not pink, not albino, not deeply tanned. Aim for RGB 158 110 85 on warm midtones. Keep bright sun and deep occlusion, pores, wrinkles, white brows, hair strands, gestures, clothing, terrain, all contours and framing exactly. No smoothing or stylizing."
-  - src: /universes/perry-rhodan/artwork/grosses-imperium-8000-vuz-iconic-02-atlan-vor-den-atlantern.webp
-    text: "Atlantis, 8006 v. u. Z.: Admiral Atlan tritt im Ornat seines Hauses vor die Eingeborenen"
-    description: |
-      Ende 8006 v. u. Z. landet Atlan mit dem 132. Einsatzgeschwader auf Larsaf III, dem dritten Planeten einer unbedeutenden gelben Sonne am Rand des Reichs. Auf dem Inselkontinent tritt er im Ornat seines Hauses vor die Eingeborenen: roter Umhang, auf dem Rücken die Sonnenscheibe der Gonozal. Hinter ihm steht sein Flaggschiff TOSOMA.
-
-      Die Atlanter halten die Fremden für Götter, die von den Sternen kommen. Aus der Begegnung wird die Kolonie Atlantis, und aus der Erinnerung daran eine Sage, die zehntausend Jahre überdauert.
-    link: /universes/perry-rhodan/artwork/grosses-imperium-8000-vuz-iconic-02-atlan-vor-den-atlantern.webp
-    author: Heiner Wolf (generated with ChatGPT)
-    license: CC BY-SA 4.0
-    legal: "https://creativecommons.org/licenses/by-sa/4.0/"
-    prompt: "Edit this enlarged photo crop as a skin colour reference only. Preserve every pixel's position. Change only exposed skin of the five white-haired people to light velvet-tan skin: light, warm, velvety beige-brown skin, slightly browner than fair Central European skin but clearly lighter than Egyptian or Mediterranean skin; not pale, not pink, not albino, not deeply tanned. Visibly lighten faces, ears, necks and hands while retaining low left sun, hard shadows, pores, wrinkles, individual asymmetries and grain. Preserve exactly the ponytailed officer's downcast eyes, fine jaw, ear stud and both hands on her wrist device, the loose wavy-haired officer's right-facing profile, high forehead, closed lips and hand at belt, the braided officer's turned head, ear, nape and hanging fingers, the straight-haired older man's lined brow, long nose, downcast gaze and clasped fingers, and the red-cloaked admiral's narrow shadowed profile, jaw and raised open hand. Keep each white strand, blue-grey fitted suit, worn seams, black straps, equipment, folded red cloth and gold sun embroidery, matte dark robot, hazy ship legs and dry grass unchanged. Leave every dark-haired bystander entirely untouched. No new details, text, fantasy styling, smoothing or reframing."
   - src: /universes/perry-rhodan/artwork/grosses-imperium-8000-vuz-emblem-02-wappen-khasurn-gonozal.webp
     text: "Wappen des Hauses Gonozal: die goldene Sonne"
     description: |
