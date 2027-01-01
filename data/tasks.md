@@ -22,10 +22,10 @@ A human corrects the pictures. Until then the descriptions say nothing about the
 | - | `dusk-vigil-sennar-city-on-the-dusk-line.webp` (The Ember Accord, Dusk Vigil) | The gates in the sky are small rings. A gate is 200 m wide and would be a point of light from the ground. The line of lamp towers runs left of the middle of the band. The landing field shows two aircraft with wings like those of Earth (kept on purpose). |
 | - | `dusk-vigil-10-p-two-hundredth-gate.webp` (The Ember Accord, Dusk Vigil 10 P) | The nearest ships in the sky are too large for ships in orbit. The wardens are too large against the lamp tower. |
 | - | `dusk-vigil-three-peoples-at-a-lamp.webp` (The Ember Accord, Dusk Vigil) | The Senn has a faint mouth line. Senn have no mouth in the face shell in the style of this universe. |
+| - | `ysilli-emblem.webp` (The Ember Accord, Ysilli) | The motes carry their antennae upright like ears. In flight the antennae of a mote fold back. Some motes at the bottom fly against the direction of the others. |
 
 ## Pictures to make new
 
 | Post | Picture | What is needed |
 |---|---|---|
 | 39 | `manticore-1903-hephaestus.jpg` (Honorverse, Manticore 1903 PD) | A new picture of HMSS Hephaestus. The station is much larger than in this picture and spreads much further. The new picture has to show its size, how far it sprawls, and far more detail. (Sources give more than 40 km for 1904 PD and 70 km at the start of the war.) |
-| - | The Ember Accord (all five powers) | Emblems are missing for the Kharuun Thronehold, the Ysilli, the Freehold League, the Dusk Vigil and the Sessu Passage. |
