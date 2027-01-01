@@ -138,8 +138,8 @@ sources:
     decided: 2026-10-18
   - host: www.orionsarm.com
     policy: keep
-    reason: Orion's Arm content is CC BY-NC-SA, attribution required
-    decided: 2026-10-18
+    reason: permission of the Orion's Arm Universe Project (2026-12-29), see image-rights.md of the universe
+    decided: 2027-01-01
   - host: deviantart.com
     policy: remove
     reason: fan art, individual artists' copyright

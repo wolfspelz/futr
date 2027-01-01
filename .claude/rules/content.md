@@ -288,6 +288,7 @@ Ordered from most to least reliable:
 **Image requirements:**
 - Verify the image can be embedded (test from different origin)
 - All images MUST have complete attribution: `src`, `link`, `author`, `license`, `legal`
+- If the universe has an `image-rights.md` (`data/universes/<universe>/image-rights.md`), a rights holder has given permission: read it before adding or changing an image and use its fields, including `permission`
 - Never write "Fair Use" in `legal`. For copyrighted images use the Bildzitat (§ 51 UrhG) wording from CLAUDE.md, section Image Rights
 
 **Image Descriptions:**
