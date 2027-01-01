@@ -13,8 +13,8 @@ Result in output/social-preview/ (ignored by git): index.html, posts.json, image
 Rules
 - A series is one universe, power or civilization. The series with the newest content comes first,
   the same universe does not come back within the next two series if there is another one.
-  order.yaml names the pictures that open the plan, before the first series (first), universes whose posts
-  come after all others (last) and pictures of them that stay in the normal order (keep), each as a post of its own.
+  order.yaml names the pictures that open the plan, before the first series (first), universes or single
+  civilizations or powers (universe/title) whose posts come after all others (last) and pictures of them that stay in the normal order (keep), each as a post of its own.
 - A series opens with two pictures, then comes the poll, then statistics and pictures mixed, see PATTERN.
   Two pictures per statistic are the ideal. Where pictures are missing there are more statistics and polls instead.
 - A statistic always shows four datapoints of one civilization (GROUP), one upright tile each, as 2 x 2.
@@ -470,7 +470,7 @@ def plan(series, count, length):
     for s in series:  # pictures that are not posted; their day still counts for the place of the series in the plan
         s["skipped"] = [i for i in s["images"] if i["file"].name in skip]
         s["images"] = [i for i in s["images"] if i["file"].name not in skip]
-    for s in [s for s in series if s["universe"] in last]:
+    for s in [s for s in series if s["universe"] in last or f'{s["universe"]}/{s["title"]}' in last]:
         s["late"] = True
         for image in [i for i in s["images"] if i["file"].name in keep]:
             s["images"].remove(image)

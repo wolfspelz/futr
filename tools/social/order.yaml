@@ -10,10 +10,13 @@ first:
   - andorian-ice-city-beneath-the-glacier.jpg
   - galactic-empire-19-bby-typical-02-coruscant-underworld-market.webp
 
-# Universes whose posts come after the posts of all other universes.
+# Universes, or single civilizations or powers as universe/title, whose posts come after all other posts.
 last:
   - Star Wars
   - "Warhammer 40,000"
+  # no questions yet, would hold back everything after them (decided by a human on 2027-01-01); Arkoniden shows the same pictures
+  - "Perry Rhodan/Großes Imperium 8000 v. u. Z."
+  - "Perry Rhodan/Arkoniden"
 
 # Pictures of these universes that stay in the normal order, each as a post of its own (file name of the artwork).
 keep:
