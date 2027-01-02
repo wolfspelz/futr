@@ -1,20 +1,32 @@
 created: 2023-10-11
-changed: 2023-10-11
+changed: 2027-01-02
 order: 0
 value: 1
-min: 0.9
+min: 0.95
 max: 1.1
 confidence: calculatedGuess
 readme: |
-    Assuming 100 billion people and an average of 100 kW power consumption per person which is a wild guess. 
+  Calculated from the population and an assumed 100 kW per person.
 
-    100 kW is 5-10 times early 21st century Earth, because "future".
+  - Population: 100 billion (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 1 × 10^16 W
+  - Kardashev: log10(10^16) / 10 - 0.6 = 16 / 10 - 0.6 = 1.0
 
-    Disregarding the fact that the Federation is a post-scarcity society with ubiquitous replicators.
+  # Why 100 kW per person
 
-    If in fact these are universal assemblers then there must be some advanced tech that mitigates heat dissipation.
-    And we do not hope they make the matter from energy. 
-    In this case we would be off the scale because there would be not only megawatts of molecular bond recombination energies but also nuclear war like energies in every private kitchen. 
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
 
-    Also warp drive might take a lot of energy not counted here. 
+  # Range
+
+  Min 0.95: 30 billion people, 3 × 10^15 W. Max 1.1: 1,000 billion people, 1 × 10^17 W.
+
+  # Replicators
+
+  The Federation is a post-scarcity society with ubiquitous replicators. They are not counted separately.
+  If in fact these are universal assemblers then there must be some advanced tech that mitigates heat dissipation.
+  And we do not hope they make the matter from energy.
+  In this case we would be off the scale because there would be not only megawatts of molecular bond recombination energies but also nuclear war like energies in every private kitchen.
 verifiedBy: wolfspelz

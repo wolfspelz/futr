@@ -1,5 +1,5 @@
 created: 2026-01-26
-changed: 2026-01-26
+changed: 2027-01-02
 order: 0
 value: 0.9
 min: 0.85
@@ -13,11 +13,20 @@ references:
   - src: https://en.wikipedia.org/wiki/Kardashev_scale
     text: "Wikipedia - Kardashev Scale"
 readme: |
-  Estimated Kardashev level for a warp-capable civilization with ~1000 years of
-  FTL travel history. The Andorians achieved warp in ~1154 AD and by 2161 had
-  14 inhabited worlds with Kumari-class ships exceeding warp 5.
+  Calculated from the population and an assumed 100 kW per person.
 
-  For comparison: Earth 2023 (single planet, no FTL) = K0.73. Federation 2373
-  (150 worlds, replicators) = K1.0. The Andorians fall between these as an
-  established interstellar civilization approaching Type I status.
+  - Population: 8 billion (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 8 × 10^14 W
+  - Kardashev: log10(8 × 10^14) / 10 - 0.6 = 14.90 / 10 - 0.6 = 0.89, rounded to 0.9
+
+  # Why 100 kW per person
+
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
+
+  # Comparison
+
+  Comparable to the Klingon Empire 2161 (0.9). Federation 2373: 1.0.
 verifiedBy: wolfspelz

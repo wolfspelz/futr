@@ -1,8 +1,8 @@
 created: 2026-12-16
-changed: 2026-12-16
-value: 1.27
-min: 1.22
-max: 1.30
+changed: 2027-01-02
+value: 1.30
+min: 1.25
+max: 1.33
 confidence: calculatedGuess
 tags: [index]
 order: 0
@@ -14,16 +14,20 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Calculated from the population and an energy use of 50 kW per person, the figure used for all Star Wars civilizations here.
+  Calculated from the population and an assumed 100 kW per person.
 
-  # Calculation
+  - Population: 9 × 10^13 (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 9 × 10^18 W
+  - Kardashev: log10(9 × 10^18) / 10 - 0.6 = 18.95 / 10 - 0.6 = 1.295, rounded to 1.30
 
-  9.0e13 people x 50,000 W = 4.5e18 W
+  # Why 100 kW per person
 
-  K = log10(4.5e18) / 10 - 0.6 = 18.65 / 10 - 0.6 = 1.27
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
 
   # Range
 
-  Min 1.22: 3.0e13 people, 1.5e18 W.
-
-  Max 1.30: 2.0e14 people, 1.0e19 W.
+  Min 1.25: 3 × 10^13 people, 3 × 10^18 W. Max 1.33: 2 × 10^14 people, 2 × 10^19 W.
+  The range covers only the uncertainty of the population.

@@ -1,5 +1,5 @@
 created: 2026-02-23
-changed: 2026-02-23
+changed: 2027-01-02
 tags: [index]
 value: 0.9
 min: 0.85
@@ -13,16 +13,23 @@ references:
   - link: http://www.trek.fm/feature-articles/2012/2/3/just-my-type-kardashev-civilizations-in-star-trek-and-beyond.html
     text: "Trek.fm - Kardashev Civilizations in Star Trek"
 readme: |
-  Population: 9e9. Estimated per-person power: ~100,000 W/person.
-  Military-industrial spacefaring civilization with warp ships, disruptor
-  manufacturing, planetary industry. About 45x Earth 2023 (2,200 W/person).
+  Calculated from the population and an assumed 100 kW per person.
 
-  Total power: 9e9 x 1e5 = 9e14 W (900 TW).
-  Kardashev: log10(9e14) / 10 - 0.6 = 14.95/10 - 0.6 = 0.895, rounded to 0.9.
+  - Population: 9 billion (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 9 × 10^14 W
+  - Kardashev: log10(9 × 10^14) / 10 - 0.6 = 14.95 / 10 - 0.6 = 0.895, rounded to 0.9
 
-  Comparable to Andorian Empire 2161 (K=0.9, similar tech era).
-  Earth 2023 baseline: K=0.73. Federation 2373: K=1.0.
+  # Why 100 kW per person
 
-  Note: some sources classify the 24th-century Klingon Empire as Type II,
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
+
+  # Comparison
+
+  Comparable to the Andorian Empire 2161 (0.9). Federation 2373: 1.0.
+
+  Some sources classify the 24th-century Klingon Empire as Type II,
   but that reflects a much later era with far more territory and energy usage.
 verifiedBy: wolfspelz

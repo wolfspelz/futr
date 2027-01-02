@@ -1,8 +1,8 @@
 created: 2026-12-15
-changed: 2026-12-15
-value: 0.98
-min: 0.91
-max: 1.03
+changed: 2027-01-02
+value: 1.03
+min: 1.01
+max: 1.06
 confidence: calculatedGuess
 tags: [index]
 order: 0
@@ -16,17 +16,20 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Population for this calculation: 2.1e11 (see the Population datapoint). Estimated power: 30,000 W per person, 14 times Earth 2023 (2,200 W per person).
+  Calculated from the population and an assumed 100 kW per person.
 
-  Total: 2.1e11 x 30,000 W = 6.3e15 W.
-  Kardashev: log10(6.3e15) / 10 - 0.6 = 15.80 / 10 - 0.6 = 0.98.
+  - Population: 2.1 × 10^11 (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 2.1 × 10^16 W
+  - Kardashev: log10(2.1 × 10^16) / 10 - 0.6 = 16.32 / 10 - 0.6 = 1.032, rounded to 1.03
 
-  # Why 30 kW per person
+  # Why 100 kW per person
 
-  Nar Shaddaa is a city moon with heavy traffic, and Nal Hutta is strip-mined and industrialized. Most other Hutt worlds are poor, run on slave labour and buy their ships and machines from outside. That puts the average below the 50 kW assumed for the Galactic Empire.
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
 
   # Range
 
-  Min 0.91: 1.22e11 people x 10,000 W = 1.22e15 W.
-
-  Max 1.03: 3.92e11 people x 50,000 W = 1.96e16 W.
+  Min 1.01: 1.2 × 10^11 people, 1.2 × 10^16 W. Max 1.06: 3.9 × 10^11 people, 3.9 × 10^16 W.
+  The range covers only the uncertainty of the population.

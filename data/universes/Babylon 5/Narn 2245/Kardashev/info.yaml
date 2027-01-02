@@ -1,8 +1,8 @@
 created: 2026-12-14
-changed: 2026-12-14
-value: 0.82
-min: 0.82
-max: 0.84
+changed: 2027-01-02
+value: 0.83
+min: 0.83
+max: 0.85
 confidence: calculatedGuess
 tags: [index]
 order: 0
@@ -18,15 +18,20 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Population for this calculation: 2.1e9. Estimated power: 75,000 W per person, 34 times Earth 2023 (2,200 W per person).
+  Calculated from the population and an assumed 100 kW per person.
 
-  Total: 2.1e9 x 75,000 W = 1.58e14 W.
-  Kardashev: log10(1.58e14) / 10 - 0.6 = 14.20 / 10 - 0.6 = 0.82.
+  - Population: 2.1 × 10^9 (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 2.1 × 10^14 W
+  - Kardashev: log10(2.1 × 10^14) / 10 - 0.6 = 14.32 / 10 - 0.6 = 0.832, rounded to 0.83
 
-  # Why 75 kW per person
+  # Why 100 kW per person
 
-  The Narn run a fusion economy of about the same kind as the Earth Alliance, which works out at 77,000 W per person. The homeworld is poorer than Earth, but a larger share of everything goes into shipyards, heavy industry and a fleet that is built up as fast as possible.
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
 
   # Range
 
-  Min 0.82: 2.1e9 people at 70,000 W per person, 1.47e14 W. Max 0.84: 3e9 people at 80,000 W per person, 2.4e14 W.
+  Min 0.83: 2.1 × 10^9 people, 2.1 × 10^14 W. Max 0.85: 3 × 10^9 people, 3 × 10^14 W.
+  The range covers only the uncertainty of the population.

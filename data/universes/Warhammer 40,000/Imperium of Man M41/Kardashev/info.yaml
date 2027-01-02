@@ -1,8 +1,8 @@
 created: 2026-02-04
-changed: 2026-02-04
-value: 1.6
-min: 1.5
-max: 1.8
+changed: 2027-01-02
+value: 1.5
+min: 1.47
+max: 1.53
 confidence: calculatedGuess
 tags: [index]
 references:
@@ -11,18 +11,25 @@ references:
   - link: https://wh40k.lexicanum.com/wiki/Imperium_of_Man
     text: "Imperium of Man - Lexicanum"
 readme: |
-  Calculated assuming approximately 1 MW average energy consumption per person, accounting
-  for personal use, industrial output, void ship operations, and military expenditure.
+  Calculated from the population and an assumed 100 kW per person.
 
-  Calculation:
-  - Population: 1.5 × 10^16
-  - Per capita energy: 1 × 10^6 W (1 MW)
-  - Total power: 1.5 × 10^22 W
-  - Kardashev: K = (log₁₀(1.5 × 10^22) - 6) / 10 = 1.62
+  - Population: 1 × 10^16 (see the Population datapoint)
+  - Power per person: 1 × 10^5 W (100 kW)
+  - Total power: 1 × 10^21 W
+  - Kardashev: log10(10^21) / 10 - 0.6 = 21 / 10 - 0.6 = 1.5
 
-  The Imperium does NOT harness stellar output directly (no Dyson spheres), placing it
-  below a true Type II civilization. However, its massive industrial base across a million
-  worlds, enormous military apparatus, and warp-capable fleet represent significant energy
-  output well beyond planetary scale. The Imperium at 1 MW
-  per capita represents ~430× Earth's current per-capita energy consumption.
+  # Why 100 kW per person
+
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
+
+  # Range
+
+  Min 1.47: 5 × 10^15 people, 5 × 10^20 W. Max 1.53: 2 × 10^16 people, 2 × 10^21 W.
+  The range covers only the uncertainty of the population.
+  Each factor of 10 in the power per person would shift the value by 0.1.
+
+  The Imperium has no Dyson spheres. It is far above a planetary civilization (Type I)
+  because of its million worlds, and far below the full output of a star (Type II).
 verifiedBy: wolfspelz

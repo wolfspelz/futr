@@ -1,7 +1,7 @@
 created: 2026-12-16
-changed: 2026-12-16
-value: 0.54
-min: 0.48
+changed: 2027-01-02
+value: 0.57
+min: 0.57
 max: 0.60
 confidence: calculatedGuess
 tags: [index]
@@ -16,15 +16,22 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Population for this calculation: 5e6 (see the Population datapoint). Estimated power: 50,000 W per person, 23 times Earth 2023 (2,200 W per person).
+  Calculated from the population and an assumed 100 kW per person.
 
-  Total: 5e6 x 50,000 W = 2.5e11 W.
-  Kardashev: log10(2.5e11) / 10 - 0.6 = 11.40 / 10 - 0.6 = 0.54.
+  - Population: 5 × 10^6 (see the Population datapoint)
+  - Power per person: 100 kW
+  - Total power: 5 × 10^11 W
+  - Kardashev: log10(5 × 10^11) / 10 - 0.6 = 11.70 / 10 - 0.6 = 0.57
 
-  The value lies below Earth 2023 only because Mandalore has a thousand times fewer people. Per person it uses far more: domed cities on a dead world, shipyards, armour forges and starships for a warrior culture.
+  The value lies below Earth today only because Mandalore has more than a thousand times fewer people.
+
+  # Why 100 kW per person
+
+  This is 10 times a typical modern value of about 10 kW per person in an industrialized society.
+  How much energy space travel and industry need in this universe cannot be calculated,
+  so the factor of 10 stands for both.
 
   # Range
 
-  Min 0.48: 4.8e6 people x 15,000 W = 7.2e10 W.
-
-  Max 0.60: 1e7 people x 100,000 W = 1e12 W.
+  Min 0.57: 4.8 × 10^6 people, 4.8 × 10^11 W. Max 0.60: 1 × 10^7 people, 1 × 10^12 W.
+  The range covers only the uncertainty of the population.

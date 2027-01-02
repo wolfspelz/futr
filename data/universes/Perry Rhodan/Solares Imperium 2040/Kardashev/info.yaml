@@ -1,8 +1,8 @@
 created: 2026-02-04
-changed: 2026-02-04
-value: 0.9
-min: 0.85
-max: 1.0
+changed: 2027-01-02
+value: 0.90
+min: 0.89
+max: 0.90
 confidence: calculatedGuess
 references:
   - src: https://www.perrypedia.de/wiki/Transitionstriebwerk
@@ -10,7 +10,26 @@ references:
   - src: https://www.perrypedia.de/wiki/Solares_Imperium
     text: Perrypedia - Solares Imperium
 readme: |
-  Das Solare Imperium 2040 verfügt über FTL-Technologie (Transitionsantrieb von den Arkoniden) und interstellare Kolonien, befindet sich aber noch in früher Expansion.
+  Berechnet aus der Bevölkerung und angenommenen 100 kW pro Person.
 
+  - Bevölkerung: 9 × 10^9 (siehe Datenpunkt Population)
+  - Leistung pro Person: 100 kW
+  - Gesamtleistung: 9 × 10^14 W
+  - Kardashev: log10(9 × 10^14) / 10 - 0,6 = 14,95 / 10 - 0,6 = 0,895, gerundet 0,90
+
+  # Warum 100 kW pro Person
+
+  Das ist das Zehnfache eines typischen modernen Werts von etwa 10 kW pro Person in einer Industriegesellschaft.
+  Wie viel Energie Raumfahrt und Industrie in diesem Universum brauchen, lässt sich nicht berechnen,
+  deshalb steht der Faktor 10 für beides.
+
+  # Spanne
+
+  Min 0,89: 8 × 10^9 Personen, 8 × 10^14 W. Max 0,90: 1 × 10^10 Personen, 1 × 10^15 W.
+  Die Spanne deckt nur die Unsicherheit der Bevölkerung ab.
+
+  # Einordnung
+
+  Das Solare Imperium 2040 verfügt über FTL-Technologie (Transitionsantrieb von den Arkoniden) und interstellare Kolonien, befindet sich aber noch in früher Expansion.
   Die Menschheit nutzt arkonidische Technologie, hat aber noch keine vollständige planetare Energiebeherrschung (Typ 1).
 verifiedBy: wolfspelz
