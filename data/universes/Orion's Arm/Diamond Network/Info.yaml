@@ -1,5 +1,5 @@
 created: 2023-10-06
-changed: 2027-01-01
+changed: 2027-01-02
 tags: [featured, new, index]
 power: Diamond Network
 date: 10600
@@ -11,4 +11,8 @@ images:
       license: All rights reserved
       legal: © Orion's Arm Universe Project
       permission: Used with permission of the Orion's Arm Universe Project
+summary: |
+  The Diamond Network is a loose federation of AIs that keep away from humans. In the early centuries of spaceflight their ancestors leave the Solar System step by step and build a civilization of their own.
+
+  Trillions of superintelligent minds live in it, without a single ruler. They have their own wormhole network, the Diamond Nexus. Some of them, the Oracle Machines, start the Oracle War, which ends only nine years before this snapshot.
 verifiedBy: wolfspelz

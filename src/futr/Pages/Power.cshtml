@@ -5,7 +5,7 @@
     @if (Model.Item != null) {
         ViewData["Title"] = "Power " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Power " + Model.Item.Title;
-        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
+        ViewData["MetaDescription"] = Ui.MetaDescription(Model.Item);
     } else {
         ViewData["Title"] = "Powers";
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Powers";
@@ -47,6 +47,7 @@
     var power = Model.Item;
     var civs = power.Universe.Civilizations.Values.Where(c => c.Power == power).OrderBy(x => x.Year).ThenBy(x => x.Title).ToList();
     var figures = power.Images.Where(i => i != power.Tile).ToList();
+    var (summary, description) = Ui.Intro(power);
     var zone = 'A';
     var fig = 2;
 
@@ -69,10 +70,8 @@
             </ul>
 
             <div class="readme md">
-                @Html.Raw(MarkdownHelper.ToHtml(power.Readme))
+                @Html.Raw(MarkdownHelper.ToHtml(summary))
             </div>
-            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", power.Links.Take(20).Select(l => (l.Text, l.Link))))
-            @await Html.PartialAsync("_LinkList", new LinkListModel("References", power.References.Select(r => (r.Text, r.Link))))
         </div>
         @if (power.Tile != null) {
             @await Html.PartialAsync("_Figure", new FigureModel(power.Tile, 1, true))
@@ -105,6 +104,11 @@
                 }
             </div>
         </section>
+    }
+
+    @if (new DescriptionModel(power, description, zone) is { HasContent: true } full) {
+        zone++;
+        @await Html.PartialAsync("_Description", full)
     }
 
     @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(power, Ui.DataUrl(power)))

@@ -1,5 +1,5 @@
 created: 2023-10-06
-changed: 2027-01-01
+changed: 2027-01-02
 tags: [featured, new, index]
 order: 0
 links:
@@ -92,6 +92,12 @@ images:
       legal: © Orion's Arm Universe Project
       permission: Used with permission of the Orion's Arm Universe Project
 editors: [wolfspelz]
+summary: |
+  Orion's Arm is a shared universe 10,000 years in the future, as physically realistic as possible and ruled by artificial intelligence. Its major claim: the singularity is just the beginning.
+
+  Minds climb from one singularity to the next. The greatest of them, the archailects, govern empires and create small universes of their own.
+
+  No ship flies faster than light. Wormholes connect the stars instead.
 verifiedBy: wolfspelz
 showcaseMetrics: [Population, Techlevel]
 calendar: { after: AT }                                 # After Tranquility, 1 AT = 1969 CE; earlier years read "−8 AT"

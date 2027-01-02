@@ -1,6 +1,6 @@
 title: Dusk Vigil
 created: 2026-12-26
-changed: 2027-01-01
+changed: 2027-01-02
 tags: [index]
 order: 3
 editors: [wolfspelz]
@@ -45,6 +45,12 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "The emblem of the Dusk Vigil, an austere order of three peoples who live in the twilight band of worlds that always turn one face to their star, and who keep lamps burning where dusk falls. Shape: one plain, perfectly round disc, flat, with a narrow raised rim. No ornament at all. - The disc is divided by one straight horizontal line through its middle. The upper half is pale matte grey ceramic. The lower half is dark, almost black matte metal. Day side and ice side. - Exactly on the dividing line sit three small round lamps in a row, evenly spaced, the middle one in the centre of the disc. Each is a small domed inlay of warm amber, glowing softly and steadily from inside. The three lamps are equal in size. They are the only colour and the only warm thing in the emblem. - A very faint warm reflection of each lamp on the grey and on the dark surface next to it. Material: fine unglazed pale grey ceramic with a barely visible grain, dark matte metal, a hairline seam between them. Small chips on the rim and fine scratches from long use. Everything else is severe, simple and exact. No rays, no star, no sun, no flame shape, no figure. General: one stand-alone emblem, seen exactly from the front, filling about 85 % of a square frame, centred. A photographed or cleanly rendered material relief with believable depth, lit softly from the upper left, shadows only inside the relief. A clean, clear silhouette that still reads at 64 pixels. No text, no letters, no numbers, no title, no year. No human symbols (no crown, cross, star of five points, eagle, laurel, shield). Stelle das Emblem vollständig frei. Alle Flächen außerhalb des Motivs und alle offenen Zwischenräume müssen transparent sein. Keine Hintergrundfarbe, kein Schachbrettmuster, keine zusätzliche Trägerplatte und kein Schlagschatten auf dem Hintergrund. Erhalte die Materialwirkung und die Schatten innerhalb des Reliefs. Exportiere als quadratisches PNG mit Alphakanal. One image only. No watermark, no frame border, no collage. Solid disc without through-holes."
+summary: |
+  The Dusk Vigil is a realm of three peoples and one faith. The Senn, the Durmok and the Ilveth come from worlds that turn one face to their star, where life keeps to the twilight between fire and ice. Their faith, the Keeping, makes this a duty: hold the narrow place, and bring others into it.
+
+  Three Keepers rule for life and decide only together. The Vigil travels through pairs of fixed gates, one world at a time.
+
+  It stays out of the Shoal War and brings help to the ruined worlds. Nine freed peoples join it.
 readme: |
   The Dusk Vigil is a realm of three peoples and one faith. It comes from the Gloam, a cluster of red dwarf stars off the trailing end of the Shoal, and has never belonged to the Kharuun Thronehold or to the Ysilli. For six hundred years it is a small and quiet neighbour of both. The Shoal War makes it a power.
 
@@ -82,7 +88,7 @@ readme: |
 
   # The war of the others
 
-  For the Keeping the Shoal War is no surprise. The Ysilli live too fast and are the fire. The Kharuun live too slowly and are the ice. Both have left the line, and both burn and freeze the peoples under them. The Vigil sells nothing to either fleet and shelters whoever reaches the Gloam.
+  For the Keeping the Shoal War is no surprise. The Ysilli grow too fast and are the fire. The Kharuun live too slowly and are the ice. Both have left the line, and both burn and freeze the peoples under them. The Vigil sells nothing to either fleet and shelters whoever reaches the Gloam.
 
   From 15 bP on the Three Lamps send lamp ships out: slow carriers with a gate half, reactors, food and habitat engineers, to ruined worlds of the subject peoples near the trailing Shoal. The peoples of dusk worlds know better than anyone how to keep a damaged world alive. A world that accepts the help gets a gate and a warden house. The Lir, wards of the Ysilli whose seas had been boiled off in a fleet action, are the first to ask for a lamp of their own, in 13 bP. By the year of the Accord five peoples are gathered. In 10 P there are nine.
 

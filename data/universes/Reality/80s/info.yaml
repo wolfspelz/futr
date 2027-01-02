@@ -1,6 +1,6 @@
 title: 1980s
 created: 2023-09-18
-changed: 2026-12-13
+changed: 2027-01-02
 order: 0
 tags: []
 date: 1980
@@ -41,6 +41,10 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Die Raumstation Mir umkreist Ende 1986 als einzelner weißer zylindrischer Basisblock mit zwei seitlichen Solarflügeln die Erde, ohne spätere Module. Das Blau der Erde hebt die helle Isolierung und dunklen Solarzellen hervor. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+summary: |
+  Around 1980 four billion people live in a world of nuclear power, globalization and mass-market products: cars, TVs, washing machines and the first personal computers.
+
+  It is the time of the Cold War. Two blocs face each other, but the great powers keep the peace among themselves. Humans fly only to Earth orbit, while their probes land on Mars and Venus and pass the outer planets.
 readme: |
     Nuclear power, globalization, mass market industrial products like cars, TVs, washing machines.
 verifiedBy: wolfspelz

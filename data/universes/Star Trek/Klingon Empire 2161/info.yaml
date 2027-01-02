@@ -1,6 +1,6 @@
 title: Klingon Empire 2161
 created: 2026-02-23
-changed: 2026-12-09
+changed: 2027-01-02
 order: 0
 date: 2161
 power: Klingons
@@ -49,6 +49,10 @@ links:
     text: Memory Alpha - Klingon Augment Virus
 editors: [wolfspelz]
 verifiedBy: wolfspelz
+summary: |
+  The Klingon Empire of 2161 rules about twenty inhabited worlds, and its military outguns most of its neighbors. It views the newly founded Federation with open contempt.
+
+  At home it is reeling from a catastrophe of its own making. Klingon scientists try to enhance warriors with the DNA of human Augments and set off a virus that nearly wipes out the species. Millions survive without their cranial ridges, and their descendants carry the mark for generations.
 readme: |
   The Klingon Empire in 2161 is one of the major interstellar powers in the Beta Quadrant. The Chancellor and the High Council of twenty-four Great Houses rule from the First City on Qo'noS, controlling roughly twenty inhabited worlds and a military that outguns most of its neighbors.
 

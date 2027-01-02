@@ -1,6 +1,6 @@
 title: Warhammer 40,000
 created: 2026-01-27
-changed: 2026-12-22
+changed: 2027-01-02
 order: 0
 tags: [featured, index]
 showcaseMetrics: [Population, Planets, Government, Techlevel, Domain, Reach]
@@ -46,6 +46,12 @@ links:
     text: "Official Website"
   - link: https://wh40k.lexicanum.com/wiki/Main_Page
     text: "Lexicanum Wiki"
+summary: |
+  Warhammer 40,000 is a tabletop wargame by Games Workshop, set in a dark future where the whole galaxy is at war. In the 41st Millennium countless factions fight over the Milky Way.
+
+  The Imperium of Man holds a million worlds in the name of its God-Emperor. Orks, Eldar, Tyranids, Necrons, Tau and the forces of Chaos stand against it and against each other.
+
+  Ships travel between the stars through the Warp, a dangerous realm with a life of its own. A protective field keeps out what lives there.
 readme: |
   Warhammer 40,000 is a tabletop miniature wargame created by Games Workshop, set in a dystopian
   science-fantasy universe in the 41st Millennium. The galaxy is home to countless warring factions

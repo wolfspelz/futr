@@ -1,6 +1,6 @@
 title: Classic Age around year 1
 created: 2023-09-18
-changed: 2026-12-13
+changed: 2027-01-02
 order: 0
 tags: []
 date: 1
@@ -41,6 +41,10 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Ein Ochsenkarren nähert sich um das Jahr 1 einem Stadttor der westlichen Han mit Stampflehmmauer und hölzernem Torhaus. Staub macht die Entfernung zwischen Wagen und Tor sichtbar. A – Natürlich brillant. Sanfte Tonwertübergänge, frische differenzierte Materialfarben und natürliche atmosphärische Tiefe. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+summary: |
+  Around the year 1 two empires, Han China and Rome, each govern a realm the size of a continent. Around them are many regional powers, and large areas where people live as hunter-gatherers.
+
+  The Silk Road links China and Rome, and Roman traders sail to India. Iron has replaced bronze. Engineers build road networks and aqueducts, and towns and cities fill the populated parts of the world.
 readme: |
     Many towns and cities in populated parts of the world but still hunter gatherers.
     Basically Han China and the Romans plus many regional Bronze Age powers.

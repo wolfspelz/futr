@@ -1,6 +1,6 @@
 title: Star Kingdom of Manticore
 created: 2026-02-04
-changed: 2026-12-21
+changed: 2027-01-02
 order: 0
 tags: [index]
 images:
@@ -82,6 +82,12 @@ images:
 links:
   - link: https://honorverse.fandom.com/wiki/Star_Kingdom_of_Manticore
     text: Honorverse Wiki - Star Kingdom of Manticore
+summary: |
+  The Star Kingdom of Manticore is a small star nation with great wealth. It owes this to the Manticore Wormhole Junction, which connects distant regions of human space and brings the trade of hundreds of systems to its door.
+
+  The kingdom is founded in 1485 PD in the Manticore Binary System, 512 light-years from Sol. Three of the worlds there are inhabited.
+
+  It is a constitutional monarchy. The House of Winton reigns, with an elected House of Commons and a hereditary House of Lords.
 readme: |
   A constitutional monarchy founded in 1485 PD in the Manticore Binary System, located
   512 light-years north of Sol. Controls the strategically vital Manticore Wormhole Junction,

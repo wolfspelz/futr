@@ -1,6 +1,6 @@
 title: Orks M41
 created: 2026-01-27
-changed: 2026-12-19
+changed: 2027-01-02
 order: 0
 date: 41000
 power: Orks
@@ -73,6 +73,12 @@ images:
 links:
   - link: https://wh40k.lexicanum.com/wiki/Ork
     text: "Ork - Lexicanum"
+summary: |
+  In the 41st Millennium the Orks are the most numerous intelligent species in the galaxy. They hold more worlds than the Imperium of Man, but no state unites them. They live in thousands of independent empires and warbands.
+
+  When there is no enemy at hand, they fight each other.
+
+  This is the time of Ghazghkull Mag Uruk Thraka, the most powerful Warboss since The Beast. He has led two massive invasions of Armageddon, and now he is uniting tribes across the galaxy in the Great Waaagh!.
 readme: |
   The Orks in the 41st Millennium are the most numerous sapient species in the galaxy, scattered
   across thousands of independent empires and warbands. They control more worlds than even the

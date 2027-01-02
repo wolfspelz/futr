@@ -1,5 +1,5 @@
 created: 2023-10-11
-changed: 2023-10-11
+changed: 2027-01-02
 order: 0
 value: 0.73
 min: 0.71
@@ -7,11 +7,14 @@ max: 0.75
 confidence: calculatedGuess
 references: 
     - https://ourworldindata.org/energy-production-consumption
+    - https://www.kearney.com/industry/energy/article/the-statistical-review-of-world-energy-2026
     - https://en.wikipedia.org/wiki/List_of_countries_by_energy_consumption_per_capita
 readme: |
-    180 k TWh in 2023 (= 20.000.000.000.000 J)
+    The world supplies just over 600 EJ of energy in 2025, the latest year with data. 6.0e20 J / 3.156e7 s = 1.9e13 W.
 
-    - World average: 2.500 kW per person.
+    K = (log10(1.9e13) - 6) / 10 = 0.73
+
+    - World average: 2.3 kW per person.
     - USA: 10 kW per person.
     - Germany: 5 kW per person.
     - China: 3 kW per person.

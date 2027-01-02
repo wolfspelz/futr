@@ -1,6 +1,6 @@
 title: Earth
 created: 2026-02-19
-changed: 2026-02-19
+changed: 2027-01-02
 tags: [index]
 order: 0
 images:
@@ -28,6 +28,10 @@ links:
     text: Expanse Wiki - United Nations
   - link: https://expanse.fandom.com/wiki/United_Nations_Navy
     text: Expanse Wiki - United Nations Navy
+summary: |
+  The United Nations is the government of Earth and Luna. Environmental collapse and resource wars force the nations to unite, and by the late 21st century the UN is the planet's only sovereign authority.
+
+  It commands the largest military force in the Sol System, and it makes up in numbers what it lacks in technology compared to Mars. At home over half of its thirty billion people live on Basic Assistance: fed and housed by the state, but without meaningful work.
 readme: |
   Earth's world government grew out of the international body founded in 1945, but by the late 21st century it has become the planet's sole sovereign authority. Environmental collapse and resource wars force the nations of Earth into unification under a single federal government. The Secretary-General rules from New York, backed by a General Assembly, a Security Council, and a Court of Justice. Luna falls under UN sovereignty as well, with New Hague on the Moon as a secondary capital.
 

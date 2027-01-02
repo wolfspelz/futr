@@ -1,6 +1,6 @@
 title: Orks
 created: 2026-01-27
-changed: 2026-12-06
+changed: 2027-01-02
 order: 0
 tags: [index]
 images:
@@ -31,6 +31,12 @@ links:
     text: "Ork - Lexicanum"
   - link: https://warhammer40k.fandom.com/wiki/Orks
     text: "Orks - Warhammer 40k Wiki"
+summary: |
+  The Orks are a green-skinned people with traits of both animals and fungi, and they live for war. They are the most numerous and widespread intelligent species in the Milky Way.
+
+  The Old Ones are believed to have made their ancestors, the Krork, during the War in Heaven millions of years ago.
+
+  Their society is simple: the biggest and strongest Ork leads. Their crude machines often work against all rules of engineering, helped by the WAAAGH!, a psychic field that all Orks create together.
 readme: |
   The Orks are a savage, warlike, green-skinned species possessing traits of both animals and fungi.
   Believed to have been engineered by the Old Ones as the Krork during the War in Heaven, they

@@ -1,6 +1,6 @@
 title: Andorian Empire 2161
 created: 2026-01-26
-changed: 2026-12-21
+changed: 2027-01-02
 order: 0
 date: 2161
 power: Andorians
@@ -54,6 +54,10 @@ images:
 links:
   - link: https://memory-alpha.fandom.com/wiki/Andorian_history
     text: "Memory Alpha - Andorian History"
+summary: |
+  In 2161 the Andorian Empire helps to found the Federation of Planets. One year after the Earth-Romulan War, it joins Earth, Vulcan and Tellar in San Francisco. Commander Shran of the Imperial Guard and Captain Archer of the Enterprise are instrumental in forging the alliance.
+
+  The Empire consists of the icy moon Andoria and about 13 colonies. Its Kumari-class battle cruisers fly faster than warp 5.
 readme: |
   The Andorian Empire at the founding of the United Federation of Planets.
 

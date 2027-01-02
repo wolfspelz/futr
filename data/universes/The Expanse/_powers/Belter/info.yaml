@@ -1,6 +1,6 @@
 title: Belter
 created: 2026-02-22
-changed: 2026-10-18
+changed: 2027-01-02
 tags: [index]
 order: 0
 images:
@@ -46,6 +46,10 @@ links:
     text: Expanse Wiki - OPA
   - link: https://expanse.fandom.com/wiki/OPA_Navy
     text: Expanse Wiki - OPA Navy
+summary: |
+  The Outer Planets Alliance speaks for the millions who live in the asteroid belt and on the outer moons. It is not a government, but a loose coalition of political factions, labor unions and militant cells.
+
+  Belters grow tall and thin in low gravity, and many could not survive on Earth. They mine the asteroids and haul the ice that keep the inner planets supplied, and they pay taxes on air and water. What unites them is the conviction that they deserve to govern themselves.
 readme: |
   The Outer Planets Alliance speaks for the millions who live and work in the asteroid belt and on the outer moons of the Sol System. It is not a government in any traditional sense, but a loose coalition of political factions, labor unions, militant cells, and community organizers. What they share is a Belter identity and a long list of grievances.
 

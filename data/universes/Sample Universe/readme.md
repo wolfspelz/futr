@@ -1,5 +1,3 @@
-# Sample Universe
-
 A fictional universe, the entire franchise across space and time where all stories happen.
 
 A universe contains civilizations each with their own description.
@@ -48,6 +46,9 @@ images:
     - src: {Image URL}
       text: {Image caption}
       link: {Image source page and link target}
+summary: |
+    Short description beside the main image, 50 to 90 words in 1 to 4 short paragraphs.
+    The first sentence also works alone.
 readme: |
     Readme text in case there is no readme.md file.
     More readme text. This is a YAML multiline text.

@@ -1,6 +1,6 @@
 title: Star Wars
 created: 2026-12-15
-changed: 2026-12-22
+changed: 2027-01-02
 tags: [index, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
@@ -213,6 +213,12 @@ sources:
   - https://www.theforce.net/swtc/galaxy.html
   - https://generalstaff.org/FIC/SW/SW_Scales.htm
   - https://forums.spacebattles.com/threads/population-of-the-galactic-empire-star-wars.359825/
+summary: |
+  Star Wars is set in an old galaxy of more than 400 billion stars, where millions of sentient species have travelled between the worlds for tens of thousands of years. Hyperdrives cross it in days, but only along charted lanes, and whoever holds the great routes holds trade and war.
+
+  The Core Worlds around Coruscant are rich and old. In the Outer Rim, Hutt clans, crime syndicates and corporations rule in practice.
+
+  An energy field called the Force binds all living things. The Jedi use it to keep the peace, the Sith to gain power.
 readme: |
   The galaxy is old, and its peoples have travelled it for tens of thousands of years. It holds more than 400 billion stars across some 120,000 light-years. About a billion star systems are inhabited, by millions of sentient species. Humans are the most numerous of them, though all the others together outnumber humans.
 

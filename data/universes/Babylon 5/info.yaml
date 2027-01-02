@@ -1,6 +1,6 @@
 title: Babylon 5
 created: 2026-12-12
-changed: 2026-12-21
+changed: 2027-01-02
 tags: [index, new, featured]
 order: 0
 showcaseMetrics: [Population, Kardashev, Planets, Star Systems, Territory, Warships, Techlevel, Domain, Reach, Civilization Age, FTL Date]
@@ -201,6 +201,12 @@ sources:
   - https://babylon-5-wars-atlas.fandom.com/wiki/Minbar_System  # civilization established around 5,000 BC
   - https://en.wikipedia.org/wiki/History_of_writing  # first writing around 3300 BC
   - https://en.wikipedia.org/wiki/Cradle_of_civilization
+summary: |
+  In the 23rd century the galaxy around Earth is crowded. Humans share it with the Centauri Republic, the Narn Regime, the Minbari Federation and the dozens of smaller peoples of the League of Non-Aligned Worlds. Far older races such as the Vorlons stand behind them and rarely show themselves.
+
+  Ships travel faster than light only through hyperspace, which most of them enter by jump gates. Whoever owns the gates controls trade and war.
+
+  Telepaths are born in most species. Some societies honour them, others regulate them.
 readme: |
   In the 23rd century the galaxy around Earth is crowded. Humans share it with the Centauri Republic, the Narn Regime, the Minbari Federation and the dozens of smaller peoples of the League of Non-Aligned Worlds. Behind them stand far older races that rarely show themselves, among them the Vorlons, whose space no expedition returns from.
 

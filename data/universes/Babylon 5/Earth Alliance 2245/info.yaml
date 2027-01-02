@@ -1,6 +1,6 @@
 title: Earth Alliance 2245
 created: 2026-12-12
-changed: 2027-01-01
+changed: 2027-01-02
 order: 0
 date: 2245
 power: Earth Alliance
@@ -118,6 +118,12 @@ links:
     text: "The Babylon Project - Dilgar War"
   - link: https://babylon5.fandom.com/wiki/Earth-Minbari_War
     text: "The Babylon Project - Earth-Minbari War"
+summary: |
+  In 2245 the Earth Alliance is 160 years old and has never lost a war. About ten billion people live on Earth, and colonies and outposts reach across some fourteen star systems.
+
+  Since it broke the Dilgar invasion thirteen years ago, the League worlds look to it for protection. Hardly anyone in Geneva thinks there is a neighbour the fleet cannot handle.
+
+  Against Centauri advice Earth sends an expedition towards the Minbari. In July the ships meet, the humans misread a sign of respect, and the EAS Prometheus opens fire.
 readme: |
   In 2245 the Earth Alliance is 160 years old and has never lost a war. About ten billion people live on Earth. Mars, Proxima III and Orion VII are the large colonies, and smaller settlements and outposts reach across some fourteen star systems. President Elizabeth Levy governs from Earthdome in Geneva.
 

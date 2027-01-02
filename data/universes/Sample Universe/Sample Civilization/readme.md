@@ -1,5 +1,3 @@
-# Sample Civilization
-
 A civilization is a fraction of a Universe. It may be the entire galaxy or just a single species in a certain year.
 
 A civilization contains datapoints each with their own description.
@@ -11,7 +9,7 @@ Each civilization is a folder with:
 - datapoints folders
 
 
-The name of the folder becomes the name of the universe.
+The name of the folder becomes the name of the civilization.
 
 Write something about the civilization.
 
@@ -36,12 +34,19 @@ links:
     - link: {Page URL}
       text: {Link text}
 images:
-    - link: {Image URL}
-      text: {Image caption incl. copyright}
-      page: {Image source page}
-    - link: {Image URL}
-      text: {Image caption incl. copyright}
-      page: {Image source page}
+    - src: {Image URL}
+      text: {Image caption}
+      link: {Image source page and link target}
+      author: {Creator/artist name}
+      license: {Short license identifier, e.g. CC BY-SA 4.0}
+      legal: {Full license text or URL}
+      tags: [main]  # "main" = primary/tile image for lists
+    - src: {Image URL}
+      text: {Image caption}
+      link: {Image source page and link target}
+summary: |
+    Short description beside the main image, 50 to 90 words in 1 to 4 short paragraphs.
+    The first sentence also works alone.
 readme: |
     Readme text in case there is no readme.md file.
     More readme text. This is a YAML multiline text.

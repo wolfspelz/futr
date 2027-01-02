@@ -1,6 +1,6 @@
 title: Kharuun Thronehold
 created: 2026-12-26
-changed: 2027-01-01
+changed: 2027-01-02
 tags: [index]
 order: 0
 editors: [wolfspelz]
@@ -14,7 +14,7 @@ images:
 
       The Kharuun come from the oceans of Kharu, a mix of water and ammonia under a shell of ice, on a world of more than twice standard gravity. They are six-limbed, about four metres long and weigh close to two tonnes. Their blood carries ammonia where other life carries water, and a room that suits them freezes most of their subjects. They move and think slowly and forget little.
 
-      There are never many of them. A female lays one clutch in a century, and the eggs need thirty years before they hatch. Each Kharuun is counted. This is the people that has been in space for six thousand years and whose answer to faster, more numerous and shorter-lived neighbours is patience: what a ruler has sealed stands as long as she lives.
+      There are never many of them. A female lays one clutch in a century, and the eggs need thirty years before they hatch. Each Kharuun is counted. This is the people that has been in space for six thousand years and whose answer to faster and more numerous neighbours is patience. What a ruler has sealed stands as long as she lives, and when she dies, it dies with her.
     link: /universes/the-ember-accord/artwork/kharuun-thronehold-kharuun-hearth-mother.webp
     author: Heiner Wolf (generated with ChatGPT)
     license: CC BY-SA 4.0
@@ -45,6 +45,12 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "The emblem of the Kharuun Thronehold, an old, slow, immensely patient people of a cold ocean under ice. Shape: wide and low, clearly wider than tall, heavy. Nothing upright, no shield shape, no crown, no animal. - Top: a broad, low arch made of seven thick, overlapping, ridged plates, like the hammered collar mantle a Kharuun ruler wears over the shoulders. The plates fan out from the centre to both sides and overlap like armour bands. - Centre, sheltered under the arch: one single large round stone, a cabochon that glows dull orange from inside like an ember. This is the cold hearth. It is the only colour in the emblem. - Bottom: one long, straight, horizontal blade, as wide as the arch, thin and sharp-edged: the fold keel of their ships. It closes the shape below the stone. Between arch, stone and blade small open gaps remain. Material: hammered dark bronze-black metal, thick and heavy, with visible hammer marks, worn bright at the raised edges. A thin rime of white frost in the recesses and along the upper edges. The stone: dull orange, deep, like glowing coal behind glass, no bright glare. General: one stand-alone emblem, seen exactly from the front, filling about 85 % of a square frame, centred. A photographed or cleanly rendered material relief with believable depth, lit softly from the upper left, shadows only inside the relief. A clean, clear silhouette that still reads at 64 pixels. No text, no letters, no numbers, no title, no year. No human symbols (no crown, cross, star of five points, eagle, laurel, shield). Stelle das Emblem vollständig frei. Alle Flächen außerhalb des Motivs und alle offenen Zwischenräume müssen transparent sein. Keine Hintergrundfarbe, kein Schachbrettmuster, keine zusätzliche Trägerplatte und kein Schlagschatten auf dem Hintergrund. Erhalte die Materialwirkung und die Schatten innerhalb des Reliefs. Exportiere als quadratisches PNG mit Alphakanal. Exactly seven plates: one central plate and three on either side. Keep the stone separate from both arch and keel with clearly visible transparent air gaps. No watermark, no border, no collage."
+summary: |
+  The Kharuun Thronehold is the old power of the Tarn Spiral, a feudal realm of ice worlds. The Kharuun are six-limbed, weigh close to two tonnes and live about seven hundred years. They move and think slowly and forget little.
+
+  Each world is held for life by a Hearth-Mother, the head of its lineage. The Hearth-Mothers choose the ruler on the Deep Throne from among themselves, and what she has sealed stands as long as she lives, but no longer.
+
+  The Shoal War costs the realm most of its subject peoples, a quarter of its next generation and its ruler.
 readme: |
   The Kharuun Thronehold is the old power of the Tarn Spiral: a feudal realm of ice worlds on the coreward flank of the galaxy, ruled from the homeworld Kharu.
 
@@ -62,10 +68,10 @@ readme: |
 
   # History
 
-  The Kharuun are in space for six thousand years. For more than half of that time they have no way past light and send sleeper barges to the nearest stars, a journey of centuries that a Kharuun can outlive. The fold keel comes in 2870 bP. With it they meet the Oloi, their first subject people, and learn that others are faster, more numerous and shorter-lived than they are. Their answer is patience. A hold that is taken is never given back, and what a ruler has sealed stands as long as she lives.
+  The Kharuun are in space for six thousand years. For more than half of that time they have no way past light and send sleeper barges to the nearest stars, a journey of centuries that a Kharuun can outlive. The fold keel comes in 2870 bP. With it they meet the Oloi, their first subject people, and learn that others are faster and more numerous than they are. Their answer is patience. A hold that is taken is never given back, and what a ruler has sealed stands as long as she lives. When she dies, it dies with her, and her successor is free.
 
   In 42 bP the Thronehold rules twenty-two subject peoples. It treats them as tenants: they pay in goods and service, keep their own customs, and may not build fold keels.
 
   # After the war
 
-  The Shoal War costs the Thronehold its clutch-world Maruun, its throneships, most of its tenants and its ruler. Uum-Ketha, who sealed the Treaty of the Ninefold Line and fought the war over it, dies in 3 bP. In 10 P the Deep Throne is still vacant.
+  The Shoal War costs the Thronehold its clutch-world Maruun, its throneships, most of its tenants and its ruler. Uum-Ketha, who declared the Treaty of the Ninefold Line dead and fought the war over it, dies in 3 bP. In 10 P the Deep Throne is still vacant.

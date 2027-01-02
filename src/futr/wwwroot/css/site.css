@@ -759,7 +759,7 @@ html.gal-open { overflow: hidden; }
   .nav a { padding: 10px 8px; font-size: 0.66rem; }
   .hdr-tools { padding: 8px 14px 12px; border-top: 1px dashed var(--line); }
   .legend { columns: 1; }
-  /* universe, power and civilization page: the main figure comes after title, tags and facts, above the description */
+  /* universe, power and civilization page: the main figure comes after title, tags and facts, above the short description */
   .dwg-head:not(.solo) { row-gap: 0; }
   .dwg-head:not(.solo) > div { display: contents; }
   .dwg-head:not(.solo) > figure { order: 1; margin: 0 0 22px; }
@@ -1080,4 +1080,5 @@ figure { margin: 0; min-width: 0; }
 .incoming .parts td { white-space: normal; text-align: left; vertical-align: top; }
 .incoming .parts td.acts { white-space: nowrap; text-align: right; }
 .incoming .parts td.acts .btn { padding: 4px 8px; margin-left: 4px; }
+.incoming .parts td .sum { max-width: 60ch; margin-top: 6px; font-family: var(--font-head); font-weight: 400; color: var(--ink-dim); }
 .incoming .parts td.val { max-width: 44ch; overflow-wrap: anywhere; }

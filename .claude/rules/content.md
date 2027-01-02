@@ -56,12 +56,23 @@ Starfleet is the exploratory and defensive arm of the Federation.
 
 Note: no top-level heading (the page already has one), `#` for sections, `##` only if really needed.
 
+## Short Description
+
+Universe, power and civilization have a short description, `summary` in the info.yaml. It stands at the top of the page beside the main image, so that the tables, powers and pictures start on the first screen. The full description (`readme`) stands further down and stays complete in itself.
+
+- 1 to 4 short paragraphs, about 50 to 90 words together, not much taller than the main image. No headings, lists or tables.
+- It says who or what this is and what makes it special, for a reader who does not know the universe. It is also the description for search engines and link previews, so the first sentence has to work alone.
+- It contains only facts that are in the `readme` or the datapoints of the entry. Language and tense as in the `readme`.
+- YAML form: literal block (`summary: |`) directly before `readme`, or before `verifiedBy`/at the end if the readme is a file.
+- Without `summary` the page shows the start of the `readme` at the top (the paragraphs before the first heading, up to 90 words) and the rest below.
+- Written by a model for an entry with `verifiedBy`, it is a draft until the human has read it. Show it in the chat.
+
 ## Language
 
 One universe, one language.
 
 - A universe folder has exactly one language. It is set with `language` in the info.yaml of the universe (`en` or `de`), without it the universe is English.
-- The language fixes all content of the universe: readmes of the universe, its powers, civilizations and datapoints, free-text values of datapoints (see below), image captions and descriptions, and its social media posts with their questions and polls (`tools/social`). No mixing of languages inside a universe.
+- The language fixes all content of the universe: short descriptions and readmes of the universe, its powers, civilizations and datapoints, free-text values of datapoints (see below), image captions and descriptions, and its social media posts with their questions and polls (`tools/social`). No mixing of languages inside a universe.
 - If a universe is to be shown in another language, it gets a universe folder of its own. It is not a translation layer over the first one: the two are separate universes and are handled separately, so a presentation in another language can also differ in content (other lore, other values).
 - Perry Rhodan exists in German only (`language: de`), because it is a German series.
 - Free-text values (`value` of a metric with `type: text`, e.g. Tech Summary) are written in the language of the universe: "Transitionstriebwerk, Energieschirme, Impulsgeschütze und Positroniken." in Perry Rhodan.
@@ -155,6 +166,8 @@ links:
 editors: [github_username]
 researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
 verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
+summary: |                     # Short description beside the main image (see Short Description)
+  One to four short paragraphs.
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -192,6 +205,8 @@ links:
 editors: [github_username]
 researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
 verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
+summary: |                     # Short description beside the main image (see Short Description)
+  One to four short paragraphs.
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```
@@ -221,6 +236,8 @@ links:
 editors: [github_username]
 researchedBy: github_username  # Optional, who researched the entry (human name or agent model and version)
 verifiedBy: github_username    # The human who checked the entry. Without it the entry is unverified and not in the default view
+summary: |                     # Short description beside the main image (see Short Description)
+  One to four short paragraphs.
 readme: |                        # Optional, readme.md file prevails
   Markdown description
 ```

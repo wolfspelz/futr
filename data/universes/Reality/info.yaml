@@ -1,6 +1,6 @@
 title: Reality
 created: 2023-09-24
-changed: 2026-12-22
+changed: 2027-01-02
 order: 0
 tags: [featured, index]
 images:
@@ -83,6 +83,12 @@ links:
     - link: https://en.wikipedia.org/wiki/Human
       text: Human (Wikipedia)
 editors: [wolfspelz]
+summary: |
+  Reality is the shared universe we live in, known for its own genre, "Non-Fiction". No other universe is so thoroughly worked out from established scientific principles.
+
+  It has one known intelligent species left and one inhabited planet. Its civilizations are snapshots of all humanity, from scattered bands of Homo erectus 1.2 million years ago to the eight billion people of today.
+
+  They serve as a comparison for all other universes, not as the yardstick.
 verifiedBy: wolfspelz
 showcaseMetrics: [Population, Kardashev, Techlevel, Domain, Reach, Planets, Species in Domain]
 calendar: { before: BCE, zero: false }                 # years after 0 stay plain

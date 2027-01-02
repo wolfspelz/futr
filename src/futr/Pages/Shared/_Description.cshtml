@@ -1,0 +1,16 @@
+@model futr.Pages.Shared.DescriptionModel
+@{
+    var item = Model.Item;
+}
+<section class="zone" id="description">
+    <div class="zone-head">
+        <h2><span class="zone-no">@Model.ZoneNo</span> Description</h2>
+    </div>
+    @if (Model.Text != "") {
+        <div class="readme md">
+            @Html.Raw(MarkdownHelper.ToHtml(Model.Text))
+        </div>
+    }
+    @await Html.PartialAsync("_LinkList", new LinkListModel("Links", item.Links.Take(20).Select(l => (l.Text, l.Link))))
+    @await Html.PartialAsync("_LinkList", new LinkListModel("References", item.References.Select(r => (r.Text, r.Link))))
+</section>

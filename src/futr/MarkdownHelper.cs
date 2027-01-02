@@ -18,6 +18,12 @@ public static class MarkdownHelper
             return string.Empty;
         return Markdown.ToHtml(markdown, Pipeline);
     }
+
+    /// <summary>The text on one line, without markup.</summary>
+    public static string ToPlainText(string markdown)
+    {
+        return string.Join(" ", Markdown.ToPlainText(markdown, Pipeline).Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries));
+    }
 }
 
 public class HeadingLevelExtension : IMarkdownExtension

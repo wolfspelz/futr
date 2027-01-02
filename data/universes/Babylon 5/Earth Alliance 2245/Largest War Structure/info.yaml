@@ -1,5 +1,5 @@
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2027-01-02
 value: 1.502
 confidence: semiCanon
 tags: [index]
@@ -14,4 +14,4 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Fallback: no war structure is known, so this is the Largest Warship, 1,502 m.
+  No war structure is known. The value is that of the Largest Warship, 1,502 m.

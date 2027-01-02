@@ -1,6 +1,6 @@
 title: Outer Planets Alliance 2350
 created: 2026-02-22
-changed: 2026-10-18
+changed: 2027-01-02
 date: 2350
 power: Belter
 tags: [index, new]
@@ -40,6 +40,10 @@ links:
     text: Expanse Wiki - Ceres
   - link: https://expanse.fandom.com/wiki/Tycho_Station
     text: Expanse Wiki - Tycho Station
+summary: |
+  In 2350 the Outer Planets Alliance is the closest thing the Belt has to a political voice, but no one recognizes it as a state. It speaks for roughly one hundred million people, scattered over hundreds of stations. Six million of them crowd Ceres.
+
+  It has no navy, only freighters and mining ships with improvised weapons. At Tycho Station, however, Belters build the Nauvoo, a generation ship, proof that the Belt can build as well as mine.
 readme: |
   At 2350, the OPA is not yet a recognized political entity. The United Nations still administers Ceres through Star Helix Security. Ganymede and Titan answer to inner planet governors. Most Belter stations lack formal self-governance. The OPA is the closest thing the outer planets have to a political voice, but it speaks with many tongues.
 

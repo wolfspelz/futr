@@ -191,6 +191,26 @@ public class ValueFormatTest
 
     [TestMethod]
     [TestCategory("futr.Format")]
+    public void Intro_takes_the_summary_or_the_start_of_the_readme()
+    {
+        var item = new BaseModel("x") { Readme = "One.\r\n\r\nTwo.\n# Heading\n\nText." };
+        Assert.AreEqual(("One.\n\nTwo.", "# Heading\n\nText."), Ui.Intro(item), "up to the first heading");
+
+        item.Summary = "Short *one*.\n\nMore.";
+        Assert.AreEqual(("Short *one*.\n\nMore.", "One.\n\nTwo.\n# Heading\n\nText."), Ui.Intro(item), "the readme stays complete");
+        Assert.AreEqual("Short one. More.", Ui.MetaDescription(item));
+
+        var paragraph = string.Join(" ", Enumerable.Repeat("word", 60));
+        item = new BaseModel("x") { Readme = paragraph + "\n\n" + paragraph };
+        Assert.AreEqual((paragraph, paragraph), Ui.Intro(item), "only what fits beside the image");
+
+        item = new BaseModel("x") { Readme = "# Heading\n\nText." };
+        Assert.AreEqual(("", "# Heading\n\nText."), Ui.Intro(item));
+        Assert.AreEqual(("", ""), Ui.Intro(new BaseModel("x")));
+    }
+
+    [TestMethod]
+    [TestCategory("futr.Format")]
     public void ConfidenceInfo_covers_every_level()
     {
         foreach (var level in Enum.GetValues<Datapoint.ConfidenceLevel>()) {

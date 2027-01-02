@@ -1,6 +1,6 @@
 title: Imperium of Man M41
 created: 2026-02-04
-changed: 2026-12-17
+changed: 2027-01-02
 order: 0
 date: 41000
 power: Imperium of Man
@@ -87,6 +87,12 @@ images:
 links:
   - link: https://wh40k.lexicanum.com/wiki/Imperium_of_Man
     text: "Imperium of Man - Lexicanum"
+summary: |
+  At the end of the 41st Millennium the Imperium of Man is at its most desperate. It is stretched thin across a million worlds, its technology stands still, and its faith has turned fanatical.
+
+  The God-Emperor has been on the Golden Throne for over 10,000 years. Only the daily sacrifice of thousands of psykers keeps him alive, while the High Lords of Terra rule in his name.
+
+  Chaos, Orks, Tyranid hive fleets and awakening Necrons attack from all sides. The Astronomican, the beacon that guides its ships through the Warp, still shines.
 readme: |
   The Imperium of Man at the end of the 41st Millennium (circa 999.M41), representing the
   classic "grimdark" setting of Warhammer 40,000. The God-Emperor has been interred on the

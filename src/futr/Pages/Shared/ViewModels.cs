@@ -9,6 +9,12 @@ public record FigureModel(ImageModel Image, int Number, bool Main = false);
 /// <summary>A heading with a list of links or references.</summary>
 public record LinkListModel(string Heading, IEnumerable<(string Text, string Link)> Items);
 
+/// <summary>The zone with the full description of an entry and its links.</summary>
+public record DescriptionModel(BaseModel Item, string Text, char ZoneNo)
+{
+    public bool HasContent => Text != "" || Item.Links.Count > 0 || Item.References.Count > 0;
+}
+
 /// <summary>Grid of universe tiles with filter and sort.</summary>
 /// <summary>Toolbar: filter and sort buttons above the tiles.</summary>
 public record TilesModel(IEnumerable<Universe> Universes, string Id = "tiles", bool Toolbar = true);

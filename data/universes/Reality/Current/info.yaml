@@ -1,9 +1,9 @@
-title: 2023
+title: Current
 created: 2023-09-18
-changed: 2026-12-13
+changed: 2027-01-02
 order: 0
 tags: [index]
-date: 2023
+date: 2027
 images:
   - src: /universes/reality/artwork/burj-khalifa-above-the-morning-fog-in-dubai-2023.jpg
     text: "Burj Khalifa above the morning fog in Dubai, 2023"
@@ -54,6 +54,18 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Ein einzelnes horizontales 16:9 Foto, randfüllend. Automatische Kräne bewegen 2023 im Hafen Tuas Container zwischen Schiff und Terminal. Containerreihen in Rot und Blau gliedern das weitläufige Hafenbecken. B – Kräftige Reportage. Satte realistische Eigenfarben in der gesamten Szene, helle Mitteltöne, farbig durchzeichnete Schatten. Authentische detailreiche RAW-Reportage, weite räumliche Ansicht, ungestellt, strikt zeitgetreue Rekonstruktion, glaubwürdige Physik, feine Gebrauchsspuren, natürliche Kontraste, keine Illustration, kein CGI, kein HDR, keine Titel oder hinzugefügten Logos, nur zeittypisch nötige Markierungen."
+summary: |
+  The world as we know it: 8.3 billion people on one planet, connected by the internet and smartphones. AGI is here, AI with broad capabilities near or above human level.
+
+  No single ruler governs the Earth. Nation states share it by treaties, and the great powers have not fought each other directly for more than 70 years. Humans keep a crew in orbit, and their robots drive on Mars and fly past Pluto.
 readme: |
-    The world as we know it.
+  The world as we know it.
+
+  # Technology
+
+  Artificial general intelligence (AGI) has arrived: AI systems with broad capabilities near or above human level. They run on semiconductor electronics of the 2 nm class, made with extreme ultraviolet (EUV) lithography.
+
+  Gene editing changes the DNA of living cells. Orbital rockets are reusable, their boosters land and fly again.
+
+  Humanity also has new senses. The first gravitational wave detectors hear black holes merge, and neutrino detectors of kilometer size, built into the ice of the South Pole and on the floor of the Mediterranean, look for particles from distant galaxies.
 verifiedBy: wolfspelz

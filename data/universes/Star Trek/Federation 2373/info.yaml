@@ -1,6 +1,6 @@
 title: Federation 2373
 created: 2023-09-17
-changed: 2026-12-09
+changed: 2027-01-02
 order: 1000
 tags: [featured, new, index]
 power: Federation of Planets
@@ -63,4 +63,8 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Vor der Erde wirken die Schiffe der Sternenflotte winzig neben dem Borg-Kubus."
+summary: |
+  By 2373 the Federation of Planets is a major galactic power. It has grown from four founding members to over 150 member worlds, spread across 8,000 light-years.
+
+  Its history is not only peaceful. At various times it has been at war with the Klingons, the Romulans and the Dominion.
 verifiedBy: wolfspelz

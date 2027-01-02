@@ -1,6 +1,6 @@
 title: Largest War Structure
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2027-01-02
 order: 0
 tags: [index]
 type: number
@@ -53,7 +53,7 @@ readme: |
   - Fortified planet surfaces. Arkon III, the war world of Perry Rhodan, is covered with shipyards, but only its surface is built, not the planet.
   - Swarms and exclusion zones. How solid a structure has to be leaves some leeway, but a cloud of drones is no object.
 
-  # Fallback
+  # Civilizations without a war structure
 
   If a civilization has no war structure, its Largest Warship is taken, so that the metric is not empty. The datapoint says so.
 

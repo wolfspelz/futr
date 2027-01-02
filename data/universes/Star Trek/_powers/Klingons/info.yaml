@@ -1,6 +1,6 @@
 title: Klingons
 created: 2026-02-23
-changed: 2026-12-08
+changed: 2027-01-02
 tags: [index]
 order: 0
 images:
@@ -82,6 +82,10 @@ links:
     text: Wikipedia - Klingon
 editors: [wolfspelz]
 verifiedBy: wolfspelz
+summary: |
+  The Klingons are a warrior species from the planet Qo'noS. Their civilization goes back to the legendary Kahless, who unites the homeworld in the 9th century with the first bat'leth in his hand.
+
+  Honor, combat and loyalty to one's House rule their lives. The leaders of twenty-four Great Houses sit on the High Council, led by a Chancellor. Every warrior aspires to die in battle, since only an honorable death opens the way to Sto-vo-kor.
 readme: |
   The Klingons are a warrior species from the planet Qo'noS in the Beta Quadrant. Their civilization traces its origins to the legendary Kahless the Unforgettable, who unites the Klingon homeworld in the 9th century by defeating the tyrant Molor with the first bat'leth, a curved double-bladed sword forged in the Kri'stak volcano.
 

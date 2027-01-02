@@ -1,6 +1,6 @@
 title: Human Stone Age (50.000 BCE)
 created: 2023-09-18
-changed: 2026-12-13
+changed: 2027-01-02
 order: 0
 tags: []
 date: -50000
@@ -37,6 +37,10 @@ images:
   - src: https://upload.wikimedia.org/wikipedia/commons/5/50/Neanderthal_Flintworkers_%28Knight%2C_1920%29.jpg
     text: Le Moustier Neanderthals (Charles R. Knight, 1920)
     link: https://en.wikipedia.org/wiki/File:Neanderthal_Flintworkers_(Knight,_1920).jpg
+summary: |
+  Around 50,000 BCE Homo sapiens is not alone. Neanderthals and Denisovans live at the same time, and probably two more human species on the islands of Flores and Luzon.
+
+  All of them are hunter-gatherers, perhaps 50,000 people on the whole Earth. They have fire, stone tools and language. Obsidian, shells and flint pass from group to group over hundreds of kilometers.
 readme: |
     Modern humans, Cro-Magnon, hunter gatherers. Neanderthals still thriving.
 verifiedBy: wolfspelz

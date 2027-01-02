@@ -13,6 +13,8 @@ public class BaseModel
     public List<string> Tags = new();
     public double Order { get; set; } = 0.0;
     public ImageModel? Tile { get; set; }
+    /// <summary>The short description beside the main image. The readme is the full one, further down the page.</summary>
+    public string Summary { get; set; } = "";
     public string Readme { get; set; } = "";
     public List<string> Icons = new();
     public List<ImageModel> Images = new();
@@ -88,6 +90,7 @@ public class BaseModel
             Order = node["order"].AsFloat;
         }
 
+        Summary = node["summary"].AsString.Trim();
         Readme = node["readme"].AsString;
         Icons = node["icons"].AsList.Select(n => n.AsString).ToList();
         Editors = node["editors"].AsList.Select(n => n.AsString).ToList();

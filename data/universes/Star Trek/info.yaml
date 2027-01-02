@@ -1,6 +1,6 @@
 title: Star Trek
 created: 2023-09-17
-changed: 2026-12-22
+changed: 2027-01-02
 tags: [featured, index]
 order: 1000
 icons:
@@ -96,6 +96,12 @@ links:
     - link: https://en.wikipedia.org/wiki/Star_Trek
       text: Star Trek on Wikipedia
 editors: [wolfspelz]
+summary: |
+  Star Trek follows starship crews through a future in which humanity belongs to a larger galactic community. They explore, negotiate and sometimes fight.
+
+  The Federation of Planets operates on the principle that cooperation between species beats conquest. Klingons, Romulans, the Borg and the Dominion put this conviction to the test.
+
+  The setting spans from the 22nd to the 32nd century.
 verifiedBy: wolfspelz
 showcaseMetrics: [Population, Planets, Kardashev, Techlevel, Domain, Reach]
 sources:

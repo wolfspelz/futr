@@ -1,5 +1,3 @@
-# Sample Datapoint
-
 A datapoint is a value for a metric.
 
 Each datapoint is a folder with:
@@ -42,12 +40,16 @@ links:
     - link: {Page URL}
       text: {Link text}
 images: 
-    - link: {Image URL}
-      text: {Image caption incl. copyright}
-      page: {Image source page}
-    - link: {Image URL}
-      text: {Image caption incl. copyright}
-      page: {Image source page}
+    - src: {Image URL}
+      text: {Image caption}
+      link: {Image source page and link target}
+      author: {Creator/artist name}
+      license: {Short license identifier, e.g. CC BY-SA 4.0}
+      legal: {Full license text or URL}
+      tags: [main]  # "main" = primary/tile image for lists
+    - src: {Image URL}
+      text: {Image caption}
+      link: {Image source page and link target}
 readme: |
     Readme text in case there is no readme.md file.
     More readme text. This is a YAML multiline text.

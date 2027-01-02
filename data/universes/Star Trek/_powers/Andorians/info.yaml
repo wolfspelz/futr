@@ -1,6 +1,6 @@
 title: Andorians
 created: 2026-01-26
-changed: 2026-12-21
+changed: 2027-01-02
 order: 0
 tags: [index]
 images:
@@ -70,6 +70,10 @@ links:
     text: "Memory Alpha - Andorian"
   - link: https://memory-alpha.fandom.com/wiki/Andorian_Empire
     text: "Memory Alpha - Andorian Empire"
+summary: |
+  The Andorians are blue-skinned humanoids with antennae from the icy moon Andoria. Their constitutional monarchy has a militaristic culture centered on honor, with the Imperial Guard and the ritual combat of the Ushaan.
+
+  They achieve warp capability around 1154, earlier than most civilizations of the Alpha Quadrant. After centuries of territorial conflict with the Vulcans, they find common cause with Earth and become one of the four founding members of the Federation in 2161.
 readme: |
   A constitutional monarchy of blue-skinned, antenna-bearing humanoids from the
   icy moon Andoria in the Procyon system. Known for their militaristic culture

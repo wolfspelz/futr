@@ -1,6 +1,6 @@
 title: Solares Imperium 2040
 created: 2026-02-04
-changed: 2027-01-01
+changed: 2027-01-02
 date: 2040
 power: Solares Imperium
 tags: [index, new]
@@ -157,6 +157,10 @@ images:
 links:
   - link: https://www.perrypedia.de/wiki/Der_Einsame_der_Zeit
     text: "Perrypedia: Der Einsame der Zeit (Heft 50)"
+summary: |
+  2040 ist das Solare Imperium ein junger Sternenstaat der Menschheit. Unter Perry Rhodan als Erstem Administrator gründet sie interstellare Kolonien, geschützt von der Solaren Flotte. Die Position der Erde bleibt vor dem arkonidischen Robotregenten geheim.
+
+  In diesem Jahr erwacht in einer Tiefseekuppel im Azorengraben der unsterbliche Arkonide Atlan. Er stellt überrascht fest, dass der befürchtete Atomkrieg nie stattgefunden hat.
 readme: |
   Das Solare Imperium im Jahr 2040, zum Zeitpunkt von Atlans Erwachen aus 69-jährigem Tiefschlaf (Perry Rhodan Heft 50, "Der Einsame der Zeit").
 

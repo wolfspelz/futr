@@ -1,5 +1,3 @@
-# Real Life
-
 From [tvtropes: Mohs Scale of Science Fiction Hardness](https://tvtropes.org/pmwiki/pmwiki.php/SlidingScale/MohsScaleOfScienceFictionHardness):
 
 A [Shared Universe](https://tvtropes.org/pmwiki/pmwiki.php/Main/SharedUniverse) which spawned its own genre, known as "Non-Fiction". 

@@ -1,6 +1,6 @@
 title: Honorverse
 created: 2026-02-04
-changed: 2026-12-22
+changed: 2027-01-02
 order: 0
 tags: [featured, index, new]
 images:
@@ -124,6 +124,12 @@ sources:
   - https://infodump.thefifthimperium.com/entry/Harrington/49/1/  # Weber system tier data
   # Analytics
   - https://www.baen.com/honorverse_analytics  # qualitative Haven vs Manticore comparison
+summary: |
+  The Honorverse is the universe of David Weber's novels about the naval officer Honor Harrington. Far in the future humanity has spread across thousands of worlds.
+
+  Ships cross hyperspace on gravity waves, riding them with sails, and wormhole junctions connect distant systems without travel time. Whoever holds a junction grows rich and has to defend it.
+
+  The Star Kingdom of Manticore faces the far larger People's Republic of Haven. Their rivalry echoes the Age of Sail, with Imperial Britain on one side and revolutionary France on the other.
 readme: |
   David Weber's military science fiction universe, centered on the career of Honor Harrington.
   Set in the far future where humanity has spread across the galaxy using hyperspace travel

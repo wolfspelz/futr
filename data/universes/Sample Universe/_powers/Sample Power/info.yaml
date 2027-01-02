@@ -1,6 +1,6 @@
 title: Sample Power
 created: 2026-01-29
-changed: 2026-10-16
+changed: 2027-01-02
 order: 0
 tags: []
 images:
@@ -14,4 +14,8 @@ images:
 #     - link: {Page URL}
 #       text: {Link text}
 editors: [wolfspelz]
+summary: |
+  The Sample Power is a template that shows how a power is described in FUTR. A power is a named entity, group, people or organization in a universe.
+
+  It can be a galaxy-spanning empire or a single individual. Powers change over time, so the figures do not hang on the power itself but on its civilizations, each of which shows it at one point in time.
 verifiedBy: wolfspelz

@@ -1,5 +1,5 @@
 created: 2023-10-19
-changed: 2026-02-04
+changed: 2027-01-02
 order: 0
 date: 2550
 images:
@@ -9,4 +9,10 @@ images:
       author: Sample Artist
       license: CC BY-SA 4.0
       legal: "https://creativecommons.org/licenses/by-sa/4.0/"
+summary: |
+  The Sample Civilization is a template that shows how a civilization is described in FUTR. A civilization is a power at a specific point in time, here in the year 2550.
+
+  Its figures are datapoints. Each one gives the value of a metric, with a confidence, references and the reasoning behind it. All values here are made up.
+
+  A short description like this one stands beside the main image. It says what the civilization is, when it exists and what makes it special.
 verifiedBy: wolfspelz

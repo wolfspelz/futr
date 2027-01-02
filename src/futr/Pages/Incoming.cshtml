@@ -43,7 +43,7 @@
                             var name = IncomingModel.Name(item);
                             <tr>
                                 <td class="l">@Review.KindName(item)</td>
-                                <td class="l name"><a href="@IncomingModel.PageUrl(item)">@name</a></td>
+                                <td class="l name"><a href="@IncomingModel.PageUrl(item)">@name</a>@if (item.Summary != "") {<div class="sum md">@Html.Raw(MarkdownHelper.ToHtml(item.Summary))</div>}</td>
                                 <td class="l val">@((item as Datapoint)?.Value)</td>
                                 <td class="l">@(item.ResearchedBy != "" ? item.ResearchedBy : "—")</td>
                                 <td class="l">@Ui.Date(item.Created)</td>

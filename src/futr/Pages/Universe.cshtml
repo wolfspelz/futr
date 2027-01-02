@@ -11,7 +11,7 @@
     } else {
         ViewData["Title"] = "Universe " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Universe " + Model.Item.Title;
-        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
+        ViewData["MetaDescription"] = Ui.MetaDescription(Model.Item);
         ViewData["MetaImage"] = "/images/preview.png";
         ViewData["MetaImageAlt"] = "FUTR, Fictional Universe Taxonomy Research. Civilizations Measured: a caliper around a galaxy and a chart of civilizations by population and techlevel";
     }
@@ -48,6 +48,7 @@
     var civs = universe.Civilizations.Values.OrderBy(x => x.Year).ThenBy(x => x.Title).ToList();
     var powers = universe.Powers.Values.OrderBy(x => x.Order).ThenBy(x => x.Title).ToList();
     var figures = universe.Images.Where(i => i != universe.Tile).ToList();
+    var (summary, description) = Ui.Intro(universe);
     var zone = 'A';
     var fig = 2;
 
@@ -65,10 +66,8 @@
                 <span class="callout">@Ui.Plural(powers.Count, "power").ToUpper() · @Ui.Plural(civs.Count, "civilization").ToUpper() · @Ui.Plural(civs.Sum(c => c.Datapoints.Count), "datapoint").ToUpper()</span>
             </div>
             <div class="readme md">
-                @Html.Raw(MarkdownHelper.ToHtml(universe.Readme))
+                @Html.Raw(MarkdownHelper.ToHtml(summary))
             </div>
-            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", universe.Links.Take(20).Select(l => (l.Text, l.Link))))
-            @await Html.PartialAsync("_LinkList", new LinkListModel("References", universe.References.Select(r => (r.Text, r.Link))))
             @if (ImageSorter.IsAllowed(Model.HttpContext)) {
                 <p style="margin: 22px 0 0"><a class="btn" href="/ImageSorter/@Uri.EscapeDataString(universe.Id ?? "")">Image Sorter</a></p>
             }
@@ -115,6 +114,11 @@
                 }
             </div>
         </section>
+    }
+
+    @if (new DescriptionModel(universe, description, zone) is { HasContent: true } full) {
+        zone++;
+        @await Html.PartialAsync("_Description", full)
     }
 
     @await Html.PartialAsync("_TitleBlock", TitleBlockModel.For(universe, Ui.DataUrl(universe)))

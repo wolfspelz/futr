@@ -1,6 +1,6 @@
 title: Freehold League
 created: 2026-12-26
-changed: 2027-01-01
+changed: 2027-01-02
 tags: [index]
 order: 2
 editors: [wolfspelz]
@@ -45,6 +45,12 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Edit image 1, the previous Freehold League emblem. Preserve its design and orientation with three corrections. 1. Perfectly frontal orthographic camera perpendicular to the emblem. True circular concentric inner and outer edges, shallow flat-faced annular bas-relief with small bevels, no thick tubular tyre or visible receding sidewall. Small steel sphere with horizontal riveted ring seam precisely at canvas centre, five equal-length slender radial struts matching the reference materials and directions, one straight down. Centre the complete silhouette at 85% of square canvas width and height. 2. At lower left where coral-white meets ochre, replace the entire leather strap and buckle with a single wide dull copper metal sheet wrapped once across the joint, secured by exactly two plain flat pin heads. No leather, belt, holes or buckle. 3. Reduce rust to a tiny trace at one seam. Preserve realistic scratched old metal, edge abrasion and worn paint. Keep the five unequal arcs clockwise: upper left overlapping dark iron-grey banded armour, top riveted joining plate, upper right pale ivory-green ribbed ceramic, raised welded seam with blue-violet heat tint, lower right brushed steel with worn yellow-orange hazard stripe, bolted clamp, bottom ochre-brown segmented armour, new copper joint, left coral-white enamel with two dark bands. Photorealistic salvaged materials, soft directional highlights and internal relief shadows. No text, letters, numbers, watermark, border or collage. Real alpha zero outside and through all five openings between struts. Stelle das Emblem vollständig frei. Alle Flächen außerhalb des Motivs und alle offenen Zwischenräume müssen transparent sein. Keine Hintergrundfarbe, kein Schachbrettmuster, keine zusätzliche Trägerplatte und kein Schlagschatten auf dem Hintergrund. Erhalte die Materialwirkung und die Schatten innerhalb des Reliefs. Exportiere als quadratisches PNG mit Alphakanal."
+summary: |
+  The Freehold League is the confederation of the peoples who were subjects of the Kharuun and the Ysilli until the Shoal War. Both fleets fly on what their subjects make, and both fight on their subjects' worlds.
+
+  In 6 bP delegates of twenty-four peoples meet at the fuel station Lanthe and found the League. They close their yards and fuel stations to both navies, and in year 0 they dictate the peace.
+
+  The League governs only three things: the fuel, the yards and a common fleet. Everything else stays with its member peoples.
 readme: |
   The Freehold League is the largest power of the Tarn Spiral in 10 P and the youngest: a confederation of the peoples that were tenants of the Kharuun Thronehold or wards of the Ysilli until the Shoal War. It is founded in 6 bP, in the middle of that war, and ends it.
 

@@ -5,7 +5,7 @@
     @if (Model.Item != null) {
         ViewData["Title"] = "Civilization " + Model.Item.Title;
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - Civilization " + Model.Item.Title;
-        ViewData["MetaDescription"] = Ui.PlainText(Model.Item.Readme);
+        ViewData["MetaDescription"] = Ui.MetaDescription(Model.Item);
     } else {
         ViewData["Title"] = "Civilizations";
         ViewData["MetaTitle"] = "Fictional Universe Taxonomy Research - All Civilizations";
@@ -51,6 +51,7 @@
     var figures = civ.Images.Where(i => i != civ.Tile).ToList();
     var withRange = datapoints.Count(d => d.Min != "" || d.Max != "");
     var metricCount = Ui.ListedMetrics(Model.App.Data).Count;
+    var (summary, description) = Ui.Intro(civ);
     var zone = 'A';
     var fig = 2;
     var no = 1;
@@ -80,10 +81,8 @@
             </ul>
 
             <div class="readme md">
-                @Html.Raw(MarkdownHelper.ToHtml(civ.Readme))
+                @Html.Raw(MarkdownHelper.ToHtml(summary))
             </div>
-            @await Html.PartialAsync("_LinkList", new LinkListModel("Links", civ.Links.Take(20).Select(l => (l.Text, l.Link))))
-            @await Html.PartialAsync("_LinkList", new LinkListModel("References", civ.References.Select(r => (r.Text, r.Link))))
         </div>
         @if (civ.Tile != null) {
             @await Html.PartialAsync("_Figure", new FigureModel(civ.Tile, 1, true))
@@ -106,7 +105,28 @@
                 }
             </div>
         </section>
+    }
 
+    @if (figures.Count > 0) {
+        <section class="zone" id="figures">
+            <div class="zone-head">
+                <h2><span class="zone-no">@(zone++)</span> Figures</h2>
+                <span class="label">Credits in the captions and tooltips</span>
+            </div>
+            <div class="figs">
+                @foreach (var image in figures) {
+                    @await Html.PartialAsync("_Figure", new FigureModel(image, fig++))
+                }
+            </div>
+        </section>
+    }
+
+    @if (new DescriptionModel(civ, description, zone) is { HasContent: true } full) {
+        zone++;
+        @await Html.PartialAsync("_Description", full)
+    }
+
+    @if (datapoints.Count > 0) {
         no = 1;
         <section class="zone" id="datapoints">
             <div class="zone-head">
@@ -146,20 +166,6 @@
                             }
                         </div>
                     </div>
-                }
-            </div>
-        </section>
-    }
-
-    @if (figures.Count > 0) {
-        <section class="zone" id="figures">
-            <div class="zone-head">
-                <h2><span class="zone-no">@(zone++)</span> Figures</h2>
-                <span class="label">Credits in the captions and tooltips</span>
-            </div>
-            <div class="figs">
-                @foreach (var image in figures) {
-                    @await Html.PartialAsync("_Figure", new FigureModel(image, fig++))
                 }
             </div>
         </section>

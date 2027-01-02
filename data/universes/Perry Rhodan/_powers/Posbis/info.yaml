@@ -1,6 +1,6 @@
 title: Posbis
 created: 2026-02-09
-changed: 2026-12-22
+changed: 2027-01-02
 tags: [index]
 order: 0
 images:
@@ -47,6 +47,10 @@ links:
     text: Perrypedia - Zentralplasma
   - link: https://www.perrypedia.de/wiki/Fragmentraumschiff
     text: Perrypedia - Fragmentraumschiff
+summary: |
+  Die Posbis sind positronisch-biologische Roboter: Maschinen, die einen Ableger des lebenden Zentralplasmas in sich tragen und dadurch fühlen. Eine einheitliche Form haben sie nicht. Jedes Lebewesen fragen sie: "Seid ihr wahres Leben?"
+
+  Ihre Heimat ist die Hundertsonnenwelt im Leerraum zwischen den Galaxien, ein Planet ohne eigene Sonne, beleuchtet von 200 künstlichen Atomsonnen. Ihre würfelförmigen Fragmentraumer gehören zu den mächtigsten Kriegsschiffen der Galaxis.
 readme: |
   Die Posbis (Positronisch-Biologische Roboter) sind eine einzigartige kybernetische Lebensform, die positronische Schaltkreise mit lebendem biologischem Zellplasma vereint. Erschaffen vor rund 40.000 Jahren von den Robotikern von Mechanica im Auftrag der Laurins, entwickeln sie ein eigenes Bewusstsein durch die hypertoyktische Verzahnung von Positronik und Plasmaablegern des Zentralplasmas.
 

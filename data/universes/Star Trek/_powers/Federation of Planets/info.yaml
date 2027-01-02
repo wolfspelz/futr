@@ -1,6 +1,6 @@
 title: United Federation of Planets
 created: 2023-09-17
-changed: 2026-12-10
+changed: 2027-01-02
 order: 0
 tags: [featured]
 images:
@@ -103,4 +103,8 @@ images:
     license: CC BY-SA 4.0
     legal: "https://creativecommons.org/licenses/by-sa/4.0/"
     prompt: "Historischer Rückblick auf den 5. April 2063. Auf einer nächtlichen Lichtung in Montana empfängt Zefram Cochrane die Besucher der vulkanischen T’Plana-Hath."
+summary: |
+  The Federation of Planets is a union of species in the Milky Way that share resources and knowledge. United Earth, the Vulcans, the Andorians and the Tellarites found it in 2161.
+
+  It is a representative republic with its capital in San Francisco and a post-scarcity society. Starfleet explores uncharted space and defends the member worlds. Its Prime Directive forbids interference with the development of other civilizations, especially those without warp drive.
 verifiedBy: wolfspelz

@@ -1,6 +1,6 @@
 title: Imperium of Man
 created: 2026-02-04
-changed: 2026-12-08
+changed: 2027-01-02
 order: 0
 tags: [index]
 images:
@@ -38,6 +38,12 @@ links:
     text: "Imperium of Man - Lexicanum"
   - link: https://warhammer40k.fandom.com/wiki/Imperium_of_Man
     text: "Imperium of Man - Warhammer 40k Wiki"
+summary: |
+  The Imperium of Man is a human empire of about a million worlds across the Milky Way. It is founded in the 30th Millennium, when the Emperor leaves the Solar System with his fleets on the Great Crusade.
+
+  The Emperor is worshipped as a god and sits on the Golden Throne on Terra. In his name the High Lords of Terra and a vast bureaucracy govern.
+
+  The Imperium is a totalitarian theocracy. It is always at war, with aliens, with Chaos and with heretics in its own ranks.
 readme: |
   The Imperium of Man is the galaxy-spanning interstellar empire ruled by the immortal
   God-Emperor of Mankind from the Golden Throne on Terra. Founded during the Great Crusade

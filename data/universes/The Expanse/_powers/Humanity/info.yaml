@@ -1,6 +1,6 @@
 title: Humanity
 created: 2026-02-11
-changed: 2026-02-11
+changed: 2027-01-02
 tags: [index]
 order: -100
 images:
@@ -38,6 +38,10 @@ images:
 links:
   - link: https://expanse.fandom.com/wiki/Sol_system
     text: Expanse Wiki - Sol system
+summary: |
+  In the 24th century humanity lives all over the Sol System, from Earth to the moons of Saturn. It shares a common origin, but no government.
+
+  Earth has numbers: thirty billion people under the United Nations. Mars has technology and the dream of open air on a terraformed planet. The Belt has desperation, and it supplies the others with ore and water. Trade and the threat of mutual destruction maintain an uneasy peace.
 readme: |
   In the 24th century, humanity spans the Sol System from Earth to the ice mines of Saturn's moons. Three rival powers claim this scattered population. Earth's United Nations presides over thirty billion people, half of them unemployed and living on Basic Assistance. The Martian Congressional Republic, independent since 2214, builds a disciplined military state around the dream of one day breathing open air on a terraformed Mars. In the asteroid belt and beyond, the Outer Planets Alliance speaks for the millions of Belters who mine the rocks, haul the water, and keep the inner planets fed.
 

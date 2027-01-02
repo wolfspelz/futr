@@ -107,6 +107,41 @@ public static class Ui
         return (lead, rest.Trim());
     }
 
+    /// <summary>Words that fit beside the main image, see .claude/rules/content.md, Short Description.</summary>
+    public const int IntroWords = 90;
+
+    /// <summary>
+    /// The short description for the top of the page and the full one for further down.
+    /// Without a summary the readme is split: the paragraphs before its first heading go to the top,
+    /// as many as fit beside the main image, at least one. The rest stays below, nothing is shown twice.
+    /// </summary>
+    public static (string Summary, string Description) Intro(BaseModel item)
+    {
+        var text = (item.Readme ?? "").Replace("\r\n", "\n").Trim();
+        if (item.Summary != "") {
+            return (item.Summary, text);
+        }
+        var heading = Regex.Match(text, @"^#", RegexOptions.Multiline);
+        var head = heading.Success ? text[..heading.Index] : text;
+        var end = 0;
+        var words = 0;
+        foreach (Match block in Regex.Matches(head, @"\S.*?(?=\n\s*\n|\s*\z)", RegexOptions.Singleline)) {
+            words += Regex.Matches(block.Value, @"\S+").Count;
+            if (end > 0 && words > IntroWords) {
+                break;
+            }
+            end = block.Index + block.Length;
+        }
+        return (text[..end], text[end..].Trim());
+    }
+
+    /// <summary>Short description for search engines and link previews.</summary>
+    public static string MetaDescription(BaseModel item)
+    {
+        var (summary, description) = Intro(item);
+        return MarkdownHelper.ToPlainText(summary != "" ? summary : SplitReadme(description).Lead);
+    }
+
     public static string PlainText(string? markdown)
     {
         return (markdown ?? "").Replace("\r", " ").Replace("\n", " ").Trim();

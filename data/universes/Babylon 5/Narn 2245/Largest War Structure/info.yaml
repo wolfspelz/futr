@@ -1,5 +1,5 @@
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2027-01-02
 value: 0.512
 min: 0.45
 max: 1.4
@@ -16,4 +16,4 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Fallback: no war structure is known, so this is the Largest Warship, 512 m.
+  No war structure is known. The value is that of the Largest Warship, 512 m.

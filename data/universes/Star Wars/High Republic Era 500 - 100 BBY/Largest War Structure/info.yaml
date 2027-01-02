@@ -1,5 +1,5 @@
 created: 2026-12-16
-changed: 2026-12-16
+changed: 2027-01-02
 value: 0.8
 min: 0.5
 max: 1.2
@@ -16,7 +16,7 @@ references:
 editors: [wolfspelz]
 verifiedBy: wolfspelz
 readme: |
-  Fallback: no war structure of known size exists in 100 BBY, so this is the Largest Warship, the Emissary-class Republic Cruiser with an estimated 800 m. See the Largest Warship datapoint for the estimate and its range.
+  No war structure of known size exists in 100 BBY. The value is that of the Largest Warship, the Emissary-class Republic Cruiser with an estimated 800 m. See the Largest Warship datapoint for the estimate and its range.
 
   Two structures come close but are not counted, because the sources give no dimensions for them:
 

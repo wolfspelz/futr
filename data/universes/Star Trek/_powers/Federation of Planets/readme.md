@@ -1,5 +1,3 @@
-# Federation of Planets
-
 The Federation of Planets is a union of various species in the Milky Way Galaxy.
 
 # Membership

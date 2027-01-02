@@ -1,5 +1,5 @@
 created: 2023-10-19
-changed: 2026-02-04
+changed: 2027-01-02
 order: 0
 images:
     - src: https://github.com/wolfspelz/galdev/blob/main/code/galdevweb/GaldevWeb/wwwroot/images/site/logo.jpg?raw=true
@@ -21,4 +21,10 @@ links:
     - link: https://www.galactic-developments.de/Timeline/supernova-3308-Supernova
       text: "Supernova: literally a hilite event"
 editors: [wolfspelz]
+summary: |
+  The Sample Universe is a template that shows how a universe is described in FUTR. A universe is an entire franchise across space and time, where all its stories happen.
+
+  It is a folder with a short description like this one, a longer description, images and links. Its civilizations are folders inside it, and so are its powers, if it has any.
+
+  Copy the structure, replace the texts and write about a universe you know well.
 verifiedBy: wolfspelz

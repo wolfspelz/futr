@@ -37,7 +37,7 @@ Examples: "Andorians from Star Trek at Federation founding", "Galactic Empire at
 2. Determine confidence levels
 3. Find min/max ranges where uncertain
    - **Canon/semiCanon values**: Consider whether min/max are needed. If the value is exact and certain, omit min and max. If the source gives an approximate or rounded number (e.g., "about 50,000 worlds"), estimate plausible min/max ranges, since canon does not always mean precise. Official media (official maps, TV shows, movies, published novels, studio-sanctioned material) is always `canon`, not `semiCanon`. Use `semiCanon` only for secondary sources (RPG sourcebooks, technical manuals, creator interviews, decanonized material).
-4. **Cross-check values against existing data** (e.g., compare Kardashev to Earth 2023 = 0.73 and other civilizations, but also show other comparisons of other metrics) -- these comparisons are for validation only, do not include them in readme fields
+4. **Cross-check values against existing data** (e.g., compare Kardashev to Earth today (Reality: Current) = 0.73 and other civilizations, but also show other comparisons of other metrics) -- these comparisons are for validation only, do not include them in readme fields
 5. **In-universe comparisons**: When sources compare to places that share real-world names (e.g., "Sol System", "Earth", "Mars"), assume they refer to the in-universe version at the same time period, not real-world data. Research the in-universe reference to properly contextualize the comparison.
 6. Gather reference URLs for all values
 
@@ -64,13 +64,13 @@ Include a short **Rationale** column summarizing why the value was chosen (key s
 
 | Metric | Value | Min | Max | Confidence | Rationale | Comparisons (same universe) | Comparisons (other universes) |
 |--------|-------|-------|-------|------------|-----------|----------------------------|-------------------------------|
-| Population | - | 8e9 | - | canon | Wiki states ~8 billion | Empire 2040: 25e9 | Earth 2023: 8e9, Federation 2373: 1e12 |
-| Kardashev | 0.82 | 0.85 | 0.87 | calculated | 8e9 x 20kW/person = 1.6e14 W | Empire 2040: 1.2 | Earth 2023: 0.73, Federation 2373: 2.1 |
+| Population | - | 8e9 | - | canon | Wiki states ~8 billion | Empire 2040: 25e9 | Earth today (Reality: Current): 8e9, Federation 2373: 1e12 |
+| Kardashev | 0.82 | 0.85 | 0.87 | calculated | 8e9 x 20kW/person = 1.6e14 W | Empire 2040: 1.2 | Earth today (Reality: Current): 0.73, Federation 2373: 2.1 |
 | Planets | 12 | - | - | canon | Source lists 12 colonies | Empire 2040: 150 | Federation 2373: 150 |
 
 - Query existing civilizations in `data/universes/` for comparison data
 - Prioritize comparisons from the same universe first
-- Include Earth 2023 as baseline reference where applicable
+- Include Earth today (Reality: Current) as baseline reference where applicable
 - These comparisons are for validation only -- do NOT include them in readme fields or files
 
 **Kardashev Calculation Rationale (REQUIRED):**
@@ -78,7 +78,7 @@ For every Kardashev value, show the calculation rationale including per-person p
 
 1. **Calculate total power**: Estimate civilization's total energy consumption in Watts
 2. **Calculate per-person power**: Total power / Population = Watts per person
-3. **Compare to Earth 2023 baseline**: Earth uses ~18 TW for 8.1e9 people = ~2,200 W/person
+3. **Compare to Earth today (Reality: Current) baseline**: Earth uses ~19 TW for 8.3e9 people = ~2,300 W/person
 4. **Apply Kardashev formula**: K = log10(Power) / 10 - 0.6 (where Power is in Watts)
    - Type I = 10^16 W (~1.2e6 W/person for 8e9 people)
    - Type II = 10^26 W (full stellar output)
@@ -87,7 +87,7 @@ For every Kardashev value, show the calculation rationale including per-person p
 Example rationale:
 ```
 Population: 50e12, Estimated power: 10^24 W
-Per-person: 10^24 / 50e12 = 2e10 W/person (vs Earth 2023: 2,200 W/person = 9 million x more)
+Per-person: 10^24 / 50e12 = 2e10 W/person (vs Earth today (Reality: Current): 2,300 W/person = 9 million x more)
 Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
 ```
 
@@ -105,7 +105,7 @@ Kardashev: log10(10^24) / 10 - 0.6 = 24/10 - 0.6 = 1.8
    - Say in the question what the tags do: `index` lists the civilization, `new` marks it as new in the lists. The code reads `featured` only on universes (`Index.cshtml` shows the universes with the `featured` tag as tiles on the start page). On a civilization `featured` has no visible effect at present.
    - If an option with `featured` is chosen, also add `featured` to the `tags` of the universe info.yaml (new universe: `tags: [index, new, featured]`; existing universe: add it and update `changed`). Otherwise an existing `featured` tag of the universe stays as it is.
    - A featured universe without images shows an empty tile until the user's image package arrives. Say this in the question if the universe is new or has no images.
-1. Write the readme texts for universe (if new), power (if new) and civilization, and the readme of each datapoint (how the value was derived). See Writing Style.
+1. Write the short description (`summary`, rules: `.claude/rules/content.md`, section Short Description) and the readme texts for universe (if new), power (if new) and civilization, and the readme of each datapoint (how the value was derived). See Writing Style.
 2. Gather links to official/wiki pages for the `links` fields.
 3. **Metric symbols**: metrics carry SVG symbols that are chosen from the datapoint value (`symbols:` in `data/metrics/{Metric}/info.yaml`, see `data/metrics/readme.md`). Nothing has to be drawn per civilization, and the small symbol of a civilization in tables is assigned automatically from its datapoints. But check the wording of text values against the `words` patterns of the metric, first match wins:
    - Government: e.g. "Democratic federal republic" gives democracy, "... Alliance" or "Federation" gives federation
@@ -156,7 +156,7 @@ Run the `civgallery` skill for the civilization just written: invoke it with the
 - **All descriptions and readme texts MUST be written in present tense** (historisches Prasens / historical present), regardless of language. Example: "Das Imperium umfasst 50.000 Welten" (not "umfasste"), "The Empire controls 150 worlds" (not "controlled").
 - **Use em dashes (Gedankenstrich) rarely**. Prefer commas, periods, or restructured sentences.
 - **In-universe perspective**: Write all descriptions (universe, power, civilization readmes) from an in-universe point of view, as if recorded by an accomplished historian within that universe. No publishing details, no meta-references to books, episodes, or authors. Focus on events, peoples, politics, and technology as historical facts.
-- **Readme/description length**: Descriptions must be at least 1/4 page and at most 1 page long (roughly 75-300 words).
+- **Readme/description length**: Descriptions must be at least 1/4 page and at most 1 page long (roughly 75-300 words). The short description (`summary`) has about 50 to 90 words in 1 to 4 short paragraphs.
 - Write in the language confirmed with the user in Step 1. (Of course keep all YAML keywords in English.)
 - **After writing all readme texts, use the `humanizer` skill to refine them** before including them in YAML files.
 
@@ -334,7 +334,7 @@ The scale is the military and industrial weight of the power, not its number of 
 
 ## Quality Checks
 - All datapoints MUST have references
-- Cross-check Kardashev against Earth 2023 (K=0.73) for sanity
+- Cross-check Kardashev against Earth today (Reality: Current) (K=0.73) for sanity
 - Use existing metrics when possible before creating new ones
 - **Always update `showcaseMetrics`** in universe info.yaml to include all metrics with datapoints
 - **Images only through Step 7** (the `civgallery` skill): generated with Codex, taken over only on the user's explicit command. No external images in `data/`, no API

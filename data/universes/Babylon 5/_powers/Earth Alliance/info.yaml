@@ -1,6 +1,6 @@
 title: Earth Alliance
 created: 2026-12-12
-changed: 2027-01-01
+changed: 2027-01-02
 tags: [index]
 order: 0
 images:
@@ -256,6 +256,12 @@ links:
     text: "The Babylon Project - Earthforce"
   - link: https://en.wikipedia.org/wiki/Earth_Alliance_(Babylon_5)
     text: "Wikipedia - Earth Alliance (Babylon 5)"
+summary: |
+  The Earth Alliance is the government of humanity. Nine nations found it in 2085, after the Third World War, and nearly every state on Earth joins over the following century. A President and a Senate govern from Earthdome in Geneva.
+
+  In 2156 a Centauri patrol finds Earth. Five years later the Alliance buys access to the Centauri jump gates, and humans settle in more than a dozen systems.
+
+  Human telepaths have three options: join Psi Corps, take suppressant drugs, or go to prison.
 readme: |
   The Earth Alliance is the government of humanity. It is founded in 2085, after the Third World War, by nine nations, and over the following century nearly every state on Earth joins it. The member nations keep their own governments. Above them sits EarthGov in Geneva, at Earthdome: a President elected by the whole population for five years, a Senate elected by region, and an independent judiciary.
 
